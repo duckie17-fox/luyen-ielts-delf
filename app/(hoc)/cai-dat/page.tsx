@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { requireSession } from "@/lib/auth";
 import { getBudgetStatus } from "@/lib/budget";
+import { Bar } from "../bar";
 import { SettingsForm } from "./settings-form";
 
 export const metadata: Metadata = { title: "Cài đặt" };
@@ -30,9 +31,9 @@ export default async function SettingsPage() {
         <section className="section">
           <h2>Chi phí AI tháng này</h2>
           <p className="big">{usd(budget.spent)} / {usd(budget.cap)}</p>
-          <meter
-            min={0} max={budget.cap} low={budget.warn} high={budget.cap} optimum={0}
-            value={Math.min(budget.spent, budget.cap)} aria-label="Chi phí AI tháng này"
+          <Bar
+            value={budget.spent} max={budget.cap} alert={budget.spent >= budget.warn}
+            label="Chi phí AI tháng này"
           />
           <p className={budget.spent >= budget.warn ? "error" : "muted"}>
             {budget.spent >= budget.cap
@@ -44,7 +45,7 @@ export default async function SettingsPage() {
         </section>
         <section className="section">
           <h2>Dữ liệu của anh</h2>
-          <p className="muted">Một file JSON có toàn bộ giờ học, cài đặt và chi phí. Nên tải mỗi tuần một lần.</p>
+          <p className="muted">Một file JSON có toàn bộ bài viết, sổ lỗi, giờ học, cài đặt và chi phí. Nên tải mỗi tuần một lần.</p>
           <div>
             <a className="button quiet" href="/api/xuat-du-lieu" download>Tải toàn bộ dữ liệu</a>
           </div>

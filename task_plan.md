@@ -4,10 +4,10 @@
 Một website riêng, đăng nhập một người dùng, luyện đủ 4 kỹ năng IELTS Academic (đích 7.5, không kỹ năng nào dưới 7.0, thi lần 1 vào 3–4/2027) và nền tiếng Pháp A1, có tài liệu đủ dùng 13 tuần, lưu tiến độ online, chi dưới 10 USD/tháng.
 
 ## Next Step
-Làm Phase 2 (Writing) phần không cần khóa API; song song chờ người dùng tạo Supabase và Vercel để triển khai.
+Người dùng làm mục "Đưa web lên mạng" trong README (Supabase, Vercel, khóa Claude). Có khóa thì chấm thử một bài thật và hiệu chuẩn.
 
 ## Current Phase
-Phase 1 (code xong, chờ triển khai) và Phase 2
+Phase 1 và 2: code xong phần không cần khóa API, chờ triển khai và khóa Claude
 
 ## Người học và ràng buộc
 - Tiếng Anh tự đánh giá khoảng 7.0+, chưa có điểm thi thật. Tiếng Pháp từ số 0.
@@ -95,12 +95,13 @@ Chặn chi: cảnh báo ở 7 USD, khóa tính năng AI ở 9 USD (vẫn làm b�
 - **Status:** in_progress
 
 ### Phase 2: Writing và sổ lỗi
-- [ ] Chuyển phần Writing đã viết (app.js, prompts.js) sang web mới, bỏ đề General
-- [ ] Sửa chi tiết theo `content/correction-spec.md`; gia sư Writing
-- [ ] Chấm, viết lại, so sánh, sổ lỗi, ôn cách quãng, lịch sử
+- [x] Chuyển phần Writing đã viết (app.js, prompts.js) sang web mới, bỏ đề General
+- [x] Sửa chi tiết theo `content/correction-spec.md`; mẹo từng Task ngay trong trang viết
+- [ ] Gia sư Writing (hỏi đáp, cần khóa API)
+- [x] Chấm, viết lại, so sánh, sổ lỗi, ôn cách quãng, lịch sử (thử bằng máy chủ giả; chưa gọi Claude thật)
 - [ ] Hiệu chuẩn: chấm bài mẫu chính thức của IELTS có điểm và nhận xét giám khảo, thêm bài khác cho đủ 10; sai lệch trung bình không quá 0,5 band, nếu quá thì sửa prompt trước khi tin điểm
 - **Xong khi:** một bài thật đi hết vòng viết, chấm, sửa, viết lại; điểm luôn ghi là ước lượng
-- **Status:** pending
+- **Status:** in_progress
 
 ### Phase 3: Listening, Reading và test đầu vào
 - [ ] Trình làm bài chung cho các dạng: điền từ, trắc nghiệm, nối, T/F/NG, sơ đồ/bảng, tóm tắt
@@ -179,4 +180,6 @@ Duyệt plan này để bắt đầu Phase 1. Duyệt nghĩa là đồng ý luô
 ## Errors Encountered
 | Error | Resolution |
 |-------|------------|
+| `supabase migration new` treo vì chờ dữ liệu từ stdin | Thêm `</dev/null` khi chạy trong script |
+| Thẻ meter chỉ đầy nửa chiều cao, sửa CSS lần đầu không ăn | Thay bằng component `Bar` |
 | Không mở được 40 link tài liệu từ máy này (mạng chặn) | Kiểm bằng công cụ web khác ở Phase 5; link chưa kiểm thì không đưa vào |

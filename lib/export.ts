@@ -5,6 +5,8 @@ export const EXPORT_TABLES = {
   settings: "user_id",
   study_log: "id",
   usage_costs: "id",
+  writing_attempts: "id",
+  errors: "id",
 } as const;
 
 const PAGE = 1000; // Supabase trả tối đa 1000 dòng mỗi lần.

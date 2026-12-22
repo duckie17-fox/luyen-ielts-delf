@@ -11,7 +11,7 @@ Làm một lần. Tên nút trên Supabase và Vercel có thể khác chút so v
 1. Tạo **project mới**, gói Free, vùng **Southeast Asia (Singapore)**. Không dùng chung với project đang có.
 2. **Authentication > Sign In / Providers:** tắt **Allow new users to sign up**. Làm bước này trước bước 3.
 3. **Authentication > Users > Add user:** tạo tài khoản với email của mình, mật khẩu từ 10 ký tự, chọn tự xác nhận email.
-4. **SQL Editor:** mở từng file trong `supabase/migrations/` theo thứ tự tên, dán vào và bấm Run. Mỗi file chỉ chạy một lần.
+4. **SQL Editor:** mở từng file trong `supabase/migrations/` theo thứ tự tên, dán vào và bấm Run. Mỗi file chỉ chạy một lần; lần sau cập nhật web thì chỉ chạy file mới.
 5. **Project Settings > API Keys:** chép **Project URL** và **Publishable key**. Web không cần secret key, đừng đưa khóa đó cho ai.
 
 ### 2. Vercel (chạy web)
@@ -20,10 +20,21 @@ Làm một lần. Tên nút trên Supabase và Vercel có thể khác chút so v
 2. **Add New > Project**, chọn repo `luyen-ielts-delf`, gói Hobby.
 3. Thêm các biến môi trường trong [.env.example](.env.example), rồi bấm Deploy. `CRON_SECRET` là chuỗi ngẫu nhiên tự đặt, từ 16 ký tự.
 
-### 3. Kiểm lại
+### 3. Claude (chấm bài viết)
+
+Chưa có khóa thì web vẫn chạy: viết, lưu bài, ghi giờ học, xem đề. Bài nộp trước khi có khóa vẫn chấm được sau.
+
+1. Vào [Claude Console](https://platform.claude.com), thêm thẻ và nạp số dư nhỏ. Gói Claude hay Gemini đang dùng để chat không dùng thay được.
+2. Đặt giới hạn chi mỗi tháng là 10 USD ở Console, làm lớp chặn thứ hai ngoài trần 9 USD của web.
+3. Tạo API key, dán vào biến `ANTHROPIC_API_KEY` trên Vercel (Settings > Environment Variables), rồi Redeploy. Đừng dán khóa vào chat hay vào repo.
+
+Claude Opus 5.6 yêu cầu Anthropic giữ nội dung gửi lên 30 ngày. Khi model này từ chối một bài, lời gọi tự chuyển sang model Claude khác và tính theo giá của model đó.
+
+### 4. Kiểm lại
 
 - Đăng nhập được bằng email của mình; email khác bị từ chối.
 - Ghi thử một buổi học, tải lại trang, buổi đó vẫn còn.
+- Nộp một bài Task 2, đợi điểm, mở trang Cài đặt xem chi phí đã ghi.
 
 ## Chạy trên máy
 
@@ -41,5 +52,7 @@ Kiểm tra trước khi lưu: `npm test`, `npm run typecheck`, `npm run lint`, `
 ## Quy tắc khi sửa code
 
 - Mọi lời gọi AI trả phí đi qua `withBudget()` trong `lib/budget.ts`. Hàm này giữ chỗ chi phí trước khi gọi và từ chối khi tới trần 9 USD/tháng.
+- Sửa prompt chấm hoặc rubric thì tăng `RUBRIC_VERSION` trong `lib/writing/prompt.ts`, rồi kiểm lại bằng agent `feedback-auditor`.
+- Đề viết nằm ở `content/writing-prompts.json`. Không đổi id của đề đã dùng.
 - Bảng mới: bật RLS, cấp quyền tối thiểu, thêm vào `EXPORT_TABLES` trong `lib/export.ts`. `npm test` báo lỗi nếu quên.
 - Mọi trang và server action gọi `requireSession()` trước tiên.

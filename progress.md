@@ -11,3 +11,9 @@
 - Đăng nhập một email, RLS, cài đặt, ghi giờ học, khóa ngân sách, xuất dữ liệu, tác vụ hằng ngày.
 - Kiểm: vitest đạt hết; chạy thật với Supabase cục bộ bằng trình duyệt (từ chối email khác, dữ liệu còn sau tải lại, 40 lời gọi cùng lúc chỉ 18 qua trần 9 USD, xuất dữ liệu, 360px).
 - Chưa kiểm: Supabase và Vercel thật, lịch hằng ngày trên Vercel. supabase.com bị mạng máy này chặn nên không đọc được changelog; dựa vào tài liệu trong gói npm và bản cục bộ.
+
+## 22/12/2026: Phase 2, phần không cần khóa API
+- 17 đề tự soạn và dán đề khác; đồng hồ, đếm từ, tự lưu nháp; chấm bằng Claude; thẻ lỗi, từng câu, từ vựng, ngữ pháp; viết lại và so sánh; sổ lỗi ôn cách quãng; điểm giáo viên để đo độ lệch.
+- Kiểm: 25 test; luồng trình duyệt trên Supabase cục bộ và máy chủ giả đóng vai Claude: quá tải, khóa sai, từ chối, trả lời hỏng, hai tab cùng chấm, tới trần, không có khóa, 360px, nền tối.
+- Chưa kiểm: chất lượng chấm và sửa của Claude thật, thời gian và chi phí thật mỗi bài. Đừng tin điểm trước khi hiệu chuẩn.
+- Bài nháp chỉ nằm trong trình duyệt đang viết; bài đã nộp nằm ở database.

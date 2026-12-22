@@ -23,6 +23,17 @@ const reserve = async (estimate: number, user = ME) =>
 const spent = async (user = ME) =>
   Number((await as<{ spent_usd: string }>(user, "select spent_usd from public.budget_status()"))[0].spent_usd);
 
+const submit = async () =>
+  (await as<{ id: number }>(ME, `insert into public.writing_attempts (prompt_id, task, title, prompt, essay, words)
+    values ('t1', 2, 'T', 'P', 'People is here.', 3) returning id`))[0].id;
+const claim = async (id: number, user = ME) =>
+  (await as<{ ok: boolean }>(user, "select public.claim_grading($1) as ok", [id]))[0].ok;
+const saveFeedback = (id: number, user = ME) =>
+  as(user, "select public.save_feedback($1, '{}', 6.5, 'm', 'r1', $2)", [id, JSON.stringify([{
+    position: 0, category: "agreement", severity: "frequent", quote: "People is", fix: "People are",
+    sentence: "People is here.", detail: { why: "w" },
+  }])]);
+
 beforeEach(async () => {
   db = new PGlite();
   await db.exec(`
@@ -62,11 +73,16 @@ test("người khác không đọc, xóa hay ghi hộ được", async () => {
   await as(ME, "insert into public.study_log (studied_on, minutes, skill) values ('2026-12-22', 30, 'writing')");
   await as(ME, "insert into public.settings default values");
   await reserve(1);
+  await saveFeedback(await submit());
   for (const table of Object.keys(EXPORT_TABLES)) {
     expect(await as(OTHER, `select * from public.${table}`)).toEqual([]);
     expect(await as(ME, `select * from public.${table}`)).toHaveLength(1);
   }
   await as(OTHER, "delete from public.study_log");
+  await as(OTHER, "delete from public.writing_attempts");
+  await as(OTHER, "update public.errors set box = 5");
+  expect(await as(ME, "select 1 from public.writing_attempts")).toHaveLength(1);
+  expect(await as(ME, "select 1 from public.errors where box = 0")).toHaveLength(1);
   expect(await as(ME, "select * from public.study_log")).toHaveLength(1);
   await expect(
     as(OTHER, "insert into public.study_log (user_id, studied_on, minutes, skill) values ($1, '2026-12-22', 30, 'writing')", [ME]),
@@ -104,4 +120,28 @@ test("không xóa được sổ chi phí, không đặt trần quá 10 USD", asy
   await expect(as(ME, "delete from public.usage_costs")).rejects.toThrow(/permission denied/);
   await expect(as(ME, "update public.usage_costs set estimate_usd = 0.01")).rejects.toThrow(/permission denied/);
   await expect(as(ME, "insert into public.settings (budget_cap_usd) values (50)")).rejects.toThrow(/check constraint/);
+});
+
+test("một bài chỉ có một lượt chấm; lượt treo quá 6 phút thì chấm lại được", async () => {
+  const id = await submit();
+  expect(await claim(id, OTHER)).toBe(false);
+  expect(await claim(id)).toBe(true);
+  expect(await claim(id)).toBe(false);
+  await db.exec("update public.writing_attempts set grading_started_at = now() - interval '7 minutes'");
+  expect(await claim(id)).toBe(true);
+});
+
+test("lưu điểm một lần, lỗi vào sổ và ôn từ ngày mai", async () => {
+  const id = await submit();
+  await expect(saveFeedback(id, OTHER)).rejects.toThrow(/not found/);
+  await claim(id);
+  await saveFeedback(id);
+  await expect(saveFeedback(id)).rejects.toThrow(/already graded/);
+  expect(await claim(id)).toBe(false);
+  const errors = await as<{ quote: string; tomorrow: boolean }>(ME,
+    "select quote, due_on = (now() at time zone 'Asia/Ho_Chi_Minh')::date + 1 as tomorrow from public.errors");
+  expect(errors).toEqual([{ quote: "People is", tomorrow: true }]);
+  await expect(as(ME, "update public.writing_attempts set essay = 'x'")).rejects.toThrow(/permission denied/);
+  await as(ME, "delete from public.writing_attempts");
+  expect(await as(ME, "select 1 from public.errors")).toEqual([]);
 });

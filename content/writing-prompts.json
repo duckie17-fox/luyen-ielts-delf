@@ -1,0 +1,216 @@
+[
+ {
+  "id": "a1",
+  "task": 1,
+  "title": "Biểu đồ cột: đi làm bằng phương tiện công cộng",
+  "text": "The chart below shows the percentage of people in four towns who travelled to work by public transport in 2005, 2015 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "figure": {
+   "kind": "bar",
+   "unit": "%",
+   "categories": [
+    "Harwick",
+    "Linden",
+    "Portmere",
+    "Ashby"
+   ],
+   "series": [
+    {
+     "name": "2005",
+     "values": [22, 41, 35, 12]
+    },
+    {
+     "name": "2015",
+     "values": [30, 44, 29, 15]
+    },
+    {
+     "name": "2025",
+     "values": [38, 45, 21, 27]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2",
+  "task": 1,
+  "title": "Biểu đồ đường: khách tham quan bảo tàng",
+  "text": "The graph below shows the number of visitors (in thousands) to three museums between 2010 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "figure": {
+   "kind": "line",
+   "unit": "thousand visitors",
+   "categories": [
+    "2010",
+    "2013",
+    "2016",
+    "2019",
+    "2022",
+    "2025"
+   ],
+   "series": [
+    {
+     "name": "Science",
+     "values": [210, 240, 290, 340, 180, 365]
+    },
+    {
+     "name": "Art",
+     "values": [320, 310, 305, 290, 140, 230]
+    },
+    {
+     "name": "Local history",
+     "values": [60, 70, 85, 95, 50, 120]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a3",
+  "task": 1,
+  "title": "Bảng số liệu: thời gian rảnh theo độ tuổi",
+  "text": "The table below shows the average number of hours per week that people in five age groups spent on four activities in one country in 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "figure": {
+   "kind": "table",
+   "unit": "hours per week",
+   "categories": [
+    "16–24",
+    "25–34",
+    "35–49",
+    "50–64",
+    "65+"
+   ],
+   "series": [
+    {
+     "name": "TV and streaming",
+     "values": [14, 13, 15, 19, 27]
+    },
+    {
+     "name": "Exercise",
+     "values": [5.5, 4.2, 3.1, 3.4, 4]
+    },
+    {
+     "name": "Social media",
+     "values": [16, 11, 7, 4, 2.5]
+    },
+    {
+     "name": "Reading",
+     "values": [2, 2.5, 3, 4.5, 7]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a4",
+  "task": 1,
+  "title": "Quy trình: tái chế chai thủy tinh",
+  "text": "The diagram below shows how glass bottles are recycled.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "figure": {
+   "kind": "process",
+   "steps": [
+    "Used bottles are placed in collection bins",
+    "Lorries take the bottles to a recycling plant",
+    "Bottles are washed and sorted by colour: clear, green, brown",
+    "Glass is crushed into small pieces",
+    "Pieces are melted in a furnace",
+    "Liquid glass is shaped in moulds",
+    "New bottles are filled and delivered to shops"
+   ]
+  }
+ },
+ {
+  "id": "a5",
+  "task": 1,
+  "title": "Biểu đồ cột: nguồn điện của một nước",
+  "text": "The chart below shows the share of electricity produced from five sources in one country in 2000 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "figure": {
+   "kind": "bar",
+   "unit": "%",
+   "categories": [
+    "Coal",
+    "Gas",
+    "Nuclear",
+    "Wind and solar",
+    "Hydro"
+   ],
+   "series": [
+    {
+     "name": "2000",
+     "values": [46, 24, 18, 2, 10]
+    },
+    {
+     "name": "2025",
+     "values": [12, 28, 15, 35, 10]
+    }
+   ]
+  }
+ },
+ {
+  "id": "t1",
+  "task": 2,
+  "title": "Ý kiến: dạy quản lý tiền ở trường",
+  "text": "Some people believe that all secondary schools should teach students how to manage money.\n\nTo what extent do you agree or disagree?"
+ },
+ {
+  "id": "t2",
+  "task": 2,
+  "title": "Hai quan điểm: AI ở nơi làm việc",
+  "text": "Some people think that artificial intelligence will create more jobs than it replaces. Others fear that it will leave many workers without a future.\n\nDiscuss both views and give your own opinion."
+ },
+ {
+  "id": "t3",
+  "task": 2,
+  "title": "Lợi và hại: sống một mình",
+  "text": "In many cities, more and more adults are choosing to live alone.\n\nDo the advantages of this trend outweigh the disadvantages?"
+ },
+ {
+  "id": "t4",
+  "task": 2,
+  "title": "Nguyên nhân và giải pháp: kẹt xe",
+  "text": "Traffic in many large cities is getting worse every year, even where new roads have been built.\n\nWhat are the causes of this problem, and what measures could be taken to solve it?"
+ },
+ {
+  "id": "t5",
+  "task": 2,
+  "title": "Hai câu hỏi: người trẻ rời quê",
+  "text": "In many countries, young people are leaving rural areas to live in cities.\n\nWhy is this happening? Is it a positive or negative development?"
+ },
+ {
+  "id": "t6",
+  "task": 2,
+  "title": "Ý kiến: cấm xe riêng vào trung tâm",
+  "text": "Private cars should be banned from city centres.\n\nTo what extent do you agree or disagree?"
+ },
+ {
+  "id": "t7",
+  "task": 2,
+  "title": "Hai quan điểm: học ngoại ngữ sớm",
+  "text": "Some people believe children should start learning a foreign language as early as possible. Others think it is better to wait until they are older.\n\nDiscuss both views and give your own opinion."
+ },
+ {
+  "id": "t8",
+  "task": 2,
+  "title": "Lợi và hại: mua sắm online",
+  "text": "Many people now buy most of the things they need online rather than in local shops.\n\nDo the advantages of this development outweigh the disadvantages?"
+ },
+ {
+  "id": "t9",
+  "task": 2,
+  "title": "Nguyên nhân và giải pháp: đồ ăn thừa",
+  "text": "Large amounts of food are thrown away every day in shops, restaurants and homes.\n\nWhy does this happen, and what can be done to reduce it?"
+ },
+ {
+  "id": "t10",
+  "task": 2,
+  "title": "Ý kiến: tiền công cho nghệ thuật",
+  "text": "Governments should spend money on hospitals and schools rather than on museums and the arts.\n\nTo what extent do you agree or disagree?"
+ },
+ {
+  "id": "t11",
+  "task": 2,
+  "title": "Hai câu hỏi: ít đọc sách",
+  "text": "Many adults say they read fewer books than they did ten years ago.\n\nWhat are the reasons for this? What effects might it have on society?"
+ },
+ {
+  "id": "t12",
+  "task": 2,
+  "title": "Hai quan điểm: tuần làm 4 ngày",
+  "text": "Some employers believe a four-day working week makes staff more productive. Others say it harms the business.\n\nDiscuss both views and give your own opinion."
+ }
+]

@@ -5,6 +5,8 @@ import { usePathname } from "next/navigation";
 
 const LINKS = [
   { href: "/", label: "Hôm nay" },
+  { href: "/viet", label: "Viết" },
+  { href: "/so-loi", label: "Sổ lỗi" },
   { href: "/cai-dat", label: "Cài đặt" },
 ];
 
@@ -13,7 +15,7 @@ export function Nav() {
   return (
     <nav aria-label="Chính">
       {LINKS.map(({ href, label }) => (
-        <Link key={href} href={href} aria-current={pathname === href ? "page" : undefined}>
+        <Link key={href} href={href} aria-current={(href === "/" ? pathname === "/" : pathname.startsWith(href)) ? "page" : undefined}>
           {label}
         </Link>
       ))}

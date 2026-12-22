@@ -14,6 +14,9 @@ export function mondayOf(iso: string): string {
   return new Date(toUtc(iso) - weekday * DAY).toISOString().slice(0, 10);
 }
 
+export const addDays = (iso: string, days: number) =>
+  new Date(toUtc(iso) + days * DAY).toISOString().slice(0, 10);
+
 export const daysBetween = (from: string, to: string) => Math.round((toUtc(to) - toUtc(from)) / DAY);
 
 export function isIsoDate(value: string): boolean {
@@ -30,3 +33,6 @@ export function formatMinutes(total: number): string {
   if (hours === 0) return `${minutes} phút`;
   return minutes === 0 ? `${hours} giờ` : `${hours} giờ ${minutes} phút`;
 }
+
+export const dayInVietnam = (timestamp: string) => formatDate(todayInVietnam(new Date(timestamp)));
+export const formatBand = (band: number) => band.toFixed(1).replace(".", ",");
