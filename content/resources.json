@@ -1,0 +1,628 @@
+[
+ {
+  "id": "en-01",
+  "lang": "en",
+  "skill": [
+   "listening",
+   "reading",
+   "writing",
+   "speaking"
+  ],
+  "level": "IELTS",
+  "title": "IELTS.org: câu hỏi mẫu Academic",
+  "url": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+  "use": "Làm quen từng dạng câu hỏi bằng tài liệu gốc",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-02",
+  "lang": "en",
+  "skill": [
+   "reading"
+  ],
+  "level": "IELTS",
+  "title": "IELTS.org: bộ Reading mẫu có đáp án (PDF)",
+  "url": "https://ielts.org/cdn/Sample-tests/ielts-academic-reading-sample-tasks-2023.pdf",
+  "use": "Luyện từng dạng câu Reading",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-03",
+  "lang": "en",
+  "skill": [
+   "writing"
+  ],
+  "level": "IELTS",
+  "title": "IELTS.org: bộ Writing mẫu (PDF)",
+  "url": "https://ielts.org/cdn/Sample-tests/ielts-academic-writing-sample-tasks-2023.pdf",
+  "use": "Đề Task 1 và Task 2 gốc",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-04",
+  "lang": "en",
+  "skill": [
+   "writing"
+  ],
+  "level": "IELTS",
+  "title": "Bài viết mẫu có điểm và nhận xét của giám khảo (PDF)",
+  "url": "https://cdn.ielts.org/computer-delivered-sample-tests-academic-writing/ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf",
+  "use": "Đọc để hiểu cách chấm; dùng kiểm AI chấm lệch bao nhiêu",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-05",
+  "lang": "en",
+  "skill": [
+   "speaking"
+  ],
+  "level": "IELTS",
+  "title": "IELTS.org: bộ Speaking mẫu (PDF)",
+  "url": "https://ielts.org/cdn/ielts-downloadable-assets/ielts-sample-tests/ielts-speaking-sample-tasks-2023.pdf",
+  "use": "Câu hỏi Part 1, 2, 3 gốc",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-06",
+  "lang": "en",
+  "skill": [
+   "speaking",
+   "writing"
+  ],
+  "level": "IELTS",
+  "title": "Video thí sinh thật theo band, có nhận xét giám khảo",
+  "url": "https://ielts.org/organisations/ielts-for-organisations/understanding-ielts-scoring/resources-for-setting-your-ielts-scores",
+  "use": "Nghe band 7 và 8 thật khác nhau ở đâu",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-07",
+  "lang": "en",
+  "skill": [
+   "writing"
+  ],
+  "level": "IELTS",
+  "title": "Bảng mô tả band Writing (PDF)",
+  "url": "https://ielts.org/cdn/ielts-guides/ielts-writing-band-descriptors.pdf",
+  "use": "Tiêu chí chấm chính thức, bản 5/2023",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-08",
+  "lang": "en",
+  "skill": [
+   "speaking"
+  ],
+  "level": "IELTS",
+  "title": "Bảng mô tả band Speaking (PDF)",
+  "url": "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-speaking-band-descriptors.pdf",
+  "use": "Tiêu chí chấm chính thức",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-09",
+  "lang": "en",
+  "skill": [
+   "listening"
+  ],
+  "level": "IELTS",
+  "title": "British Council: đề Listening miễn phí",
+  "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic/listening",
+  "use": "Đề đủ audio và đáp án",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-10",
+  "lang": "en",
+  "skill": [
+   "reading"
+  ],
+  "level": "IELTS",
+  "title": "British Council: đề Reading Academic",
+  "url": "https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests/reading/academic",
+  "use": "Luyện theo giờ",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-11",
+  "lang": "en",
+  "skill": [
+   "writing"
+  ],
+  "level": "IELTS",
+  "title": "British Council: đề Writing Academic",
+  "url": "https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests/writing/academic",
+  "use": "Đề Task 1, Task 2",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-12",
+  "lang": "en",
+  "skill": [
+   "speaking"
+  ],
+  "level": "IELTS",
+  "title": "British Council: thi thử Speaking có tính giờ",
+  "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic/speaking",
+  "use": "Tập nói theo nhịp thi; không có chấm điểm",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-13",
+  "lang": "en",
+  "skill": [
+   "listening",
+   "reading",
+   "writing",
+   "speaking"
+  ],
+  "level": "IELTS",
+  "title": "British Council: bộ thi thử Academic",
+  "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic",
+  "use": "Đề ngoài 2 tuần/lần",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-14",
+  "lang": "en",
+  "skill": [
+   "reading"
+  ],
+  "level": "IELTS",
+  "title": "IDP: câu hỏi Reading Academic",
+  "url": "https://ielts.idp.com/prepare/article-academic-reading-free-practice-questions",
+  "use": "Thêm đề Reading",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-15",
+  "lang": "en",
+  "skill": [
+   "speaking"
+  ],
+  "level": "IELTS",
+  "title": "IDP: câu hỏi Speaking và bài mẫu",
+  "url": "https://ielts.idp.com/prepare/article-free-speaking-practice-questions",
+  "use": "Thêm đề Speaking",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-16",
+  "lang": "en",
+  "skill": [
+   "speaking"
+  ],
+  "level": "IELTS",
+  "title": "IDP: loạt video thi Speaking",
+  "url": "https://ielts.idp.com/page/ielts-speaking-test-video-series",
+  "use": "Xem diễn biến Part 1–3; video này không có điểm",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-17",
+  "lang": "en",
+  "skill": [
+   "listening"
+  ],
+  "level": "C1",
+  "title": "LearnEnglish: C1 Listening",
+  "url": "https://learnenglish.britishcouncil.org/free-resources/listening/c1",
+  "use": "Bài giảng, họp, phỏng vấn; có lời thoại",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-18",
+  "lang": "en",
+  "skill": [
+   "reading"
+  ],
+  "level": "C1",
+  "title": "LearnEnglish: C1 Reading",
+  "url": "https://learnenglish.britishcouncil.org/free-resources/reading/c1",
+  "use": "Văn bản dài, chuyên đề",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-19",
+  "lang": "en",
+  "skill": [
+   "writing"
+  ],
+  "level": "C1",
+  "title": "LearnEnglish: C1 Writing",
+  "url": "https://learnenglish.britishcouncil.org/free-resources/writing/c1",
+  "use": "Bài mẫu kèm mẹo viết essay, report",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-20",
+  "lang": "en",
+  "skill": [
+   "listening"
+  ],
+  "level": "A1-C1",
+  "title": "ELLLO",
+  "url": "https://elllo.org/",
+  "use": "Nhiều giọng trên thế giới, có lời thoại và quiz",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-21",
+  "lang": "en",
+  "skill": [
+   "listening"
+  ],
+  "level": "B1-C1",
+  "title": "Daily Dictation",
+  "url": "https://dailydictation.com/exercises",
+  "use": "Nghe chép; có mục IELTS Listening",
+  "cost": "partly free",
+  "check": "seen"
+ },
+ {
+  "id": "en-22",
+  "lang": "en",
+  "skill": [
+   "pronunciation",
+   "speaking"
+  ],
+  "level": "all",
+  "title": "YouGlish",
+  "url": "https://youglish.com/",
+  "use": "Nghe một từ trong hàng loạt video thật",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-23",
+  "lang": "en",
+  "skill": [
+   "pronunciation"
+  ],
+  "level": "all",
+  "title": "Rachel's English",
+  "url": "https://rachelsenglish.com/",
+  "use": "Âm và ngữ điệu giọng Mỹ",
+  "cost": "partly free",
+  "check": "seen"
+ },
+ {
+  "id": "en-24",
+  "lang": "en",
+  "skill": [
+   "writing"
+  ],
+  "level": "IELTS",
+  "title": "IELTS Liz: Writing Task 2",
+  "url": "https://ieltsliz.com/ielts-writing-task-2/",
+  "use": "Bài giảng và bài mẫu từng dạng đề",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-25",
+  "lang": "en",
+  "skill": [
+   "writing"
+  ],
+  "level": "IELTS",
+  "title": "IELTS Liz: Writing Task 1",
+  "url": "https://ieltsliz.com/ielts-writing-task-1-lessons-and-tips/",
+  "use": "Bài giảng từng loại biểu đồ",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-26",
+  "lang": "en",
+  "skill": [
+   "writing",
+   "reading"
+  ],
+  "level": "IELTS",
+  "title": "IELTS Simon (cựu giám khảo), Substack",
+  "url": "https://ieltssimon.substack.com/about",
+  "use": "Phân tích và nâng một bài 6.5; diễn đạt lại ý",
+  "cost": "partly free",
+  "check": "seen"
+ },
+ {
+  "id": "en-27",
+  "lang": "en",
+  "skill": [
+   "writing"
+  ],
+  "level": "A2-C1",
+  "title": "Write & Improve (Cambridge)",
+  "url": "https://writeandimprove.com/",
+  "use": "Ý kiến thứ hai về lỗi; bài IELTS thuộc gói trả phí",
+  "cost": "partly free",
+  "check": "seen"
+ },
+ {
+  "id": "en-28",
+  "lang": "en",
+  "skill": [
+   "writing",
+   "vocabulary"
+  ],
+  "level": "C1",
+  "title": "Academic Phrasebank (Manchester)",
+  "url": "https://www.phrasebank.manchester.ac.uk/",
+  "use": "Mẫu câu theo chức năng: so sánh, nêu nguyên nhân, rào đón",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-29",
+  "lang": "en",
+  "skill": [
+   "vocabulary"
+  ],
+  "level": "C1",
+  "title": "Academic Collocation List (Pearson)",
+  "url": "https://www.pearsonpte.com/teachers/academic-collocation/",
+  "use": "2.469 cụm từ học thuật thường gặp",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-30",
+  "lang": "en",
+  "skill": [
+   "grammar"
+  ],
+  "level": "all",
+  "title": "English Grammar Today (Cambridge)",
+  "url": "https://dictionary.cambridge.org/grammar/british-grammar/",
+  "use": "Tra cách dùng khi web chỉ ra lỗi",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "en-31",
+  "lang": "en",
+  "skill": [
+   "listening"
+  ],
+  "level": "B1-B2",
+  "title": "BBC 6 Minute English",
+  "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+  "use": "Nghe ngắn hằng ngày",
+  "cost": "free",
+  "check": "indirect"
+ },
+ {
+  "id": "fr-32",
+  "lang": "fr",
+  "skill": [
+   "listening",
+   "reading",
+   "writing",
+   "speaking"
+  ],
+  "level": "A1",
+  "title": "DELF A1: đề mẫu chính thức",
+  "url": "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1/exemples-sujets",
+  "use": "Đề mẫu có audio",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "fr-33",
+  "lang": "fr",
+  "skill": [
+   "listening",
+   "reading",
+   "writing",
+   "speaking"
+  ],
+  "level": "A2",
+  "title": "DELF A2: đề mẫu chính thức",
+  "url": "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2/exemples-sujets?langue=fr",
+  "use": "Đề mẫu có audio",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "fr-34",
+  "lang": "fr",
+  "skill": [
+   "listening",
+   "reading",
+   "writing",
+   "speaking"
+  ],
+  "level": "A2",
+  "title": "DELF A2: lời khuyên ôn thi",
+  "url": "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2/entrainement",
+  "use": "Dạng tình huống hay gặp",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "fr-35",
+  "lang": "fr",
+  "skill": [
+   "pronunciation"
+  ],
+  "level": "A1",
+  "title": "Lawless French: phát âm",
+  "url": "https://www.lawlessfrench.com/pronunciation/",
+  "use": "Bài theo âm, có file nghe",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "fr-36",
+  "lang": "fr",
+  "skill": [
+   "pronunciation"
+  ],
+  "level": "A1",
+  "title": "Lawless French: nguyên âm cho người mới",
+  "url": "https://www.lawlessfrench.com/pronunciation/vowels-for-beginners/",
+  "use": "Âm u/ou",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "fr-37",
+  "lang": "fr",
+  "skill": [
+   "grammar",
+   "vocabulary"
+  ],
+  "level": "A1",
+  "title": "Lawless French: khóa cho người mới",
+  "url": "https://www.lawlessfrench.com/learn-french/french-for-beginners/",
+  "use": "30 chủ đề có danh sách tự học",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "fr-38",
+  "lang": "fr",
+  "skill": [
+   "listening"
+  ],
+  "level": "A1-B2",
+  "title": "Lawless French: luyện nghe",
+  "url": "https://www.lawlessfrench.com/listening/",
+  "use": "Có lời thoại và bản dịch tiếng Anh",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "fr-39",
+  "lang": "fr",
+  "skill": [
+   "pronunciation"
+  ],
+  "level": "A1",
+  "title": "French Today: ba âm mũi",
+  "url": "https://www.frenchtoday.com/?p=201402",
+  "use": "an / on / in, giọng Paris",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "fr-40",
+  "lang": "fr",
+  "skill": [
+   "pronunciation"
+  ],
+  "level": "A1",
+  "title": "Đại học Texas: cặp âm mũi và âm miệng",
+  "url": "https://www.laits.utexas.edu/fi/node/26485",
+  "use": "Luyện nghe phân biệt gras/grand",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "fr-41",
+  "lang": "fr",
+  "skill": [
+   "listening",
+   "grammar",
+   "vocabulary",
+   "pronunciation"
+  ],
+  "level": "A1-A2",
+  "title": "Français interactif (Đại học Texas)",
+  "url": "https://www.laits.utexas.edu/fi/page/get-started",
+  "use": "Giáo trình mở; bản cũ không cập nhật nữa, có bản mới trên Pressbooks",
+  "cost": "free",
+  "check": "seen"
+ },
+ {
+  "id": "fr-42",
+  "lang": "fr",
+  "skill": [
+   "listening",
+   "reading"
+  ],
+  "level": "A1",
+  "title": "Digischool FLE A1",
+  "url": "https://www.digischool.fr/fle/a1-niveau-debutant",
+  "use": "Bài ngắn A1",
+  "cost": "partly free",
+  "check": "seen"
+ },
+ {
+  "id": "fr-43",
+  "lang": "fr",
+  "skill": [
+   "listening",
+   "reading",
+   "grammar"
+  ],
+  "level": "A1-B2",
+  "title": "TV5MONDE Apprendre",
+  "url": "https://apprendre.tv5monde.com/fr",
+  "use": "Video và bài tập theo trình độ",
+  "cost": "free",
+  "check": "indirect"
+ },
+ {
+  "id": "fr-44",
+  "lang": "fr",
+  "skill": [
+   "listening"
+  ],
+  "level": "A2-B2",
+  "title": "RFI Français facile",
+  "url": "https://francaisfacile.rfi.fr/fr/",
+  "use": "Tin chậm có lời thoại",
+  "cost": "free",
+  "check": "indirect"
+ },
+ {
+  "id": "fr-45",
+  "lang": "fr",
+  "skill": [
+   "listening",
+   "pronunciation"
+  ],
+  "level": "A1-B1",
+  "title": "Podcast Français Facile",
+  "url": "https://www.podcastfrancaisfacile.com/",
+  "use": "Hội thoại A1–A2, chính tả, phát âm",
+  "cost": "free",
+  "check": "indirect"
+ },
+ {
+  "id": "fr-46",
+  "lang": "fr",
+  "skill": [
+   "pronunciation",
+   "listening"
+  ],
+  "level": "A1-B2",
+  "title": "Le Point du FLE",
+  "url": "https://www.lepointdufle.net/",
+  "use": "Danh mục bài tập theo kỹ năng",
+  "cost": "free",
+  "check": "indirect"
+ }
+]
