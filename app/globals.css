@@ -1,0 +1,87 @@
+/* Màu bút mực cho thao tác, bút đỏ chỉ dành cho lỗi và cảnh báo. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f6f8fa, #12181f);
+  --surface: light-dark(#ffffff, #1a222b);
+  --line: light-dark(#d5dce3, #303b47);
+  --field-line: light-dark(#7d8a97, #738191);
+  --text: light-dark(#17212b, #e6ebf0);
+  --muted: light-dark(#51606e, #a3b0bd);
+  --ink: light-dark(#1d4e89, #8fbcf0);
+  --on-ink: light-dark(#ffffff, #10202f);
+  --track: light-dark(#e3e9ef, #2a3541);
+  --red: light-dark(#b3261e, #ff9a90);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }
+h1, h2, p, dl, dd, ul { margin: 0; }
+h1 { font-size: 1.625rem; line-height: 1.25; font-weight: 600; text-wrap: balance; }
+h2 { font-size: 1.0625rem; line-height: 1.4; font-weight: 600; }
+a { color: var(--ink); }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+button, input, select { font: inherit; color: inherit; }
+input, select {
+  width: 100%; min-height: 2.75rem; padding: 0.5rem 0.75rem;
+  background: var(--surface); border: 1px solid var(--field-line); border-radius: 6px;
+}
+label { display: grid; gap: 0.25rem; font-size: 0.9375rem; font-weight: 500; }
+label input, label select { font-size: 1rem; font-weight: 400; }
+
+.button {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.125rem; border: 1px solid var(--ink); border-radius: 6px;
+  background: var(--ink); color: var(--on-ink); font-weight: 500; text-decoration: none; cursor: pointer;
+}
+.button.quiet { background: transparent; color: var(--ink); }
+.button:hover { filter: brightness(1.1); }
+.button:disabled { opacity: 0.6; cursor: progress; }
+.link-button {
+  min-height: 2.75rem; padding: 0 0.5rem; border: 0; background: none;
+  color: var(--muted); cursor: pointer; text-decoration: underline; text-underline-offset: 3px;
+}
+.link-button:hover { color: var(--text); }
+
+.topbar { background: var(--surface); border-bottom: 1px solid var(--line); }
+.topbar-inner {
+  max-width: 60rem; margin: 0 auto; padding: 0.375rem 1.25rem;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1.5rem;
+}
+.topbar strong { font-weight: 600; }
+.topbar nav { display: flex; gap: 0.25rem; flex: 1; }
+.topbar nav a {
+  display: flex; align-items: center; min-height: 2.75rem; padding: 0 0.75rem;
+  color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent;
+}
+.topbar nav a:hover { color: var(--text); }
+.topbar nav a[aria-current="page"] { color: var(--ink); border-color: var(--ink); font-weight: 500; }
+
+.page { max-width: 60rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; display: grid; gap: 2rem; }
+.columns { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); align-items: start; }
+.section { display: grid; gap: 1rem; }
+.form { display: grid; gap: 1rem; justify-items: start; }
+.form > label { width: 100%; }
+.pair { width: 100%; display: grid; gap: 1rem; grid-template-columns: 1fr 1fr; }
+.muted { color: var(--muted); font-size: 0.9375rem; }
+.error { color: var(--red); font-weight: 500; }
+.big { font-size: 1.375rem; line-height: 1.35; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+meter { width: 100%; height: 0.625rem; line-height: 0; appearance: none; border: 0; border-radius: 5px; background: var(--track); overflow: hidden; display: block; }
+meter::-webkit-meter-inner-element { display: block; height: 100%; }
+meter::-webkit-meter-bar { height: 100%; border: 0; border-radius: 5px; background: var(--track); }
+meter::-webkit-meter-optimum-value { background: var(--ink); }
+meter::-webkit-meter-suboptimum-value, meter::-webkit-meter-even-less-good-value { background: var(--red); }
+meter::-moz-meter-bar { background: var(--ink); }
+meter:-moz-meter-sub-optimum::-moz-meter-bar, meter:-moz-meter-sub-sub-optimum::-moz-meter-bar { background: var(--red); }
+
+.log { list-style: none; padding: 0; border-top: 1px solid var(--line); }
+.log li {
+  display: grid; grid-template-columns: 1fr auto auto; gap: 0 1rem; align-items: center;
+  padding: 0.5rem 0; border-bottom: 1px solid var(--line);
+}
+.log li > div { min-width: 0; overflow-wrap: anywhere; }
+.log time, .log .amount { font-variant-numeric: tabular-nums; }
+
+.login { min-height: 100dvh; display: grid; place-content: center; padding: 1.25rem; }
+.login main { width: min(24rem, calc(100vw - 2.5rem)); display: grid; gap: 1.5rem; }

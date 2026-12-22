@@ -4,10 +4,10 @@
 Một website riêng, đăng nhập một người dùng, luyện đủ 4 kỹ năng IELTS Academic (đích 7.5, không kỹ năng nào dưới 7.0, thi lần 1 vào 3–4/2027) và nền tiếng Pháp A1, có tài liệu đủ dùng 13 tuần, lưu tiến độ online, chi dưới 10 USD/tháng.
 
 ## Next Step
-Người dùng tạo repo riêng tư qua form, rồi đưa code vào repo và làm Phase 1.
+Làm Phase 2 (Writing) phần không cần khóa API; song song chờ người dùng tạo Supabase và Vercel để triển khai.
 
 ## Current Phase
-Phase 1 (chờ repo)
+Phase 1 (code xong, chờ triển khai) và Phase 2
 
 ## Người học và ràng buộc
 - Tiếng Anh tự đánh giá khoảng 7.0+, chưa có điểm thi thật. Tiếng Pháp từ số 0.
@@ -57,7 +57,7 @@ Bán hàng và thanh toán; nhiều người dùng; app điện thoại; nạp P
 - **Âm thanh và tạo bài mới:** Gemini API: giọng đọc (tạo một lần rồi lưu file), nghe ghi âm và chuyển chữ, sinh bài nghe/đọc. Dùng tầng miễn phí trước. Gói Gemini Plus không kèm credit API, nên web không dùng gói đó; anh vẫn có thể luyện hội thoại trong app Gemini và ghi giờ vào web.
 - **Azure Speech:** để dự phòng, chỉ thêm nếu Gemini nhận xét phát âm không đủ tốt.
 - **Đổi nhà cung cấp được:** mỗi việc (chấm, đọc, nghe, tạo bài) gọi qua một lớp riêng, đổi model không phải sửa màn hình.
-- **Bảng chính:** items, attempts, answers, errors, cards, card_reviews, lessons_progress, resources, study_log, external_scores, usage_costs, settings.
+- **Bảng** tạo dần theo giai đoạn cần tới (Phase 1 có settings, study_log, usage_costs). Dự kiến đủ: items, attempts, answers, errors, cards, card_reviews, lessons_progress, resources, study_log, external_scores, usage_costs, settings.
 - **Nội dung gốc nằm trong repo** (file JSON), nạp vào database bằng script; dữ liệu học của người dùng chỉ ở database.
 
 ## Ngân sách ước tính mỗi tháng
@@ -88,9 +88,9 @@ Chặn chi: cảnh báo ở 7 USD, khóa tính năng AI ở 9 USD (vẫn làm b�
 
 ### Phase 1: Nền tảng
 - [ ] Người dùng: tạo tài khoản GitHub, Vercel, Supabase, Claude Console (cần thẻ), khóa Gemini API ở Google AI Studio (chỉ cần thẻ khi tới Phase 4)
-- [ ] Khung Next.js, đăng nhập một email, database + RLS, khung giao diện sáng/tối
-- [ ] Bộ đếm chi phí và khóa ngân sách; tác vụ chạy mỗi ngày để Supabase không bị tạm dừng; xuất dữ liệu
-- [ ] Triển khai lên link thật
+- [x] Khung Next.js, đăng nhập một email, database + RLS, khung giao diện sáng/tối
+- [x] Bộ đếm chi phí và khóa ngân sách; tác vụ chạy mỗi ngày để Supabase không bị tạm dừng; xuất dữ liệu
+- [ ] Triển khai lên link thật (chờ tài khoản Supabase và Vercel; hướng dẫn trong README)
 - **Xong khi:** đăng nhập được trên link thật, email khác bị từ chối, dữ liệu còn sau khi tải lại, vượt trần thì AI bị khóa
 - **Status:** in_progress
 
@@ -172,6 +172,8 @@ Duyệt plan này để bắt đầu Phase 1. Duyệt nghĩa là đồng ý luô
 | Bỏ IELTS General | Du học cần Academic |
 | Claude chấm, Gemini lo âm thanh và tạo bài | Có tầng miễn phí, nghe được file ghi âm; giảm chi phí âm thanh |
 | Mỗi lỗi giải thích cả cách dùng, ngữ pháp, từ vựng | Người dùng yêu cầu 22/12/2026 |
+| Lịch hằng ngày dùng Cron của Vercel, không dùng Vercel Schedules | Schedules còn beta, đội chưa được bật thì deploy lỗi |
+| Đăng nhập bằng mật khẩu, tài khoản tạo tay | Một người dùng, không phụ thuộc email gửi link |
 | Gia sư dùng Sonnet 5.6, chấm bài dùng Opus 5.6 | Giữ tổng dưới 10 USD |
 
 ## Errors Encountered

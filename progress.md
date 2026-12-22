@@ -6,3 +6,8 @@
 - Viết task_plan.md và findings.md. Chờ duyệt.
 - Theo yêu cầu bổ sung: tạo content/resources.json (46 nguồn), content/tutor.md, content/correction-spec.md; cập nhật plan và ngân sách. Chưa mở trực tiếp được link nào từ máy này.
 - Thêm CLAUDE.md, .gitignore, 2 agent dự án; gợi ý cài plugin Vercel và Supabase; mở form tạo repo.
+
+## 22/12/2026: Phase 1 trong repo duckie17-fox/luyen-ielts-delf, nhánh claude/nen-tang
+- Đăng nhập một email, RLS, cài đặt, ghi giờ học, khóa ngân sách, xuất dữ liệu, tác vụ hằng ngày.
+- Kiểm: vitest đạt hết; chạy thật với Supabase cục bộ bằng trình duyệt (từ chối email khác, dữ liệu còn sau tải lại, 40 lời gọi cùng lúc chỉ 18 qua trần 9 USD, xuất dữ liệu, 360px).
+- Chưa kiểm: Supabase và Vercel thật, lịch hằng ngày trên Vercel. supabase.com bị mạng máy này chặn nên không đọc được changelog; dựa vào tài liệu trong gói npm và bản cục bộ.

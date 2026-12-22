@@ -1,0 +1,107 @@
+// Chạy đúng các file migration trên Postgres thật (PGlite) với các vai trò giống Supabase.
+import { readdirSync, readFileSync } from "node:fs";
+import { PGlite } from "@electric-sql/pglite";
+import { beforeEach, expect, test } from "vitest";
+import { EXPORT_TABLES } from "../lib/export";
+
+const ME = "11111111-1111-1111-1111-111111111111";
+const OTHER = "22222222-2222-2222-2222-222222222222";
+const MIGRATIONS = new URL("../supabase/migrations/", import.meta.url);
+let db: PGlite;
+
+/** Chạy một câu lệnh với vai trò của Data API. */
+function as<T>(user: string | null, sql: string, params: unknown[] = []) {
+  return db.transaction(async (tx) => {
+    await tx.query("select set_config('request.jwt.claim.sub', $1, true)", [user ?? ""]);
+    await tx.exec(`set local role ${user ? "authenticated" : "anon"}`);
+    return (await tx.query<T>(sql, params)).rows;
+  });
+}
+
+const reserve = async (estimate: number, user = ME) =>
+  (await as<{ id: number | null }>(user, "select public.reserve_usage('writing', 'claude', 'm', $1) as id", [estimate]))[0].id;
+const spent = async (user = ME) =>
+  Number((await as<{ spent_usd: string }>(user, "select spent_usd from public.budget_status()"))[0].spent_usd);
+
+beforeEach(async () => {
+  db = new PGlite();
+  await db.exec(`
+    create role anon; create role authenticated;
+    create schema auth;
+    create table auth.users (id uuid primary key);
+    insert into auth.users values ('${ME}'), ('${OTHER}');
+    create function auth.uid() returns uuid language sql stable
+      as $$ select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid $$;
+    grant usage on schema auth, public to anon, authenticated;
+    grant execute on function auth.uid() to anon, authenticated;
+    alter default privileges in schema public grant all on tables to anon, authenticated;
+    alter default privileges in schema public grant execute on functions to anon, authenticated;
+  `);
+  for (const file of readdirSync(MIGRATIONS).sort()) {
+    await db.exec(readFileSync(new URL(file, MIGRATIONS), "utf8"));
+  }
+});
+
+test("mọi bảng bật RLS và có trong phần xuất dữ liệu", async () => {
+  const { rows } = await db.query<{ name: string; rls: boolean }>(
+    "select relname as name, relrowsecurity as rls from pg_class where relnamespace = 'public'::regnamespace and relkind = 'r'",
+  );
+  expect(rows.filter((row) => !row.rls)).toEqual([]);
+  expect(rows.map((row) => row.name).sort()).toEqual(Object.keys(EXPORT_TABLES).sort());
+});
+
+test("người chưa đăng nhập chỉ gọi được ping", async () => {
+  for (const table of Object.keys(EXPORT_TABLES)) {
+    await expect(as(null, `select * from public.${table}`)).rejects.toThrow(/permission denied/);
+  }
+  await expect(as(null, "select * from public.budget_status()")).rejects.toThrow(/permission denied/);
+  expect(await as(null, "select public.ping()")).toHaveLength(1);
+});
+
+test("người khác không đọc, xóa hay ghi hộ được", async () => {
+  await as(ME, "insert into public.study_log (studied_on, minutes, skill) values ('2026-12-22', 30, 'writing')");
+  await as(ME, "insert into public.settings default values");
+  await reserve(1);
+  for (const table of Object.keys(EXPORT_TABLES)) {
+    expect(await as(OTHER, `select * from public.${table}`)).toEqual([]);
+    expect(await as(ME, `select * from public.${table}`)).toHaveLength(1);
+  }
+  await as(OTHER, "delete from public.study_log");
+  expect(await as(ME, "select * from public.study_log")).toHaveLength(1);
+  await expect(
+    as(OTHER, "insert into public.study_log (user_id, studied_on, minutes, skill) values ($1, '2026-12-22', 30, 'writing')", [ME]),
+  ).rejects.toThrow(/row-level security/);
+});
+
+test("vượt trần thì không giữ được chỗ", async () => {
+  expect(await reserve(5)).not.toBeNull();
+  expect(await reserve(4)).not.toBeNull();
+  expect(await reserve(0.01)).toBeNull();
+  expect(await spent()).toBe(9);
+  expect(await reserve(9, OTHER)).not.toBeNull();
+});
+
+test("chốt chi phí thật trả lại phần giữ dư, và chỉ chốt được một lần", async () => {
+  const id = await reserve(8);
+  expect(await reserve(2)).toBeNull();
+  const settle = (user: string) => as(user, "select public.settle_usage($1, 0.15, 5000, 7000)", [id]);
+  await expect(settle(OTHER)).rejects.toThrow(/not found/);
+  await settle(ME);
+  expect(await spent()).toBe(0.15);
+  await expect(settle(ME)).rejects.toThrow(/already settled/);
+  expect(await reserve(2)).not.toBeNull();
+});
+
+test("tháng trước không tính vào tháng này", async () => {
+  await reserve(9);
+  await db.exec("update public.usage_costs set month = month - interval '1 month'");
+  expect(await spent()).toBe(0);
+  expect(await reserve(1)).not.toBeNull();
+});
+
+test("không xóa được sổ chi phí, không đặt trần quá 10 USD", async () => {
+  await reserve(1);
+  await expect(as(ME, "delete from public.usage_costs")).rejects.toThrow(/permission denied/);
+  await expect(as(ME, "update public.usage_costs set estimate_usd = 0.01")).rejects.toThrow(/permission denied/);
+  await expect(as(ME, "insert into public.settings (budget_cap_usd) values (50)")).rejects.toThrow(/check constraint/);
+});
