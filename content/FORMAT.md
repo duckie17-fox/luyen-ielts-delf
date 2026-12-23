@@ -38,7 +38,7 @@ Mỗi đề có hai file cùng tên: `<id>.json` (gửi xuống trình duyệt, 
   { "who": "narrator", "text": "You will hear ..." }, { "pause": 25 },
   { "who": "Anna", "text": "Good morning.", "say"?: "cách đọc khi khác cách viết" } ] } ] }
 ```
-Giọng tiếng Pháp: `ff_siwis` (nữ), `fr_jessica` (nữ), `fr_pierre` (nam). `narrator` có giọng riêng, không khai trong `voices`. Mỗi `text` là một lượt nói, dưới 60 từ; bài nói dài thì cắt thành nhiều dòng cùng một người.
+Giọng tiếng Pháp: `ff_siwis` (nữ), `fr_pierre` (nam). `fr_jessica` (nữ) nhòe âm hơn, chỉ dùng khi một phần có hai vai nữ. `narrator` không khai trong `voices`. Mỗi `text` là một lượt nói, dưới 60 từ; bài nói dài thì cắt thành nhiều dòng cùng một người.
 
 Trong script, `{ "repeat": true }` phát lại mọi câu thoại từ sau lời dẫn (narrator) gần nhất, dùng cho đề DELF nghe hai lần.
 

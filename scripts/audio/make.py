@@ -11,14 +11,17 @@ import soundfile as sf
 sys.path.insert(0, str(Path(__file__).parent))
 from voices import RATE, Voices, sentences  # noqa: E402
 
-NARRATOR = {"en": "bf_emma", "fr": "ff_siwis"}
+NARRATOR = {"en": ["bf_emma"], "fr": ["ff_siwis", "fr_pierre"]}
 
 
 def make(models: str, base: str, index: int, out: str):
     script = json.loads(Path(f"{base}.script.json").read_text())
     part = script["parts"][index]
     speed = script.get("speed", 1.0)
-    voices = {**part["voices"], "narrator": NARRATOR[script.get("lang", "en")]}
+    narrators = NARRATOR[script.get("lang", "en")]
+    # Người dẫn dùng giọng chưa ai đóng vai; hết giọng thì dùng giọng đầu.
+    narrator = next((voice for voice in narrators if voice not in part["voices"].values()), narrators[0])
+    voices = {**part["voices"], "narrator": narrator}
     reader, chunks, pieces, clock, before = Voices(models), [], [], 0.0, None
 
     def add(audio):

@@ -105,6 +105,8 @@ summary { cursor: pointer; }
 .rows { list-style: none; padding: 0; border-top: 1px solid var(--line); }
 .rows li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 2.75rem; padding: 0.375rem 0; border-bottom: 1px solid var(--line); }
 .rows li > div { min-width: 0; overflow-wrap: anywhere; }
+.rows li > .toolbar { flex: none; width: auto; }
+.rows li:has(> .toolbar) { flex-wrap: wrap; }
 .rows .amount, .rows li > .muted { white-space: nowrap; }
 .bars { display: grid; gap: 0.625rem; }
 .bars dd { display: grid; grid-template-columns: 1fr 2.5rem; align-items: center; gap: 0.75rem; }
@@ -277,7 +279,7 @@ path.s1:hover, path.s2:hover, path.s3:hover { opacity: 0.8; }
 .charts { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
 .charts h3 { font-size: 1rem; font-weight: 600; margin: 0; }
 .score-chart { align-content: start; }
-.score-chart svg { min-width: 0; }
+.score-chart svg { min-width: 0; max-width: 20rem; }
 .score-chart svg text { font-size: 11px; }
 .readout strong { font-size: 1.25rem; }
 .target { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 6 4; }

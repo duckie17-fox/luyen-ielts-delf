@@ -37,3 +37,14 @@
 - Chưa code gì cho các đợt mới.
 - Người dùng yêu cầu có ngữ pháp: thêm Đợt 2 (16 chủ điểm Anh, 12 chủ điểm Pháp A1), các đợt sau lùi một số.
 - Người dùng chốt đích tiếng Pháp là DELF B2: thêm khung theo cấp và A2 vào Đợt 5, thêm Đợt 8 (B1) và Đợt 9 (B2), tính lại mốc thi.
+
+## 23/12/2026 (tiếp): Đợt 1 tới 6, soạn và kiểm bằng nhiều agent
+- **Nghe:** hai đề đủ 40 câu và phần Nghe của test đầu vào. Chế độ thi phát một lần, chế độ luyện có tua và đổi tốc độ. Nộp xong mở lời thoại, bấm câu nào nghe lại đoạn đó.
+- **Ngữ pháp:** 40 chủ điểm (16 Anh, 12 Pháp A1, 12 Pháp A2), mỗi chủ điểm 12 câu; ba bài xếp mức. Câu sai vào Sổ lỗi, làm sai lại thì về đầu lịch ôn.
+- **Hôm nay và Tiến bộ:** 2–3 việc mỗi ngày, biểu đồ band và giờ học, nhập điểm bên ngoài, test đầu vào, nhắc hạn đăng ký và nhắc tải dữ liệu, nút "Câu này sai".
+- **Nói:** 10 bộ đề, giám khảo hỏi bằng giọng đọc, ghi âm chỉ lưu trong trình duyệt, tự chấm bốn tiêu chí.
+- **Tiếng Pháp:** trang theo cấp A1 tới B2; A1 và A2 có bài học, ngữ pháp, thẻ từ (150 và 350), bài ngắn, một đề đủ bốn phần. Đỗ khi từ 50/100 và không phần nào dưới 5.
+- **Bài giảng IELTS:** đủ 12 bài.
+- **Kiểm nội dung:** agent khác người soạn giải mù khớp hết: nghe và đọc IELTS 120/120, ngữ pháp 560/560, DELF 180/180, thẻ A2 350/350. Hai câu ở a2-doc (8 và 15) do người kiểm viết lại; đã đối chiếu lại với bài đọc, mỗi câu chỉ có một đáp án.
+- **Lỗi đã gặp:** đoạn phát lại bị nhân đôi làm file A1 dài 40 phút, sửa trong `make.py`; script đọc câu ngắn nạp mô hình lại mỗi 25 câu, sửa trong `say.py`.
+- **Chưa kiểm:** chưa có người nghe thử giọng, chưa có người bản ngữ đọc nội dung, link Thư viện chưa mở được từ máy này, Claude thật chưa chấm bài nào.

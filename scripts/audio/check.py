@@ -34,7 +34,8 @@ def check(models: str, base: str, index: int):
             own = [p for p in pieces if p["line"] == number]
             for start in range(int(own[0]["at"] * RATE), int(own[-1]["end"] * RATE), 28 * RATE):
                 stream = ears.create_stream()
-                stream.accept_waveform(RATE, audio[start:min(start + 28 * RATE, int((own[-1]["end"] + 0.2) * RATE))])
+                piece = audio[start:min(start + 28 * RATE, int((own[-1]["end"] + 0.1) * RATE))]
+                stream.accept_waveform(RATE, np.pad(piece, RATE // 3))  # câu quá ngắn mà không có khoảng lặng thì máy dễ nghe nhầm
                 ears.decode_stream(stream)
                 text.append(stream.result.text)
         return " ".join(text)
