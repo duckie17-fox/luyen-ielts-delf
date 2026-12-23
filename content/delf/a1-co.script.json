@@ -3,7 +3,7 @@
   "speed": 0.85,
   "parts": [
     {
-      "voices": { "Camille": "fr_jessica" },
+      "voices": { "Camille": "ff_siwis" },
       "lines": [
         { "who": "narrator", "text": "Exercice un. Vous écoutez un message sur votre téléphone. Vous écoutez le message deux fois. Lisez les questions un à cinq." },
         { "pause": 20 },
@@ -22,7 +22,7 @@
       ]
     },
     {
-      "voices": { "Employée": "fr_jessica", "Employé": "fr_pierre" },
+      "voices": { "Employée": "ff_siwis", "Employé": "fr_pierre" },
       "lines": [
         { "who": "narrator", "text": "Exercice deux. Vous écoutez trois annonces publiques. Vous écoutez chaque annonce deux fois. Annonce un. Lisez les questions six et sept." },
         { "pause": 20 },
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "voices": { "Femme": "fr_jessica", "Homme": "fr_pierre" },
+      "voices": { "Femme": "ff_siwis", "Homme": "fr_pierre" },
       "lines": [
         { "who": "narrator", "text": "Exercice quatre. Vous écoutez cinq petits dialogues. Vous écoutez chaque dialogue deux fois. Lisez les six situations." },
         { "pause": 20 },

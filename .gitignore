@@ -9,3 +9,6 @@ node_modules/
 next-env.d.ts
 .DS_Store
 *.pem
+
+# Tạo giọng đọc
+*.wav

@@ -3,7 +3,7 @@
   "speed": 0.95,
   "parts": [
     {
-      "voices": { "Léa": "fr_jessica", "Passant": "fr_pierre" },
+      "voices": { "Léa": "ff_siwis", "Passant": "fr_pierre" },
       "lines": [
         { "who": "narrator", "text": "Exercice un. Vous allez entendre une conversation dans la rue. Lisez les questions." },
         { "pause": 20 },
@@ -22,7 +22,7 @@
       ]
     },
     {
-      "voices": { "Secrétaire": "fr_jessica", "Monsieur Morel": "fr_pierre" },
+      "voices": { "Secrétaire": "ff_siwis", "Monsieur Morel": "fr_pierre" },
       "lines": [
         { "who": "narrator", "text": "Exercice deux. Vous allez entendre une conversation au téléphone. Lisez les questions." },
         { "pause": 20 },
@@ -40,7 +40,7 @@
       ]
     },
     {
-      "voices": { "Présentatrice": "fr_jessica" },
+      "voices": { "Présentatrice": "ff_siwis" },
       "lines": [
         { "who": "narrator", "text": "Exercice trois. Vous allez entendre un bulletin météo à la radio. Lisez les questions." },
         { "pause": 20 },
@@ -56,7 +56,7 @@
       ]
     },
     {
-      "voices": { "Journaliste": "fr_pierre", "Inès": "fr_jessica" },
+      "voices": { "Journaliste": "fr_pierre", "Inès": "ff_siwis" },
       "lines": [
         { "who": "narrator", "text": "Exercice quatre. Vous allez entendre une interview à la radio. Lisez les questions." },
         { "pause": 20 },
@@ -88,7 +88,7 @@
       ]
     },
     {
-      "voices": { "Hugo": "fr_pierre", "Sarah": "fr_jessica" },
+      "voices": { "Hugo": "fr_pierre", "Sarah": "ff_siwis" },
       "lines": [
         { "who": "narrator", "text": "Exercice six. Vous allez entendre une conversation entre deux amis. Lisez les questions." },
         { "pause": 20 },

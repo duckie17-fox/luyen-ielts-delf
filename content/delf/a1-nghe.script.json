@@ -3,7 +3,7 @@
   "speed": 0.85,
   "parts": [
     {
-      "voices": { "Vendeuse": "fr_jessica", "Client": "fr_pierre" },
+      "voices": { "Vendeuse": "ff_siwis", "Client": "fr_pierre" },
       "lines": [
         { "who": "narrator", "text": "Première partie. Vous écoutez un dialogue à la boulangerie. Lisez les questions un à cinq." },
         { "pause": 20 },
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "voices": { "Sophie": "fr_jessica" },
+      "voices": { "Sophie": "ff_siwis" },
       "lines": [
         { "who": "narrator", "text": "Deuxième partie. Vous écoutez un message sur un téléphone. Lisez les questions six à dix." },
         { "pause": 20 },

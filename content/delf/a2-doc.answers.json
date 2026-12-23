@@ -6,7 +6,7 @@
   "5": { "accept": ["A"], "evidence": "Réponds-moi avant vendredi midi", "why": "Thứ bảy là ngày gặp; cuối tháng là lúc quán Ý mở lại." },
   "6": { "accept": ["A"], "evidence": "prévenez vos voisins quelques jours avant", "why": "“Prévenir” là báo trước, bằng “informer”. Giờ giữ yên tĩnh bắt đầu từ 22 giờ, không phải 20 giờ." },
   "7": { "accept": ["C"], "evidence": "téléphonez à la mairie, qui viendra les chercher gratuitement", "why": "Ghế sofa thuộc nhóm “vieux meubles”. Bài cấm để trên vỉa hè; sân là chỗ của thùng rác." },
-  "8": { "accept": ["sous-sol", "sous sol"], "evidence": "rangez-les dans le local du sous-sol", "why": "“Le local du sous-sol” là phòng để xe ở tầng hầm. Sân (“la cour”) là chỗ của thùng rác, còn vườn chỉ được nhắc khi nói về chó." },
+  "8": { "accept": ["sous-sol"], "evidence": "rangez-les dans le local du sous-sol", "why": "“Le local du sous-sol” là phòng để xe ở tầng hầm. Sân (“la cour”) là chỗ của thùng rác, còn vườn chỉ được nhắc khi nói về chó." },
   "9": { "accept": ["B"], "evidence": "les chiens et les chats sont acceptés", "why": "“Acceptés” trái với “interdits”. Chỉ có điều kiện là chó phải được xích dây khi ở trong vườn." },
   "10": { "accept": ["B"], "evidence": "présente du lundi au vendredi, de 8 heures à midi", "why": "Từ 8 giờ tới trưa là buổi sáng; thứ hai tới thứ sáu là “en semaine”." },
   "11": { "accept": ["C"], "evidence": "vous accueillez les clients, vous préparez les sandwichs et vous tenez la caisse", "why": "Đón khách và thu tiền là “servir les clients”. Bánh mì do hai thợ làm bánh lo." },

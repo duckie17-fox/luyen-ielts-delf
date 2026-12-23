@@ -3,7 +3,7 @@
   "speed": 0.95,
   "parts": [
     {
-      "voices": { "Femme": "fr_jessica", "Homme": "fr_pierre" },
+      "voices": { "Femme": "ff_siwis", "Homme": "fr_pierre" },
       "lines": [
         { "who": "narrator", "text": "Exercice un. Vous allez entendre six annonces. Vous entendrez chaque annonce deux fois. Annonce numéro un. Lisez la question un." },
         { "pause": 20 },
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "voices": { "Nadia": "fr_jessica", "Animateur": "fr_pierre" },
+      "voices": { "Nadia": "ff_siwis", "Animateur": "fr_pierre" },
       "lines": [
         { "who": "narrator", "text": "Exercice deux. Vous allez entendre deux documents. Vous entendrez chaque document deux fois. Premier document : un message sur un répondeur. Lisez les questions sept à dix." },
         { "pause": 20 },
@@ -67,7 +67,7 @@
       ]
     },
     {
-      "voices": { "Journaliste": "fr_pierre", "Élodie": "fr_jessica" },
+      "voices": { "Journaliste": "fr_pierre", "Élodie": "ff_siwis" },
       "lines": [
         { "who": "narrator", "text": "Exercice trois. Vous allez entendre une interview à la radio. Vous entendrez le document deux fois. Lisez les questions quatorze à vingt." },
         { "pause": 20 },
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "voices": { "Femme": "fr_jessica", "Homme": "fr_pierre" },
+      "voices": { "Femme": "ff_siwis", "Homme": "fr_pierre" },
       "lines": [
         { "who": "narrator", "text": "Exercice quatre. Vous allez entendre cinq dialogues. Vous entendrez chaque dialogue deux fois. Associez chaque dialogue à une situation. Lisez les situations. Dialogue un." },
         { "pause": 20 },
