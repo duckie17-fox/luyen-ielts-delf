@@ -1,0 +1,189 @@
+{
+  "id": "r1",
+  "title": "Đề Reading 1",
+  "parts": [
+    {
+      "title": "Lighting the Coast",
+      "topic": "Lịch sử kỹ thuật",
+      "paragraphs": [
+        { "text": "For most of recorded history, a sailor approaching land after dark had little to steer by. Fires were lit on headlands and harbour walls, but they consumed vast quantities of wood or, later, coal, and in heavy rain they were often at their weakest at the very moment they were most needed. When enclosed towers became common, keepers turned to candles and oil lamps. These were easier to shelter from the weather, yet they smoked heavily, and the soot that settled on the lantern glass steadily dimmed the light as the night went on. Captains complained that some lights were so feeble that they searched for them in vain until their ships were already in danger." },
+        { "text": "The first great improvement came in about 1780, when the Swiss inventor Aimé Argand designed an oil lamp with a hollow, circular wick. Air could reach the flame from the inside as well as the outside, so the oil burned more completely, giving a brighter light with far less smoke. Argand had intended his lamp for homes and workshops, but lighthouse authorities soon saw its value. They placed it in front of a curved metal mirror, which gathered some of the light that would otherwise have been wasted and sent it out to sea. Even so, the mirrors of the period were poor. Polished metal absorbed around half of the light that struck it, and the silver coating favoured by many builders wore away with constant cleaning." },
+        { "text": "It was a French engineer, Augustin Fresnel, who found a better answer. Fresnel had been trained to build roads, a job he found dull, and he studied the behaviour of light in his spare time. In 1819 he was asked to join a commission examining the state of French lighthouses. His proposal was to abandon mirrors and use glass. A lens bends light rather than bouncing it back, and much less is lost on the way. The difficulty was size. A conventional lens large enough for a lighthouse would have been so thick and heavy that it could hardly be made without flaws, and much of the light would have been absorbed by the glass itself." },
+        { "text": "Fresnel's solution rested on a simple observation. What bends a ray of light is the angle of the surface through which it passes, not the amount of glass behind that surface. He therefore removed the unnecessary material, leaving a central panel surrounded by rings of glass, each cut at a slightly different angle so that all the rays emerged parallel. Others had suggested similar designs before him, although largely with different purposes in mind, such as concentrating sunlight in order to melt metals. The result was a thin, comparatively light structure that looked rather like a giant glass beehive. In 1823 the first lighthouse lens of this kind was installed in the tower of Cordouan, which stands at the mouth of the Gironde estuary in south-western France. Sailors reported seeing it from more than thirty kilometres away." },
+        { "text": "Fresnel, whose health had always been poor, died in 1827 at the age of thirty-nine, but by then his system was spreading. Lenses were manufactured in a series of standard sizes known as orders. The largest of these, the first order, was taller than a man and was reserved for major coastal lights, while the smallest, the sixth, was suited to harbours. Scotland adopted the new lenses in the 1830s. The United States moved more slowly, largely because the official in charge of its lighthouses was reluctant to pay for imported equipment, and it was not until the 1850s that they were fitted widely along American coasts." },
+        { "text": "The lens also helped to solve a second problem, that of telling one lighthouse from another. A captain who mistook one light for its neighbour could be led straight onto the rocks. If a lens was divided into panels and turned slowly around the lamp, an observer at sea saw a series of flashes separated by darkness, and each station could be given its own rhythm. Turning several tonnes of glass smoothly was not easy, however. From the 1890s many large lenses were floated in a bath of mercury, a liquid metal so dense that even the heaviest lens could be moved at the push of a finger. The rotation was driven by a falling weight, much like that of a grandfather clock, and the keeper had to wind it up again every few hours throughout the night. Mercury gives off poisonous fumes, and it has been suggested that the strange behaviour attributed to some keepers was due to this rather than to loneliness." },
+        { "text": "The keepers' profession was eventually made unnecessary by engineering. In 1907 the Swedish inventor Gustaf Dalén patented a device known as the sun valve, which used daylight to shut off the gas supply to a lamp at dawn and allowed it to return at dusk. Lights on remote rocks could now be left unattended for months at a time. Electricity, and later remote monitoring, completed the process, and the last staffed lighthouse in the United Kingdom was automated in 1998. Many of the old lenses have since been taken down and placed in museums, where visitors can admire them at close range. Fresnel's principle, meanwhile, has moved far beyond the sea. It can be found today in car headlights, in stage lighting, and in the flat plastic sheets sold to help people read small print." }
+      ],
+      "groups": [
+        {
+          "kind": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage?",
+          "items": [
+            { "n": 1, "text": "Coastal fires tended to be least effective in the conditions in which ships most needed them." },
+            { "n": 2, "text": "Argand designed his lamp specifically for use in lighthouses." },
+            { "n": 3, "text": "Argand became wealthy as a result of his invention." },
+            { "n": 4, "text": "Fresnel studied light as part of his training as an engineer." },
+            { "n": 5, "text": "Fresnel was the first person to propose a lens made up of separate rings." },
+            { "n": 6, "text": "The lens installed at Cordouan cost more than the equipment it replaced." },
+            { "n": 7, "text": "Cost was one reason why American lighthouses were slow to adopt the new lenses." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "limit": 1,
+          "title": "Later developments",
+          "lines": [
+            "**Telling lighthouses apart**",
+            "The lens was divided into panels and turned, so sailors saw a series of {8} with darkness in between.",
+            "Very heavy lenses were floated in a liquid metal called {9}.",
+            "The turning movement was powered by a falling {10}.",
+            "**The end of the keepers**",
+            "Dalén's valve cut off the lamp's supply of {11} each morning.",
+            "Many old lenses can now be seen in {12}.",
+            "**Modern uses of the principle**",
+            "It is used in the {13} of cars, in theatre lighting and in sheets that make small print easier to read."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bringing Buried Rivers Back",
+      "topic": "Đô thị và môi trường",
+      "paragraphs": [
+        { "label": "A", "text": "Beneath the streets of many large cities, rivers are still flowing. Few residents know that they are there. Some have given their names to roads or districts, and a careful listener may catch the sound of running water beneath a metal cover after heavy rain, but otherwise the streams that once determined where a settlement was founded have vanished from maps and from memory. Over the past few decades, however, a growing number of cities have begun to uncover them, a practice that engineers call 'daylighting'." },
+        { "label": "B", "text": "The rivers were rarely buried out of carelessness. In the nineteenth century, as urban populations grew, small streams became open sewers, carrying household waste and the by-products of tanneries and dye works. They smelled, they flooded, and they were associated, correctly in some cases, with outbreaks of disease. Enclosing them in brick or concrete appeared to be a rational act of public hygiene. It also created something that developers wanted badly: flat, dry land on which roads, markets and housing could be built. By the middle of the twentieth century the practice was so routine that it hardly needed to be defended." },
+        { "label": "C", "text": "The weaknesses of the approach took longer to show themselves. A pipe has a fixed capacity, whereas the water in a natural channel can spread across its banks when it rises. As more and more of the surrounding area was covered with asphalt, rain that had once soaked slowly into the soil ran off within minutes, and pipes designed for the storms of an earlier century could no longer cope. Water that cannot enter a pipe goes elsewhere, usually into streets and basements. The structures were also ageing, and repairing a tunnel beneath a busy road is both slow and disruptive." },
+        { "label": "D", "text": "The project most often cited by supporters of daylighting is in the South Korean capital, Seoul. The Cheonggyecheon stream, which runs through the heart of the city, was covered with concrete in the decades after the Korean War, and an elevated highway was later built above it. By the early 2000s the highway needed major repairs. Rather than pay for them, the city authorities demolished the road and restored nearly six kilometres of the stream, completing the work in 2005. Opponents had predicted traffic chaos. It did not materialise: some drivers changed their routes or the time at which they travelled, and many others switched to public transport, which had been improved at the same time." },
+        { "label": "E", "text": "What surprised many observers was the effect on temperature. Dense city centres tend to be warmer than the countryside around them, because dark surfaces store heat during the day and release it at night. Measurements taken in summer found that the air beside the restored stream was several degrees cooler than on a main road a few blocks away. Water absorbs heat as it evaporates, and the open corridor allows breezes to pass between the buildings. On hot evenings the banks of the stream are crowded with office workers and families who once had little reason to linger in the district." },
+        { "label": "F", "text": "Daylighting has its critics even so, and not all of them are motorists. The water in the Cheonggyecheon does not flow there naturally for most of the year; the bulk of it is pumped from a larger river nearby, which uses a considerable amount of electricity. For some ecologists this makes it closer to a decorative fountain than to a living stream. Others point to what happens to the neighbourhood. When property prices beside the water climb, the small workshops and tenants who endured the years of construction may be the first to be forced out." },
+        { "label": "G", "text": "Perhaps the most useful lessons come from less spectacular schemes. Since the late 1980s Zurich has brought many kilometres of small streams to the surface, often in short sections along the edges of housing estates and parks. The motive was practical. Clean stream water had been entering the sewers and was being treated unnecessarily, and separating the two reduced the load on treatment plants. In Sheffield, in northern England, a short stretch of a river called the Porter Brook was uncovered to create a small park that is designed to flood safely when the water is high. Planners who have worked on projects of this size recommend waiting for moments when a street is to be dug up in any case, which keeps costs down." }
+      ],
+      "groups": [
+        {
+          "kind": "headings",
+          "instruction": "The passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list below.",
+          "options": [
+            { "key": "i", "text": "An unexpected gain in comfort" },
+            { "key": "ii", "text": "Why covering the water once seemed sensible" },
+            { "key": "iii", "text": "The rising price of land near water" },
+            { "key": "iv", "text": "Achieving results on a modest scale" },
+            { "key": "v", "text": "A hidden system under growing strain" },
+            { "key": "vi", "text": "Waterways that most people have forgotten" },
+            { "key": "vii", "text": "Fears that turned out to be unfounded" },
+            { "key": "viii", "text": "Objections on environmental and social grounds" },
+            { "key": "ix", "text": "How the costs of construction were shared" },
+            { "key": "x", "text": "Early attempts to clean polluted streams" }
+          ],
+          "items": [
+            { "n": 14, "text": "Paragraph A" },
+            { "n": 15, "text": "Paragraph B" },
+            { "n": 16, "text": "Paragraph C" },
+            { "n": 17, "text": "Paragraph D" },
+            { "n": 18, "text": "Paragraph E" },
+            { "n": 19, "text": "Paragraph F" },
+            { "n": 20, "text": "Paragraph G" }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "limit": 1,
+          "title": "Why buried rivers can lead to flooding",
+          "lines": [
+            "When the level of a natural river rises, the water can spread over its {21}, but a pipe cannot expand. As {22} has been laid over more of the land, rain no longer sinks gradually into the {23} and instead reaches the pipes very quickly. Once the pipes are full, the water often ends up in streets and {24}."
+          ]
+        },
+        {
+          "kind": "multi",
+          "instruction": "Choose TWO letters, A–E. Which TWO of the following statements are true of the Cheonggyecheon project?",
+          "numbers": [25, 26],
+          "options": [
+            { "key": "A", "text": "It was chosen in preference to repairing a road." },
+            { "key": "B", "text": "It led to serious traffic congestion in its first months." },
+            { "key": "C", "text": "It depends on water that is brought from elsewhere." },
+            { "key": "D", "text": "It was paid for largely by local businesses." },
+            { "key": "E", "text": "It was the first project of its kind in the world." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Value of Difficulty",
+      "topic": "Tâm lý học về việc học",
+      "paragraphs": [
+        { "text": "Ask students how they prepare for an examination and most will describe the same routine. They read their notes, read them again, and perhaps run a coloured pen across the important lines. The method has an obvious attraction: with every reading the material feels more familiar, and familiarity is easily taken for knowledge. Yet a substantial body of research suggests that this feeling is a poor guide. The techniques that make learning feel smooth are often those that leave the least behind, while the techniques that work tend to feel slow, clumsy and discouraging." },
+        { "text": "The psychologist Robert Bjork gave this paradox a name in the 1990s, when he described certain obstacles to learning as 'desirable difficulties'. His argument depends on a distinction between performance, which is what a learner can do at the end of a lesson, and learning, which is what remains weeks later. The two are easily confused, because performance is visible and learning is not. A teacher who sees a class answering correctly on Friday has good reason to feel pleased, but no evidence at all that the same pupils will be able to do so in a month's time." },
+        { "text": "The clearest illustration concerns testing. In a well-known experiment published in 2006, Henry Roediger and Jeffrey Karpicke asked students to study short passages of prose. Some then read the passage a second time, while others put it aside and wrote down as much as they could recall. Five minutes later, those who had reread it did slightly better. A week later the order was reversed, and those who had tested themselves remembered considerably more. What is striking is that the second group had received no feedback on their mistakes. The act of searching the memory appears to strengthen it, much as using a path keeps it from becoming overgrown. Tests, in other words, do not merely measure learning; they are one of the ways in which it happens. It is regrettable that schools have for so long treated them almost entirely as a means of awarding marks." },
+        { "text": "Timing matters as well. An hour of study divided among several days produces more lasting results than the same hour taken in one sitting, a finding that has been repeated so many times since the nineteenth century that it is among the most secure in the whole of psychology. The explanation is thought to lie in forgetting itself. When we return to something after an interval, we have partly lost it, and the effort of recovering it is precisely what makes the memory durable. Cramming the night before is not useless, as anyone who has passed an examination that way can confirm. It is simply a loan on harsh terms: what is gained overnight is mostly gone within days." },
+        { "text": "A third difficulty is less widely known. Textbooks usually present exercises in blocks: twenty problems of one type, then twenty of the next. When the types are mixed together, learners make more errors during practice and improve more slowly, but on a later test they generally do better. One reason is that mixing forces them to decide which method a problem requires, a decision that the block has already made for them. In a study by Nate Kornell and Robert Bjork, participants learned to recognise the styles of various painters. Most performed better when the works of different artists had been mixed, and yet, when asked afterwards, most did not believe that mixing had been the more helpful arrangement. The evidence lay in their own answers, and still they trusted the feeling of ease." },
+        { "text": "Some critics object that laboratory studies of this kind, which typically use short texts and last no more than a few weeks, say little about real classrooms, where pupils spend years building up their knowledge of a subject. The objection deserves to be taken seriously, and it is true that the size of the benefit varies a good deal from one setting to another. What it cannot easily explain is why the same pattern should have reappeared, if less dramatically, in trials carried out in schools, with ordinary teachers and ordinary timetables." },
+        { "text": "None of this means that difficulty is good in itself. A lecture delivered too quickly, or a page printed in type too small to read, is certainly difficult, but the effort it demands has nothing to do with the thing being learned. Nor do the techniques suit everyone at every stage. A beginner who cannot recall anything at all gains little from a test, and for such learners clear explanations and worked examples should come first. The word 'desirable' is doing important work in Bjork's phrase: an obstacle helps only if the learner is equipped to overcome it." },
+        { "text": "Why, then, are these methods not used more widely? Part of the answer is that they make everyone look worse in the short term. Pupils feel that they are failing, teachers see lower scores on weekly quizzes, and the designers of language-learning apps know that customers who are made to struggle may simply delete the program. In my view the most valuable thing a teacher can do is not to impose such techniques silently but to explain them. A student who understands that forgetting is part of the process is far less likely to give up when it occurs. We readily accept that muscles grow only when they are made to work. It is time we extended the same patience to the mind." }
+      ],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "n": 27, "text": "In the first paragraph, the writer says that rereading notes", "options": [
+              { "key": "A", "text": "is encouraged by most teachers." },
+              { "key": "B", "text": "gives students a misleading sense of progress." },
+              { "key": "C", "text": "takes more time than other methods." },
+              { "key": "D", "text": "works best when important lines are marked." }
+            ] },
+            { "n": 28, "text": "The writer mentions a class on a Friday in order to show that", "options": [
+              { "key": "A", "text": "pupils tend to work harder at the end of the week." },
+              { "key": "B", "text": "teachers are wrong to feel pleased with their pupils' work." },
+              { "key": "C", "text": "correct answers in a lesson do not prove that anything will be retained." },
+              { "key": "D", "text": "pupils ought to be tested once a month." }
+            ] },
+            { "n": 29, "text": "What did Roediger and Karpicke's experiment show?", "options": [
+              { "key": "A", "text": "The advantage of testing appeared only after some time had passed." },
+              { "key": "B", "text": "Rereading was the less effective method at every stage." },
+              { "key": "C", "text": "Students improved because their mistakes were pointed out." },
+              { "key": "D", "text": "Students who reread the text felt more confident about their results." }
+            ] },
+            { "n": 30, "text": "The writer compares cramming to a loan in order to suggest that it", "options": [
+              { "key": "A", "text": "should be avoided in all circumstances." },
+              { "key": "B", "text": "requires more hours than regular study." },
+              { "key": "C", "text": "is the reason why some students fail." },
+              { "key": "D", "text": "brings a benefit that does not last." }
+            ] }
+          ]
+        },
+        {
+          "kind": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer?",
+          "items": [
+            { "n": 31, "text": "Schools have made too little use of tests as a way of helping pupils to learn." },
+            { "n": 32, "text": "More research is needed before we can be sure that spreading study over several days is effective." },
+            { "n": 33, "text": "Textbooks that mix different types of problem are more expensive to produce." },
+            { "n": 34, "text": "The objection that laboratory studies say little about real classrooms can safely be ignored." },
+            { "n": 35, "text": "Teachers should tell students the reasons for using demanding techniques." }
+          ]
+        },
+        {
+          "kind": "match",
+          "instruction": "Complete each sentence with the correct ending, A–G, below.",
+          "options": [
+            { "key": "A", "text": "remembered more when they studied in groups." },
+            { "key": "B", "text": "misjudged which way of learning had helped them." },
+            { "key": "C", "text": "may be unwilling to use methods that frustrate people." },
+            { "key": "D", "text": "have to work out for themselves which method to use." },
+            { "key": "E", "text": "are less likely to lose heart." },
+            { "key": "F", "text": "need less time to finish their exercises." },
+            { "key": "G", "text": "benefit more from being shown how something is done." }
+          ],
+          "items": [
+            { "n": 36, "text": "When different types of problem are mixed, learners" },
+            { "n": 37, "text": "Most participants in the study of painting styles" },
+            { "n": 38, "text": "People who are completely new to a subject" },
+            { "n": 39, "text": "Companies that make language-learning apps" },
+            { "n": 40, "text": "Students who know that forgetting is normal" }
+          ]
+        }
+      ]
+    }
+  ]
+}

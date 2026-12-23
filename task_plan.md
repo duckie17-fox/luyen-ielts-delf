@@ -4,7 +4,7 @@
 Một website riêng, đăng nhập một người dùng, luyện đủ 4 kỹ năng IELTS Academic (đích 7.5, không kỹ năng nào dưới 7.0, thi lần 1 vào 3–4/2027) và nền tiếng Pháp A1, có tài liệu đủ dùng 13 tuần, lưu tiến độ online, chi dưới 10 USD/tháng.
 
 ## Next Step
-Người dùng làm mục "Đưa web lên mạng" trong README (Supabase, Vercel, khóa Claude). Có khóa thì chấm thử một bài thật và hiệu chuẩn.
+Khi người dùng rảnh: làm mục "Đưa web lên mạng" trong README (Supabase, Vercel, khóa Claude), rồi chấm thử một bài thật và hiệu chuẩn. Trong lúc chờ, việc không cần khóa: đề đọc 2, thẻ từ vựng.
 
 ## Current Phase
 Phase 1 và 2: code xong phần không cần khóa API, chờ triển khai và khóa Claude
@@ -25,7 +25,7 @@ Phase 1 và 2: code xong phần không cần khóa API, chờ triển khai và k
 | IELTS Speaking | Ghi âm Part 1–3, chuyển thành chữ, Claude chấm nội dung và ngôn ngữ, Gemini nghe file ghi âm để nhận xét phát âm, nghe lại mình |
 | Tiếng Pháp | Phát âm (âm mũi, u/ou, r, âm câm, nối âm), từ vựng, ngữ pháp và bài ngắn A1; Phase 6 thêm đủ 4 kỹ năng A1–A2 |
 | Sổ lỗi | Gom lỗi từ mọi kỹ năng, hai tiếng, ôn cách quãng 1/3/7/21/60 ngày |
-| Gia sư | Mẹo và bài luyện cho từng kỹ năng, nút "Hỏi gia sư" ngay trong bài đang làm; soạn ở `content/tutor.md` |
+| Gia sư | Mẹo và bài luyện cho từng kỹ năng, nút "Hỏi gia sư" ngay trong bài đang làm; mẹo ở `content/lessons/`, vai trò gia sư ở `content/tutor.md` |
 | Sửa bài chi tiết | Mỗi lỗi có: vì sao sai, cách dùng, hai ví dụ, từ dễ nhầm, bài tập nhỏ; thẻ từ vựng và ngữ pháp riêng; mẫu ở `content/correction-spec.md` |
 | Bài giảng và từ vựng | Chiến thuật từng dạng câu hỏi, ngữ pháp hay sai, cụm từ theo chủ đề có ôn cách quãng |
 | Thư viện | Link chọn lọc, lọc theo tiếng/kỹ năng/trình độ, trạng thái chưa học/đang học/xong, ghi chú |
@@ -104,11 +104,13 @@ Chặn chi: cảnh báo ở 7 USD, khóa tính năng AI ở 9 USD (vẫn làm b�
 - **Status:** in_progress
 
 ### Phase 3: Listening, Reading và test đầu vào
-- [ ] Trình làm bài chung cho các dạng: điền từ, trắc nghiệm, nối, T/F/NG, sơ đồ/bảng, tóm tắt
-- [ ] 2 đề nghe, 2 đề đọc; quy đổi band; giải thích từng câu
+- [x] Trình làm bài chung cho các dạng: điền từ, trắc nghiệm, chọn hai, nối, chọn tiêu đề, T/F/NG, Y/N/NG
+- [ ] Dạng sơ đồ, bảng, bản đồ (cần cho Listening)
+- [x] Đề đọc 1 đủ 40 câu, quy đổi band, giải thích và dẫn chứng từng câu
+- [ ] Đề đọc 2, hai đề nghe
 - [ ] Test đầu vào 4 kỹ năng (Speaking bổ sung khi xong Phase 4)
 - **Xong khi:** làm trọn một đề ở chế độ thi, chấm đúng 100% trên bộ đáp án mẫu
-- **Status:** pending
+- **Status:** in_progress
 
 ### Phase 4: Speaking và phát âm
 - [ ] Thử nhanh trước: 10 đoạn ghi âm cố ý sai (5 Anh, 5 Pháp), Gemini phải chỉ đúng ít nhất 8; đo giá thật. Không đạt thì thử Azure
@@ -119,11 +121,14 @@ Chặn chi: cảnh báo ở 7 USD, khóa tính năng AI ở 9 USD (vẫn làm b�
 - **Status:** pending
 
 ### Phase 5: Tài liệu, Hôm nay, Tiến bộ
-- [ ] Chuyển `content/tutor.md` thành bài ngắn; gia sư cho các kỹ năng còn lại
-- [ ] Bài giảng, từ vựng, thư viện link (kiểm từng link), nền A1 tiếng Pháp
+- [x] 14 bài ngắn: 8 IELTS, 6 tiếng Pháp A1 có nút nghe
+- [x] Thư viện 41 nguồn, lọc, đánh dấu đã học, ghi chú
+- [ ] Mở thử từng link trong Thư viện
+- [ ] Gia sư hỏi đáp (cần khóa Claude)
+- [ ] Thẻ từ vựng; thêm bài giảng và bài ngắn A1 cho đủ số lượng
 - [ ] Màn Hôm nay, Tiến bộ, nút "Tạo bài mới"
 - **Xong khi:** đủ số lượng cột "Bản đầu"; mỗi việc trong Hôm nay mở đúng bài
-- **Status:** pending
+- **Status:** in_progress
 
 ### Phase 6: Đủ kho trước kỳ thi
 - [ ] Tăng kho theo cột "Trước kỳ thi", mỗi 2 tuần một đợt, ưu tiên dạng câu đang yếu

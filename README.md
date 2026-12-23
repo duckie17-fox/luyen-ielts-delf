@@ -54,5 +54,9 @@ Kiểm tra trước khi lưu: `npm test`, `npm run typecheck`, `npm run lint`, `
 - Mọi lời gọi AI trả phí đi qua `withBudget()` trong `lib/budget.ts`. Hàm này giữ chỗ chi phí trước khi gọi và từ chối khi tới trần 9 USD/tháng.
 - Sửa prompt chấm hoặc rubric thì tăng `RUBRIC_VERSION` trong `lib/writing/prompt.ts`, rồi kiểm lại bằng agent `feedback-auditor`.
 - Đề viết nằm ở `content/writing-prompts.json`. Không đổi id của đề đã dùng.
+- Đề Reading: thêm `content/reading/<id>.json` và `<id>.answers.json`, khai báo trong `lib/quiz/tests.ts` và `lib/quiz/keys.ts`, rồi cho agent `exam-content-checker` giải mù. Chỉ import đáp án qua `keys.ts` để không lọt xuống trình duyệt.
+- Database chỉ lưu câu trả lời; điểm Reading tính lại từ đáp án mỗi lần mở. Sửa đáp án thì điểm bài cũ tự đúng theo, nhưng không được đổi số câu hay xóa đề đã dùng.
+- Bài học: `content/lessons/*.md`, thứ tự ở `lib/lesson-list.ts`. Viết `{fr:bonjour}` hoặc `{en:asks}` để có nút nghe.
+- Thư viện: `content/resources.json`. Nguồn có `check: "indirect"` chưa hiện trên web; mở thử đúng trang rồi mới đổi thành `seen`.
 - Bảng mới: bật RLS, cấp quyền tối thiểu, thêm vào `EXPORT_TABLES` trong `lib/export.ts`. `npm test` báo lỗi nếu quên.
 - Mọi trang và server action gọi `requireSession()` trước tiên.

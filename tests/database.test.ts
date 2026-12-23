@@ -74,6 +74,8 @@ test("người khác không đọc, xóa hay ghi hộ được", async () => {
   await as(ME, "insert into public.settings default values");
   await reserve(1);
   await saveFeedback(await submit());
+  await as(ME, "insert into public.quiz_attempts (test_id, answers) values ('r1', '{\"1\": \"TRUE\"}')");
+  await as(ME, "insert into public.marks (item_id, done) values ('en-01', true)");
   for (const table of Object.keys(EXPORT_TABLES)) {
     expect(await as(OTHER, `select * from public.${table}`)).toEqual([]);
     expect(await as(ME, `select * from public.${table}`)).toHaveLength(1);
@@ -81,6 +83,10 @@ test("người khác không đọc, xóa hay ghi hộ được", async () => {
   await as(OTHER, "delete from public.study_log");
   await as(OTHER, "delete from public.writing_attempts");
   await as(OTHER, "update public.errors set box = 5");
+  await as(OTHER, "delete from public.quiz_attempts");
+  await as(OTHER, "update public.marks set done = false");
+  expect(await as(ME, "select 1 from public.quiz_attempts")).toHaveLength(1);
+  expect(await as(ME, "select 1 from public.marks where done")).toHaveLength(1);
   expect(await as(ME, "select 1 from public.writing_attempts")).toHaveLength(1);
   expect(await as(ME, "select 1 from public.errors where box = 0")).toHaveLength(1);
   expect(await as(ME, "select * from public.study_log")).toHaveLength(1);
@@ -144,4 +150,10 @@ test("lưu điểm một lần, lỗi vào sổ và ôn từ ngày mai", async (
   await expect(as(ME, "update public.writing_attempts set essay = 'x'")).rejects.toThrow(/permission denied/);
   await as(ME, "delete from public.writing_attempts");
   expect(await as(ME, "select 1 from public.errors")).toEqual([]);
+});
+
+test("lượt làm bài không sửa được sau khi nộp", async () => {
+  await as(ME, "insert into public.quiz_attempts (test_id, answers) values ('r1', '{}')");
+  await expect(as(ME, "update public.quiz_attempts set answers = '{\"1\": \"TRUE\"}'")).rejects.toThrow(/permission denied/);
+  await expect(as(ME, "insert into public.quiz_attempts (test_id, answers) values ('r1', '[]')")).rejects.toThrow(/check constraint/);
 });

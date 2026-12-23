@@ -1,6 +1,7 @@
+import Link from "next/link";
 import type { Task } from "@/lib/writing/prompts";
 
-// Rút gọn từ content/tutor.md.
+// Rút gọn từ content/lessons/writing-task-1.md và writing-task-2.md.
 const TIPS: Record<Task, string[]> = {
   1: [
     "3 phút đọc số liệu, 14 phút viết, 3 phút soát.",
@@ -23,6 +24,7 @@ export function Tips({ task }: { task: Task | null }) {
     <details key={t}>
       <summary>Mẹo làm Task {t}</summary>
       <ul className="steps">{TIPS[t].map((tip) => <li key={tip}>{tip}</li>)}</ul>
+      <p><Link href={`/bai-hoc/writing-task-${t}`} target="_blank">Mở bài học đầy đủ ở tab mới</Link></p>
     </details>
   ));
 }

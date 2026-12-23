@@ -1,9 +1,10 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useActionState, useEffect, useState } from "react";
+import { useActionState } from "react";
 import { MAX_ESSAY, MAX_PROMPT, MIN_WORDS, TIME_LIMIT, type Task } from "@/lib/writing/prompts";
 import { countWords } from "@/lib/writing/text";
+import { clock, useDraft } from "../../use-draft";
 import { submitEssay } from "../actions";
 
 type Props = {
@@ -11,57 +12,11 @@ type Props = {
 };
 type Draft = { essay: string; usedMs: number; prompt: string; task: Task };
 
-function readDraft(key: string, empty: Draft): Draft {
-  try {
-    return { ...empty, ...JSON.parse(localStorage.getItem(key) ?? "{}") };
-  } catch {
-    return empty;
-  }
-}
-
-function clock(seconds: number) {
-  const left = Math.abs(seconds);
-  return `${seconds < 0 ? "quá " : ""}${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}`;
-}
-
 export function Editor({ promptId, task, custom, parentId, initialEssay, canGrade }: Props) {
   const router = useRouter();
   const key = `nhap:${parentId ? `vl-${parentId}` : promptId}`;
-  const [draft, setDraft] = useState(() => readDraft(key, { essay: initialEssay, usedMs: 0, prompt: "", task }));
-  const [running, setRunning] = useState(false);
-  const [saved, setSaved] = useState(true);
-
-  const change = (patch: Partial<Draft>) => {
-    const next = { ...draft, ...patch };
-    setDraft(next);
-    try {
-      localStorage.setItem(key, JSON.stringify(next));
-      setSaved(true);
-    } catch {
-      setSaved(false);
-    }
-  };
-
-  useEffect(() => {
-    if (!running) return;
-    let last = Date.now();
-    const timer = setInterval(() => {
-      const now = Date.now();
-      // Tab bị ẩn có thể chỉ chạy mỗi phút một lần; máy ngủ lâu hơn thế thì không tính giờ.
-      const passed = Math.min(now - last, 90_000);
-      last = now;
-      setDraft((current) => {
-        const next = { ...current, usedMs: current.usedMs + passed };
-        try {
-          localStorage.setItem(key, JSON.stringify(next));
-        } catch {
-          // Lần gõ tiếp theo sẽ báo nếu vẫn không lưu được.
-        }
-        return next;
-      });
-    }, 1000);
-    return () => clearInterval(timer);
-  }, [running, key]);
+  const { draft, change, saved, running, setRunning, clear } =
+    useDraft<Draft>(key, { essay: initialEssay, usedMs: 0, prompt: "", task });
 
   const [state, submit, pending] = useActionState(async () => {
     setRunning(false);
@@ -69,14 +24,14 @@ export function Editor({ promptId, task, custom, parentId, initialEssay, canGrad
       promptId, parentId, essay: draft.essay, minutes: draft.usedMs / 60_000, prompt: draft.prompt, task: draft.task,
     }).catch(() => ({ id: undefined, error: "Mất kết nối. Bài nháp vẫn còn trong máy, thử lại." }));
     if (result.id) {
-      localStorage.removeItem(key);
+      clear();
       router.push(`/viet/${result.id}?cham=1`);
     }
     return result;
   }, {} as { id?: number; error?: string });
 
   const words = countWords(draft.essay);
-  const left = TIME_LIMIT[draft.task] * 60 - Math.floor(draft.usedMs / 1000);
+  const time = clock(TIME_LIMIT[draft.task], draft.usedMs);
 
   return (
     <form action={submit} className="form editor">
@@ -110,7 +65,7 @@ export function Editor({ promptId, task, custom, parentId, initialEssay, canGrad
       </label>
       <div className="toolbar">
         <span className="amount">{words} / {MIN_WORDS[draft.task]} từ</span>
-        <span className={left < 0 ? "amount error" : "amount"} role="timer">{clock(left)}</span>
+        <span className={time.late ? "amount error" : "amount"} role="timer">{time.text}</span>
         <button type="button" className="link-button" onClick={() => setRunning(!running)}>
           {running ? "Tạm dừng" : "Chạy giờ"}
         </button>

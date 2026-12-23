@@ -53,7 +53,7 @@ label input, label select, label textarea { font-size: 1rem; font-weight: 400; }
   display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1.5rem;
 }
 .topbar strong { font-weight: 600; }
-.topbar nav { display: flex; gap: 0.25rem; flex: 1; }
+.topbar nav { display: flex; flex-wrap: wrap; gap: 0 0.25rem; flex: 1; }
 .topbar nav a {
   display: flex; align-items: center; min-height: 2.75rem; padding: 0 0.75rem;
   color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent;
@@ -149,3 +149,76 @@ path.s1:hover, path.s2:hover, path.s3:hover { opacity: 0.8; }
 .legend { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.875rem; }
 .legend li { display: flex; align-items: center; gap: 0.375rem; }
 .key { width: 0.75rem; height: 0.75rem; border-radius: 2px; background: var(--series); }
+
+/* Làm bài đọc: bài và câu hỏi cuộn riêng, giống thi trên máy. */
+.page:has(.exam) { max-width: 84rem; padding-top: 1.25rem; gap: 1rem; }
+.exam { display: grid; gap: 0.75rem; min-width: 0; }
+.exam-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1rem; }
+.exam-bar .button { margin-left: auto; }
+.exam-bar [role="timer"] { font-size: 1.25rem; font-weight: 600; }
+.exam-panes { display: grid; gap: 1.5rem; min-width: 0; }
+.exam-panes[hidden] { display: none; }
+.pane { min-width: 0; }
+@media (min-width: 56rem) {
+  .exam-panes { grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .pane { height: calc(100dvh - 17.5rem); min-height: 22rem; overflow-y: auto; padding: 1.25rem; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+}
+.passage { display: grid; gap: 1rem; align-content: start; line-height: 1.75; }
+.passage p { max-width: 70ch; }
+.passage mark { background: var(--track); color: inherit; padding: 0.1em 0; }
+.passage mark a { font-size: 0.75em; font-weight: 600; margin-right: 0.35em; padding: 0.1em 0.35em; border-radius: 3px; background: var(--ink); color: var(--on-ink); text-decoration: none; scroll-margin-top: 4rem; }
+.questions { display: grid; gap: 2rem; align-content: start; }
+.group { display: grid; gap: 0.75rem; min-width: 0; }
+.question { margin: 0; padding: 0; border: 0; display: grid; gap: 0.125rem; min-width: 0; }
+.question legend { padding: 0 0 0.25rem; }
+.pick { display: flex; align-items: baseline; gap: 0.625rem; min-height: 2.25rem; padding: 0.25rem 0; font-size: 1rem; font-weight: 400; cursor: pointer; }
+.pick input { width: 1.125rem; height: 1.125rem; min-height: 0; flex: none; accent-color: var(--ink); position: relative; top: 0.2rem; }
+.verdicts { display: grid; gap: 1rem; }
+.verdicts .question { grid-template-columns: repeat(3, max-content); column-gap: 1.25rem; }
+.verdicts legend { grid-column: 1 / -1; }
+.option-list { list-style: none; padding: 0; display: grid; gap: 0.25rem; }
+.option-list li { display: grid; grid-template-columns: 2rem 1fr; }
+.select-row { display: grid; grid-template-columns: 1fr 6.5rem; align-items: center; gap: 1rem; font-size: 1rem; font-weight: 400; }
+.gap-text { display: grid; gap: 0.5rem; line-height: 2.2; }
+.gap-text h4, .gap-text h5 { margin: 0; font-size: 1rem; line-height: 1.4; }
+.gap-text h5 { font-weight: 600; padding-top: 0.5rem; }
+.gap { white-space: nowrap; }
+.gap input { width: 9.5rem; min-height: 2rem; padding: 0.125rem 0.5rem; margin-left: 0.25rem; }
+.exam-map { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; padding: 0.5rem 0; border-top: 1px solid var(--line); }
+.exam-map > div { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.exam-map button { min-width: 1.75rem; min-height: 1.75rem; padding: 0 0.25rem; border: 1px solid var(--field-line); border-radius: 4px; background: var(--surface); font-size: 0.8125rem; font-variant-numeric: tabular-nums; cursor: pointer; }
+.exam-map .map-n.done { background: var(--ink); border-color: var(--ink); color: var(--on-ink); }
+.exam-map .map-part { padding: 0 0.625rem; font-weight: 500; }
+.exam-map .map-part[aria-pressed="true"] { border-color: var(--ink); color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.number-links { display: flex; flex-wrap: wrap; gap: 0.25rem 0.75rem; font-variant-numeric: tabular-nums; }
+.card { scroll-margin-top: 1rem; }
+.card:target > summary { box-shadow: inset 3px 0 var(--ink); padding-left: 0.75rem; }
+.verdict { display: block; color: var(--muted); font-size: 0.9375rem; }
+.verdict.error { color: var(--red); }
+
+.lesson { max-width: 70ch; display: grid; gap: 1rem; min-width: 0; }
+.lesson > * { min-width: 0; }
+.lesson h2 { padding-top: 0.75rem; }
+.lesson ul, .lesson ol { padding-left: 1.25rem; display: grid; gap: 0.375rem; }
+.lesson blockquote { margin: 0; padding: 1rem 1.25rem; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+.lesson th, .lesson td { text-align: left; vertical-align: top; }
+.say { padding: 0.125rem 0.25rem; border: 0; border-bottom: 2px dotted var(--ink); background: none; color: var(--ink); font-weight: 500; text-align: left; cursor: pointer; line-height: 1.5; }
+.say:hover { background: var(--track); }
+
+.filters { display: grid; gap: 0.5rem; }
+.filters nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
+.filters a { display: flex; align-items: center; min-height: 2.5rem; color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent; }
+.filters a[aria-current] { color: var(--ink); border-color: var(--ink); font-weight: 500; }
+.library li { align-items: start; padding: 1rem 0; }
+.library li > div { display: grid; gap: 0.25rem; flex: 1; }
+.library a { font-weight: 500; }
+.note-form { padding: 0.5rem 0; max-width: 30rem; }
+.note-form textarea { width: 100%; }
+.done-button { min-height: 2.25rem; padding: 0.25rem 0.75rem; border: 1px solid var(--field-line); border-radius: 6px; background: var(--surface); color: var(--muted); font-size: 0.875rem; white-space: nowrap; cursor: pointer; }
+.done-button.on { color: var(--ink); border-color: var(--ink); font-weight: 500; }
+
+@media (max-width: 47.99rem) {
+  .topbar-inner { flex-wrap: wrap; justify-content: space-between; }
+  .topbar nav { order: 3; flex: 1 0 100%; flex-wrap: nowrap; overflow-x: auto; }
+  .topbar nav a { white-space: nowrap; }
+}

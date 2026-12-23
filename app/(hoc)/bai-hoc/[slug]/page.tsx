@@ -1,0 +1,39 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { requireSession } from "@/lib/auth";
+import { LESSONS, lessonItem } from "@/lib/lesson-list";
+import { findLesson, lessonHtml } from "@/lib/lessons";
+import { readMarks } from "@/lib/marks";
+import { DoneButton } from "../../marks";
+import { SayArea } from "./say-area";
+
+type Params = { params: Promise<{ slug: string }> };
+
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  return { title: findLesson((await params).slug)?.title };
+}
+
+export default async function LessonPage({ params }: Params) {
+  const { supabase } = await requireSession();
+  const lesson = findLesson((await params).slug);
+  if (!lesson) notFound();
+  const [html, marks] = await Promise.all([lessonHtml(lesson.slug), readMarks(supabase)]);
+  const next = LESSONS.filter((other) => other.lang === lesson.lang);
+  const after = next[next.findIndex((other) => other.slug === lesson.slug) + 1];
+  const item = lessonItem(lesson.slug);
+
+  return (
+    <>
+      <div>
+        <p><Link href="/bai-hoc">Bài học</Link></p>
+        <h1>{lesson.title}</h1>
+      </div>
+      <SayArea html={html} />
+      <div className="toolbar">
+        <DoneButton item={item} title={lesson.title} done={marks.get(item)?.done ?? false} />
+        {after && <Link href={`/bai-hoc/${after.slug}`}>Bài tiếp: {after.title}</Link>}
+      </div>
+    </>
+  );
+}

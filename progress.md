@@ -17,3 +17,11 @@
 - Kiểm: 25 test; luồng trình duyệt trên Supabase cục bộ và máy chủ giả đóng vai Claude: quá tải, khóa sai, từ chối, trả lời hỏng, hai tab cùng chấm, tới trần, không có khóa, 360px, nền tối.
 - Chưa kiểm: chất lượng chấm và sửa của Claude thật, thời gian và chi phí thật mỗi bài. Đừng tin điểm trước khi hiệu chuẩn.
 - Bài nháp chỉ nằm trong trình duyệt đang viết; bài đã nộp nằm ở database.
+
+## 23/12/2026: Reading, Bài học, Thư viện (không cần khóa API)
+- Trình làm bài Reading: bài và câu hỏi cuộn riêng, đồng hồ, tự lưu nháp, làm cả đề hoặc từng bài; sau khi nộp có điểm, band ước lượng, dẫn chứng tô trong bài, tỉ lệ đúng theo dạng câu.
+- Đề Reading 1 tự soạn, 40 câu. Người kiểm giải mù khớp 40/40, đã sửa các chỗ được góp ý.
+- 14 bài học ngắn, đã kiểm nội dung tiếng Pháp và dữ kiện thi, sửa 15 chỗ. Nút nghe dùng giọng có sẵn của trình duyệt.
+- Thư viện 41 nguồn. 5 nguồn chưa thấy đúng trang gốc (en-31, fr-43 đến fr-46) bị ẩn.
+- Kiểm: 38 test; luồng trình duyệt trên Supabase cục bộ, chạy lại cả phần đăng nhập và Viết.
+- Chưa kiểm: giọng đọc thật (máy này không có giọng, test dùng giọng giả), từng link trong Thư viện, độ khó của đề so với đề thật.
