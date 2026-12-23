@@ -23,6 +23,7 @@ Phase 1–3 và 5: phần không cần tài khoản đang làm theo "Plan bổ s
 | IELTS Reading | Bài đọc và câu hỏi cạnh nhau, tô sáng, đồng hồ, chấm tự động, giải thích từng câu |
 | IELTS Writing | Task 1 Academic và Task 2, đồng hồ, đếm từ, chấm 4 tiêu chí, lỗi đánh dấu ngay trong bài, viết lại và so sánh |
 | IELTS Speaking | Ghi âm Part 1–3, chuyển thành chữ, Claude chấm nội dung và ngôn ngữ, Gemini nghe file ghi âm để nhận xét phát âm, nghe lại mình |
+| Ngữ pháp | Hai tiếng: chủ điểm có quy tắc, lỗi người Việt hay mắc, bài tập chấm ngay; kiểm tra xếp mức; câu sai vào Sổ lỗi |
 | Tiếng Pháp | Phát âm (âm mũi, u/ou, r, âm câm, nối âm), từ vựng, ngữ pháp và bài ngắn A1; Phase 6 thêm đủ 4 kỹ năng A1–A2 |
 | Sổ lỗi | Gom lỗi từ mọi kỹ năng, hai tiếng, ôn cách quãng 1/3/7/21/60 ngày |
 | Gia sư | Mẹo và bài luyện cho từng kỹ năng, nút "Hỏi gia sư" ngay trong bài đang làm; mẹo ở `content/lessons/`, vai trò gia sư ở `content/tutor.md` |
@@ -43,6 +44,7 @@ Bán hàng và thanh toán; nhiều người dùng; app điện thoại; nạp P
 | Writing | 17 đề (đã có: 5 Task 1, 12 Task 2) | 40 đề (20 + 20) | 3 bài/tuần |
 | Speaking | 10 bộ Part 1–3 | 30 bộ | 2 lượt đầy đủ + 5 bài ngắn/tuần |
 | Bài giảng IELTS | 12 | 30 | 2–3 bài/tuần |
+| Ngữ pháp Anh / Pháp A1 | 16 / 12 chủ điểm | thêm theo lỗi thật | 1–2 chủ điểm/tuần mỗi tiếng |
 | Cụm từ IELTS | 200 | 600 (15 chủ đề) | khoảng 45 cụm/tuần |
 | Pháp: phát âm / từ / bài ngắn | 6 / 150 / 6 | 12 / 500 / 24 | 10–15 phút/ngày |
 | Link thư viện | 46 nguồn đã gom (`content/resources.json`) | khoảng 60 | 41 nguồn thấy trang gốc khi tìm kiếm; 5 nguồn phải mở thử trước khi hiện |
@@ -146,7 +148,7 @@ Chặn chi: cảnh báo ở 7 USD, khóa tính năng AI ở 9 USD (vẫn làm b�
 
 ## Plan bổ sung (23/12/2026): việc còn lại không phụ thuộc người dùng
 
-Thứ tự ưu tiên: kỹ năng IELTS còn trống trước, rồi màn hình giúp biết học gì, rồi tiếng Pháp, rồi nhân kho. Mỗi đợt tự đứng được: xong đợt nào lưu lên nhánh đợt đó.
+Thứ tự ưu tiên: kỹ năng IELTS còn trống trước, rồi ngữ pháp, rồi màn hình giúp biết học gì, rồi tiếng Pháp, rồi nhân kho. Mỗi đợt tự đứng được: xong đợt nào lưu lên nhánh đợt đó.
 
 **Thay đổi giúp gỡ phụ thuộc:** giọng đọc dùng Kokoro (mã nguồn mở, mô hình Apache 2.0), chạy trên máy dựng web, tạo file mp3 một lần rồi lưu trong repo. Đã thử 23/12/2026: 8 giọng Anh Anh, 1 giọng nữ Pháp, tạo nhanh khoảng 3 lần thời lượng thật. Không có giọng Úc. Gemini chỉ còn cần cho nhận xét phát âm và nút "Tạo bài mới".
 
@@ -158,7 +160,18 @@ Thứ tự ưu tiên: kỹ năng IELTS còn trống trước, rồi màn hình g
 - [ ] Hai đề nghe đủ 80 câu, agent khác giải mù từ lời thoại
 - **Xong khi:** làm trọn một đề ở chế độ thi trên trình duyệt, chấm đúng hết với đáp án mẫu, giải mù khớp ít nhất 39/40 sau khi sửa
 
-### Đợt 2: Hôm nay, Tiến bộ, test đầu vào
+### Đợt 2: Ngữ pháp (thêm theo yêu cầu 23/12/2026)
+Hiện có: một bài ngữ pháp Pháp A1; phần sửa ngữ pháp trong bài viết (cần khóa Claude). Tiếng Anh chưa có bài nào.
+- [ ] Mục "Ngữ pháp" riêng, hai tiếng. Mỗi chủ điểm: quy tắc ngắn, khi nào dùng, lỗi người Việt hay mắc (câu sai, câu đúng, vì sao), 12 câu bài tập chấm ngay có giải thích
+- [ ] Bốn kiểu bài tập: chọn đáp án, điền dạng đúng, tìm và sửa lỗi trong câu, viết lại hoặc ghép câu theo mẫu (chấp nhận nhiều đáp án đúng)
+- [ ] Bài kiểm tra xếp mức mỗi tiếng khoảng 30 câu, chỉ ra chủ điểm cần học trước
+- [ ] Câu làm sai vào Sổ lỗi, ôn lại sau 1/3/7/21/60 ngày cùng lỗi từ bài viết
+- [ ] Lỗi ngữ pháp trong bài viết dẫn sang đúng chủ điểm (chạy thật khi có khóa Claude)
+- [ ] **Tiếng Anh, 16 chủ điểm nhắm band 7–7.5:** mạo từ; danh từ đếm được và số nhiều; hòa hợp chủ ngữ và động từ; hiện tại hoàn thành và quá khứ; bị động; mệnh đề quan hệ; câu dính, câu cụt và dấu phẩy; câu ghép và câu phức; câu điều kiện; V-ing và to V; giới từ; so sánh và số liệu; danh từ hóa; nói giảm chắc chắn (may, tend to); cấu trúc song song; đảo ngữ và câu chẻ
+- [ ] **Tiếng Pháp A1, 12 chủ điểm:** être và avoir; giống và số của danh từ; le, un, du; động từ -er; phủ định; tính từ; mon, ton, son; đặt câu hỏi; aller và tương lai gần; động từ bất quy tắc hay gặp; à, en, au, chez; kể chuyện đã qua với passé composé
+- **Xong khi:** đủ 28 chủ điểm và 336 câu, agent khác giải mù; câu nào có đáp án thứ hai thì thêm vào hoặc sửa đề
+
+### Đợt 3: Hôm nay, Tiến bộ, test đầu vào
 - [ ] Hôm nay: 2–3 việc cụ thể theo giờ còn lại trong tuần và kỹ năng yếu, bấm vào mở đúng bài; tuần Tết chỉ xếp ôn thẻ; nhắc hạn đăng ký thi (người dùng nhập); nhắc tải dữ liệu mỗi tuần
 - [ ] Tiến bộ: điểm từng kỹ năng theo thời gian, dạng câu hay sai, giờ học theo tuần, số thẻ đã nhớ
 - [ ] Nhập điểm thi thử bên ngoài và điểm thi thật (bảng `external_scores`)
@@ -166,7 +179,7 @@ Thứ tự ưu tiên: kỹ năng IELTS còn trống trước, rồi màn hình g
 - [ ] Test đầu vào khoảng 60 phút: Nghe, Đọc chấm ngay; Viết và Nói tự chấm theo bảng tiêu chí cho tới khi có khóa Claude
 - **Xong khi:** với dữ liệu trống, ít và nhiều, Hôm nay luôn đưa ra việc mở được; số ở Tiến bộ khớp database
 
-### Đợt 3: Nói, bản tự luyện
+### Đợt 4: Nói, bản tự luyện
 - [ ] 10 bộ đề Part 1–3, giám khảo hỏi bằng giọng đọc, đồng hồ đúng giờ thi (chuẩn bị 1 phút, nói 2 phút)
 - [ ] Ghi âm trong trình duyệt, nghe lại, so với lần trước; file chỉ nằm trên máy đang dùng, xóa được
 - [ ] Tự chấm theo 4 tiêu chí bằng câu hỏi cụ thể; gợi ý ý, cụm từ và một câu trả lời mẫu mỗi Part 2
@@ -174,19 +187,19 @@ Thứ tự ưu tiên: kỹ năng IELTS còn trống trước, rồi màn hình g
 - **Xong khi:** đi trọn một lượt 11–14 phút với micro giả lập, nghe lại được, từ chối micro thì báo rõ cách bật
 - **Không có trong đợt này:** điểm AI và nhận xét phát âm
 
-### Đợt 4: Tiếng Pháp A1
+### Đợt 5: Tiếng Pháp A1
 - [ ] Thêm 2 bài phát âm và 6 bài đọc, nghe ngắn, chấm tự động
 - [ ] Một đề DELF A1 đủ bốn phần theo dạng bài thật: Nghe và Đọc chấm ngay; Viết và Nói có bài mẫu và bảng tự chấm
 - [ ] Giọng Kokoro cho 150 từ Pháp và 200 cụm tiếng Anh, thay giọng trình duyệt; đọc sai từ nào thì từ đó dùng giọng trình duyệt
 - **Xong khi:** đủ cột "Bản đầu" của tiếng Pháp, mỗi nội dung có agent khác soát
 
-### Đợt 5: Bài giảng IELTS
-- [ ] Từ 8 lên 12 bài: nghe bản đồ và biểu mẫu; chọn tiêu đề đoạn và trắc nghiệm; Task 1 quy trình và bản đồ; lỗi ngữ pháp người Việt hay mắc ở band 7
+### Đợt 6: Bài giảng IELTS
+- [ ] Từ 8 lên 12 bài: nghe bản đồ và biểu mẫu; chọn tiêu đề đoạn và trắc nghiệm; Task 1 quy trình và bản đồ; phát triển ý và lập luận Task 2
 - [ ] Thử mở lại link Thư viện bằng công cụ đọc web; link nào không mở được thì ghi "chưa kiểm", link hỏng thì ẩn
 - **Xong khi:** đủ 12 bài, từng link có trạng thái đã kiểm hoặc chưa kiểm
 
-### Đợt 6: Nhân kho cho đủ 13 tuần
-| Loại | Đang có sau Đợt 5 | Đích |
+### Đợt 7: Nhân kho cho đủ 13 tuần
+| Loại | Đang có sau Đợt 6 | Đích |
 |---|---|---|
 | Đề nghe | 2 | 6 |
 | Đề đọc | 2 | 6 |

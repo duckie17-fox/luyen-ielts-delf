@@ -33,5 +33,6 @@
 
 ## 23/12/2026 (tiếp): Plan bổ sung cho phần không phụ thuộc người dùng
 - Thử giọng đọc Kokoro trên máy này: chạy được, có giọng Anh Anh và giọng Pháp, nên phần Nghe không còn chờ khóa Gemini. Chưa có người nghe thử chất lượng.
-- Đối chiếu plan cũ thấy ba việc bị sót: nhập điểm thi thử bên ngoài, nút "Câu này sai", nhắc tải dữ liệu hằng tuần. Đã đưa vào Đợt 2.
+- Đối chiếu plan cũ thấy ba việc bị sót: nhập điểm thi thử bên ngoài, nút "Câu này sai", nhắc tải dữ liệu hằng tuần. Đã đưa vào Đợt 3.
 - Chưa code gì cho các đợt mới.
+- Người dùng yêu cầu có ngữ pháp: thêm Đợt 2 (16 chủ điểm Anh, 12 chủ điểm Pháp A1), các đợt sau lùi một số.
