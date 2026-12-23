@@ -30,3 +30,8 @@
 - Thẻ từ vựng: 200 cụm IELTS (10 chủ đề), 150 từ Pháp A1 (10 chủ đề). Gõ lại cụm trong câu, 8 thẻ mới tiếng Anh và 5 thẻ mới tiếng Pháp mỗi ngày, ôn sau 1/3/7/21/60 ngày. Chấp nhận cách nói khác cũng đúng (`also`).
 - Đề Reading 2: 40 câu, bài 3 khó hơn đề 1. Người kiểm giải mù khớp 40/40; đã sửa một dữ kiện sai (phốt pho ở Bodélé) và hai câu điền có đáp án thứ hai.
 - Người kiểm khác người soạn cho cả ba bộ nội dung. Tiếng Pháp và cụm tiếng Anh chưa có người bản ngữ hay từ điển kiểm chéo; dữ kiện đề 2 kiểm qua kết quả tìm kiếm, không mở được trang gốc.
+
+## 23/12/2026 (tiếp): Plan bổ sung cho phần không phụ thuộc người dùng
+- Thử giọng đọc Kokoro trên máy này: chạy được, có giọng Anh Anh và giọng Pháp, nên phần Nghe không còn chờ khóa Gemini. Chưa có người nghe thử chất lượng.
+- Đối chiếu plan cũ thấy ba việc bị sót: nhập điểm thi thử bên ngoài, nút "Câu này sai", nhắc tải dữ liệu hằng tuần. Đã đưa vào Đợt 2.
+- Chưa code gì cho các đợt mới.

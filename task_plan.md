@@ -4,10 +4,10 @@
 Một website riêng, đăng nhập một người dùng, luyện đủ 4 kỹ năng IELTS Academic (đích 7.5, không kỹ năng nào dưới 7.0, thi lần 1 vào 3–4/2027) và nền tiếng Pháp A1, có tài liệu đủ dùng 13 tuần, lưu tiến độ online, chi dưới 10 USD/tháng.
 
 ## Next Step
-Khi người dùng rảnh: làm mục "Đưa web lên mạng" trong README (Supabase, Vercel, khóa Claude), rồi chấm thử một bài thật và hiệu chuẩn. Trong lúc chờ, việc không cần khóa: bài ngắn A1, thêm bài giảng IELTS, hai đề nghe (nội dung và lời thoại; giọng đọc cần Gemini).
+Đợt 1 trong "Plan bổ sung": phần Nghe và hai đề nghe. Chờ người dùng duyệt plan bổ sung.
 
 ## Current Phase
-Phase 1 và 2: code xong phần không cần khóa API, chờ triển khai và khóa Claude
+Phase 1–3 và 5: phần không cần tài khoản đang làm theo "Plan bổ sung"; phần cần khóa chờ người dùng.
 
 ## Người học và ràng buộc
 - Tiếng Anh tự đánh giá khoảng 7.0+, chưa có điểm thi thật. Tiếng Pháp từ số 0.
@@ -19,7 +19,7 @@ Phase 1 và 2: code xong phần không cần khóa API, chờ triển khai và k
 | Màn hình | Chức năng chính |
 |---|---|
 | Hôm nay | 2–3 việc theo giờ còn lại trong tuần, thẻ đến hạn, đếm ngược tới ngày thi và hạn đăng ký, ghi nhanh giờ học ngoài web |
-| IELTS Listening | Giọng đọc AI giọng Anh/Úc/Mỹ, nghe 1 lần ở chế độ thi, nghe lại và tua ở chế độ luyện, chấm tự động, mở lời thoại sau khi nộp, chỉ câu chứa đáp án |
+| IELTS Listening | Giọng đọc AI giọng Anh và Mỹ (chưa có giọng Úc), nghe 1 lần ở chế độ thi, nghe lại và tua ở chế độ luyện, chấm tự động, mở lời thoại sau khi nộp, chỉ câu chứa đáp án |
 | IELTS Reading | Bài đọc và câu hỏi cạnh nhau, tô sáng, đồng hồ, chấm tự động, giải thích từng câu |
 | IELTS Writing | Task 1 Academic và Task 2, đồng hồ, đếm từ, chấm 4 tiêu chí, lỗi đánh dấu ngay trong bài, viết lại và so sánh |
 | IELTS Speaking | Ghi âm Part 1–3, chuyển thành chữ, Claude chấm nội dung và ngôn ngữ, Gemini nghe file ghi âm để nhận xét phát âm, nghe lại mình |
@@ -54,7 +54,7 @@ Bán hàng và thanh toán; nhiều người dùng; app điện thoại; nạp P
 - **Web:** Next.js + TypeScript trên Vercel Hobby. Khóa API chỉ nằm ở server.
 - **Dữ liệu và đăng nhập:** Supabase Free (Postgres, Auth, Storage). Chỉ một email được vào; bật Row Level Security trên mọi bảng.
 - **Chấm bài:** Claude API (Opus 5.6), kết quả theo JSON schema, rubric có số phiên bản.
-- **Âm thanh và tạo bài mới:** Gemini API: giọng đọc (tạo một lần rồi lưu file), nghe ghi âm và chuyển chữ, sinh bài nghe/đọc. Dùng tầng miễn phí trước. Gói Gemini Plus không kèm credit API, nên web không dùng gói đó; anh vẫn có thể luyện hội thoại trong app Gemini và ghi giờ vào web.
+- **Âm thanh:** giọng đọc bằng Kokoro, tạo một lần rồi lưu file. Gemini API: nghe ghi âm và chuyển chữ, sinh bài mới. Dùng tầng miễn phí trước. Gói Gemini Plus không kèm credit API, nên web không dùng gói đó; anh vẫn có thể luyện hội thoại trong app Gemini và ghi giờ vào web.
 - **Azure Speech:** để dự phòng, chỉ thêm nếu Gemini nhận xét phát âm không đủ tốt.
 - **Đổi nhà cung cấp được:** mỗi việc (chấm, đọc, nghe, tạo bài) gọi qua một lớp riêng, đổi model không phải sửa màn hình.
 - **Bảng** tạo dần theo giai đoạn cần tới (Phase 1 có settings, study_log, usage_costs). Dự kiến đủ: items, attempts, answers, errors, cards, card_reviews, lessons_progress, resources, study_log, external_scores, usage_costs, settings.
@@ -144,6 +144,75 @@ Chặn chi: cảnh báo ở 7 USD, khóa tính năng AI ở 9 USD (vẫn làm b�
 - [ ] Chuyển trọng tâm sang Pháp A2 (thi 18/9/2027), rồi B1–B2
 - **Status:** pending
 
+## Plan bổ sung (23/12/2026): việc còn lại không phụ thuộc người dùng
+
+Thứ tự ưu tiên: kỹ năng IELTS còn trống trước, rồi màn hình giúp biết học gì, rồi tiếng Pháp, rồi nhân kho. Mỗi đợt tự đứng được: xong đợt nào lưu lên nhánh đợt đó.
+
+**Thay đổi giúp gỡ phụ thuộc:** giọng đọc dùng Kokoro (mã nguồn mở, mô hình Apache 2.0), chạy trên máy dựng web, tạo file mp3 một lần rồi lưu trong repo. Đã thử 23/12/2026: 8 giọng Anh Anh, 1 giọng nữ Pháp, tạo nhanh khoảng 3 lần thời lượng thật. Không có giọng Úc. Gemini chỉ còn cần cho nhận xét phát âm và nút "Tạo bài mới".
+
+### Đợt 1: Nghe
+- [ ] Script tạo âm thanh từ lời thoại (nhiều vai, mốc thời gian từng câu); cho máy nhận giọng nghe lại để bắt chữ đọc sai, nhất là tên riêng, số, ngày
+- [ ] Trình làm bài: chế độ thi nghe một lần, không tua; chế độ luyện nghe lại, tua, chỉnh tốc độ
+- [ ] Dạng câu mới: bảng, biểu mẫu, bản đồ có nhãn, sơ đồ quy trình; chấp nhận cách viết số và ngày khác nhau
+- [ ] Sau khi nộp: mở lời thoại, bấm vào câu dẫn chứng để nghe lại đúng đoạn, band ước lượng
+- [ ] Hai đề nghe đủ 80 câu, agent khác giải mù từ lời thoại
+- **Xong khi:** làm trọn một đề ở chế độ thi trên trình duyệt, chấm đúng hết với đáp án mẫu, giải mù khớp ít nhất 39/40 sau khi sửa
+
+### Đợt 2: Hôm nay, Tiến bộ, test đầu vào
+- [ ] Hôm nay: 2–3 việc cụ thể theo giờ còn lại trong tuần và kỹ năng yếu, bấm vào mở đúng bài; tuần Tết chỉ xếp ôn thẻ; nhắc hạn đăng ký thi (người dùng nhập); nhắc tải dữ liệu mỗi tuần
+- [ ] Tiến bộ: điểm từng kỹ năng theo thời gian, dạng câu hay sai, giờ học theo tuần, số thẻ đã nhớ
+- [ ] Nhập điểm thi thử bên ngoài và điểm thi thật (bảng `external_scores`)
+- [ ] Nút "Câu này sai" để loại câu lỗi khỏi điểm
+- [ ] Test đầu vào khoảng 60 phút: Nghe, Đọc chấm ngay; Viết và Nói tự chấm theo bảng tiêu chí cho tới khi có khóa Claude
+- **Xong khi:** với dữ liệu trống, ít và nhiều, Hôm nay luôn đưa ra việc mở được; số ở Tiến bộ khớp database
+
+### Đợt 3: Nói, bản tự luyện
+- [ ] 10 bộ đề Part 1–3, giám khảo hỏi bằng giọng đọc, đồng hồ đúng giờ thi (chuẩn bị 1 phút, nói 2 phút)
+- [ ] Ghi âm trong trình duyệt, nghe lại, so với lần trước; file chỉ nằm trên máy đang dùng, xóa được
+- [ ] Tự chấm theo 4 tiêu chí bằng câu hỏi cụ thể; gợi ý ý, cụm từ và một câu trả lời mẫu mỗi Part 2
+- [ ] Để sẵn chỗ gửi ghi âm đi chấm khi có khóa
+- **Xong khi:** đi trọn một lượt 11–14 phút với micro giả lập, nghe lại được, từ chối micro thì báo rõ cách bật
+- **Không có trong đợt này:** điểm AI và nhận xét phát âm
+
+### Đợt 4: Tiếng Pháp A1
+- [ ] Thêm 2 bài phát âm và 6 bài đọc, nghe ngắn, chấm tự động
+- [ ] Một đề DELF A1 đủ bốn phần theo dạng bài thật: Nghe và Đọc chấm ngay; Viết và Nói có bài mẫu và bảng tự chấm
+- [ ] Giọng Kokoro cho 150 từ Pháp và 200 cụm tiếng Anh, thay giọng trình duyệt; đọc sai từ nào thì từ đó dùng giọng trình duyệt
+- **Xong khi:** đủ cột "Bản đầu" của tiếng Pháp, mỗi nội dung có agent khác soát
+
+### Đợt 5: Bài giảng IELTS
+- [ ] Từ 8 lên 12 bài: nghe bản đồ và biểu mẫu; chọn tiêu đề đoạn và trắc nghiệm; Task 1 quy trình và bản đồ; lỗi ngữ pháp người Việt hay mắc ở band 7
+- [ ] Thử mở lại link Thư viện bằng công cụ đọc web; link nào không mở được thì ghi "chưa kiểm", link hỏng thì ẩn
+- **Xong khi:** đủ 12 bài, từng link có trạng thái đã kiểm hoặc chưa kiểm
+
+### Đợt 6: Nhân kho cho đủ 13 tuần
+| Loại | Đang có sau Đợt 5 | Đích |
+|---|---|---|
+| Đề nghe | 2 | 6 |
+| Đề đọc | 2 | 6 |
+| Đề viết | 17 | 40 |
+| Bộ nói | 10 | 30 |
+| Bài giảng IELTS | 12 | 30 |
+| Cụm từ IELTS | 200 | 600 |
+| Pháp: phát âm / từ / bài ngắn | 6 / 150 / 6 | 12 / 500 / 24 |
+- [ ] Chia ba lượt, mỗi lượt thêm hai đề nghe hoặc đọc kèm từ vựng và đề viết; lượt đầu ưu tiên dạng câu chưa có trong kho
+- **Xong khi:** đủ bảng trên, mọi đề nghe và đọc đã giải mù
+- Khoảng 11 MB âm thanh mỗi đề nghe (48 kbps). Tổng 6 đề khoảng 65 MB trong repo; nếu nặng thì chuyển sang Supabase Storage sau
+
+### Cách làm chung
+- Agent soạn và agent kiểm luôn khác nhau; code dùng chung (nav, CSS, xuất dữ liệu) chỉ một người sửa để không giẫm chân nhau.
+- Mỗi đợt chạy đủ test, build, luồng trình duyệt mới và cũ. Bảng mới có RLS và nằm trong phần xuất dữ liệu.
+- Mỗi đợt có bảng mới sẽ thêm file SQL cần chạy khi đưa web lên mạng.
+
+### Còn phải chờ người dùng
+| Việc | Cần gì |
+|---|---|
+| Đưa web lên mạng | Tài khoản Supabase và Vercel, gộp nhánh vào `main` |
+| Chấm Writing thật, hiệu chuẩn điểm | Khóa Claude |
+| Gia sư hỏi đáp, chấm nội dung bài nói | Khóa Claude |
+| Nhận xét phát âm, nút "Tạo bài mới" | Khóa Gemini |
+| Thi thật, điểm giáo viên chấm | Người dùng |
+
 ## Lịch học gắn với web
 | Tuần | Trọng tâm |
 |---|---|
@@ -182,6 +251,7 @@ Duyệt plan này để bắt đầu Phase 1. Duyệt nghĩa là đồng ý luô
 | Mỗi lỗi giải thích cả cách dùng, ngữ pháp, từ vựng | Người dùng yêu cầu 22/12/2026 |
 | Lịch hằng ngày dùng Cron của Vercel, không dùng Vercel Schedules | Schedules còn beta, đội chưa được bật thì deploy lỗi |
 | Đăng nhập bằng mật khẩu, tài khoản tạo tay | Một người dùng, không phụ thuộc email gửi link |
+| Giọng đọc bài nghe dùng Kokoro, tạo sẵn thành mp3 | Không cần khóa, không tốn phí mỗi lượt; đã thử chạy được 23/12/2026 |
 | Gia sư dùng Sonnet 5.6, chấm bài dùng Opus 5.6 | Giữ tổng dưới 10 USD |
 
 ## Errors Encountered
