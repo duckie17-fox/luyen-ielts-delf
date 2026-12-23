@@ -84,7 +84,7 @@ export default async function ProgressPage() {
         </section>
         <section className="section">
           <h2>Đã nhớ và đã đạt</h2>
-          <dl className="bars">
+          <dl className="bars wide">
             {learnt.map(({ name, value, max }) => (
               <div key={name}><dt>{name}</dt><dd><Bar value={value} max={max} label={name} /><span>{value}/{max}</span></dd></div>
             ))}

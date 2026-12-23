@@ -4,10 +4,10 @@
 Một website riêng, đăng nhập một người dùng, luyện đủ 4 kỹ năng IELTS Academic (đích 7.5, không kỹ năng nào dưới 7.0, thi lần 1 vào 3–4/2027) và tiếng Pháp từ số 0 tới **DELF B2** (dự kiến thi 11/2028 hoặc 3/2029), có tài liệu IELTS đủ dùng 13 tuần, lưu tiến độ online, chi dưới 10 USD/tháng.
 
 ## Next Step
-Đợt 1 trong "Plan bổ sung": phần Nghe và hai đề nghe. Chờ người dùng duyệt Đợt 1 tới 6. Đích tiếng Pháp là DELF B2.
+Đợt 1 tới 6 đã xong ở nhánh `claude/nen-tang`. Dừng ở đây: người dùng đưa web lên mạng và dùng thử, rồi mới duyệt Đợt 7 (nhân kho) theo dạng câu còn yếu. Đợt 8 (B1) trước 9/2027.
 
 ## Current Phase
-Phase 1–3 và 5: phần không cần tài khoản đang làm theo "Plan bổ sung"; phần cần khóa chờ người dùng.
+Phase 1–3 và 5: phần không cần tài khoản đã xong theo "Plan bổ sung", Đợt 1 tới 6; phần cần khóa chờ người dùng.
 
 ## Người học và ràng buộc
 - Tiếng Anh tự đánh giá khoảng 7.0+, chưa có điểm thi thật. Tiếng Pháp từ số 0.
@@ -153,54 +153,54 @@ Thứ tự ưu tiên: kỹ năng IELTS còn trống trước, rồi ngữ pháp,
 **Thay đổi giúp gỡ phụ thuộc:** giọng đọc dùng Kokoro (mã nguồn mở, mô hình Apache 2.0), chạy trên máy dựng web, tạo file mp3 một lần rồi lưu trong repo. Đã thử 23/12/2026: 8 giọng Anh Anh, 1 giọng nữ Pháp, tạo nhanh khoảng 3 lần thời lượng thật. Không có giọng Úc. Gemini chỉ còn cần cho nhận xét phát âm và nút "Tạo bài mới".
 
 ### Đợt 1: Nghe
-- [ ] Script tạo âm thanh từ lời thoại (nhiều vai, mốc thời gian từng câu); cho máy nhận giọng nghe lại để bắt chữ đọc sai, nhất là tên riêng, số, ngày
-- [ ] Trình làm bài: chế độ thi nghe một lần, không tua; chế độ luyện nghe lại, tua, chỉnh tốc độ
-- [ ] Dạng câu mới: bảng, biểu mẫu, bản đồ có nhãn, sơ đồ quy trình; chấp nhận cách viết số và ngày khác nhau
-- [ ] Sau khi nộp: mở lời thoại, bấm vào câu dẫn chứng để nghe lại đúng đoạn, band ước lượng
-- [ ] Hai đề nghe đủ 80 câu, agent khác giải mù từ lời thoại
+- [x] Script tạo âm thanh từ lời thoại (nhiều vai, mốc thời gian từng câu); cho máy nhận giọng nghe lại để bắt chữ đọc sai, nhất là tên riêng, số, ngày
+- [x] Trình làm bài: chế độ thi nghe một lần, không tua; chế độ luyện nghe lại, tua, chỉnh tốc độ
+- [x] Dạng câu mới: bảng, biểu mẫu, bản đồ có nhãn, sơ đồ quy trình; chấp nhận cách viết số và ngày khác nhau
+- [x] Sau khi nộp: mở lời thoại, bấm vào câu dẫn chứng để nghe lại đúng đoạn, band ước lượng
+- [x] Hai đề nghe đủ 80 câu, agent khác giải mù từ lời thoại
 - **Xong khi:** làm trọn một đề ở chế độ thi trên trình duyệt, chấm đúng hết với đáp án mẫu, giải mù khớp ít nhất 39/40 sau khi sửa
 
 ### Đợt 2: Ngữ pháp (thêm theo yêu cầu 23/12/2026)
 Hiện có: một bài ngữ pháp Pháp A1; phần sửa ngữ pháp trong bài viết (cần khóa Claude). Tiếng Anh chưa có bài nào.
-- [ ] Mục "Ngữ pháp" riêng, hai tiếng, chủ điểm chia theo cấp (tiếng Pháp A1 tới B2). Mỗi chủ điểm: quy tắc ngắn, khi nào dùng, lỗi người Việt hay mắc (câu sai, câu đúng, vì sao), 12 câu bài tập chấm ngay có giải thích
-- [ ] Bốn kiểu bài tập: chọn đáp án, điền dạng đúng, tìm và sửa lỗi trong câu, viết lại hoặc ghép câu theo mẫu (chấp nhận nhiều đáp án đúng)
-- [ ] Bài kiểm tra xếp mức mỗi tiếng khoảng 30 câu, chỉ ra chủ điểm cần học trước
-- [ ] Câu làm sai vào Sổ lỗi, ôn lại sau 1/3/7/21/60 ngày cùng lỗi từ bài viết
-- [ ] Lỗi ngữ pháp trong bài viết dẫn sang đúng chủ điểm (chạy thật khi có khóa Claude)
-- [ ] **Tiếng Anh, 16 chủ điểm nhắm band 7–7.5:** mạo từ; danh từ đếm được và số nhiều; hòa hợp chủ ngữ và động từ; hiện tại hoàn thành và quá khứ; bị động; mệnh đề quan hệ; câu dính, câu cụt và dấu phẩy; câu ghép và câu phức; câu điều kiện; V-ing và to V; giới từ; so sánh và số liệu; danh từ hóa; nói giảm chắc chắn (may, tend to); cấu trúc song song; đảo ngữ và câu chẻ
-- [ ] **Tiếng Pháp A1, 12 chủ điểm:** être và avoir; giống và số của danh từ; le, un, du; động từ -er; phủ định; tính từ; mon, ton, son; đặt câu hỏi; aller và tương lai gần; động từ bất quy tắc hay gặp; à, en, au, chez; kể chuyện đã qua với passé composé
+- [x] Mục "Ngữ pháp" riêng, hai tiếng, chủ điểm chia theo cấp (tiếng Pháp A1 tới B2). Mỗi chủ điểm: quy tắc ngắn, khi nào dùng, lỗi người Việt hay mắc (câu sai, câu đúng, vì sao), 12 câu bài tập chấm ngay có giải thích
+- [x] Bốn kiểu bài tập: chọn đáp án, điền dạng đúng, tìm và sửa lỗi trong câu, viết lại hoặc ghép câu theo mẫu (chấp nhận nhiều đáp án đúng)
+- [x] Bài kiểm tra xếp mức mỗi tiếng khoảng 30 câu, chỉ ra chủ điểm cần học trước
+- [x] Câu làm sai vào Sổ lỗi, ôn lại sau 1/3/7/21/60 ngày cùng lỗi từ bài viết
+- [x] Lỗi ngữ pháp trong bài viết dẫn sang đúng chủ điểm (chạy thật khi có khóa Claude)
+- [x] **Tiếng Anh, 16 chủ điểm nhắm band 7–7.5:** mạo từ; danh từ đếm được và số nhiều; hòa hợp chủ ngữ và động từ; hiện tại hoàn thành và quá khứ; bị động; mệnh đề quan hệ; câu dính, câu cụt và dấu phẩy; câu ghép và câu phức; câu điều kiện; V-ing và to V; giới từ; so sánh và số liệu; danh từ hóa; nói giảm chắc chắn (may, tend to); cấu trúc song song; đảo ngữ và câu chẻ
+- [x] **Tiếng Pháp A1, 12 chủ điểm:** être và avoir; giống và số của danh từ; le, un, du; động từ -er; phủ định; tính từ; mon, ton, son; đặt câu hỏi; aller và tương lai gần; động từ bất quy tắc hay gặp; à, en, au, chez; kể chuyện đã qua với passé composé
 - Ngữ pháp Pháp A2, B1, B2 (mỗi cấp 12 chủ điểm) nằm ở Đợt 5, 8, 9
 - **Xong khi:** đủ 28 chủ điểm và 336 câu, agent khác giải mù; câu nào có đáp án thứ hai thì thêm vào hoặc sửa đề
 
 ### Đợt 3: Hôm nay, Tiến bộ, test đầu vào
-- [ ] Hôm nay: 2–3 việc cụ thể theo giờ còn lại trong tuần và kỹ năng yếu, bấm vào mở đúng bài; tuần Tết chỉ xếp ôn thẻ; nhắc hạn đăng ký thi (người dùng nhập); nhắc tải dữ liệu mỗi tuần
-- [ ] Tiến bộ: điểm từng kỹ năng theo thời gian, dạng câu hay sai, giờ học theo tuần, số thẻ đã nhớ
-- [ ] Nhập điểm thi thử bên ngoài và điểm thi thật (bảng `external_scores`)
-- [ ] Nút "Câu này sai" để loại câu lỗi khỏi điểm
-- [ ] Test đầu vào khoảng 60 phút: Nghe, Đọc chấm ngay; Viết và Nói tự chấm theo bảng tiêu chí cho tới khi có khóa Claude
+- [x] Hôm nay: 2–3 việc cụ thể theo giờ còn lại trong tuần và kỹ năng yếu, bấm vào mở đúng bài; tuần Tết chỉ xếp ôn thẻ; nhắc hạn đăng ký thi (người dùng nhập); nhắc tải dữ liệu mỗi tuần
+- [x] Tiến bộ: điểm từng kỹ năng theo thời gian, dạng câu hay sai, giờ học theo tuần, số thẻ đã nhớ
+- [x] Nhập điểm thi thử bên ngoài và điểm thi thật (bảng `external_scores`)
+- [x] Nút "Câu này sai" để loại câu lỗi khỏi điểm
+- [x] Test đầu vào khoảng 60 phút: Nghe, Đọc chấm ngay; Viết và Nói tự chấm theo bảng tiêu chí cho tới khi có khóa Claude
 - **Xong khi:** với dữ liệu trống, ít và nhiều, Hôm nay luôn đưa ra việc mở được; số ở Tiến bộ khớp database
 
 ### Đợt 4: Nói, bản tự luyện
-- [ ] 10 bộ đề Part 1–3, giám khảo hỏi bằng giọng đọc, đồng hồ đúng giờ thi (chuẩn bị 1 phút, nói 2 phút)
-- [ ] Ghi âm trong trình duyệt, nghe lại, so với lần trước; file chỉ nằm trên máy đang dùng, xóa được
-- [ ] Tự chấm theo 4 tiêu chí bằng câu hỏi cụ thể; gợi ý ý, cụm từ và một câu trả lời mẫu mỗi Part 2
-- [ ] Để sẵn chỗ gửi ghi âm đi chấm khi có khóa
+- [x] 10 bộ đề Part 1–3, giám khảo hỏi bằng giọng đọc, đồng hồ đúng giờ thi (chuẩn bị 1 phút, nói 2 phút)
+- [x] Ghi âm trong trình duyệt, nghe lại, so với lần trước; file chỉ nằm trên máy đang dùng, xóa được
+- [x] Tự chấm theo 4 tiêu chí bằng câu hỏi cụ thể; gợi ý ý, cụm từ và một câu trả lời mẫu mỗi Part 2
+- [x] Để sẵn chỗ gửi ghi âm đi chấm khi có khóa
 - **Xong khi:** đi trọn một lượt 11–14 phút với micro giả lập, nghe lại được, từ chối micro thì báo rõ cách bật
 - **Không có trong đợt này:** điểm AI và nhận xét phát âm
 
 ### Đợt 5: Tiếng Pháp A1 và A2
-- [ ] Khung theo cấp A1, A2, B1, B2 cho bài học, ngữ pháp, thẻ từ, bài ngắn và đề; chọn cấp đang học, thấy tiến độ từng cấp và khoảng cách tới B2
-- [ ] Cách tính điểm DELF: bốn phần 25 điểm, đỗ từ 50/100 và không phần nào dưới 5
-- [ ] A1: thêm 2 bài phát âm, 6 bài đọc và nghe ngắn, một đề đủ bốn phần
-- [ ] A2: 12 chủ điểm ngữ pháp (passé composé với être và avoir, imparfait, imparfait hay passé composé, đại từ bổ ngữ, y và en, so sánh, mệnh lệnh, tương lai đơn, qui và que, động từ phản thân, từ nối thời gian, số lượng), 350 từ, 12 bài ngắn, một đề đủ bốn phần
-- [ ] Nghe và Đọc chấm ngay; Viết và Nói có bài mẫu và bảng tự chấm
-- [ ] Giọng đọc cho thẻ từ hai tiếng, thay giọng trình duyệt
-- [ ] Tìm thêm giọng nam tiếng Pháp cho hội thoại (Kokoro chỉ có một giọng nữ): thử Piper; không được thì bài nghe chỉ có một người nói cho tới khi có khóa Gemini
+- [x] Khung theo cấp A1, A2, B1, B2 cho bài học, ngữ pháp, thẻ từ, bài ngắn và đề; chọn cấp đang học, thấy tiến độ từng cấp và khoảng cách tới B2
+- [x] Cách tính điểm DELF: bốn phần 25 điểm, đỗ từ 50/100 và không phần nào dưới 5
+- [x] A1: thêm 2 bài phát âm, 6 bài đọc và nghe ngắn, một đề đủ bốn phần
+- [x] A2: 12 chủ điểm ngữ pháp (passé composé với être và avoir, imparfait, imparfait hay passé composé, đại từ bổ ngữ, y và en, so sánh, mệnh lệnh, tương lai đơn, qui và que, động từ phản thân, từ nối thời gian, số lượng), 350 từ, 12 bài ngắn, một đề đủ bốn phần
+- [x] Nghe và Đọc chấm ngay; Viết và Nói có bài mẫu và bảng tự chấm
+- [x] Giọng đọc cho thẻ từ hai tiếng, thay giọng trình duyệt
+- [x] Tìm thêm giọng nam tiếng Pháp cho hội thoại (Kokoro chỉ có một giọng nữ): thử Piper; không được thì bài nghe chỉ có một người nói cho tới khi có khóa Gemini
 - **Xong khi:** đủ nội dung trên, đề giải mù khớp, mỗi nội dung có agent khác soát
 
 ### Đợt 6: Bài giảng IELTS
-- [ ] Từ 8 lên 12 bài: nghe bản đồ và biểu mẫu; chọn tiêu đề đoạn và trắc nghiệm; Task 1 quy trình và bản đồ; phát triển ý và lập luận Task 2
-- [ ] Thử mở lại link Thư viện bằng công cụ đọc web; link nào không mở được thì ghi "chưa kiểm", link hỏng thì ẩn
+- [x] Từ 8 lên 12 bài: nghe bản đồ và biểu mẫu; chọn tiêu đề đoạn và trắc nghiệm; Task 1 quy trình và bản đồ; phát triển ý và lập luận Task 2
+- [ ] Thử mở lại link Thư viện: đã thử 23/12/2026, mạng của máy dựng web chặn mọi trang nên chưa kiểm được link nào. Mở thử bằng trình duyệt của người dùng, link hỏng thì ẩn
 - **Xong khi:** đủ 12 bài, từng link có trạng thái đã kiểm hoặc chưa kiểm
 
 ### Đợt 7: Nhân kho cho đủ 13 tuần

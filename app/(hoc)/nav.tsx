@@ -23,7 +23,6 @@ const LINKS: Item[] = [
   { href: "/so-loi", label: "Sổ lỗi" },
   { href: "/tien-bo", label: "Tiến bộ" },
   { href: "/thu-vien", label: "Thư viện" },
-  { href: "/cai-dat", label: "Cài đặt" },
 ];
 
 const inside = (path: string, href: string) => path === href || path.startsWith(`${href}/`);

@@ -2,6 +2,7 @@ import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 import { isAllowedEmail, supabaseKey, supabaseUrl } from "./lib/env";
 
+// File âm thanh trong public/audio không chứa dữ liệu của người học nên không cần qua đây.
 // Làm mới phiên trước khi render và chặn sớm người chưa đăng nhập.
 // Đây chỉ là lớp ngoài: mỗi trang và action vẫn tự gọi requireSession().
 export async function proxy(request: NextRequest) {
@@ -28,5 +29,5 @@ export async function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/((?!_next/static|_next/image|favicon.ico|api/giu-ket-noi).*)"],
+  matcher: ["/((?!_next/static|_next/image|favicon.ico|audio/|api/giu-ket-noi).*)"],
 };

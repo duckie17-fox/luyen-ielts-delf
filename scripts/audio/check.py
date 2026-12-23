@@ -1,4 +1,4 @@
-"""Cho máy nghe lại đoạn chứa dẫn chứng của từng câu và báo câu không nghe ra đáp án (chỉ tiếng Anh)."""
+"""Cho máy nghe lại đoạn chứa dẫn chứng của từng câu và báo câu không nghe ra đáp án. Dùng Whisper small, nghe được cả hai tiếng."""
 import json
 import re
 import subprocess
@@ -11,19 +11,20 @@ import numpy as np
 import sherpa_onnx
 
 RATE = 16000
-clean = lambda text: re.findall(r"[a-z0-9]+", text.lower().replace("'", ""))  # noqa: E731
+clean = lambda text: re.findall(r"[^\W_]+", text.lower().replace("'", "").replace("’", ""))  # noqa: E731
 
 
 def check(models: str, base: str, index: int):
-    folder = f"{models}/sherpa-onnx-whisper-base.en"
+    folder = f"{models}/sherpa-onnx-whisper-small"
+    script = json.loads(Path(f"{base}.script.json").read_text())
     ears = sherpa_onnx.OfflineRecognizer.from_whisper(
-        encoder=f"{folder}/base.en-encoder.int8.onnx", decoder=f"{folder}/base.en-decoder.int8.onnx",
-        tokens=f"{folder}/base.en-tokens.txt", num_threads=1)
+        encoder=f"{folder}/small-encoder.int8.onnx", decoder=f"{folder}/small-decoder.int8.onnx",
+        tokens=f"{folder}/small-tokens.txt", language=script.get("lang", "en"), num_threads=1)
     name = Path(base).name
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f"public/audio/{name}-{index + 1}.mp3", "-f", "f32le",
                           "-ar", str(RATE), "-"], check=True, capture_output=True).stdout
     audio = np.frombuffer(raw, dtype=np.float32)
-    lines = json.loads(Path(f"{base}.script.json").read_text())["parts"][index]["lines"]
+    lines = script["parts"][index]["lines"]
     pieces = json.loads(Path(f"{base}.audio.json").read_text())["parts"][index]["pieces"]
     keys = json.loads(Path(f"{base}.answers.json").read_text())
 

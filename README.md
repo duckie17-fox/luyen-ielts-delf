@@ -54,10 +54,15 @@ Kiểm tra trước khi lưu: `npm test`, `npm run typecheck`, `npm run lint`, `
 - Mọi lời gọi AI trả phí đi qua `withBudget()` trong `lib/budget.ts`. Hàm này giữ chỗ chi phí trước khi gọi và từ chối khi tới trần 9 USD/tháng.
 - Sửa prompt chấm hoặc rubric thì tăng `RUBRIC_VERSION` trong `lib/writing/prompt.ts`, rồi kiểm lại bằng agent `feedback-auditor`.
 - Đề viết nằm ở `content/writing-prompts.json`. Không đổi id của đề đã dùng.
-- Đề Reading: thêm `content/reading/<id>.json` và `<id>.answers.json`, khai báo trong `lib/quiz/tests.ts` và `lib/quiz/keys.ts`, rồi cho agent `exam-content-checker` giải mù. Chỉ import đáp án qua `keys.ts` để không lọt xuống trình duyệt.
-- Database chỉ lưu câu trả lời; điểm Reading tính lại từ đáp án mỗi lần mở. Sửa đáp án thì điểm bài cũ tự đúng theo, nhưng không được đổi số câu hay xóa đề đã dùng.
+- Khuôn của mọi nội dung nằm ở `content/FORMAT.md`. Mã câu, mã đề và mã chủ điểm đã dùng thì không đổi.
+- Đề Nghe, Đọc và DELF: thêm `content/<reading|listening|delf>/<id>.json` và `<id>.answers.json`, khai báo trong `lib/quiz/tests.ts` và `lib/quiz/keys.ts`, rồi cho agent `exam-content-checker` giải mù. Chỉ import đáp án qua `keys.ts` để không lọt xuống trình duyệt.
+- Database chỉ lưu câu trả lời; điểm Nghe, Đọc tính lại từ đáp án mỗi lần mở. Sửa đáp án thì điểm bài cũ tự đúng theo, nhưng không được đổi số câu hay xóa đề đã dùng.
+- Đề có âm thanh thêm `<id>.script.json`, rồi chạy `make.py` và `check.py` theo [scripts/audio/README.md](scripts/audio/README.md).
+- Sửa thẻ từ, ví dụ ngữ pháp, câu giám khảo hoặc chữ có nút nghe thì chạy lại `scripts/audio/say.py`. `npm test` báo câu nào chưa có file đọc.
+- Ngữ pháp: `content/grammar/<mã>.json`, danh sách ở `lib/grammar/topics.ts`. Câu làm sai lưu vào Sổ lỗi theo thứ tự câu, nên chỉ thêm câu ở cuối, không chèn giữa.
+- Bản ghi phần Nói chỉ nằm trong trình duyệt, không lên server và không có trong file xuất dữ liệu.
 - Bài học: `content/lessons/*.md`, thứ tự ở `lib/lesson-list.ts`. Viết `{fr:bonjour}` hoặc `{en:asks}` để có nút nghe.
-- Từ vựng: `content/vocab/en.json` và `fr.json`. Phần `[trong ngoặc]` của câu ví dụ là chỗ phải gõ lại; `also` là cách nói khác cũng được chấm đúng. Tiến độ lưu theo `id`: không đổi hay dùng lại id của thẻ đã học. Thêm thẻ thì sửa số lượng trong `tests/vocab.test.ts`.
+- Từ vựng: `content/vocab/en.json`, `fr.json` (A1) và `fr-a2.json`. Phần `[trong ngoặc]` của câu ví dụ là chỗ phải gõ lại; `also` là cách nói khác cũng được chấm đúng. Tiến độ lưu theo `id`: không đổi hay dùng lại id của thẻ đã học. Thêm thẻ thì sửa số lượng trong `tests/vocab.test.ts`.
 - Thư viện: `content/resources.json`. Nguồn có `check: "indirect"` chưa hiện trên web; mở thử đúng trang rồi mới đổi thành `seen`.
 - Bảng mới: bật RLS, cấp quyền tối thiểu, thêm vào `EXPORT_TABLES` trong `lib/export.ts`. `npm test` báo lỗi nếu quên.
 - Mọi trang và server action gọi `requireSession()` trước tiên.

@@ -8,6 +8,7 @@ import subprocess
 import sys
 import unicodedata
 from concurrent.futures import ProcessPoolExecutor
+from functools import cache
 from pathlib import Path
 
 import soundfile as sf
@@ -60,14 +61,16 @@ def texts():
             yield from (("fr", line["text"]) for line in task["sample"])
 
 
+reader = cache(Voices)  # mỗi tiến trình nạp mô hình một lần
+
+
 def work(models: str, batch: list):
-    reader = Voices(models)
     for lang, text in batch:
         target = OUT / f"{name(lang, text)}.mp3"
         wav = target.with_suffix(".wav")
         # Từ rời không có dấu câu thì thêm dấu chấm cho giọng xuống tự nhiên.
         spoken = text if re.search(r"[.!?…]$", text) else f"{text}."
-        sf.write(wav, reader.speak(spoken, VOICE[lang], SPEED[lang]), RATE)
+        sf.write(wav, reader(models).speak(spoken, VOICE[lang], SPEED[lang]), RATE)
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-ac", "1", "-b:a", "32k", str(target)], check=True)
         wav.unlink()
     return len(batch)

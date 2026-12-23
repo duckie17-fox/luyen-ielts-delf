@@ -53,6 +53,8 @@ label input, label select, label textarea { font-size: 1rem; font-weight: 400; }
   display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1.5rem;
 }
 .topbar strong { font-weight: 600; }
+.account { display: flex; align-items: center; gap: 0.5rem; }
+.account a { color: var(--muted); }
 .topbar nav { display: flex; flex-wrap: wrap; gap: 0 0.25rem; flex: 1; }
 .topbar nav a {
   display: flex; align-items: center; min-height: 2.75rem; padding: 0 0.75rem;
@@ -272,7 +274,7 @@ path.s1:hover, path.s2:hover, path.s3:hover { opacity: 0.8; }
 .choice input { width: 1.125rem; min-height: 1.125rem; height: 1.125rem; margin: 0.25rem 0 0; flex: none; padding: 0; accent-color: var(--ink); }
 .four { width: 100%; display: grid; gap: 1rem; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 @media (max-width: 30rem) { .four { grid-template-columns: 1fr 1fr; } }
-.charts { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.charts { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
 .charts h3 { font-size: 1rem; font-weight: 600; margin: 0; }
 .score-chart { align-content: start; }
 .score-chart svg { min-width: 0; }
