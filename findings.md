@@ -49,3 +49,7 @@
 - Bảng chấm A2 của FEI ghi là bảo mật, không cho thí sinh xem => chỉ dùng phần giải thích tiêu chí công khai.
 - Người Việt học tiếng Anh: hay bỏ âm cuối, mạo từ, đuôi thì (SJSU, TEFL Academy, ICHUSO 2019). Tiếng Pháp: âm mũi thành [aŋ], [ɔn] (journal.hcmue.edu.vn); 66,7% cụm phụ âm đọc sai trong một nghiên cứu ở Hà Nội.
 - Sửa lỗi có giải thích quy tắc: Sheen (2007) thấy tốt hơn chỉ sửa trực tiếp với mạo từ; các nghiên cứu khác không thống nhất. Vì vậy phần "thử tự sửa" để tùy chọn.
+
+## Đích tiếng Pháp (người dùng nói 23/12/2026)
+- Đích là **DELF B2**, thay cho "nền A1, B1–B2 sau" ở trên. Trong lúc ôn IELTS vẫn học tiếng Pháp nhẹ như đã chọn.
+- Dạng đề B2 lấy từ trang niveau-b2 của France Éducation international qua kết quả tìm kiếm, chưa mở được trang gốc.

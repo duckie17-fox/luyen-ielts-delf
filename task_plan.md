@@ -1,10 +1,10 @@
 # Task Plan: Website tự học IELTS và DELF
 
 ## Goal
-Một website riêng, đăng nhập một người dùng, luyện đủ 4 kỹ năng IELTS Academic (đích 7.5, không kỹ năng nào dưới 7.0, thi lần 1 vào 3–4/2027) và nền tiếng Pháp A1, có tài liệu đủ dùng 13 tuần, lưu tiến độ online, chi dưới 10 USD/tháng.
+Một website riêng, đăng nhập một người dùng, luyện đủ 4 kỹ năng IELTS Academic (đích 7.5, không kỹ năng nào dưới 7.0, thi lần 1 vào 3–4/2027) và tiếng Pháp từ số 0 tới **DELF B2** (dự kiến thi 11/2028 hoặc 3/2029), có tài liệu IELTS đủ dùng 13 tuần, lưu tiến độ online, chi dưới 10 USD/tháng.
 
 ## Next Step
-Đợt 1 trong "Plan bổ sung": phần Nghe và hai đề nghe. Chờ người dùng duyệt plan bổ sung.
+Đợt 1 trong "Plan bổ sung": phần Nghe và hai đề nghe. Chờ người dùng duyệt Đợt 1 tới 6. Đích tiếng Pháp là DELF B2.
 
 ## Current Phase
 Phase 1–3 và 5: phần không cần tài khoản đang làm theo "Plan bổ sung"; phần cần khóa chờ người dùng.
@@ -24,7 +24,7 @@ Phase 1–3 và 5: phần không cần tài khoản đang làm theo "Plan bổ s
 | IELTS Writing | Task 1 Academic và Task 2, đồng hồ, đếm từ, chấm 4 tiêu chí, lỗi đánh dấu ngay trong bài, viết lại và so sánh |
 | IELTS Speaking | Ghi âm Part 1–3, chuyển thành chữ, Claude chấm nội dung và ngôn ngữ, Gemini nghe file ghi âm để nhận xét phát âm, nghe lại mình |
 | Ngữ pháp | Hai tiếng: chủ điểm có quy tắc, lỗi người Việt hay mắc, bài tập chấm ngay; kiểm tra xếp mức; câu sai vào Sổ lỗi |
-| Tiếng Pháp | Phát âm (âm mũi, u/ou, r, âm câm, nối âm), từ vựng, ngữ pháp và bài ngắn A1; Phase 6 thêm đủ 4 kỹ năng A1–A2 |
+| Tiếng Pháp | Phát âm (âm mũi, u/ou, r, âm câm, nối âm), từ vựng, ngữ pháp, bài ngắn và đề đủ 4 phần theo từng cấp A1, A2, B1, B2; nội dung làm dần theo cấp, xem "Đường tới DELF B2" |
 | Sổ lỗi | Gom lỗi từ mọi kỹ năng, hai tiếng, ôn cách quãng 1/3/7/21/60 ngày |
 | Gia sư | Mẹo và bài luyện cho từng kỹ năng, nút "Hỏi gia sư" ngay trong bài đang làm; mẹo ở `content/lessons/`, vai trò gia sư ở `content/tutor.md` |
 | Sửa bài chi tiết | Mỗi lỗi có: vì sao sai, cách dùng, hai ví dụ, từ dễ nhầm, bài tập nhỏ; thẻ từ vựng và ngữ pháp riêng; mẫu ở `content/correction-spec.md` |
@@ -34,7 +34,7 @@ Phase 1–3 và 5: phần không cần tài khoản đang làm theo "Plan bổ s
 | Cài đặt | Ngày thi, giờ/tuần, chi phí tháng này, xuất toàn bộ dữ liệu |
 
 ### Không làm trong bản này
-Bán hàng và thanh toán; nhiều người dùng; app điện thoại; nạp PDF/audio riêng; IELTS General; DELF B1–B2; chép đề Cambridge hoặc đề FEI.
+Bán hàng và thanh toán; nhiều người dùng; app điện thoại; nạp PDF/audio riêng; IELTS General; DALF C1–C2; chép đề Cambridge hoặc đề FEI.
 
 ## Tài liệu tự soạn, tính đủ cho 13 tuần
 | Loại | Bản đầu | Trước kỳ thi | Cơ sở |
@@ -136,14 +136,14 @@ Chặn chi: cảnh báo ở 7 USD, khóa tính năng AI ở 9 USD (vẫn làm b�
 
 ### Phase 6: Đủ kho trước kỳ thi
 - [ ] Tăng kho theo cột "Trước kỳ thi", mỗi 2 tuần một đợt, ưu tiên dạng câu đang yếu
-- [ ] Pháp A1–A2 đủ 4 kỹ năng theo dạng bài DELF
+- [ ] Pháp A1–A2 đủ 4 kỹ năng theo dạng bài DELF (Đợt 5); B1 và B2 ở Đợt 8, 9
 - [ ] Hiệu chỉnh từ dữ liệu dùng thật
 - **Xong khi:** đủ số lượng, 6 đề đầy đủ trước tháng 3/2027
 - **Status:** pending
 
 ### Phase 7: Sau kỳ IELTS
 - [ ] Đối chiếu điểm thật với điểm web, quyết định có thi lần 2 (5–6/2027)
-- [ ] Chuyển trọng tâm sang Pháp A2 (thi 18/9/2027), rồi B1–B2
+- [ ] Chuyển trọng tâm sang Pháp A2 (thi 18/9/2027), rồi B1 (5/2028) và B2 (11/2028 hoặc 3/2029)
 - **Status:** pending
 
 ## Plan bổ sung (23/12/2026): việc còn lại không phụ thuộc người dùng
@@ -162,13 +162,14 @@ Thứ tự ưu tiên: kỹ năng IELTS còn trống trước, rồi ngữ pháp,
 
 ### Đợt 2: Ngữ pháp (thêm theo yêu cầu 23/12/2026)
 Hiện có: một bài ngữ pháp Pháp A1; phần sửa ngữ pháp trong bài viết (cần khóa Claude). Tiếng Anh chưa có bài nào.
-- [ ] Mục "Ngữ pháp" riêng, hai tiếng. Mỗi chủ điểm: quy tắc ngắn, khi nào dùng, lỗi người Việt hay mắc (câu sai, câu đúng, vì sao), 12 câu bài tập chấm ngay có giải thích
+- [ ] Mục "Ngữ pháp" riêng, hai tiếng, chủ điểm chia theo cấp (tiếng Pháp A1 tới B2). Mỗi chủ điểm: quy tắc ngắn, khi nào dùng, lỗi người Việt hay mắc (câu sai, câu đúng, vì sao), 12 câu bài tập chấm ngay có giải thích
 - [ ] Bốn kiểu bài tập: chọn đáp án, điền dạng đúng, tìm và sửa lỗi trong câu, viết lại hoặc ghép câu theo mẫu (chấp nhận nhiều đáp án đúng)
 - [ ] Bài kiểm tra xếp mức mỗi tiếng khoảng 30 câu, chỉ ra chủ điểm cần học trước
 - [ ] Câu làm sai vào Sổ lỗi, ôn lại sau 1/3/7/21/60 ngày cùng lỗi từ bài viết
 - [ ] Lỗi ngữ pháp trong bài viết dẫn sang đúng chủ điểm (chạy thật khi có khóa Claude)
 - [ ] **Tiếng Anh, 16 chủ điểm nhắm band 7–7.5:** mạo từ; danh từ đếm được và số nhiều; hòa hợp chủ ngữ và động từ; hiện tại hoàn thành và quá khứ; bị động; mệnh đề quan hệ; câu dính, câu cụt và dấu phẩy; câu ghép và câu phức; câu điều kiện; V-ing và to V; giới từ; so sánh và số liệu; danh từ hóa; nói giảm chắc chắn (may, tend to); cấu trúc song song; đảo ngữ và câu chẻ
 - [ ] **Tiếng Pháp A1, 12 chủ điểm:** être và avoir; giống và số của danh từ; le, un, du; động từ -er; phủ định; tính từ; mon, ton, son; đặt câu hỏi; aller và tương lai gần; động từ bất quy tắc hay gặp; à, en, au, chez; kể chuyện đã qua với passé composé
+- Ngữ pháp Pháp A2, B1, B2 (mỗi cấp 12 chủ điểm) nằm ở Đợt 5, 8, 9
 - **Xong khi:** đủ 28 chủ điểm và 336 câu, agent khác giải mù; câu nào có đáp án thứ hai thì thêm vào hoặc sửa đề
 
 ### Đợt 3: Hôm nay, Tiến bộ, test đầu vào
@@ -187,11 +188,15 @@ Hiện có: một bài ngữ pháp Pháp A1; phần sửa ngữ pháp trong bài
 - **Xong khi:** đi trọn một lượt 11–14 phút với micro giả lập, nghe lại được, từ chối micro thì báo rõ cách bật
 - **Không có trong đợt này:** điểm AI và nhận xét phát âm
 
-### Đợt 5: Tiếng Pháp A1
-- [ ] Thêm 2 bài phát âm và 6 bài đọc, nghe ngắn, chấm tự động
-- [ ] Một đề DELF A1 đủ bốn phần theo dạng bài thật: Nghe và Đọc chấm ngay; Viết và Nói có bài mẫu và bảng tự chấm
-- [ ] Giọng Kokoro cho 150 từ Pháp và 200 cụm tiếng Anh, thay giọng trình duyệt; đọc sai từ nào thì từ đó dùng giọng trình duyệt
-- **Xong khi:** đủ cột "Bản đầu" của tiếng Pháp, mỗi nội dung có agent khác soát
+### Đợt 5: Tiếng Pháp A1 và A2
+- [ ] Khung theo cấp A1, A2, B1, B2 cho bài học, ngữ pháp, thẻ từ, bài ngắn và đề; chọn cấp đang học, thấy tiến độ từng cấp và khoảng cách tới B2
+- [ ] Cách tính điểm DELF: bốn phần 25 điểm, đỗ từ 50/100 và không phần nào dưới 5
+- [ ] A1: thêm 2 bài phát âm, 6 bài đọc và nghe ngắn, một đề đủ bốn phần
+- [ ] A2: 12 chủ điểm ngữ pháp (passé composé với être và avoir, imparfait, imparfait hay passé composé, đại từ bổ ngữ, y và en, so sánh, mệnh lệnh, tương lai đơn, qui và que, động từ phản thân, từ nối thời gian, số lượng), 350 từ, 12 bài ngắn, một đề đủ bốn phần
+- [ ] Nghe và Đọc chấm ngay; Viết và Nói có bài mẫu và bảng tự chấm
+- [ ] Giọng đọc cho thẻ từ hai tiếng, thay giọng trình duyệt
+- [ ] Tìm thêm giọng nam tiếng Pháp cho hội thoại (Kokoro chỉ có một giọng nữ): thử Piper; không được thì bài nghe chỉ có một người nói cho tới khi có khóa Gemini
+- **Xong khi:** đủ nội dung trên, đề giải mù khớp, mỗi nội dung có agent khác soát
 
 ### Đợt 6: Bài giảng IELTS
 - [ ] Từ 8 lên 12 bài: nghe bản đồ và biểu mẫu; chọn tiêu đề đoạn và trắc nghiệm; Task 1 quy trình và bản đồ; phát triển ý và lập luận Task 2
@@ -207,10 +212,33 @@ Hiện có: một bài ngữ pháp Pháp A1; phần sửa ngữ pháp trong bài
 | Bộ nói | 10 | 30 |
 | Bài giảng IELTS | 12 | 30 |
 | Cụm từ IELTS | 200 | 600 |
-| Pháp: phát âm / từ / bài ngắn | 6 / 150 / 6 | 12 / 500 / 24 |
+| Pháp A1–A2: phát âm / từ / bài ngắn / đề | 6 / 500 / 18 / 2 | 12 / 1.000 / 48 / 5 |
 - [ ] Chia ba lượt, mỗi lượt thêm hai đề nghe hoặc đọc kèm từ vựng và đề viết; lượt đầu ưu tiên dạng câu chưa có trong kho
 - **Xong khi:** đủ bảng trên, mọi đề nghe và đọc đã giải mù
 - Khoảng 11 MB âm thanh mỗi đề nghe (48 kbps). Tổng 6 đề khoảng 65 MB trong repo; nếu nặng thì chuyển sang Supabase Storage sau
+
+### Đợt 8: Tiếng Pháp B1 (cần xong trước 9/2027)
+- [ ] 12 chủ điểm ngữ pháp: conditionnel présent, câu si, subjonctif présent, plus-que-parfait, où và dont, câu gián tiếp, đại từ kép, nguyên nhân và hệ quả, mục đích, từ nối lập luận, bị động, trạng từ
+- [ ] 800 từ, 24 bài ngắn, 4 đề; bài viết 160 từ nêu ý kiến; nói về một quan điểm
+
+### Đợt 9: Tiếng Pháp B2 (cần xong trước 4/2028)
+- [ ] 12 chủ điểm ngữ pháp: subjonctif sau từ nối, subjonctif passé, conditionnel passé, câu si loại ba, phối hợp thì, gérondif và phân từ, nhượng bộ và đối lập, danh từ hóa, đại từ quan hệ kép, câu nhấn mạnh, giả thuyết và mức độ chắc chắn, văn phong trang trọng
+- [ ] 1.000 từ theo chủ đề xã hội, 24 bài báo và bài phát thanh ngắn, 6 đề
+- [ ] Viết lập luận 250 từ (thư trang trọng, bài báo, bài góp ý) với dàn ý và bài mẫu
+- [ ] Nói: trình bày quan điểm từ một văn bản ngắn rồi tranh luận, có bộ câu hỏi phản biện
+- **Xong khi (Đợt 8 và 9):** đề giải mù khớp; trước khi soạn phải đối chiếu lại dạng đề mới nhất của France Éducation international
+
+### Đường tới DELF B2
+| Cấp | Giờ cộng dồn | Tới mức đó khoảng | Đợt thi |
+|---|---|---|---|
+| A1 | 100 | 6/2027 | không thi |
+| A2 | 220 | cuối 9/2027 | 18/9/2027 rất sát; 20/11/2027 chắc hơn |
+| B1 | 400 | đầu 3/2028 | 5/2028; tháng 3 rất sát |
+| B2 | 600–650 | 8–10/2028 | 11/2028; dự phòng 3/2029 |
+
+Tính theo: học nhẹ khoảng 1,25 giờ/tuần tới đầu 4/2027, sau đó 8 giờ/tuần liên tục, số giờ mỗi cấp lấy từ lộ trình DELF của người dùng. Phải thi lại IELTS hoặc nghỉ nhiều tuần thì mọi mốc lùi tương ứng. Có thể bỏ thi A2 để đi thẳng B1, B2, vì mỗi cấp là một bằng độc lập.
+
+Dạng đề B2 (trang France Éducation international, qua kết quả tìm kiếm 23/12/2026): nghe khoảng 30 phút, đọc 1 giờ, viết 1 giờ một bài ít nhất 250 từ, nói 20 phút sau 30 phút chuẩn bị.
 
 ### Cách làm chung
 - Agent soạn và agent kiểm luôn khác nhau; code dùng chung (nav, CSS, xuất dữ liệu) chỉ một người sửa để không giẫm chân nhau.
@@ -222,7 +250,7 @@ Hiện có: một bài ngữ pháp Pháp A1; phần sửa ngữ pháp trong bài
 |---|---|
 | Đưa web lên mạng | Tài khoản Supabase và Vercel, gộp nhánh vào `main` |
 | Chấm Writing thật, hiệu chuẩn điểm | Khóa Claude |
-| Gia sư hỏi đáp, chấm nội dung bài nói | Khóa Claude |
+| Gia sư hỏi đáp, chấm nội dung bài nói, chấm bài viết theo tiêu chí DELF | Khóa Claude |
 | Nhận xét phát âm, nút "Tạo bài mới" | Khóa Gemini |
 | Thi thật, điểm giáo viên chấm | Người dùng |
 
@@ -235,7 +263,7 @@ Hiện có: một bài ngữ pháp Pháp A1; phần sửa ngữ pháp trong bài
 | 15/2–14/3 | Làm theo giờ thi; đề đầy đủ 2 tuần/lần |
 | 15/3 tới ngày thi | Đề đầy đủ hằng tuần, sửa lỗi lặp |
 
-Đăng ký thi khi 2 đề bên ngoài gần nhất đạt từ 7.5 và không kỹ năng nào dưới 7.0. Nếu tới giữa 3/2027 chưa đạt, lùi lần 1 sang 5/2027. Bỏ DELF A1 ngày 15/5/2027 (vốn là tùy chọn), giữ A2 ngày 18/9/2027.
+Đăng ký thi khi 2 đề bên ngoài gần nhất đạt từ 7.5 và không kỹ năng nào dưới 7.0. Nếu tới giữa 3/2027 chưa đạt, lùi lần 1 sang 5/2027. Bỏ DELF A1 ngày 15/5/2027 (vốn là tùy chọn), giữ A2 ngày 18/9/2027, lùi sang 20/11/2027 nếu chưa đủ giờ.
 
 ## Rủi ro
 | Rủi ro | Cách xử lý |
@@ -259,6 +287,7 @@ Duyệt plan này để bắt đầu Phase 1. Duyệt nghĩa là đồng ý luô
 | Website riêng, không phải trang claude.ai | Người dùng chọn |
 | IELTS trước, Pháp nhẹ | Người dùng chọn; hạn học bổng từ 8/2027 cần điểm IELTS |
 | Writing làm trước Listening/Reading | Đã có sẵn đề và phần chấm; kỹ năng khó tự học nhất |
+| Đích tiếng Pháp là DELF B2, làm nội dung dần theo cấp | Người dùng chốt 23/12/2026; nội dung B1–B2 chưa dùng tới trước 9/2027 nên soạn sau A1–A2 |
 | Bỏ IELTS General | Du học cần Academic |
 | Claude chấm, Gemini lo âm thanh và tạo bài | Có tầng miễn phí, nghe được file ghi âm; giảm chi phí âm thanh |
 | Mỗi lỗi giải thích cả cách dùng, ngữ pháp, từ vựng | Người dùng yêu cầu 22/12/2026 |

@@ -36,3 +36,4 @@
 - Đối chiếu plan cũ thấy ba việc bị sót: nhập điểm thi thử bên ngoài, nút "Câu này sai", nhắc tải dữ liệu hằng tuần. Đã đưa vào Đợt 3.
 - Chưa code gì cho các đợt mới.
 - Người dùng yêu cầu có ngữ pháp: thêm Đợt 2 (16 chủ điểm Anh, 12 chủ điểm Pháp A1), các đợt sau lùi một số.
+- Người dùng chốt đích tiếng Pháp là DELF B2: thêm khung theo cấp và A2 vào Đợt 5, thêm Đợt 8 (B1) và Đợt 9 (B2), tính lại mốc thi.
