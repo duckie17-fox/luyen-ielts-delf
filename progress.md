@@ -47,5 +47,6 @@
 - **Bài giảng IELTS:** đủ 12 bài.
 - **Kiểm nội dung:** agent khác người soạn giải mù khớp hết: nghe và đọc IELTS 120/120, ngữ pháp 560/560, DELF 180/180, thẻ A2 350/350. Hai câu ở a2-doc (8 và 15) do người kiểm viết lại; đã đối chiếu lại với bài đọc, mỗi câu chỉ có một đáp án.
 - **Lỗi đã gặp:** đoạn phát lại bị nhân đôi làm file A1 dài 40 phút, sửa trong `make.py`; script đọc câu ngắn nạp mô hình lại mỗi 25 câu, sửa trong `say.py`.
+- **Máy nghe lại:** mọi đáp án trong 7 bộ bài nghe đều nhận ra được. Đủ 2.327 câu đọc sẵn; nghe thử ngẫu nhiên 25 câu tiếng Anh và 95 câu tiếng Pháp, khớp trung bình 94% và 96%, phần lệch chủ yếu do cách viết số. Test 150/150.
 - **Lỗi giọng đọc:** bộ phiên âm đọc “dos”, “week-end”, “football”, “parking” theo tiếng Anh kèm ký hiệu lạ; sửa trong `voices.py`, tạo lại các câu dính lỗi. Vai nữ tiếng Pháp đổi từ `fr_jessica` sang `ff_siwis` vì rõ hơn.
 - **Chưa kiểm:** chưa có người nghe thử giọng, chưa có người bản ngữ đọc nội dung, link Thư viện chưa mở được từ máy này, Claude thật chưa chấm bài nào.
