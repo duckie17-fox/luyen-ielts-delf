@@ -1,0 +1,284 @@
+{
+  "id": "en-comparison",
+  "lang": "en",
+  "level": "B2",
+  "title": "So sánh và số liệu trong Task 1",
+  "summary": "Học xong anh so sánh số liệu chính xác: gấp mấy lần, cao hơn hay nhiều hơn, và so đúng hai thứ cùng loại.",
+  "rules": [
+    {
+      "title": "Gấp mấy lần: twice as many as",
+      "body": "Đặt số lần trước cả cụm as... as: half, twice, three times + as many/much/high as. Many đi với danh từ đếm được, much với không đếm được, high/large với con số và tỷ lệ. Không viết as twice as.",
+      "examples": [
+        {
+          "text": "In 2015, twice as many people travelled by train as by bus.",
+          "meaning": "Năm 2015, số người đi tàu gấp đôi số người đi xe buýt."
+        },
+        {
+          "text": "Rents in the capital were three times as high as those in rural areas.",
+          "meaning": "Giá thuê nhà ở thủ đô cao gấp ba ở nông thôn."
+        }
+      ]
+    },
+    {
+      "title": "More hay higher, fewer hay less",
+      "body": "Đếm người, đếm vật thì dùng more và fewer; thứ không đếm được thì dùng more và less. Bản thân con số (number, rate, percentage, price, figure) thì cao hay thấp: higher, lower.",
+      "examples": [
+        {
+          "text": "Fewer students chose history, and less money was spent on textbooks.",
+          "meaning": "Ít sinh viên chọn môn lịch sử hơn, và ít tiền được chi cho sách giáo khoa hơn."
+        },
+        {
+          "text": "The birth rate in Niger was higher than that in Italy.",
+          "meaning": "Tỷ lệ sinh ở Niger cao hơn ở Ý."
+        }
+      ]
+    },
+    {
+      "title": "So cùng loại với that of, those of",
+      "body": "Tiếng Anh phải so dân số với dân số, giá với giá. Để khỏi lặp danh từ, thay danh từ số ít hoặc không đếm được bằng that, danh từ số nhiều bằng those.",
+      "examples": [
+        {
+          "text": "The population of India is larger than that of Brazil.",
+          "meaning": "Dân số Ấn Độ lớn hơn dân số Brazil."
+        },
+        {
+          "text": "Petrol cars cost less to buy, but their running costs are higher than those of electric cars.",
+          "meaning": "Xe xăng mua rẻ hơn nhưng chi phí vận hành cao hơn xe điện."
+        }
+      ]
+    },
+    {
+      "title": "Than và compared with",
+      "body": "Sau tính từ so sánh hơn hoặc more/less thì dùng than. Compared with dùng khi câu chỉ nêu số liệu rồi đặt cạnh một số liệu khác để đối chiếu, không có dạng so sánh hơn.",
+      "examples": [
+        {
+          "text": "In Japan, 28% of people were over 65, compared with 9% in Mexico.",
+          "meaning": "Ở Nhật, 28% người dân trên 65 tuổi, so với 9% ở Mexico."
+        },
+        {
+          "text": "Online courses are more flexible than evening classes.",
+          "meaning": "Khóa học trực tuyến linh hoạt hơn lớp học buổi tối."
+        }
+      ]
+    },
+    {
+      "title": "The more..., the more...: càng... càng...",
+      "body": "Mỗi vế bắt đầu bằng the + dạng so sánh hơn, rồi mới tới chủ ngữ và động từ. Dùng khi hai thứ thay đổi cùng nhau, rất hợp để nêu quan hệ nhân quả trong Task 2.",
+      "examples": [
+        {
+          "text": "The longer people commute, the less time they have for their families.",
+          "meaning": "Đi làm càng xa thì người ta càng ít thời gian cho gia đình."
+        },
+        {
+          "text": "The more tired drivers are, the more mistakes they make.",
+          "meaning": "Tài xế càng mệt thì càng mắc nhiều lỗi."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The figure for Japan was as twice as high as that for Korea.",
+      "right": "The figure for Japan was twice as high as that for Korea.",
+      "why": "Số lần đứng trước cụm as... as, không thêm một as nữa ở đầu."
+    },
+    {
+      "wrong": "The population of China is larger than Laos.",
+      "right": "The population of China is larger than that of Laos.",
+      "why": "Tiếng Việt nói \"dân số Trung Quốc đông hơn Lào\" vẫn hiểu. Tiếng Anh thì thành so dân số với một đất nước, nên cần that of."
+    },
+    {
+      "wrong": "The unemployment rate was more in Spain than in Italy.",
+      "right": "The unemployment rate was higher in Spain than in Italy.",
+      "why": "Tiếng Việt nói \"tỷ lệ nhiều hơn\" vẫn hiểu, nhưng rate, number, price là con số nên chỉ cao hay thấp: dùng higher, lower."
+    },
+    {
+      "wrong": "Less people read printed newspapers today.",
+      "right": "Fewer people read printed newspapers today.",
+      "why": "Tiếng Việt chỉ có một chữ \"ít hơn\". People đếm được nên dùng fewer."
+    },
+    {
+      "wrong": "The more people drive, the air is more polluted.",
+      "right": "The more people drive, the more polluted the air is.",
+      "why": "Cả hai vế đều phải bắt đầu bằng the + so sánh hơn, không chỉ vế đầu."
+    },
+    {
+      "wrong": "Trains are more faster than buses.",
+      "right": "Trains are faster than buses.",
+      "why": "Faster đã là so sánh hơn. Muốn nhấn mạnh thì dùng much faster, không dùng more faster."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Buying food at a market is ___ than eating in a restaurant.",
+      "options": [
+        "cheaper",
+        "more cheap",
+        "more cheaper",
+        "cheapest"
+      ],
+      "answer": [
+        "cheaper"
+      ],
+      "why": "Cheap là tính từ ngắn nên thêm -er. More cheap không dùng, more cheaper so sánh hai lần, cheapest là so sánh nhất nên không đi với than."
+    },
+    {
+      "type": "fill",
+      "prompt": "The train is ___ (comfortable) than the bus, so many passengers prefer it.",
+      "answer": [
+        "more comfortable"
+      ],
+      "why": "Comfortable là tính từ dài nên dùng more + tính từ trước than."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ tourists visited the island during the pandemic than before it.",
+      "options": [
+        "Less",
+        "Lower",
+        "Fewer",
+        "Fewest"
+      ],
+      "answer": [
+        "Fewer"
+      ],
+      "why": "Tourists đếm được nên dùng fewer. Less đi với danh từ không đếm được, lower đi với con số hay tỷ lệ, fewest là so sánh nhất nên không đi với than."
+    },
+    {
+      "type": "fix",
+      "prompt": "The internet has made communication more easier for rural families.",
+      "answer": [
+        "The internet has made communication easier for rural families.",
+        "The internet has made communication much easier for rural families.",
+        "The internet has made communication far easier for rural families.",
+        "The internet has made communication a lot easier for rural families.",
+        "The internet has made communication even easier for rural families.",
+        "The internet has made communication so much easier for rural families."
+      ],
+      "why": "Easier đã là so sánh hơn nên không thêm more. Muốn nhấn mạnh thì dùng much, far hoặc a lot."
+    },
+    {
+      "type": "choice",
+      "prompt": "In 2020, the city produced twice ___ waste as it did in 2000.",
+      "options": [
+        "as many",
+        "more",
+        "much",
+        "as much"
+      ],
+      "answer": [
+        "as much"
+      ],
+      "why": "Waste không đếm được nên dùng twice as much... as. As many đi với danh từ đếm được; more không đi với as; much thiếu as ở trước."
+    },
+    {
+      "type": "fill",
+      "prompt": "The number of male engineers was three times as ___ (high) as that of female engineers.",
+      "answer": [
+        "high"
+      ],
+      "why": "Giữa as... as dùng tính từ ở dạng gốc. Higher chỉ đi với than."
+    },
+    {
+      "type": "fix",
+      "prompt": "The average salary in Norway is higher than Portugal.",
+      "answer": [
+        "The average salary in Norway is higher than that in Portugal.",
+        "The average salary in Norway is higher than in Portugal.",
+        "The average salary in Norway is higher than that of Portugal.",
+        "The average salary in Norway is higher than it is in Portugal.",
+        "The average salary in Norway is higher than the average salary in Portugal.",
+        "The average salary in Norway is higher than the salary in Portugal.",
+        "The average salary in Norway is higher than the one in Portugal.",
+        "The average salary in Norway is higher than Portugal's.",
+        "The average salary in Norway is higher than the average salary of Portugal.",
+        "The average salary in Norway is higher than the average in Portugal.",
+        "The average salary in Norway is higher than Portugal's average salary."
+      ],
+      "why": "Câu gốc so mức lương với một đất nước. Phải so lương với lương: that in Portugal, hoặc gọn hơn là in Portugal."
+    },
+    {
+      "type": "fill",
+      "prompt": "The exam results of city pupils were better than ___ (that / those) of rural pupils.",
+      "answer": [
+        "those"
+      ],
+      "why": "Danh từ được thay là results, số nhiều, nên dùng those. That chỉ thay danh từ số ít hoặc không đếm được."
+    },
+    {
+      "type": "choice",
+      "prompt": "The harder the team worked, ___ the results became.",
+      "options": [
+        "the better",
+        "better",
+        "the best",
+        "the more better"
+      ],
+      "answer": [
+        "the better"
+      ],
+      "why": "Mẫu \"càng... càng...\" cần the + so sánh hơn ở cả hai vế. Better thiếu the, the best là so sánh nhất, the more better so sánh hai lần."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Forty women and twenty men joined the course.",
+      "cue": "Dùng twice as many... as, bắt đầu: Twice as many women",
+      "answer": [
+        "Twice as many women as men joined the course.",
+        "Twice as many women joined the course as men.",
+        "Twice as many women joined the course as men did."
+      ],
+      "why": "Women đếm được nên dùng as many, và số lần đứng trước cả cụm. As thứ hai không được đổi thành than."
+    },
+    {
+      "type": "fix",
+      "prompt": "The more children read, their vocabulary grows faster.",
+      "answer": [
+        "The more children read, the faster their vocabulary grows.",
+        "The more children read, the faster their vocabulary will grow.",
+        "The more children read, the more quickly their vocabulary grows.",
+        "The more children read, the more quickly their vocabulary will grow.",
+        "When children read more, their vocabulary grows faster.",
+        "If children read more, their vocabulary grows faster.",
+        "The more children read, the more their vocabulary grows.",
+        "As children read more, their vocabulary grows faster.",
+        "The more children read, the quicker their vocabulary grows."
+      ],
+      "why": "Vế đầu là the more nên vế sau cũng phải bắt đầu bằng the + so sánh hơn, rồi mới tới chủ ngữ và động từ."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "As cities grow larger, housing becomes more expensive.",
+      "cue": "Dùng cấu trúc càng... càng..., giữ động từ becomes, bắt đầu: The larger cities grow,",
+      "answer": [
+        "The larger cities grow, the more expensive housing becomes."
+      ],
+      "why": "Tính từ so sánh phải đi liền sau the: the more expensive housing becomes. Viết the more housing becomes expensive là sai vì tách more khỏi expensive."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "The share of electricity from coal in Poland was much larger than ___ in Sweden.",
+      "options": [
+        "those",
+        "it",
+        "that",
+        "this"
+      ],
+      "answer": [
+        "that"
+      ],
+      "why": "That thay cho the share, số ít. Those chỉ thay danh từ số nhiều; it và this không đứng trước in Sweden để thay danh từ trong phép so sánh."
+    },
+    {
+      "type": "fill",
+      "prompt": "In 2019, twice as ___ (many / much) people shopped online as in 2009.",
+      "answer": [
+        "many"
+      ],
+      "why": "People đếm được nên dùng many. Much đi với danh từ không đếm được như money, waste."
+    }
+  ]
+}

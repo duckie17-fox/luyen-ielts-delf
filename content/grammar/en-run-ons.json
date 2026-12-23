@@ -1,0 +1,281 @@
+{
+  "id": "en-run-ons",
+  "lang": "en",
+  "level": "B2",
+  "title": "Câu dính, câu cụt và dấu phẩy",
+  "summary": "Học xong anh tách và nối câu đúng, dùng however, therefore đúng dấu câu và bỏ được lỗi although ... but.",
+  "rules": [
+    {
+      "title": "Dấu phẩy không nối được hai câu",
+      "body": "Hai vế đều có chủ ngữ và động từ riêng thì không nối chỉ bằng dấu phẩy. Dùng dấu chấm, dấu chấm phẩy, hoặc dấu phẩy + and, but, so.",
+      "examples": [
+        {
+          "text": "Online shopping is convenient, and it saves time.",
+          "meaning": "Mua sắm trực tuyến tiện lợi và tiết kiệm thời gian."
+        },
+        {
+          "text": "Some people love crowds; others avoid them.",
+          "meaning": "Có người thích đám đông; có người tránh."
+        }
+      ]
+    },
+    {
+      "title": "However, therefore không phải từ nối câu",
+      "body": "However, therefore, moreover, as a result là trạng từ. Khi chúng mở đầu vế sau, đặt dấu chấm hoặc dấu chấm phẩy phía trước và dấu phẩy phía sau.",
+      "examples": [
+        {
+          "text": "Cars are convenient. However, they pollute the air.",
+          "meaning": "Ô tô tiện lợi. Tuy nhiên, chúng gây ô nhiễm không khí."
+        },
+        {
+          "text": "Demand fell; therefore, prices dropped.",
+          "meaning": "Nhu cầu giảm; vì vậy, giá giảm theo."
+        }
+      ]
+    },
+    {
+      "title": "Câu cụt: vế phụ không đứng một mình",
+      "body": "Vế bắt đầu bằng because, although, when, which, such as phải đi cùng một câu chính. Viết xong anh thử đọc riêng từng câu, nghe còn chờ ý tiếp thì là câu cụt.",
+      "examples": [
+        {
+          "text": "Many shops closed because rents were too high.",
+          "meaning": "Nhiều cửa hàng đóng cửa vì giá thuê quá cao."
+        },
+        {
+          "text": "Children need outdoor activities, such as swimming or cycling.",
+          "meaning": "Trẻ em cần hoạt động ngoài trời, như bơi hay đạp xe."
+        }
+      ]
+    },
+    {
+      "title": "Một cặp ý chỉ dùng một từ nối",
+      "body": "Tiếng Việt có cặp “tuy ... nhưng”, “vì ... nên”. Tiếng Anh đã có although thì không có but, đã có because thì không có so.",
+      "examples": [
+        {
+          "text": "Although the salary is low, the job is rewarding.",
+          "meaning": "Tuy lương thấp nhưng công việc rất đáng làm."
+        },
+        {
+          "text": "Because the test was cancelled, we went home.",
+          "meaning": "Vì bài thi bị hủy nên chúng tôi về nhà."
+        }
+      ]
+    },
+    {
+      "title": "Chỗ cần và chỗ cấm dấu phẩy",
+      "body": "Vế phụ đứng trước câu chính thì có dấu phẩy ngăn hai vế; đứng sau thì thường không cần. Không bao giờ đặt một dấu phẩy lẻ giữa chủ ngữ và động từ, dù chủ ngữ dài.",
+      "examples": [
+        {
+          "text": "When prices rise, people spend less.",
+          "meaning": "Khi giá tăng, người ta chi tiêu ít hơn."
+        },
+        {
+          "text": "The best way to learn a skill is to practise it.",
+          "meaning": "Cách tốt nhất để học một kỹ năng là luyện tập."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Cities are growing, they need more housing.",
+      "right": "Cities are growing, so they need more housing.",
+      "why": "Tiếng Việt nối hai câu bằng dấu phẩy rất tự nhiên. Tiếng Anh cần thêm từ nối, hoặc thay bằng dấu chấm, dấu chấm phẩy."
+    },
+    {
+      "wrong": "Buses are cheap, however, they are slow.",
+      "right": "Buses are cheap. However, they are slow.",
+      "why": "However không nối được hai câu như but. Trước nó phải là dấu chấm hoặc dấu chấm phẩy."
+    },
+    {
+      "wrong": "Although the test was hard, but I passed.",
+      "right": "Although the test was hard, I passed.",
+      "why": "Dịch từ cặp “tuy ... nhưng”. Tiếng Anh chỉ giữ một trong hai từ."
+    },
+    {
+      "wrong": "Many people leave the countryside. Because there are few jobs.",
+      "right": "Many people leave the countryside because there are few jobs.",
+      "why": "Vế because... không đứng thành câu riêng được, phải gắn vào câu chính."
+    },
+    {
+      "wrong": "People who live alone, often eat badly.",
+      "right": "People who live alone often eat badly.",
+      "why": "Người Việt hay phẩy ở chỗ ngắt hơi. Tiếng Anh không cho một dấu phẩy lẻ tách chủ ngữ khỏi động từ."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "The bus was late, ___ I missed the start of the lecture.",
+      "options": [
+        "so",
+        "therefore",
+        "however",
+        "as a result"
+      ],
+      "answer": [
+        "so"
+      ],
+      "why": "Sau dấu phẩy cần một liên từ để nối hai câu, nên dùng so. Therefore, however, as a result là trạng từ, phía trước phải có dấu chấm hoặc dấu chấm phẩy."
+    },
+    {
+      "type": "fix",
+      "prompt": "Although the flat is small, but it has a lovely view.",
+      "answer": [
+        "Although the flat is small, it has a lovely view.",
+        "Though the flat is small, it has a lovely view.",
+        "Even though the flat is small, it has a lovely view.",
+        "While the flat is small, it has a lovely view.",
+        "The flat is small, but it has a lovely view.",
+        "The flat is small, yet it has a lovely view.",
+        "The flat is small but it has a lovely view.",
+        "The flat is small yet it has a lovely view."
+      ],
+      "why": "Although và but cùng chỉ sự tương phản nên chỉ giữ một. Anh bỏ but hoặc bỏ although đều được."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ the job was well paid, she decided to leave.",
+      "options": [
+        "Although",
+        "However",
+        "Despite",
+        "But"
+      ],
+      "answer": [
+        "Although"
+      ],
+      "why": "Vế đầu là vế phụ có chủ ngữ và động từ nên cần Although. However là trạng từ, Despite đi với danh từ, But không mở đầu vế phụ."
+    },
+    {
+      "type": "fill",
+      "prompt": "The research was expensive, ___ (but / however) its results were valuable.",
+      "answer": [
+        "but"
+      ],
+      "why": "Sau dấu phẩy, but nối được hai câu còn however thì không. Dùng however thì phải viết: expensive. However, its results..."
+    },
+    {
+      "type": "fix",
+      "prompt": "Because tickets are cheap, so the trains are always full.",
+      "answer": [
+        "Because tickets are cheap, the trains are always full.",
+        "As tickets are cheap, the trains are always full.",
+        "Since tickets are cheap, the trains are always full.",
+        "Tickets are cheap, so the trains are always full.",
+        "Tickets are cheap so the trains are always full.",
+        "The trains are always full because tickets are cheap."
+      ],
+      "why": "Dịch từ “vì ... nên”. Tiếng Anh chỉ giữ because hoặc so, không dùng cả hai."
+    },
+    {
+      "type": "choice",
+      "prompt": "Online courses are flexible; ___, some learners lack motivation.",
+      "options": [
+        "however",
+        "but",
+        "although",
+        "despite"
+      ],
+      "answer": [
+        "however"
+      ],
+      "why": "Sau dấu chấm phẩy và trước dấu phẩy là chỗ của trạng từ however. But và although nối thẳng vào mệnh đề, không có dấu phẩy ngay sau; despite cần danh từ."
+    },
+    {
+      "type": "fill",
+      "prompt": "He did not revise; ___ (do đó, một từ), he failed the exam.",
+      "answer": [
+        "therefore",
+        "consequently",
+        "thus",
+        "hence",
+        "accordingly"
+      ],
+      "why": "Giữa dấu chấm phẩy và dấu phẩy cần trạng từ như therefore, consequently hoặc thus. So là liên từ, không có dấu phẩy theo sau ở vị trí này."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Rents are rising, many families are leaving the city.",
+      "cue": "Sửa lỗi câu dính: thêm so, giữ dấu phẩy",
+      "answer": [
+        "Rents are rising, so many families are leaving the city."
+      ],
+      "why": "Dấu phẩy một mình không nối được hai câu. Thêm so vừa nối đúng vừa chỉ rõ kết quả."
+    },
+    {
+      "type": "fix",
+      "prompt": "The main cause of these accidents, is careless driving.",
+      "answer": [
+        "The main cause of these accidents is careless driving."
+      ],
+      "why": "Phần trước is đều là chủ ngữ nên không có dấu phẩy ngăn nó với động từ, dù chủ ngữ dài."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ (mặc dù) the exam was difficult, most students passed.",
+      "answer": [
+        "Although",
+        "Though",
+        "Even though",
+        "While",
+        "Whilst"
+      ],
+      "why": "Từ này mở đầu một vế phụ có chủ ngữ và động từ nên dùng although, though hoặc even though. Despite đi với danh từ, however không mở được vế phụ."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Solar power is clean, but it is still expensive.",
+      "cue": "Thay but bằng however, đặt ngay sau dấu chấm phẩy",
+      "answer": [
+        "Solar power is clean; however, it is still expensive.",
+        "Solar power is clean; however, it's still expensive."
+      ],
+      "why": "However cần dấu chấm phẩy phía trước và dấu phẩy phía sau. Chỉ thay but bằng however mà giữ dấu phẩy thì thành câu dính."
+    },
+    {
+      "type": "choice",
+      "prompt": "The city has few ___ play in the street.",
+      "options": [
+        "parks; therefore, children",
+        "parks, therefore, children",
+        "parks therefore children",
+        "parks, children"
+      ],
+      "answer": [
+        "parks; therefore, children"
+      ],
+      "why": "Hai câu đầy đủ cần dấu chấm phẩy trước therefore. Hai phương án có dấu phẩy là câu dính, phương án không dấu thì chạy liền hai câu."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "House prices have risen sharply; ___, wages have hardly changed.",
+      "options": [
+        "however",
+        "but",
+        "although",
+        "whereas"
+      ],
+      "answer": [
+        "however"
+      ],
+      "why": "Giữa dấu chấm phẩy và dấu phẩy cần trạng từ however. But, although, whereas là liên từ, nối thẳng vào mệnh đề nên không có dấu phẩy ngay sau."
+    },
+    {
+      "type": "choice",
+      "prompt": "Although many people work long hours, ___ still struggle to pay the rent.",
+      "options": [
+        "they",
+        "but they",
+        "however they",
+        "so they"
+      ],
+      "answer": [
+        "they"
+      ],
+      "why": "Đã có although thì vế chính bắt đầu thẳng bằng chủ ngữ. Thêm but, however hay so là dư từ nối, lỗi dịch từ “tuy ... nhưng”."
+    }
+  ]
+}

@@ -1,9 +1,12 @@
 import en from "@/content/vocab/en.json";
 import fr from "@/content/vocab/fr.json";
+import frA2 from "@/content/vocab/fr-a2.json";
 import { todayInVietnam } from "@/lib/dates";
 import type { Card, Lang, Topic } from "./cards";
 
-export const DECKS: Record<Lang, Topic[]> = { en: en.topics, fr: fr.topics };
+export const DECKS: Record<Lang, Topic[]> = { en: en.topics, fr: [...fr.topics, ...frA2.topics] };
+/** Chủ đề tiếng Pháp A2 có id bắt đầu bằng a2-. */
+export const levelOf = (topic: Topic) => (topic.id.startsWith("a2-") ? "A2" : "A1");
 const IDS = new Set(Object.values(DECKS).flatMap((topics) => topics.flatMap((topic) => topic.cards.map((card) => card.id))));
 export const isCard = (id: string) => IDS.has(id);
 

@@ -1,0 +1,263 @@
+{
+  "id": "en-articles",
+  "lang": "en",
+  "level": "B2",
+  "title": "Mạo từ a, an, the và không mạo từ",
+  "summary": "Học xong anh biết khi nào dùng a/an, khi nào dùng the và khi nào để trống, nhất là khi viết ý khái quát trong Task 2.",
+  "rules": [
+    {
+      "title": "Nói chung thì không dùng the",
+      "body": "Khi nói về cả loại, cả khái niệm, dùng danh từ số nhiều hoặc danh từ không đếm được mà không có mạo từ. Đây là trường hợp gặp nhiều nhất trong Task 2, vì đề luôn bàn chuyện chung.",
+      "examples": [
+        {
+          "text": "Children learn languages faster than adults.",
+          "meaning": "Trẻ em học ngôn ngữ nhanh hơn người lớn."
+        },
+        {
+          "text": "Air pollution is a threat to public health.",
+          "meaning": "Ô nhiễm không khí là mối đe dọa với sức khỏe cộng đồng."
+        }
+      ]
+    },
+    {
+      "title": "Lần đầu dùng a/an, nhắc lại dùng the",
+      "body": "Danh từ đếm được số ít cần một từ đứng trước như a, the, my, this, trừ vài cụm cố định như by bus, at work. Lần đầu nhắc tới thì dùng a/an, khi người đọc đã biết là cái nào thì dùng the. Chọn a hay an theo âm đầu, không theo chữ cái: an honest answer, a European country.",
+      "examples": [
+        {
+          "text": "The council launched a campaign in May. The campaign reached two million people.",
+          "meaning": "Hội đồng mở một chiến dịch hồi tháng Năm. Chiến dịch đó đến được với hai triệu người."
+        },
+        {
+          "text": "She works for a European company.",
+          "meaning": "Cô ấy làm cho một công ty châu Âu."
+        }
+      ]
+    },
+    {
+      "title": "Danh từ trừu tượng: thêm the khi nói rõ là của ai, của cái gì",
+      "body": "Beauty, education, success... nói chung thì không có mạo từ. Khi phía sau có cụm of... hoặc mệnh đề chỉ rõ cái đang nói tới thì thường dùng the.",
+      "examples": [
+        {
+          "text": "Beauty is hard to define.",
+          "meaning": "Cái đẹp rất khó định nghĩa."
+        },
+        {
+          "text": "The beauty of the coastline attracts many visitors.",
+          "meaning": "Vẻ đẹp của đường bờ biển thu hút nhiều du khách."
+        }
+      ]
+    },
+    {
+      "title": "the + tính từ chỉ cả một nhóm người",
+      "body": "The rich, the poor, the elderly, the young, the unemployed nghĩa là tất cả những người như vậy. Không thêm -s, và động từ đi sau chia số nhiều.",
+      "examples": [
+        {
+          "text": "The young are often more open to change.",
+          "meaning": "Người trẻ thường cởi mở hơn với thay đổi."
+        },
+        {
+          "text": "Taxes should help the poor.",
+          "meaning": "Thuế nên giúp đỡ người nghèo."
+        }
+      ]
+    },
+    {
+      "title": "Những chỗ thường phải có the",
+      "body": "Dùng the với the number of, the proportion of, the amount of khi nói về một con số cụ thể trong Task 1 (a number of thì nghĩa khác: nhiều), với so sánh nhất, và với vật chỉ có một như the environment, the internet, the government của một nước.",
+      "examples": [
+        {
+          "text": "The proportion of women in parliament rose to 30%.",
+          "meaning": "Tỷ lệ phụ nữ trong quốc hội tăng lên 30%."
+        },
+        {
+          "text": "London had the highest rents in the country.",
+          "meaning": "London có giá thuê nhà cao nhất nước."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The society is becoming more open.",
+      "right": "Society is becoming more open.",
+      "why": "Xã hội nói chung là khái niệm trừu tượng nên không có the. Tiếng Việt không có mạo từ, nên ta hay thêm the cho chắc."
+    },
+    {
+      "wrong": "My mother is teacher.",
+      "right": "My mother is a teacher.",
+      "why": "Tiếng Việt nói “mẹ tôi là giáo viên”, không cần từ nào ở giữa. Tiếng Anh bắt buộc có a/an trước nghề nghiệp số ít."
+    },
+    {
+      "wrong": "Number of cars increased in 2015.",
+      "right": "The number of cars increased in 2015.",
+      "why": "Cụm “số lượng...” đứng đầu câu trong tiếng Việt không có mạo từ, còn the number of thì luôn cần the."
+    },
+    {
+      "wrong": "The government should help the poors.",
+      "right": "The government should help the poor.",
+      "why": "The poor đã là cả nhóm người nghèo. Poor là tính từ nên không thêm -s."
+    },
+    {
+      "wrong": "Cooking is an useful skill.",
+      "right": "Cooking is a useful skill.",
+      "why": "Useful bắt đầu bằng chữ u nhưng đọc là /juː/, tức phụ âm /j/, nên dùng a."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "We stayed in a small hotel. ___ hotel was only five minutes from the beach.",
+      "options": [
+        "A",
+        "The",
+        "–"
+      ],
+      "answer": [
+        "The"
+      ],
+      "why": "Khách sạn đã được nhắc ở câu trước nên lần này dùng The. Dùng A thì thành một khách sạn khác, còn bỏ trống thì sai vì hotel là danh từ đếm được số ít."
+    },
+    {
+      "type": "fill",
+      "prompt": "The journey takes about ___ (một) hour by train.",
+      "answer": [
+        "an",
+        "one"
+      ],
+      "why": "Chữ h trong hour câm, từ này bắt đầu bằng nguyên âm /aʊ/ nên dùng an, không dùng a. Viết one hour cũng đúng."
+    },
+    {
+      "type": "fill",
+      "prompt": "Air travel is ___ (fast, so sánh nhất) way to reach the island.",
+      "answer": [
+        "the fastest"
+      ],
+      "why": "So sánh nhất luôn đi với the vì chỉ có một cách nhanh nhất. Viết fastest không có the là thiếu mạo từ."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ happiness cannot be bought with money.",
+      "options": [
+        "A",
+        "The",
+        "–"
+      ],
+      "answer": [
+        "–"
+      ],
+      "why": "Happiness ở đây là hạnh phúc nói chung, trừu tượng và không đếm được, nên để trống. A chỉ đi với danh từ đếm được, còn The cần chỉ rõ hạnh phúc của ai."
+    },
+    {
+      "type": "fix",
+      "prompt": "He graduated from an university in Canada.",
+      "answer": [
+        "He graduated from a university in Canada.",
+        "He graduated from university in Canada."
+      ],
+      "why": "University đọc là /juː/, bắt đầu bằng phụ âm nên dùng a, không dùng an. Cụm graduate from university không có mạo từ cũng đúng."
+    },
+    {
+      "type": "choice",
+      "prompt": "The new law aims to protect ___.",
+      "options": [
+        "the elderly",
+        "the elderlies",
+        "elderly",
+        "an elderly"
+      ],
+      "answer": [
+        "the elderly"
+      ],
+      "why": "The + tính từ chỉ cả nhóm người cao tuổi. Tính từ không thêm -s, không đứng một mình làm danh từ và không đi với an khi thiếu danh từ phía sau."
+    },
+    {
+      "type": "fix",
+      "prompt": "We must protect the nature for future generations.",
+      "answer": [
+        "We must protect nature for future generations."
+      ],
+      "why": "Nature nghĩa là thiên nhiên nói chung thì không có the. Dễ nhầm vì the environment (môi trường tự nhiên) lại có the."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ (number) of students studying abroad has doubled since 2010.",
+      "answer": [
+        "The number"
+      ],
+      "why": "Động từ has ở số ít nên chủ ngữ là The number (con số). A number of nghĩa là nhiều, phải đi với have; bỏ mạo từ thì sai."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "People who are unemployed need practical support.",
+      "cue": "Thay People who are unemployed bằng the + tính từ",
+      "answer": [
+        "The unemployed need practical support."
+      ],
+      "why": "The unemployed là cả nhóm người thất nghiệp, không thêm -s. Động từ giữ số nhiều need, không phải needs."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ success of the campaign surprised the organisers.",
+      "options": [
+        "A",
+        "The",
+        "–"
+      ],
+      "answer": [
+        "The"
+      ],
+      "why": "Cụm of the campaign chỉ rõ đó là thành công nào nên cần The. Để trống chỉ đúng khi nói thành công nói chung; A không hợp vì đây là một thành công cụ thể, đã xác định."
+    },
+    {
+      "type": "fix",
+      "prompt": "I have never seen such beautiful beach before.",
+      "answer": [
+        "I have never seen such a beautiful beach before.",
+        "I have never seen such beautiful beaches before.",
+        "I have never seen so beautiful a beach before.",
+        "I've never seen such a beautiful beach before.",
+        "I've never seen such beautiful beaches before.",
+        "I've never seen so beautiful a beach before."
+      ],
+      "why": "Beach đếm được, số ít nên phải có a, và a đứng sau such: such a beautiful beach. Chuyển sang số nhiều such beautiful beaches cũng đúng."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "A smartphone is a useful tool for learners.",
+      "cue": "Bắt đầu bằng Smartphones",
+      "answer": [
+        "Smartphones are useful tools for learners.",
+        "Smartphones are a useful tool for learners."
+      ],
+      "why": "Nói chung về cả loại thì dùng số nhiều không mạo từ: Smartphones, không phải The smartphones. Động từ đổi thành are; cả useful tools lẫn a useful tool đều được."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "___ crime tends to rise when people lose their jobs.",
+      "options": [
+        "A",
+        "The",
+        "–"
+      ],
+      "answer": [
+        "–"
+      ],
+      "why": "Crime ở đây là tội phạm nói chung, không đếm được, nên để trống. The crime là một vụ cụ thể, a crime là một vụ, đều không hợp với ý khái quát."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ number of car owners in the city has doubled since 2015.",
+      "options": [
+        "A",
+        "The",
+        "–"
+      ],
+      "answer": [
+        "The"
+      ],
+      "why": "Động từ has số ít nên chủ ngữ là The number of (con số). A number of nghĩa là nhiều và cần have; cụm này cũng không thể thiếu mạo từ."
+    }
+  ]
+}

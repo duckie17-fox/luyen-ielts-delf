@@ -1,0 +1,250 @@
+{
+  "id": "fr-places",
+  "lang": "fr",
+  "level": "A1",
+  "title": "Giới từ nơi chốn: à, au, en, chez, dans, sur",
+  "summary": "Nói đúng mình ở đâu, đi đâu, kể cả tên thành phố và tên nước.",
+  "rules": [
+    {
+      "title": "à, và à + le thành au",
+      "body": "À dùng cho cả \"ở\" lẫn \"đến\": je suis à la gare, je vais à la gare. À + le viết gộp thành au, à + les thành aux. À la và à l' giữ nguyên.",
+      "examples": [
+        {
+          "text": "Je vais au marché.",
+          "meaning": "Tôi đi chợ."
+        },
+        {
+          "text": "Elle est à la gare.",
+          "meaning": "Cô ấy ở nhà ga."
+        }
+      ]
+    },
+    {
+      "title": "Thành phố dùng à, nước dùng en, au, aux",
+      "body": "Thành phố: à Paris, à Hanoï. Nước giống cái (thường có đuôi -e) hoặc bắt đầu bằng nguyên âm: en France, en Italie. Nước giống đực: au Vietnam, au Japon, au Canada. Nước số nhiều: aux États-Unis. Ngoại lệ hay gặp: au Cambodge, au Mexique.",
+      "examples": [
+        {
+          "text": "J'habite à Hanoï, au Vietnam.",
+          "meaning": "Tôi sống ở Hà Nội, Việt Nam."
+        },
+        {
+          "text": "Elle travaille en France.",
+          "meaning": "Cô ấy làm việc ở Pháp."
+        }
+      ]
+    },
+    {
+      "title": "chez + người",
+      "body": "Dùng khi tới nhà ai hoặc tới chỗ một người làm nghề gì, như bác sĩ. Sau chez là người, không phải địa điểm.",
+      "examples": [
+        {
+          "text": "Je suis chez moi.",
+          "meaning": "Tôi đang ở nhà tôi."
+        },
+        {
+          "text": "Il va chez le médecin.",
+          "meaning": "Anh ấy đi khám bác sĩ."
+        }
+      ]
+    },
+    {
+      "title": "dans: trong, sur: trên",
+      "body": "Dans là ở bên trong. Sur là ở trên bề mặt. Với xe buýt, tàu hỏa, tiếng Pháp nói dans, khác on the bus của tiếng Anh.",
+      "examples": [
+        {
+          "text": "La clé est sur la table.",
+          "meaning": "Chìa khóa ở trên bàn."
+        },
+        {
+          "text": "Je suis dans le bus.",
+          "meaning": "Tôi đang ở trên xe buýt."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Je vais à le marché.",
+      "right": "Je vais au marché.",
+      "why": "À + le luôn viết gộp thành au."
+    },
+    {
+      "wrong": "J'habite en Hanoï.",
+      "right": "J'habite à Hanoï.",
+      "why": "Trước tên thành phố dùng à. En dành cho tên nước."
+    },
+    {
+      "wrong": "J'habite à Vietnam.",
+      "right": "J'habite au Vietnam.",
+      "why": "Vietnam là tên nước giống đực nên dùng au."
+    },
+    {
+      "wrong": "Je vais au médecin.",
+      "right": "Je vais chez le médecin.",
+      "why": "Tới chỗ một người thì dùng chez."
+    },
+    {
+      "wrong": "Je suis sur le bus.",
+      "right": "Je suis dans le bus.",
+      "why": "Ngồi trong xe thì dùng dans. Đây là lỗi dịch từ on the bus."
+    },
+    {
+      "wrong": "Il travaille à la France.",
+      "right": "Il travaille en France.",
+      "why": "Tên nước giống cái đi với en, không có la."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "J'habite ___ Hanoï.",
+      "options": [
+        "en",
+        "à",
+        "au",
+        "chez"
+      ],
+      "answer": [
+        "à"
+      ],
+      "why": "Trước tên thành phố dùng à."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elle travaille ___ France.",
+      "options": [
+        "à",
+        "au",
+        "à la",
+        "en"
+      ],
+      "answer": [
+        "en"
+      ],
+      "why": "France là tên nước giống cái nên dùng en, không có mạo từ."
+    },
+    {
+      "type": "choice",
+      "prompt": "Les clés sont ___ la table. (ở trên)",
+      "options": [
+        "dans",
+        "chez",
+        "sur",
+        "en"
+      ],
+      "answer": [
+        "sur"
+      ],
+      "why": "Ở trên bề mặt thì dùng sur."
+    },
+    {
+      "type": "fill",
+      "prompt": "Nous allons ___ marché. (à + le)",
+      "answer": [
+        "au"
+      ],
+      "why": "À + le viết gộp thành au."
+    },
+    {
+      "type": "choice",
+      "prompt": "Ils vont ___ gare à pied.",
+      "options": [
+        "au",
+        "à la",
+        "à le",
+        "à l'"
+      ],
+      "answer": [
+        "à la"
+      ],
+      "why": "Gare là giống cái, bắt đầu bằng phụ âm nên giữ à la."
+    },
+    {
+      "type": "fill",
+      "prompt": "Il habite ___ Vietnam. (một từ)",
+      "answer": [
+        "au"
+      ],
+      "why": "Vietnam là tên nước giống đực nên dùng au."
+    },
+    {
+      "type": "choice",
+      "prompt": "Le lait est ___ le frigo. (ở trong tủ lạnh)",
+      "options": [
+        "à",
+        "sur",
+        "dans",
+        "en"
+      ],
+      "answer": [
+        "dans"
+      ],
+      "why": "Ở bên trong thì dùng dans."
+    },
+    {
+      "type": "fill",
+      "prompt": "Le soir, je rentre ___ moi à vingt heures. (về nhà tôi, một từ)",
+      "answer": [
+        "chez"
+      ],
+      "why": "Nhà của ai thì dùng chez + người: chez moi."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ma tante habite ___ États-Unis. (một từ; nước Mỹ)",
+      "answer": [
+        "aux"
+      ],
+      "why": "États-Unis là tên nước số nhiều nên dùng aux."
+    },
+    {
+      "type": "fix",
+      "prompt": "Nous allons à le cinéma ce soir.",
+      "answer": [
+        "Nous allons au cinéma ce soir."
+      ],
+      "why": "À + le luôn viết gộp thành au."
+    },
+    {
+      "type": "fix",
+      "prompt": "Je vais en Japon cet été.",
+      "answer": [
+        "Je vais au Japon cet été."
+      ],
+      "why": "Japon (Nhật Bản) là tên nước giống đực nên dùng au."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Il habite à Rome.",
+      "cue": "Thay Rome bằng Italie (nước Ý)",
+      "answer": [
+        "Il habite en Italie."
+      ],
+      "why": "Italie là tên nước giống cái và bắt đầu bằng nguyên âm nên dùng en."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Je travaille ___ Canada.",
+      "options": [
+        "en",
+        "à",
+        "à la",
+        "au"
+      ],
+      "answer": [
+        "au"
+      ],
+      "why": "Canada là tên nước giống đực nên dùng au."
+    },
+    {
+      "type": "fill",
+      "prompt": "Elle va ___ toilettes. (à + les)",
+      "answer": [
+        "aux"
+      ],
+      "why": "À + les viết gộp thành aux."
+    }
+  ]
+}

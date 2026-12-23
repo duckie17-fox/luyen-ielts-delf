@@ -1,0 +1,254 @@
+{
+  "id": "fr-y-en",
+  "lang": "fr",
+  "level": "A2",
+  "title": "Đại từ y và en",
+  "summary": "Thay được nơi chốn, số lượng và cụm có à, de bằng y, en để câu gọn và tự nhiên.",
+  "rules": [
+    {
+      "title": "y thay cho nơi chốn",
+      "body": "Dùng y khi đã nhắc tới một nơi có à, en, dans, sur, chez, nghĩa là \"ở đó, đến đó\". Tiếng Việt có thể bỏ \"đến đó\", tiếng Pháp thì không: phải nói J'y vais.",
+      "examples": [
+        {
+          "text": "Tu vas à la gare ? — Oui, j'y vais.",
+          "meaning": "Em ra ga à? — Ừ, em ra đó."
+        },
+        {
+          "text": "Il habite chez ses parents. Il y mange aussi.",
+          "meaning": "Anh ấy ở nhà bố mẹ. Anh ấy ăn ở đó luôn."
+        }
+      ]
+    },
+    {
+      "title": "y thay cho à + sự vật",
+      "body": "Dùng với động từ cần à: penser à, réfléchir à, participer à, jouer à. Chỉ dùng cho sự vật, sự việc; với người thì dùng lui, leur (parler à) hoặc à lui, à elle (penser à).",
+      "examples": [
+        {
+          "text": "Je pense à mes vacances. J'y pense souvent.",
+          "meaning": "Tôi nghĩ về kỳ nghỉ. Tôi hay nghĩ về nó."
+        }
+      ]
+    },
+    {
+      "title": "en thay cho số lượng",
+      "body": "Dùng en thay cho du, de la, des + danh từ, hoặc danh từ đi sau một con số hay từ chỉ lượng. Con số hay từ chỉ lượng vẫn phải giữ lại sau động từ.",
+      "examples": [
+        {
+          "text": "Tu veux du thé ? — Oui, j'en veux.",
+          "meaning": "Em muốn uống trà không? — Có, em muốn."
+        },
+        {
+          "text": "Tu as des frères ? — J'en ai deux.",
+          "meaning": "Em có anh em trai không? — Em có hai."
+        }
+      ]
+    },
+    {
+      "title": "en thay cho de + sự vật",
+      "body": "Dùng với động từ và cụm từ cần de: parler de, avoir besoin de, avoir envie de, revenir de (từ nơi nào về).",
+      "examples": [
+        {
+          "text": "J'ai besoin de repos. J'en ai besoin.",
+          "meaning": "Tôi cần nghỉ ngơi. Tôi cần điều đó."
+        },
+        {
+          "text": "Il parle de son travail. Il en parle beaucoup.",
+          "meaning": "Anh ấy nói về công việc. Anh ấy nói nhiều về nó."
+        }
+      ]
+    },
+    {
+      "title": "Vị trí",
+      "body": "y và en đứng ngay trước động từ đã chia, hoặc trước động từ nguyên thể mà chúng bổ nghĩa. Phủ định: ne + y/en + động từ + pas; với il y a thì nói il y en a, il n'y en a pas.",
+      "examples": [
+        {
+          "text": "Je n'y vais pas.",
+          "meaning": "Tôi không đến đó."
+        },
+        {
+          "text": "Je veux y aller.",
+          "meaning": "Tôi muốn đến đó."
+        },
+        {
+          "text": "Il n'y en a plus.",
+          "meaning": "Không còn nữa."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Tu vas au marché ? — Oui, je vais.",
+      "right": "Tu vas au marché ? — Oui, j'y vais.",
+      "why": "aller cần nơi đến. Tiếng Việt nói \"ừ, tôi đi\" được, tiếng Pháp phải thêm y."
+    },
+    {
+      "wrong": "Des enfants ? J'ai deux.",
+      "right": "Des enfants ? J'en ai deux.",
+      "why": "Bỏ danh từ sau con số thì phải có en."
+    },
+    {
+      "wrong": "Je vais y.",
+      "right": "J'y vais.",
+      "why": "y đứng trước động từ đã chia."
+    },
+    {
+      "wrong": "J'y ai besoin.",
+      "right": "J'en ai besoin.",
+      "why": "avoir besoin de cần de nên dùng en."
+    },
+    {
+      "wrong": "Il y a en trois.",
+      "right": "Il y en a trois.",
+      "why": "Trong il y a, en đứng giữa y và a."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Tu vas à la piscine ? — Oui, j'___ vais tous les samedis.",
+      "options": [
+        "y",
+        "en",
+        "la"
+      ],
+      "answer": [
+        "y"
+      ],
+      "why": "à la piscine là nơi chốn nên thay bằng y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Vous avez des frères ? — Oui, j'___ ai deux.",
+      "options": [
+        "en",
+        "y",
+        "les"
+      ],
+      "answer": [
+        "en"
+      ],
+      "why": "Danh từ sau con số được thay bằng en, con số deux giữ lại."
+    },
+    {
+      "type": "fill",
+      "prompt": "Lan habite à Lyon et elle ___ travaille aussi. (y hoặc en)",
+      "answer": [
+        "y"
+      ],
+      "why": "à Lyon là nơi chốn (làm việc ở đó) nên thay bằng y."
+    },
+    {
+      "type": "fill",
+      "prompt": "J'adore le café. J'___ bois trois tasses par jour. (y hoặc en)",
+      "answer": [
+        "en"
+      ],
+      "why": "trois tasses de café: de café đứng sau từ chỉ lượng nên thay bằng en, trois tasses giữ lại."
+    },
+    {
+      "type": "choice",
+      "prompt": "Tu penses à ton examen ? — Oui, j'___ pense tout le temps.",
+      "options": [
+        "y",
+        "en",
+        "le"
+      ],
+      "answer": [
+        "y"
+      ],
+      "why": "penser à + sự việc thì thay bằng y."
+    },
+    {
+      "type": "choice",
+      "prompt": "Tu as besoin de ton ordinateur ? — Oui, j'___ ai besoin ce soir.",
+      "options": [
+        "en",
+        "y",
+        "la"
+      ],
+      "answer": [
+        "en"
+      ],
+      "why": "avoir besoin de cần de nên thay bằng en."
+    },
+    {
+      "type": "fill",
+      "prompt": "Il reste du gâteau (bánh ngọt). Tu ___ veux un morceau (miếng) ? (y hoặc en)",
+      "answer": [
+        "en"
+      ],
+      "why": "un morceau de gâteau: de gâteau đứng sau từ chỉ lượng nên thay bằng en, un morceau giữ lại."
+    },
+    {
+      "type": "fill",
+      "prompt": "Nous avons adoré l'Italie. Nous voulons ___ retourner l'été prochain. (y hoặc en)",
+      "answer": [
+        "y"
+      ],
+      "why": "retourner en Italie: nơi đến thay bằng y, đặt trước động từ nguyên thể."
+    },
+    {
+      "type": "choice",
+      "prompt": "Est-ce qu'il y a encore du lait ? — Non, il n'y ___.",
+      "options": [
+        "en a plus",
+        "a en plus",
+        "a plus en"
+      ],
+      "answer": [
+        "en a plus"
+      ],
+      "why": "Trong il y a, en đứng giữa y và a: il n'y en a plus."
+    },
+    {
+      "type": "fix",
+      "prompt": "J'aime cette ville et je vais y souvent.",
+      "answer": [
+        "J'aime cette ville et j'y vais souvent."
+      ],
+      "why": "y đứng ngay trước động từ đã chia, và je thành j'."
+    },
+    {
+      "type": "fix",
+      "prompt": "J'ai deux chats et mon frère y a trois.",
+      "answer": [
+        "J'ai deux chats et mon frère en a trois.",
+        "J'ai deux chats et mon frère a trois chats."
+      ],
+      "why": "Thay danh từ đi sau con số (trois chats) thì dùng en, không dùng y."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Elle n'a pas besoin de ce livre.",
+      "cue": "Thay de ce livre bằng một đại từ, giữ nguyên các từ còn lại",
+      "answer": [
+        "Elle n'en a pas besoin."
+      ],
+      "why": "de + sự vật thay bằng en; khi phủ định, en nằm giữa n' và động từ."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Tu manges de la viande ? — Oui, j'___ mange souvent.",
+      "options": [
+        "en",
+        "y",
+        "la"
+      ],
+      "answer": [
+        "en"
+      ],
+      "why": "de la viande là lượng không xác định nên thay bằng en."
+    },
+    {
+      "type": "fill",
+      "prompt": "Je connais bien ce café : j'___ vais tous les matins. (y hoặc en)",
+      "answer": [
+        "y"
+      ],
+      "why": "aller à, dans + nơi chốn thì thay bằng y."
+    }
+  ]
+}

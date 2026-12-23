@@ -1,0 +1,262 @@
+{
+  "id": "en-relative",
+  "lang": "en",
+  "level": "B2",
+  "title": "Mệnh đề quan hệ",
+  "summary": "Học xong anh nối được hai ý thành một câu gọn bằng who, which, whose, in which, và biết rút gọn đúng.",
+  "rules": [
+    {
+      "title": "Mệnh đề xác định: không có dấu phẩy",
+      "body": "Dùng khi thiếu nó thì người đọc không biết đang nói ai, cái nào. Người dùng who hoặc that, vật dùng which hoặc that; có thể bỏ hẳn từ này khi nó là tân ngữ.",
+      "examples": [
+        {
+          "text": "Students who work part-time gain useful experience.",
+          "meaning": "Sinh viên làm thêm có được kinh nghiệm hữu ích."
+        },
+        {
+          "text": "The film we saw last night was very moving.",
+          "meaning": "Bộ phim chúng tôi xem tối qua rất cảm động."
+        }
+      ]
+    },
+    {
+      "title": "Mệnh đề không xác định: có hai dấu phẩy, không dùng that",
+      "body": "Dùng khi chỉ bổ sung thông tin cho thứ đã rõ, ví dụ tên riêng hay my father. Bỏ mệnh đề đi thì câu vẫn đủ nghĩa.",
+      "examples": [
+        {
+          "text": "My father, who is a pilot, is rarely at home.",
+          "meaning": "Bố tôi, là phi công, hiếm khi ở nhà."
+        },
+        {
+          "text": "Singapore, which has few natural resources, relies on trade.",
+          "meaning": "Singapore, nơi có ít tài nguyên thiên nhiên, dựa vào thương mại."
+        }
+      ]
+    },
+    {
+      "title": "Dấu phẩy + which thay cho cả câu trước",
+      "body": "Dùng để bình luận hoặc nêu hệ quả của cả ý vừa nói. Trước which phải có dấu phẩy, và không thay bằng that hay what.",
+      "examples": [
+        {
+          "text": "Many shops have closed, which has made the area quieter.",
+          "meaning": "Nhiều cửa hàng đóng cửa, điều này khiến khu vực yên ắng hơn."
+        },
+        {
+          "text": "He speaks four languages, which is impressive.",
+          "meaning": "Anh ấy nói bốn thứ tiếng, điều đó thật ấn tượng."
+        }
+      ]
+    },
+    {
+      "title": "Whose và giới từ + which",
+      "body": "Whose + danh từ nghĩa là “mà ... của người đó, vật đó”. Trong văn viết, đưa giới từ lên trước which: in which, for which, at which; chọn giới từ theo danh từ hoặc động từ đi kèm, như at a rate thành the rate at which. Khi chỉ nơi chốn, where thay được cho in which.",
+      "examples": [
+        {
+          "text": "Families whose homes were flooded received help.",
+          "meaning": "Những gia đình có nhà bị ngập đã nhận được hỗ trợ."
+        },
+        {
+          "text": "The rate at which forests are disappearing is alarming.",
+          "meaning": "Tốc độ rừng biến mất thật đáng báo động."
+        }
+      ]
+    },
+    {
+      "title": "Rút gọn bằng V-ing hoặc V3",
+      "body": "Chủ động thì bỏ who/which và đổi động từ thành V-ing. Bị động thì bỏ cả who/which lẫn be, chỉ giữ V3. Cách này làm câu Task 1 gọn hẳn.",
+      "examples": [
+        {
+          "text": "The chart shows the number of tourists visiting Spain.",
+          "meaning": "Biểu đồ cho thấy số du khách đến Tây Ban Nha."
+        },
+        {
+          "text": "The money spent on defence rose slightly.",
+          "meaning": "Số tiền chi cho quốc phòng tăng nhẹ."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "My hometown, that is near the sea, is quiet.",
+      "right": "My hometown, which is near the sea, is quiet.",
+      "why": "Trong mệnh đề giữa hai dấu phẩy không dùng that. “Mà” trong tiếng Việt dùng cho mọi trường hợp nên dễ nhầm."
+    },
+    {
+      "wrong": "People live alone often feel lonely.",
+      "right": "People who live alone often feel lonely.",
+      "why": "Tiếng Việt nói “người sống một mình thường...” không cần từ nối. Tiếng Anh thiếu who thì câu có hai động từ chính."
+    },
+    {
+      "wrong": "The book that I read it was interesting.",
+      "right": "The book that I read was interesting.",
+      "why": "That đã thay cho the book nên không thêm it nữa."
+    },
+    {
+      "wrong": "The school which I studied is near here.",
+      "right": "The school where I studied is near here.",
+      "why": "Ta học ở trường nên cần where hoặc in which. Which một mình thiếu giới từ."
+    },
+    {
+      "wrong": "I like products which made in Japan.",
+      "right": "I like products made in Japan.",
+      "why": "Hoặc viết đủ which are made, hoặc rút gọn còn made. Tiếng Việt “sản phẩm sản xuất ở Nhật” không có dấu hiệu bị động nên hay quên are."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "The scientist ___ discovered the vaccine won a prize.",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "whom"
+      ],
+      "answer": [
+        "who"
+      ],
+      "why": "Từ cần điền chỉ người và làm chủ ngữ của discovered nên dùng who. Which chỉ vật, whose cần danh từ theo sau, whom chỉ làm tân ngữ."
+    },
+    {
+      "type": "fix",
+      "prompt": "The people which responded to the survey were mostly retired.",
+      "answer": [
+        "The people who responded to the survey were mostly retired.",
+        "The people that responded to the survey were mostly retired.",
+        "The people responding to the survey were mostly retired."
+      ],
+      "why": "People là người nên dùng who hoặc that, không dùng which. Rút gọn thành responding cũng đúng."
+    },
+    {
+      "type": "fill",
+      "prompt": "The town ___ (một từ nối chỉ nơi chốn) I grew up has changed completely.",
+      "answer": [
+        "where"
+      ],
+      "why": "Ta nói grow up in a town, nên cần where, bằng nghĩa in which. Which một mình thiếu giới từ in."
+    },
+    {
+      "type": "fill",
+      "prompt": "Children ___ (live, rút gọn mệnh đề quan hệ) near main roads often suffer from asthma.",
+      "answer": [
+        "living"
+      ],
+      "why": "Who live là chủ động nên rút gọn thành living. Viết live thì câu có hai động từ chính là live và suffer."
+    },
+    {
+      "type": "choice",
+      "prompt": "Mai failed the exam, ___ surprised everyone.",
+      "options": [
+        "which",
+        "that",
+        "what",
+        "it"
+      ],
+      "answer": [
+        "which"
+      ],
+      "why": "Which sau dấu phẩy thay cho cả việc Mai thi trượt. That không thay được cho cả câu trước, what không thay được ý phía trước, it làm hai câu dính nhau."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "I met a woman. Her son studies in Canada.",
+      "cue": "Nối thành một câu, dùng whose, không dùng dấu phẩy",
+      "answer": [
+        "I met a woman whose son studies in Canada."
+      ],
+      "why": "Whose thay cho her và đứng ngay trước danh từ son. Đã có whose thì bỏ her."
+    },
+    {
+      "type": "fill",
+      "prompt": "The house ___ (build, rút gọn mệnh đề quan hệ) in 1890 is now a museum.",
+      "answer": [
+        "built"
+      ],
+      "why": "Ngôi nhà được xây nên which was built rút gọn thành built. Building là chủ động, không hợp nghĩa."
+    },
+    {
+      "type": "fix",
+      "prompt": "Hanoi, that is over a thousand years old, attracts many visitors.",
+      "answer": [
+        "Hanoi, which is over a thousand years old, attracts many visitors.",
+        "Hanoi, over a thousand years old, attracts many visitors.",
+        "Hanoi is over a thousand years old and attracts many visitors."
+      ],
+      "why": "Hanoi là tên riêng, mệnh đề chỉ bổ sung thông tin nên nằm giữa hai dấu phẩy và dùng which, không dùng that."
+    },
+    {
+      "type": "choice",
+      "prompt": "Companies ___ profits fall often cut staff.",
+      "options": [
+        "whose",
+        "which",
+        "who",
+        "that"
+      ],
+      "answer": [
+        "whose"
+      ],
+      "why": "Lợi nhuận là của các công ty nên dùng whose + profits. Which, who, that không chỉ sở hữu nên không đứng trước profits ở đây."
+    },
+    {
+      "type": "fix",
+      "prompt": "The number of people work from home is rising.",
+      "answer": [
+        "The number of people who work from home is rising.",
+        "The number of people that work from home is rising.",
+        "The number of people working from home is rising.",
+        "The number of people who are working from home is rising.",
+        "The number of people that are working from home is rising."
+      ],
+      "why": "Động từ chính của câu là is rising, nên work phải nằm trong mệnh đề quan hệ: who work, hoặc rút gọn thành working."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "This is the company. She works for this company.",
+      "cue": "Nối thành một câu, dùng for which",
+      "answer": [
+        "This is the company for which she works."
+      ],
+      "why": "Đưa giới từ for lên trước which thì cuối câu không còn for. This company đã được which thay nên cũng bỏ."
+    },
+    {
+      "type": "choice",
+      "prompt": "The speed ___ the technology has spread is remarkable.",
+      "options": [
+        "at which",
+        "in which",
+        "which",
+        "where"
+      ],
+      "answer": [
+        "at which"
+      ],
+      "why": "Ta nói at a speed nên dùng at which. In sai giới từ, which thiếu giới từ, where chỉ nơi chốn."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Many young people live alone, ___ can lead to loneliness.",
+      "options": [
+        "which",
+        "that",
+        "it",
+        "what"
+      ],
+      "answer": [
+        "which"
+      ],
+      "why": "Which sau dấu phẩy thay cho cả ý phía trước. That không thay được cho cả câu trước, it làm hai câu dính nhau, what không thay được ý đã nêu."
+    },
+    {
+      "type": "fill",
+      "prompt": "Products ___ (make, rút gọn mệnh đề quan hệ) in small workshops are often more expensive.",
+      "answer": [
+        "made"
+      ],
+      "why": "Which are made là bị động nên rút gọn còn made. Making nghĩa là sản phẩm tự làm ra thứ khác, còn which made thiếu are."
+    }
+  ]
+}

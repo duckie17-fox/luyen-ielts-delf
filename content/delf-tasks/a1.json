@@ -1,0 +1,162 @@
+{
+  "level": "A1",
+  "writing": [
+    {
+      "title": "Exercice 1 : la fiche d'inscription",
+      "minutes": 10,
+      "minWords": 10,
+      "instruction": "Vous habitez en France. Vous voulez prendre des livres à la bibliothèque de votre ville. Complétez la fiche d'inscription.\n1. Nom\n2. Prénom\n3. Date de naissance\n4. Nationalité\n5. Adresse (numéro et rue)\n6. Code postal et ville\n7. Téléphone\n8. Adresse e-mail\n9. Profession\n10. Langues parlées",
+      "help": "Anh đang sống ở Pháp và muốn làm thẻ mượn sách ở thư viện thành phố. Điền phiếu đăng ký gồm 10 mục: họ, tên, ngày sinh, quốc tịch, số nhà và tên đường, mã bưu điện và thành phố, điện thoại, email, nghề nghiệp, các ngôn ngữ nói được. Có thể bịa thông tin.",
+      "sample": "1. Nguyen\n2. Minh\n3. 12/05/1994\n4. vietnamienne\n5. 25, rue Pasteur\n6. 69007 Lyon\n7. 06.39.98.12.45\n8. minh.nguyen@example.com\n9. professeur\n10. vietnamien, anglais, français",
+      "notes": [
+        "Nom là họ, prénom là tên. Người Việt hay điền ngược hai ô này.",
+        "Nationalité là danh từ giống cái nên ghi vietnamienne, kể cả khi người điền là nam. Tên ngôn ngữ thì ở giống đực: vietnamien, anglais, français.",
+        "Ngày sinh ghi theo thứ tự ngày/tháng/năm. Mã bưu điện của Pháp có 5 chữ số và đứng trước tên thành phố.",
+        "Tên ngôn ngữ, quốc tịch và nghề nghiệp ở đây không cần mạo từ. Tên ngôn ngữ không viết hoa."
+      ],
+      "checklist": [
+        "Đã điền đủ 10 mục, không bỏ trống ô nào.",
+        "Họ ở ô Nom, tên ở ô Prénom.",
+        "Quốc tịch viết ở giống cái.",
+        "Ngày sinh ghi ngày trước, tháng sau.",
+        "Tên người, tên đường và tên thành phố viết hoa chữ đầu."
+      ]
+    },
+    {
+      "title": "Exercice 2 : un message à une amie",
+      "minutes": 20,
+      "minWords": 40,
+      "instruction": "Votre amie française Sarah est en vacances au Vietnam. Vous l'invitez à passer un week-end dans votre ville. Écrivez-lui un message. Vous donnez la date, vous parlez de votre ville et du temps, et vous proposez deux activités. (40 mots minimum)",
+      "help": "Cô bạn người Pháp tên Sarah đang đi nghỉ ở Việt Nam. Anh viết tin nhắn mời Sarah tới chơi cuối tuần ở thành phố của anh: cho biết ngày, nói về thành phố và thời tiết, gợi ý hai việc sẽ làm cùng nhau. Tối thiểu 40 từ.",
+      "sample": "Salut Sarah,\nTu es libre le week-end du 12 mai ? Je t'invite chez moi, à Hué. C'est une belle ville et il fait chaud en mai. Samedi, on visite la ville à vélo. Dimanche, on mange au marché avec ma sœur. Tu peux prendre le train. Réponds-moi vite !\nBises,\nMinh",
+      "notes": [
+        "Viết cho bạn thì dùng tu từ đầu tới cuối: tu es, je t'invite, réponds-moi. Không trộn với vous.",
+        "“À” đứng trước tên thành phố: à Hué. “En” đứng trước tên tháng: en mai.",
+        "“On” trong lời nói hằng ngày nghĩa là chúng ta, nhưng động từ chia như il: on visite, on mange.",
+        "Thì hiện tại đi với samedi, dimanche đủ để nói việc sắp làm, chưa cần thì tương lai."
+      ],
+      "checklist": [
+        "Có lời chào đầu và lời kết kèm tên người viết.",
+        "Có ngày, có lời tả thành phố, có thời tiết.",
+        "Có đúng hai hoạt động gợi ý.",
+        "Mọi động từ hợp với chủ ngữ; on chia như il.",
+        "Đếm được từ 40 từ trở lên."
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "title": "Partie 1 : entretien dirigé",
+      "minutes": 2,
+      "instruction": "Présentez-vous. Répondez aux questions de l'examinateur sur vous, votre famille, votre travail et ce que vous aimez.",
+      "help": "Anh tự giới thiệu, rồi trả lời các câu giám khảo hỏi về bản thân, gia đình, công việc và sở thích. Phần này kéo dài khoảng 1 đến 2 phút, không có giờ chuẩn bị.",
+      "prompts": [
+        "Bonjour ! Comment vous appelez-vous ?",
+        "Vous pouvez épeler votre nom, s'il vous plaît ?",
+        "Quelle est votre nationalité ?",
+        "Où est-ce que vous habitez ?",
+        "Quel est votre travail ?",
+        "Vous avez des frères et sœurs ?",
+        "Qu'est-ce que vous faites le week-end ?",
+        "Qu'est-ce que vous aimez manger ?"
+      ],
+      "sample": [
+        { "who": "Examinateur", "text": "Bonjour ! Comment vous appelez-vous ?" },
+        { "who": "Candidat", "text": "Bonjour, je m'appelle Minh Tran." },
+        { "who": "Examinateur", "text": "Vous pouvez épeler votre nom, s'il vous plaît ?" },
+        { "who": "Candidat", "text": "Oui. T, R, A, N." },
+        { "who": "Examinateur", "text": "Très bien. Où est-ce que vous habitez ?" },
+        { "who": "Candidat", "text": "J'habite à Hanoï, dans un petit appartement, avec ma femme et mon fils." },
+        { "who": "Examinateur", "text": "Quel est votre travail ?" },
+        { "who": "Candidat", "text": "Je suis professeur. Je travaille dans une école, près de chez moi." },
+        { "who": "Examinateur", "text": "Et le week-end, qu'est-ce que vous faites ?" },
+        { "who": "Candidat", "text": "Le samedi, je joue au football avec mes amis. Le dimanche, je fais la cuisine et je regarde un film." },
+        { "who": "Examinateur", "text": "Qu'est-ce que vous aimez manger ?" },
+        { "who": "Candidat", "text": "J'aime beaucoup le poisson et les fruits, mais je n'aime pas le fromage." },
+        { "who": "Examinateur", "text": "Merci. Passons à la deuxième partie." }
+      ],
+      "notes": [
+        "Nói nghề nghiệp sau être thì không dùng mạo từ: je suis professeur.",
+        "“Le samedi”, “le dimanche” có mạo từ nghĩa là thứ Bảy, Chủ nhật hằng tuần.",
+        "Nói thích hay không thích một thứ nói chung thì sau aimer dùng le, la, les, kể cả ở câu phủ định: j'aime le poisson, je n'aime pas le fromage.",
+        "Không hiểu câu hỏi thì nói: Vous pouvez répéter, s'il vous plaît ? Hỏi lại không bị coi là bỏ câu."
+      ],
+      "checklist": [
+        "Chào giám khảo và dùng vous.",
+        "Đánh vần được họ tên của mình.",
+        "Mỗi câu trả lời là một câu đủ chủ ngữ và động từ.",
+        "Thêm được ít nhất một chi tiết sau câu trả lời ngắn.",
+        "Nói đủ to và nhìn giám khảo."
+      ]
+    },
+    {
+      "title": "Partie 2 : échange d'informations",
+      "minutes": 2,
+      "instruction": "Vous avez six cartes avec un mot. Posez une question à l'examinateur avec chaque mot. Vous n'êtes pas obligé d'utiliser le mot exact.",
+      "help": "Anh có sáu thẻ, mỗi thẻ ghi một từ. Với mỗi thẻ, anh đặt một câu hỏi cho giám khảo; không bắt buộc dùng đúng từ trên thẻ, miễn là hỏi về ý đó. Trước phần 2 và phần 3, thí sinh có 10 phút chuẩn bị chung.",
+      "prompts": ["Sport ?", "Famille ?", "Vacances ?", "Café ?", "Travail ?", "Maison ?"],
+      "sample": [
+        { "who": "Candidat", "text": "Est-ce que vous faites du sport ?" },
+        { "who": "Examinateur", "text": "Oui, je fais du vélo le dimanche." },
+        { "who": "Candidat", "text": "Vous avez des enfants ?" },
+        { "who": "Examinateur", "text": "Oui, j'ai deux filles." },
+        { "who": "Candidat", "text": "Où est-ce que vous allez en vacances ?" },
+        { "who": "Examinateur", "text": "Je vais à la mer, avec ma famille." },
+        { "who": "Candidat", "text": "Est-ce que vous buvez du café le matin ?" },
+        { "who": "Examinateur", "text": "Non, je préfère le thé." },
+        { "who": "Candidat", "text": "Vous travaillez le samedi ?" },
+        { "who": "Examinateur", "text": "Non, je travaille du lundi au vendredi." },
+        { "who": "Candidat", "text": "Vous habitez dans une maison ou dans un appartement ?" },
+        { "who": "Examinateur", "text": "J'habite dans un appartement, au troisième étage." }
+      ],
+      "notes": [
+        "Hai cách hỏi dễ nhất: thêm est-ce que vào đầu câu, hoặc giữ nguyên câu kể và lên giọng ở cuối.",
+        "Từ để hỏi đứng trước est-ce que: Où est-ce que vous allez… ?",
+        "Du sport, du café: dùng du cho danh từ giống đực khi nói một lượng không đếm. Tên môn thể thao cũng vậy: faire du vélo.",
+        "Có thể hỏi về ý liên quan, không cần nhắc lại từ trên thẻ: thẻ Famille, hỏi Vous avez des enfants ?"
+      ],
+      "checklist": [
+        "Đặt đủ sáu câu hỏi, mỗi thẻ một câu.",
+        "Mọi câu đều là câu hỏi, không phải câu kể về mình.",
+        "Dùng vous với giám khảo, động từ đuôi -ez.",
+        "Lên giọng ở cuối câu hỏi không có từ để hỏi.",
+        "Có ít nhất hai kiểu hỏi khác nhau."
+      ]
+    },
+    {
+      "title": "Partie 3 : dialogue simulé",
+      "minutes": 2,
+      "instruction": "Vous êtes au marché, en France. Vous voulez préparer un repas pour des amis. Vous demandez les prix, vous choisissez trois produits et vous payez. L'examinateur joue le rôle du vendeur.",
+      "help": "Anh đang ở chợ tại Pháp, cần mua đồ nấu một bữa mời bạn. Anh hỏi giá, chọn ba món rồi trả tiền. Giám khảo đóng vai người bán. Trong phòng thi thường có hình món hàng và hình tờ tiền để dùng.",
+      "prompts": ["Tomates : 3 € le kilo", "Pommes : 2 € le kilo", "Poulet : 9 €", "Fromage : 5 €", "Pain : 1 €", "Vous avez un billet de 20 €."],
+      "sample": [
+        { "who": "Examinateur", "text": "Bonjour monsieur ! Vous désirez ?" },
+        { "who": "Candidat", "text": "Bonjour madame. Je voudrais des tomates, s'il vous plaît. C'est combien ?" },
+        { "who": "Examinateur", "text": "Trois euros le kilo. Vous en voulez combien ?" },
+        { "who": "Candidat", "text": "Un kilo, s'il vous plaît. Et le poulet, il coûte combien ?" },
+        { "who": "Examinateur", "text": "Neuf euros." },
+        { "who": "Candidat", "text": "D'accord, je prends un poulet. Vous avez du fromage ?" },
+        { "who": "Examinateur", "text": "Oui, bien sûr. Ce fromage coûte cinq euros." },
+        { "who": "Candidat", "text": "Très bien, je le prends. Ça fait combien ?" },
+        { "who": "Examinateur", "text": "Alors, un kilo de tomates, un poulet et un fromage : ça fait dix-sept euros." },
+        { "who": "Candidat", "text": "Voilà vingt euros." },
+        { "who": "Examinateur", "text": "Merci. Et voici trois euros." },
+        { "who": "Candidat", "text": "Merci beaucoup. Bonne journée, madame !" },
+        { "who": "Examinateur", "text": "Au revoir, monsieur !" }
+      ],
+      "notes": [
+        "Mua hàng thì nói je voudrais, lịch sự hơn je veux, kèm s'il vous plaît.",
+        "Hỏi giá một món: Il coûte combien ? hoặc C'est combien ? Hỏi tổng tiền: Ça fait combien ?",
+        "Sau un kilo chỉ dùng de, không dùng des: un kilo de tomates.",
+        "“Je prends…” là câu chốt mua. “Je le prends” là tôi lấy cái đó, khi món hàng vừa được nhắc tới."
+      ],
+      "checklist": [
+        "Chào lúc đầu, cảm ơn và chào tạm biệt lúc cuối.",
+        "Hỏi giá ít nhất hai lần.",
+        "Mua đủ ba món.",
+        "Hỏi tổng tiền và trả tiền, nói rõ số.",
+        "Dùng je voudrais và s'il vous plaît."
+      ]
+    }
+  ]
+}

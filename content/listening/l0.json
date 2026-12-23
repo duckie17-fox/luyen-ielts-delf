@@ -1,0 +1,204 @@
+{
+  "id": "l0",
+  "title": "Test đầu vào: Nghe",
+  "parts": [
+    {
+      "title": "Part 1",
+      "topic": "Đăng ký khóa học",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "gap",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "limit": 1,
+          "number": true,
+          "title": "Hillside Pottery: beginners' course",
+          "lines": [
+            "Name: Laura {1}",
+            "**The course**",
+            "Date of first class: {2} May",
+            "Class finishes at: {3} p.m.",
+            "Maximum number of students: {4}",
+            "Price if paid this month: £{5}",
+            "**Before the first class**",
+            "Students must buy their own {6}.",
+            "Each student should bring a {7}.",
+            "The studio is now behind the {8}.",
+            "**Other information**",
+            "Laura sometimes has pain in her {9}.",
+            "Laura first heard good things about the course from her {10}."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Part 2",
+      "topic": "Thảo luận dự án",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "n": 11,
+              "text": "What reason will the students give for choosing to study a hospital?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "There had been little previous research on hospitals."
+                },
+                {
+                  "key": "B",
+                  "text": "It was easier to gain access to a hospital than to an airport."
+                },
+                {
+                  "key": "C",
+                  "text": "Getting lost in a hospital can have more serious results."
+                }
+              ]
+            },
+            {
+              "n": 12,
+              "text": "What surprised both students about the visitors they interviewed?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "how many of them had lost their way"
+                },
+                {
+                  "key": "B",
+                  "text": "how few of them blamed the hospital"
+                },
+                {
+                  "key": "C",
+                  "text": "how rarely they asked staff for help"
+                }
+              ]
+            },
+            {
+              "n": 13,
+              "text": "What do the students agree was the main weakness of their observations?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "They were made at times when visitors received extra help."
+                },
+                {
+                  "key": "B",
+                  "text": "They involved too small a number of visitors."
+                },
+                {
+                  "key": "C",
+                  "text": "They were affected by visitors realising they were being watched."
+                }
+              ]
+            },
+            {
+              "n": 14,
+              "text": "What did the students find out about the coloured lines on the floor?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Most visitors fail to notice them."
+                },
+                {
+                  "key": "B",
+                  "text": "They stop being useful at the point where routes separate."
+                },
+                {
+                  "key": "C",
+                  "text": "Visitors find some of the colours hard to tell apart."
+                }
+              ]
+            },
+            {
+              "n": 15,
+              "text": "What does Maya suggest about the article by Hartley?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Its findings have been overtaken by more recent work."
+                },
+                {
+                  "key": "B",
+                  "text": "It is based on too few buildings to be worth including."
+                },
+                {
+                  "key": "C",
+                  "text": "Its claims are more limited than people tend to think."
+                }
+              ]
+            },
+            {
+              "n": 16,
+              "text": "How will the students begin their presentation?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "by giving the audience something to do"
+                },
+                {
+                  "key": "B",
+                  "text": "by showing a film of a visitor"
+                },
+                {
+                  "key": "C",
+                  "text": "by presenting some statistics"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "instruction": "What do the students say about each of the following proposals? Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 17–20.",
+          "options": [
+            {
+              "key": "A",
+              "text": "It would be expensive to keep up to date."
+            },
+            {
+              "key": "B",
+              "text": "It is likely to be opposed by staff."
+            },
+            {
+              "key": "C",
+              "text": "It would fail to help those with the greatest need."
+            },
+            {
+              "key": "D",
+              "text": "It has had disappointing results elsewhere."
+            },
+            {
+              "key": "E",
+              "text": "It would confuse regular visitors."
+            },
+            {
+              "key": "F",
+              "text": "It should be tried out on a small scale first."
+            }
+          ],
+          "items": [
+            {
+              "n": 17,
+              "text": "a phone app"
+            },
+            {
+              "n": 18,
+              "text": "simpler names for departments"
+            },
+            {
+              "n": 19,
+              "text": "volunteers in the evenings"
+            },
+            {
+              "n": 20,
+              "text": "large artworks at junctions"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

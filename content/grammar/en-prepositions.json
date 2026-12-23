@@ -1,0 +1,271 @@
+{
+  "id": "en-prepositions",
+  "lang": "en",
+  "level": "B2",
+  "title": "Giới từ hay sai trong bài thi",
+  "summary": "Học xong anh dùng đúng giới từ với số liệu, thời gian và các danh từ, động từ quen thuộc của Task 1 và Task 2.",
+  "rules": [
+    {
+      "title": "Số liệu: in, of, by, to, at",
+      "body": "Danh từ increase/fall/change đi với in + thứ thay đổi, of + mức thay đổi. Động từ rise/fall đi với by + mức thay đổi, to + con số cuối cùng. Số liệu đứng yên hoặc chạm đỉnh thì dùng at: stand at, remain at, peak at.",
+      "examples": [
+        {
+          "text": "There was a rise of 8% in exports.",
+          "meaning": "Xuất khẩu tăng 8%."
+        },
+        {
+          "text": "Coffee sales fell by 200 tonnes, to 900 tonnes, and then remained at that level.",
+          "meaning": "Lượng cà phê bán ra giảm 200 tấn, còn 900 tấn, rồi giữ nguyên ở mức đó."
+        }
+      ]
+    },
+    {
+      "title": "Thời gian: in, on, at, by, over",
+      "body": "In cho năm, tháng, thập kỷ; on cho ngày; at cho giờ và at the end of, at the beginning of. By 2030 nghĩa là \"muộn nhất là tới 2030\". Over the period dùng để nói suốt giai đoạn. Between đi với and, from đi với to.",
+      "examples": [
+        {
+          "text": "At the beginning of the period, few homes had internet access.",
+          "meaning": "Đầu giai đoạn này, rất ít nhà có internet."
+        },
+        {
+          "text": "By 2040, most new cars will be electric.",
+          "meaning": "Tới năm 2040, phần lớn ô tô mới sẽ chạy điện."
+        }
+      ]
+    },
+    {
+      "title": "Danh từ + giới từ cố định",
+      "body": "Học theo cụm: reason for, demand for, need for; impact on, effect on; solution to, access to, damage to; cause of, lack of, advantage of; increase in; relationship between. Những cụm này xuất hiện ở gần như mọi bài Task 2.",
+      "examples": [
+        {
+          "text": "Advertising has a powerful effect on young children.",
+          "meaning": "Quảng cáo tác động mạnh tới trẻ nhỏ."
+        },
+        {
+          "text": "Poor diet is a common cause of heart disease.",
+          "meaning": "Ăn uống kém là một nguyên nhân thường gặp của bệnh tim."
+        }
+      ]
+    },
+    {
+      "title": "Động từ đi thẳng với tân ngữ, không cần giới từ",
+      "body": "Discuss, mention, emphasise, face, affect, reach, enter, contact, lack (động từ) không có giới từ theo sau. Danh từ tương ứng thì có: discuss the plan nhưng a discussion about the plan; lack water nhưng a lack of water.",
+      "examples": [
+        {
+          "text": "Local residents discussed the plan for hours.",
+          "meaning": "Người dân địa phương bàn về kế hoạch này suốt nhiều giờ."
+        },
+        {
+          "text": "Many elderly people face serious financial problems.",
+          "meaning": "Nhiều người cao tuổi đối mặt với khó khăn tài chính nghiêm trọng."
+        }
+      ]
+    },
+    {
+      "title": "Động từ và tính từ + giới từ cố định",
+      "body": "Depend on, focus on, spend money on, contribute to, participate in, be responsible for, be different from. Chú ý cặp ngược nhau: result in + kết quả, result from + nguyên nhân.",
+      "examples": [
+        {
+          "text": "A child's success depends on support at home.",
+          "meaning": "Thành công của một đứa trẻ phụ thuộc vào sự hỗ trợ ở nhà."
+        },
+        {
+          "text": "Governments should spend more money on preventive healthcare.",
+          "meaning": "Chính phủ nên chi nhiều tiền hơn cho y tế dự phòng."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "This essay will discuss about the causes of obesity.",
+      "right": "This essay will discuss the causes of obesity.",
+      "why": "Dịch từ \"thảo luận về\". Discuss đi thẳng với tân ngữ, chỉ talk và discussion mới cần about."
+    },
+    {
+      "wrong": "The main reason of this trend is cheap travel.",
+      "right": "The main reason for this trend is cheap travel.",
+      "why": "\"Lý do của\" làm anh nghĩ tới of. Cause đi với of, còn reason đi với for."
+    },
+    {
+      "wrong": "There was an increase of tourists in 2018.",
+      "right": "There was an increase in tourists in 2018.",
+      "why": "In chỉ thứ tăng lên, of chỉ mức tăng: an increase of 20%."
+    },
+    {
+      "wrong": "Tourism has a negative impact to local culture.",
+      "right": "Tourism has a negative impact on local culture.",
+      "why": "\"Tác động đến\" không dịch thành to. Impact, effect và influence đi với on."
+    },
+    {
+      "wrong": "Many villages lack of clean water.",
+      "right": "Many villages lack clean water.",
+      "why": "Lack ở đây là động từ nên không có of. Of chỉ dùng với danh từ: a lack of clean water."
+    },
+    {
+      "wrong": "In the end of 2015, the figure was 40%.",
+      "right": "At the end of 2015, the figure was 40%.",
+      "why": "Chỉ một thời điểm thì dùng at the end of. In the end nghĩa là \"rốt cuộc\", không có of theo sau."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "The company opened its first store ___ 2003.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "to"
+      ],
+      "answer": [
+        "in"
+      ],
+      "why": "Năm đi với in. On dùng cho ngày, at cho giờ, to chỉ điểm kết thúc của một khoảng."
+    },
+    {
+      "type": "fix",
+      "prompt": "We need to discuss about this problem in class.",
+      "answer": [
+        "We need to discuss this problem in class.",
+        "We need to talk about this problem in class.",
+        "We need to have a discussion about this problem in class."
+      ],
+      "why": "Discuss đi thẳng với tân ngữ nên bỏ about. Muốn giữ about thì đổi sang talk."
+    },
+    {
+      "type": "choice",
+      "prompt": "What is the main reason ___ the decline in birth rates?",
+      "options": [
+        "of",
+        "to",
+        "for",
+        "with"
+      ],
+      "answer": [
+        "for"
+      ],
+      "why": "Reason đi với for. Of đi với cause (the cause of), còn to và with không đi với reason."
+    },
+    {
+      "type": "fill",
+      "prompt": "The unemployment rate stood ___ (giới từ có 2 chữ cái) 5% in January.",
+      "answer": [
+        "at"
+      ],
+      "why": "Số liệu đứng ở một mức thì dùng at: stand at, remain at. By chỉ mức thay đổi, to chỉ mức cuối của một lần tăng giảm."
+    },
+    {
+      "type": "choice",
+      "prompt": "The number of visitors rose ___ 10,000, from 40,000 to 50,000.",
+      "options": [
+        "to",
+        "by",
+        "at",
+        "with"
+      ],
+      "answer": [
+        "by"
+      ],
+      "why": "10.000 là mức chênh lệch nên dùng by. To phải đi với con số cuối là 50.000; at và with không chỉ mức tăng."
+    },
+    {
+      "type": "fix",
+      "prompt": "Social media has a strong impact to teenagers' self-esteem.",
+      "answer": [
+        "Social media has a strong impact on teenagers' self-esteem.",
+        "Social media has a strong impact upon teenagers' self-esteem."
+      ],
+      "why": "Impact đi với on (upon trang trọng hơn). To là do dịch thẳng từ \"tác động đến\"."
+    },
+    {
+      "type": "fill",
+      "prompt": "There was a sharp increase ___ (giới từ) the price of rice after the floods.",
+      "answer": [
+        "in"
+      ],
+      "why": "The price of rice là thứ tăng lên nên dùng in. Of chỉ đi với con số, như an increase of 12%."
+    },
+    {
+      "type": "choice",
+      "prompt": "Heavy snow resulted ___ the cancellation of several flights.",
+      "options": [
+        "from",
+        "to",
+        "on",
+        "in"
+      ],
+      "answer": [
+        "in"
+      ],
+      "why": "Chuyến bay bị hủy là kết quả nên dùng result in. Result from đi với nguyên nhân, câu sẽ thành tuyết rơi vì hủy chuyến; to và on không đi với result."
+    },
+    {
+      "type": "fix",
+      "prompt": "By the end of the decade, sales had reached to 2 million units.",
+      "answer": [
+        "By the end of the decade, sales had reached 2 million units.",
+        "By the end of the decade, sales had risen to 2 million units.",
+        "By the end of the decade, sales had increased to 2 million units.",
+        "By the end of the decade, sales had grown to 2 million units.",
+        "By the end of the decade, sales had climbed to 2 million units.",
+        "By the end of the decade, sales had gone up to 2 million units.",
+        "By the end of the decade, sales had amounted to 2 million units."
+      ],
+      "why": "Reach đã có nghĩa \"đạt tới\" nên không cần to. Muốn giữ to thì dùng rise, increase, grow hoặc climb."
+    },
+    {
+      "type": "fill",
+      "prompt": "People in remote villages often have no access ___ (giới từ) clean water.",
+      "answer": [
+        "to"
+      ],
+      "why": "Danh từ access luôn đi với to. Động từ access thì không cần giới từ: access clean water."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "The number of cyclists rose by 15% last year.",
+      "cue": "Dùng danh từ increase, bắt đầu: There was a 15%",
+      "answer": [
+        "There was a 15% increase in the number of cyclists last year.",
+        "There was a 15% increase in cyclists last year.",
+        "There was a 15% increase in cyclist numbers last year.",
+        "There was a 15% increase last year in the number of cyclists."
+      ],
+      "why": "Khi đổi động từ sang danh từ increase, thứ tăng lên đi với in. By bị bỏ vì con số đã đứng trước danh từ."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Car exhaust fumes cause many breathing problems.",
+      "cue": "Bắt đầu: Many breathing problems result",
+      "answer": [
+        "Many breathing problems result from car exhaust fumes."
+      ],
+      "why": "Chủ ngữ giờ là kết quả, phần sau là nguyên nhân nên dùng result from. Result in sẽ đảo ngược quan hệ nhân quả."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "The population grew from 2 million ___ 3.5 million between 1990 and 2010.",
+      "options": [
+        "by",
+        "to",
+        "at",
+        "in"
+      ],
+      "answer": [
+        "to"
+      ],
+      "why": "From đi với to để chỉ điểm đầu và điểm cuối. By chỉ mức chênh lệch (1,5 triệu); at và in không chỉ con số cuối."
+    },
+    {
+      "type": "fill",
+      "prompt": "The demand ___ (giới từ) skilled nurses has grown faster than expected.",
+      "answer": [
+        "for"
+      ],
+      "why": "Danh từ demand đi với for. Demand of là do dịch từ \"nhu cầu của\"."
+    }
+  ]
+}

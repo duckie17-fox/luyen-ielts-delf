@@ -1,0 +1,17 @@
+{
+  "1": { "accept": ["vendredi"], "evidence": "Ton train arrive vendredi à 18 h 10", "why": "Tàu của Linh tới thứ Sáu lúc 18h10. Cuối thư Thomas cũng viết “À vendredi !”." },
+  "2": { "accept": ["C"], "evidence": "ma sœur Julie vient te chercher à la gare", "why": "Julie là em gái (hoặc chị gái) của Thomas. Thomas còn đi làm tới 19 giờ nên không ra ga." },
+  "3": { "accept": ["A"], "evidence": "Samedi matin, on va au marché", "why": "Sáng thứ Bảy đi chợ. Ăn ở nhà bố mẹ Thomas là Chủ nhật." },
+  "4": { "accept": ["A"], "evidence": "N'oublie pas ton manteau : il fait froid à Lille !", "why": "Vrai. “N'oublie pas ton manteau” là đừng quên áo khoác, tức một món đồ ấm (vêtement chaud)." },
+  "5": { "accept": ["A"], "evidence": "tu ne manges pas de viande", "why": "Linh không ăn thịt nên mẹ Thomas nấu cá với rau. Sau “ne… pas”, de la viande đổi thành de viande." },
+  "6": { "accept": ["B"], "evidence": "Cours de français pour adultes", "why": "Lớp dành cho người lớn. Quảng cáo ghi rõ không có lớp cho trẻ em." },
+  "7": { "accept": ["B"], "evidence": "Cours du soir : mardi et jeudi, de 18 h 30 à 20 h 30. Niveau : débutant.", "why": "Nam mới học và bận tới 17 giờ. Lớp sáng trùng giờ làm, lớp thứ Bảy không nhận người mới học (débutant)." },
+  "8": { "accept": ["60"], "evidence": "Prix pour les étudiants : 60 euros par mois", "why": "Lan là sinh viên nên trả 60 euro. 90 là giá thường, 25 là giá cuốn sách." },
+  "9": { "accept": ["B"], "evidence": "Le premier cours est gratuit !", "why": "Faux. Buổi đầu miễn phí (gratuit). 25 euro là giá sách." },
+  "10": { "accept": ["A"], "evidence": "venez au bureau avec une photo et votre passeport", "why": "Phải tới tận văn phòng. “Pas d'inscription par téléphone ou par e-mail” loại hai cách còn lại." },
+  "11": { "accept": ["C"], "evidence": "Je fais une fête chez moi le samedi 16 juin", "why": "Tiệc vào ngày 16. Ngày 14 là đúng ngày sinh nhật, ngày 10 là hạn trả lời." },
+  "12": { "accept": ["Parc"], "evidence": "J'habite maintenant au 8, rue du Parc", "why": "Địa chỉ mới là 8, rue du Parc. “Maintenant” cho biết đây là chỗ ở hiện nay." },
+  "13": { "accept": ["B"], "evidence": "mon frère Lucas fait le gâteau", "why": "Lucas làm bánh, Claire nấu bữa ăn, Nadia chọn nhạc." },
+  "14": { "accept": ["A"], "evidence": "Vous pouvez apporter des boissons", "why": "Khách có thể mang đồ uống. Bánh đã có Lucas làm, còn quà thì Claire không nhận (Pas de cadeau)." },
+  "15": { "accept": ["B"], "evidence": "Répondez-moi par e-mail avant le 10 juin", "why": "Claire muốn trả lời qua email và dặn đừng gọi điện: “Ne téléphonez pas”." }
+}

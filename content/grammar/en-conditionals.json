@@ -1,0 +1,264 @@
+{
+  "id": "en-conditionals",
+  "lang": "en",
+  "level": "B2",
+  "title": "Câu điều kiện: loại 0, 1, 2, 3 và hỗn hợp",
+  "summary": "Học xong anh nêu được hệ quả, giả định và tiếc nuối đúng thì, không còn lẫn will/would trong mệnh đề if.",
+  "rules": [
+    {
+      "title": "Loại 0 và loại 1: chuyện có thật hoặc có thể xảy ra",
+      "body": "Nói quy luật luôn đúng thì cả hai vế dùng hiện tại đơn (loại 0). Nói hệ quả có thể xảy ra trong tương lai thì if + hiện tại đơn, vế chính dùng will, can hoặc may (loại 1). Đây là loại anh dùng nhiều nhất khi nêu hệ quả trong Task 2.",
+      "examples": [
+        {
+          "text": "If people sleep badly, they concentrate less.",
+          "meaning": "Nếu ngủ không ngon thì người ta kém tập trung hơn."
+        },
+        {
+          "text": "If the city builds more cycle lanes, fewer residents will drive to work.",
+          "meaning": "Nếu thành phố xây thêm làn xe đạp, sẽ có ít người dân lái xe đi làm hơn."
+        }
+      ]
+    },
+    {
+      "title": "Loại 2: giả định trái với hiện tại hoặc khó xảy ra",
+      "body": "If + quá khứ đơn, vế chính dùng would/could/might + động từ nguyên mẫu. Thì quá khứ ở đây không nói về quá khứ, nó báo rằng đây chỉ là giả định. Dùng khi đưa ra đề xuất khó thành hiện thực hoặc trả lời câu hỏi \"What would happen if...?\" ở Speaking Part 3. Văn viết trang trọng dùng were cho mọi ngôi.",
+      "examples": [
+        {
+          "text": "If public transport were free, many commuters would leave their cars at home.",
+          "meaning": "Nếu giao thông công cộng miễn phí, nhiều người đi làm sẽ để xe ở nhà."
+        },
+        {
+          "text": "If I had more free time, I would learn to play the guitar.",
+          "meaning": "Nếu có nhiều thời gian rảnh hơn, tôi sẽ học chơi ghi-ta."
+        }
+      ]
+    },
+    {
+      "title": "Loại 3 và hỗn hợp: chuyện quá khứ đã không xảy ra",
+      "body": "If + had + V3, vế chính dùng would have + V3 khi hệ quả cũng nằm trong quá khứ. Nếu hệ quả còn kéo dài tới bây giờ (có now, today) thì vế chính dùng would + động từ nguyên mẫu, gọi là loại hỗn hợp.",
+      "examples": [
+        {
+          "text": "If the factory had treated its waste, the river would not have been polluted.",
+          "meaning": "Nếu nhà máy đã xử lý chất thải thì con sông đã không bị ô nhiễm."
+        },
+        {
+          "text": "If I had studied abroad, my English would be much better now.",
+          "meaning": "Nếu ngày trước đi du học thì giờ tiếng Anh của tôi đã khá hơn nhiều."
+        }
+      ]
+    },
+    {
+      "title": "Unless, provided that, as long as",
+      "body": "Unless nghĩa là \"trừ khi\", bản thân nó đã phủ định nên không thêm not. Provided that và as long as nghĩa là \"miễn là\", dùng khi anh đồng ý nhưng kèm điều kiện. Sau cả ba, nói về tương lai vẫn dùng hiện tại đơn.",
+      "examples": [
+        {
+          "text": "Unless governments act soon, air quality will continue to decline.",
+          "meaning": "Trừ khi các chính phủ sớm hành động, chất lượng không khí sẽ tiếp tục giảm."
+        },
+        {
+          "text": "Remote work can be productive provided that employees have a quiet space.",
+          "meaning": "Làm việc từ xa có thể hiệu quả, miễn là nhân viên có chỗ yên tĩnh."
+        }
+      ]
+    },
+    {
+      "title": "Không đặt will/would trong mệnh đề if",
+      "body": "Khi nêu điều kiện, will và would chỉ nằm ở vế chính. Vế if mang thì hiện tại, quá khứ đơn hoặc had + V3 tùy loại. Vế if đứng trước thì có dấu phẩy, đứng sau thì không cần.",
+      "examples": [
+        {
+          "text": "Traffic will get worse if car ownership keeps rising.",
+          "meaning": "Giao thông sẽ tệ hơn nếu lượng người sở hữu ô tô tiếp tục tăng."
+        },
+        {
+          "text": "If schools taught cooking, children would eat more healthily.",
+          "meaning": "Nếu trường học dạy nấu ăn, trẻ em sẽ ăn uống lành mạnh hơn."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "If the government will invest more in schools, results will improve.",
+      "right": "If the government invests more in schools, results will improve.",
+      "why": "Tiếng Việt nói \"nếu chính phủ sẽ đầu tư\" cũng được, còn tiếng Anh thì vế if nói về tương lai vẫn dùng hiện tại đơn."
+    },
+    {
+      "wrong": "If I would have more money, I would travel more.",
+      "right": "If I had more money, I would travel more.",
+      "why": "Would chỉ ở vế chính. Vế if của loại 2 dùng quá khứ đơn."
+    },
+    {
+      "wrong": "Unless students do not practise, they will not improve.",
+      "right": "Unless students practise, they will not improve.",
+      "why": "Unless đã là \"nếu không\". Thêm not thành phủ định hai lần, câu bị ngược nghĩa."
+    },
+    {
+      "wrong": "If I knew about the course earlier, I would have joined it.",
+      "right": "If I had known about the course earlier, I would have joined it.",
+      "why": "Tiếng Việt không chia thì nên dễ quên lùi thêm một bậc. Chuyện đã qua rồi thì vế if phải là had + V3."
+    },
+    {
+      "wrong": "If pollution increases, so people will get sick.",
+      "right": "If pollution increases, people will get sick.",
+      "why": "Ảnh hưởng của cặp \"nếu... thì...\". Tiếng Anh đã có if thì không thêm so ở vế sau."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "If the temperature ___ below zero, water freezes.",
+      "options": [
+        "falls",
+        "will fall",
+        "would fall",
+        "falling"
+      ],
+      "answer": [
+        "falls"
+      ],
+      "why": "Đây là quy luật tự nhiên (loại 0) nên cả hai vế dùng hiện tại đơn. Will fall và would fall sai vì vế if không chứa will/would; falling không phải động từ chia."
+    },
+    {
+      "type": "fill",
+      "prompt": "If every household ___ (plant) one tree, the streets will be cooler in summer.",
+      "answer": [
+        "plants"
+      ],
+      "why": "Vế chính có will nên đây là loại 1, vế if dùng hiện tại đơn. Every household là số ít nên thêm -s."
+    },
+    {
+      "type": "choice",
+      "prompt": "Many students will struggle to pay their rent ___ the university offers cheaper rooms.",
+      "options": [
+        "provided that",
+        "as long as",
+        "unless",
+        "because"
+      ],
+      "answer": [
+        "unless"
+      ],
+      "why": "Nghĩa là \"trừ khi trường có phòng rẻ hơn\". Provided that và as long as (miễn là) hay because (bởi vì) đều làm câu ngược lý: phòng rẻ hơn thì sinh viên không thể vì thế mà khó khăn hơn."
+    },
+    {
+      "type": "fill",
+      "prompt": "If I ___ (be) the mayor, I would spend less on new roads.",
+      "answer": [
+        "were",
+        "was"
+      ],
+      "why": "Giả định trái với hiện tại nên dùng loại 2: vế if ở quá khứ đơn. Were trang trọng hơn và nên dùng trong bài viết, was chấp nhận được khi nói."
+    },
+    {
+      "type": "fix",
+      "prompt": "If the price of petrol will rise again, more people will take the bus.",
+      "answer": [
+        "If the price of petrol rises again, more people will take the bus.",
+        "If the price of petrol should rise again, more people will take the bus.",
+        "If the price of petrol rose again, more people would take the bus."
+      ],
+      "why": "Vế if của loại 1 dùng hiện tại đơn dù nói về tương lai. Will chỉ ở vế chính."
+    },
+    {
+      "type": "choice",
+      "prompt": "If the company ___ its staff before the launch last May, the accident would not have happened.",
+      "options": [
+        "would have trained",
+        "has trained",
+        "trains",
+        "had trained"
+      ],
+      "answer": [
+        "had trained"
+      ],
+      "why": "Chuyện của tháng Năm năm ngoái đã không xảy ra nên dùng loại 3: if + had + V3. Would have trained sai vì vế if không chứa would; has trained và trains nói về hiện tại."
+    },
+    {
+      "type": "fix",
+      "prompt": "Unless people do not change their habits, the problem of waste will get worse.",
+      "answer": [
+        "Unless people change their habits, the problem of waste will get worse.",
+        "If people do not change their habits, the problem of waste will get worse.",
+        "If people don't change their habits, the problem of waste will get worse."
+      ],
+      "why": "Unless đã mang nghĩa phủ định nên bỏ do not, hoặc giữ do not và đổi unless thành if."
+    },
+    {
+      "type": "fill",
+      "prompt": "The event would have attracted more visitors if the organisers ___ (advertise) it earlier.",
+      "answer": [
+        "had advertised"
+      ],
+      "why": "Vế chính là would have + V3, tức loại 3, nên vế if dùng had + V3. Would have advertised sai vì would không nằm trong vế if."
+    },
+    {
+      "type": "fix",
+      "prompt": "If working hours were shorter, employees will have more time for their families.",
+      "answer": [
+        "If working hours were shorter, employees would have more time for their families.",
+        "If working hours were shorter, employees could have more time for their families.",
+        "If working hours were shorter, employees might have more time for their families.",
+        "If working hours are shorter, employees will have more time for their families."
+      ],
+      "why": "Were báo giả định loại 2 nên vế chính phải là would (hoặc could, might). Cách khác là đưa cả câu về loại 1: are và will. Không trộn hai loại."
+    },
+    {
+      "type": "choice",
+      "prompt": "If my parents had not moved to the city in 2005, I ___ in a small village now.",
+      "options": [
+        "would be living",
+        "would have lived",
+        "will live",
+        "had lived"
+      ],
+      "answer": [
+        "would be living"
+      ],
+      "why": "Điều kiện ở quá khứ nhưng hệ quả ở hiện tại (now) nên dùng loại hỗn hợp: would + nguyên mẫu. Would have lived chỉ hệ quả trong quá khứ, không đi với now; will live không dùng cho giả định; had lived chỉ nằm ở vế if."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "The school did not have enough funding, so it closed the library.",
+      "cue": "Dùng câu điều kiện loại 3 với would, giữ động từ close, bắt đầu: If the school had had enough funding, it",
+      "answer": [
+        "If the school had had enough funding, it would not have closed the library.",
+        "If the school had had enough funding, it wouldn't have closed the library."
+      ],
+      "why": "Hai việc đều đã xảy ra trong quá khứ nên giả định ngược lại dùng had + V3 và would have + V3. Việc đóng cửa là có thật nên vế chính phải phủ định, và so được bỏ đi."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "You can borrow the equipment, but you must return it by Friday.",
+      "cue": "Nối hai vế bằng provided that, giữ chủ ngữ you, bắt đầu: You can borrow",
+      "answer": [
+        "You can borrow the equipment provided that you return it by Friday.",
+        "You can borrow the equipment, provided that you return it by Friday."
+      ],
+      "why": "Provided that đã mang nghĩa điều kiện bắt buộc nên bỏ but và must; động từ sau nó ở hiện tại đơn, không dùng will return."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "If more people ___ from home, there would be less traffic in the city centre.",
+      "options": [
+        "work",
+        "will work",
+        "worked",
+        "would work"
+      ],
+      "answer": [
+        "worked"
+      ],
+      "why": "Vế chính có would be nên đây là loại 2, vế if dùng quá khứ đơn. Work thuộc loại 1; will work và would work không nằm trong vế if."
+    },
+    {
+      "type": "fill",
+      "prompt": "If the government ___ (invest) in solar energy ten years ago, electricity would be cheaper today.",
+      "answer": [
+        "had invested"
+      ],
+      "why": "Điều kiện nằm trong quá khứ (ten years ago) nên dùng had + V3. Hệ quả ở hiện tại (today) nên vế chính là would be: loại hỗn hợp."
+    }
+  ]
+}

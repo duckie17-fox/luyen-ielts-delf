@@ -1,0 +1,243 @@
+{
+  "id": "fr-connectors",
+  "lang": "fr",
+  "level": "A2",
+  "title": "Từ nối và câu có si",
+  "summary": "Nói được lý do, kết quả, trái ngược, mục đích và điều kiện trong một câu trọn vẹn.",
+  "rules": [
+    {
+      "title": "Lý do: parce que và comme",
+      "body": "parce que thường đứng giữa câu, dùng để trả lời pourquoi. comme đứng đầu câu, khi muốn nêu lý do trước. parce que thành parce qu' trước nguyên âm.",
+      "examples": [
+        {
+          "text": "Je reste ici parce que je suis fatigué.",
+          "meaning": "Tôi ở lại đây vì tôi mệt."
+        },
+        {
+          "text": "Comme il est tard, je rentre.",
+          "meaning": "Vì đã muộn nên tôi về."
+        }
+      ]
+    },
+    {
+      "title": "Kết quả và trái ngược: donc, mais",
+      "body": "donc nêu kết quả (nên, vì vậy), mais nêu điều trái ngược (nhưng). Tiếng Việt nói \"vì … nên …\", \"tuy … nhưng …\" đủ cặp, tiếng Pháp chỉ dùng một từ nối.",
+      "examples": [
+        {
+          "text": "Il pleut, donc je prends le bus.",
+          "meaning": "Trời mưa nên tôi đi xe buýt."
+        },
+        {
+          "text": "C'est cher, mais c'est bon.",
+          "meaning": "Đắt nhưng ngon."
+        }
+      ]
+    },
+    {
+      "title": "Mục đích: pour + nguyên thể",
+      "body": "Dùng khi hai việc có cùng một chủ ngữ, nghĩa là \"để\". Phủ định thì đặt cả ne pas trước nguyên thể: pour ne pas + động từ.",
+      "examples": [
+        {
+          "text": "Je travaille pour gagner de l'argent.",
+          "meaning": "Tôi làm việc để kiếm tiền."
+        },
+        {
+          "text": "Il court pour ne pas être en retard.",
+          "meaning": "Anh ấy chạy để không bị muộn."
+        }
+      ]
+    },
+    {
+      "title": "Điều kiện: si + hiện tại",
+      "body": "Nói về điều có thể xảy ra: si + hiện tại, vế kia dùng futur, hiện tại hoặc mệnh lệnh. Không dùng futur ngay sau si nghĩa là \"nếu\", giống if trong tiếng Anh; si + il thành s'il, nhưng si elle giữ nguyên.",
+      "examples": [
+        {
+          "text": "Si tu viens, je serai content.",
+          "meaning": "Nếu em đến, anh sẽ vui."
+        },
+        {
+          "text": "S'il fait froid, ferme la fenêtre.",
+          "meaning": "Nếu trời lạnh thì đóng cửa sổ lại."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Comme je suis malade, donc je reste chez moi.",
+      "right": "Comme je suis malade, je reste chez moi.",
+      "why": "\"Vì … nên …\" trong tiếng Pháp chỉ cần một từ nối."
+    },
+    {
+      "wrong": "Si je serai riche, je voyagerai.",
+      "right": "Si je suis riche, je voyagerai.",
+      "why": "Sau si nghĩa là \"nếu\" dùng hiện tại, không dùng futur."
+    },
+    {
+      "wrong": "J'étudie pour je trouve un travail.",
+      "right": "J'étudie pour trouver un travail.",
+      "why": "Cùng chủ ngữ thì sau pour là động từ nguyên thể."
+    },
+    {
+      "wrong": "Je pars tôt pour n'être en retard.",
+      "right": "Je pars tôt pour ne pas être en retard.",
+      "why": "Phủ định nguyên thể phải đủ ne pas, đặt liền nhau trước động từ."
+    },
+    {
+      "wrong": "Si il pleut, je reste.",
+      "right": "S'il pleut, je reste.",
+      "why": "si rút gọn thành s' trước il và ils."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Je reste à la maison ___ je suis malade.",
+      "options": [
+        "parce que",
+        "donc",
+        "pour"
+      ],
+      "answer": [
+        "parce que"
+      ],
+      "why": "Bị ốm là lý do của việc ở nhà nên dùng parce que."
+    },
+    {
+      "type": "choice",
+      "prompt": "Il a beaucoup d'argent, ___ il n'est pas heureux.",
+      "options": [
+        "mais",
+        "comme",
+        "pour"
+      ],
+      "answer": [
+        "mais"
+      ],
+      "why": "Hai ý trái ngược nhau nên dùng mais."
+    },
+    {
+      "type": "choice",
+      "prompt": "J'apprends le français ___ travailler à Paris.",
+      "options": [
+        "pour",
+        "parce que",
+        "donc"
+      ],
+      "answer": [
+        "pour"
+      ],
+      "why": "Mục đích, cùng chủ ngữ, phía sau là nguyên thể nên dùng pour."
+    },
+    {
+      "type": "fill",
+      "prompt": "Le magasin est fermé, ___ nous ne pouvons pas acheter de pain. (từ nối chỉ kết quả, bốn chữ cái)",
+      "answer": [
+        "donc"
+      ],
+      "why": "Vế sau là kết quả của vế trước nên dùng donc."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ il pleuvait, nous avons pris un taxi.",
+      "options": [
+        "Comme",
+        "Donc",
+        "Pour"
+      ],
+      "answer": [
+        "Comme"
+      ],
+      "why": "Lý do đứng đầu câu thì dùng comme."
+    },
+    {
+      "type": "fill",
+      "prompt": "Si tu ___ (avoir) le temps ce soir, téléphone-moi.",
+      "answer": [
+        "as"
+      ],
+      "why": "Sau si nói về điều có thể xảy ra thì dùng hiện tại: tu as."
+    },
+    {
+      "type": "choice",
+      "prompt": "S'il ___ beau demain, nous irons à la plage.",
+      "options": [
+        "fait",
+        "fera",
+        "ferait"
+      ],
+      "answer": [
+        "fait"
+      ],
+      "why": "Sau si dùng hiện tại dù nói về ngày mai; futur chỉ nằm ở vế kia."
+    },
+    {
+      "type": "fill",
+      "prompt": "Si vous partez maintenant, vous ___ (arriver, futur simple) à l'heure.",
+      "answer": [
+        "arriverez"
+      ],
+      "why": "Vế chính của câu si + hiện tại dùng futur; vous có đuôi -ez."
+    },
+    {
+      "type": "fill",
+      "prompt": "Elle part tôt pour ___ en retard. (để không bị muộn: être ở dạng phủ định, ba từ)",
+      "answer": [
+        "ne pas être"
+      ],
+      "why": "Sau pour dùng nguyên thể; khi phủ định, ne pas đứng liền nhau trước động từ."
+    },
+    {
+      "type": "fix",
+      "prompt": "Si j'aurai de l'argent, j'achèterai une moto.",
+      "answer": [
+        "Si j'ai de l'argent, j'achèterai une moto.",
+        "Quand j'aurai de l'argent, j'achèterai une moto."
+      ],
+      "why": "Sau si không dùng futur mà dùng hiện tại."
+    },
+    {
+      "type": "fix",
+      "prompt": "Je vais au marché pour j'achète des fruits.",
+      "answer": [
+        "Je vais au marché pour acheter des fruits.",
+        "Je vais au marché et j'achète des fruits.",
+        "Je vais au marché acheter des fruits."
+      ],
+      "why": "Hai việc cùng chủ ngữ je nên sau pour dùng nguyên thể."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Je prends un parapluie parce qu'il pleut.",
+      "cue": "Nêu lý do trước: bắt đầu bằng Comme",
+      "answer": [
+        "Comme il pleut, je prends un parapluie.",
+        "Comme il pleut je prends un parapluie."
+      ],
+      "why": "comme đứng đầu câu để nêu lý do, vế kia theo sau và không thêm donc."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "S'il ___ demain, nous resterons à la maison.",
+      "options": [
+        "pleut",
+        "pleuvra",
+        "pleuvrait"
+      ],
+      "answer": [
+        "pleut"
+      ],
+      "why": "Sau si dùng hiện tại, dù nói về ngày mai."
+    },
+    {
+      "type": "fill",
+      "prompt": "J'ai faim, ___ je n'ai pas le temps de manger. (từ nối chỉ sự trái ngược, bốn chữ cái)",
+      "answer": [
+        "mais"
+      ],
+      "why": "Hai ý trái ngược nên dùng mais."
+    }
+  ]
+}

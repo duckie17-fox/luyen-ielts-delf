@@ -3,10 +3,18 @@
 import { revalidatePath } from "next/cache";
 import { requireSession } from "@/lib/auth";
 import { LESSONS, lessonItem } from "@/lib/lesson-list";
+import { findQuiz } from "@/lib/quiz/tests";
+import { partNumbers } from "@/lib/quiz/types";
 import { isResource } from "@/lib/resources";
 import type { FormState } from "./actions";
 
-const isItem = (id: string) => isResource(id) || LESSONS.some((lesson) => lessonItem(lesson.slug) === id);
+/** "bo-cau:l1:12": câu 12 của đề l1 bị bỏ khỏi điểm. */
+function isDroppable(id: string) {
+  const [, testId, n] = /^bo-cau:([a-z0-9-]+):(\d+)$/.exec(id) ?? [];
+  return findQuiz(testId ?? "")?.parts.some((part) => partNumbers(part).includes(Number(n))) ?? false;
+}
+const isItem = (id: string) =>
+  isResource(id) || LESSONS.some((lesson) => lessonItem(lesson.slug) === id) || isDroppable(id);
 
 async function save(item: string, patch: { done: boolean } | { note: string }) {
   const { supabase } = await requireSession();

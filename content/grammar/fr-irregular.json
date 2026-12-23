@@ -1,0 +1,260 @@
+{
+  "id": "fr-irregular",
+  "lang": "fr",
+  "level": "A1",
+  "title": "Động từ bất quy tắc hay gặp",
+  "summary": "Dùng được faire, prendre, pouvoir, vouloir, devoir, venir, finir ở hiện tại.",
+  "rules": [
+    {
+      "title": "faire: làm",
+      "body": "Je fais, tu fais, il/elle/on fait, nous faisons, vous faites, ils/elles font. Hai dạng dễ sai nhất là vous faites và ils font.",
+      "examples": [
+        {
+          "text": "Qu'est-ce que vous faites ?",
+          "meaning": "Anh làm gì?"
+        },
+        {
+          "text": "Ils font du sport.",
+          "meaning": "Họ chơi thể thao."
+        }
+      ]
+    },
+    {
+      "title": "prendre: cầm, đi (xe), ăn uống",
+      "body": "Je prends, tu prends, il/elle/on prend, nous prenons, vous prenez, ils/elles prennent. Apprendre (học) và comprendre (hiểu) chia y hệt.",
+      "examples": [
+        {
+          "text": "Je prends le bus.",
+          "meaning": "Tôi đi xe buýt."
+        },
+        {
+          "text": "Ils apprennent le français.",
+          "meaning": "Họ học tiếng Pháp."
+        }
+      ]
+    },
+    {
+      "title": "pouvoir, vouloir, devoir + nguyên mẫu",
+      "body": "Có thể: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent. Muốn: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent. Phải: je dois, tu dois, il doit, nous devons, vous devez, ils doivent. Động từ theo sau giữ nguyên mẫu.",
+      "examples": [
+        {
+          "text": "Je peux venir demain.",
+          "meaning": "Ngày mai tôi có thể tới."
+        },
+        {
+          "text": "Elle doit travailler.",
+          "meaning": "Cô ấy phải làm việc."
+        }
+      ]
+    },
+    {
+      "title": "venir: đến",
+      "body": "Je viens, tu viens, il/elle/on vient, nous venons, vous venez, ils/elles viennent. Venir de + nơi chốn nghĩa là đến từ.",
+      "examples": [
+        {
+          "text": "Je viens de Hanoï.",
+          "meaning": "Tôi đến từ Hà Nội."
+        }
+      ]
+    },
+    {
+      "title": "finir: xong, kết thúc",
+      "body": "Je finis, tu finis, il/elle/on finit, nous finissons, vous finissez, ils/elles finissent. Đây là nhóm -ir có quy tắc, choisir (chọn) chia giống vậy. Ba dạng số nhiều đều có -iss-.",
+      "examples": [
+        {
+          "text": "Le cours finit à midi.",
+          "meaning": "Lớp học kết thúc lúc 12 giờ trưa."
+        },
+        {
+          "text": "Nous finissons à dix-huit heures.",
+          "meaning": "Chúng tôi xong lúc 18 giờ."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Vous faisez du sport ?",
+      "right": "Vous faites du sport ?",
+      "why": "Với vous, faire chia là faites, không theo đuôi -ez."
+    },
+    {
+      "wrong": "Ils prendent le train.",
+      "right": "Ils prennent le train.",
+      "why": "Với ils, chữ d mất đi và n viết đôi: prennent."
+    },
+    {
+      "wrong": "Je peux parle français.",
+      "right": "Je peux parler français.",
+      "why": "Sau pouvoir, vouloir, devoir là động từ nguyên mẫu."
+    },
+    {
+      "wrong": "Elle dois partir.",
+      "right": "Elle doit partir.",
+      "why": "Với il, elle, đuôi là -t. Dois dùng với je và tu."
+    },
+    {
+      "wrong": "Nous finons à midi.",
+      "right": "Nous finissons à midi.",
+      "why": "Finir có thêm -iss- ở số nhiều."
+    },
+    {
+      "wrong": "Je veux à dormir.",
+      "right": "Je veux dormir.",
+      "why": "Đừng dịch chữ to của want to. Động từ nguyên mẫu theo ngay sau vouloir."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Vous ___ du sport ?",
+      "options": [
+        "faisez",
+        "faites",
+        "font",
+        "faire"
+      ],
+      "answer": [
+        "faites"
+      ],
+      "why": "Với vous, faire chia đặc biệt: faites."
+    },
+    {
+      "type": "fill",
+      "prompt": "Je ___ (prendre) le bus le matin.",
+      "answer": [
+        "prends"
+      ],
+      "why": "Với je, prendre chia là prends, giữ d và thêm s."
+    },
+    {
+      "type": "choice",
+      "prompt": "Tu ___ un café ?",
+      "options": [
+        "veut",
+        "voulez",
+        "veux",
+        "vouloir"
+      ],
+      "answer": [
+        "veux"
+      ],
+      "why": "Với tu, vouloir chia là veux, đuôi -x."
+    },
+    {
+      "type": "fill",
+      "prompt": "Elle ___ (devoir, thì hiện tại) travailler demain.",
+      "answer": [
+        "doit"
+      ],
+      "why": "Với elle, devoir chia là doit."
+    },
+    {
+      "type": "choice",
+      "prompt": "Nous ne ___ pas venir ce soir.",
+      "options": [
+        "pouvons",
+        "peuvent",
+        "pouvez",
+        "peux"
+      ],
+      "answer": [
+        "pouvons"
+      ],
+      "why": "Với nous, pouvoir chia là pouvons."
+    },
+    {
+      "type": "choice",
+      "prompt": "Il peut ___ français.",
+      "options": [
+        "parle",
+        "parlé",
+        "à parler",
+        "parler"
+      ],
+      "answer": [
+        "parler"
+      ],
+      "why": "Sau pouvoir là động từ nguyên mẫu, không thêm à."
+    },
+    {
+      "type": "fill",
+      "prompt": "Les enfants ___ (apprendre) le français à l'école.",
+      "answer": [
+        "apprennent"
+      ],
+      "why": "Apprendre chia như prendre. Với ils là apprennent, viết hai chữ n."
+    },
+    {
+      "type": "choice",
+      "prompt": "Mes amis ___ de Paris.",
+      "options": [
+        "vient",
+        "viennent",
+        "venons",
+        "venez"
+      ],
+      "answer": [
+        "viennent"
+      ],
+      "why": "Mes amis tương đương ils nên venir chia là viennent."
+    },
+    {
+      "type": "fill",
+      "prompt": "Nous ___ (finir) le travail à dix-huit heures.",
+      "answer": [
+        "finissons"
+      ],
+      "why": "Finir có -iss- ở số nhiều: nous finissons."
+    },
+    {
+      "type": "fix",
+      "prompt": "Ils faisent du sport.",
+      "answer": [
+        "Ils font du sport."
+      ],
+      "why": "Với ils, faire chia đặc biệt: font."
+    },
+    {
+      "type": "fix",
+      "prompt": "Je dois de partir maintenant.",
+      "answer": [
+        "Je dois partir maintenant."
+      ],
+      "why": "Sau devoir là động từ nguyên mẫu ngay, không có de."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Je veux apprendre le français.",
+      "cue": "Đổi chủ ngữ thành Ils",
+      "answer": [
+        "Ils veulent apprendre le français."
+      ],
+      "why": "Với ils, vouloir chia là veulent. Apprendre giữ nguyên mẫu."
+    }
+  ],
+  "placement": [
+    {
+      "type": "fill",
+      "prompt": "Nous ___ (prendre, thì hiện tại) le train.",
+      "answer": [
+        "prenons"
+      ],
+      "why": "Với nous, prendre mất chữ d: prenons."
+    },
+    {
+      "type": "choice",
+      "prompt": "Ils ___ sortir ce soir.",
+      "options": [
+        "voulent",
+        "veut",
+        "veulent",
+        "voulons"
+      ],
+      "answer": [
+        "veulent"
+      ],
+      "why": "Với ils, vouloir chia là veulent."
+    }
+  ]
+}

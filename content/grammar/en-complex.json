@@ -1,0 +1,286 @@
+{
+  "id": "en-complex",
+  "lang": "en",
+  "level": "B2",
+  "title": "Câu ghép và câu phức",
+  "summary": "Học xong anh nối ý bằng although, whereas, so that, because of, despite đúng cấu trúc và đúng trật tự mệnh đề.",
+  "rules": [
+    {
+      "title": "Câu ghép: hai ý ngang hàng",
+      "body": "And, but, so nối hai câu có vai trò như nhau, đặt dấu phẩy trước từ nối. Dùng khi hai ý đều quan trọng. Muốn cho thấy một ý là chính, một ý là phụ thì dùng câu phức.",
+      "examples": [
+        {
+          "text": "The plan is ambitious, but it lacks funding.",
+          "meaning": "Kế hoạch tham vọng nhưng thiếu kinh phí."
+        },
+        {
+          "text": "Fuel costs rose, so airlines raised their fares.",
+          "meaning": "Giá nhiên liệu tăng nên các hãng bay tăng giá vé."
+        }
+      ]
+    },
+    {
+      "title": "Although để nhượng bộ, whereas để so sánh",
+      "body": "Although thừa nhận một ý rồi đưa ra ý mạnh hơn, hợp với Task 2. Whereas và while đặt hai bên cạnh nhau để đối chiếu, hợp với Task 1. Vế sau whereas phải có đủ chủ ngữ và động từ.",
+      "examples": [
+        {
+          "text": "Although exams are stressful, they motivate students.",
+          "meaning": "Dù thi cử căng thẳng, nó tạo động lực cho học sinh."
+        },
+        {
+          "text": "Spending on food fell, whereas spending on travel rose.",
+          "meaning": "Chi tiêu cho thực phẩm giảm, còn chi tiêu cho du lịch tăng."
+        }
+      ]
+    },
+    {
+      "title": "Trước mệnh đề hay trước danh từ",
+      "body": "Because, although đi với mệnh đề (chủ ngữ + động từ). Because of, due to, despite, in spite of đi với danh từ hoặc V-ing. Nhìn ngay phần đứng sau là biết chọn từ nào.",
+      "examples": [
+        {
+          "text": "Many people moved because of the drought.",
+          "meaning": "Nhiều người chuyển đi vì hạn hán."
+        },
+        {
+          "text": "Despite working hard, he earned very little.",
+          "meaning": "Dù làm việc chăm chỉ, anh ấy kiếm được rất ít."
+        }
+      ]
+    },
+    {
+      "title": "So that nêu mục đích",
+      "body": "So that + chủ ngữ + can/could/will/would. Nếu hai vế cùng chủ ngữ, dùng to hoặc in order to + động từ cho gọn. Không trộn hai cách thành so that to.",
+      "examples": [
+        {
+          "text": "Schools should teach budgeting so that teenagers can manage money.",
+          "meaning": "Trường học nên dạy lập ngân sách để thanh thiếu niên biết quản lý tiền."
+        },
+        {
+          "text": "She works at weekends to pay her tuition fees.",
+          "meaning": "Cô ấy làm cuối tuần để trả học phí."
+        }
+      ]
+    },
+    {
+      "title": "Trật tự mệnh đề và thì đi kèm",
+      "body": "Vế phụ đứng trước thì có dấu phẩy, đứng sau thì thường không, trừ whereas. Khi nói về tương lai, vế sau when, if, until, as soon as dùng hiện tại, còn will chỉ ở vế chính.",
+      "examples": [
+        {
+          "text": "If taxes rise, small firms will suffer.",
+          "meaning": "Nếu thuế tăng, các công ty nhỏ sẽ gặp khó."
+        },
+        {
+          "text": "Small firms will suffer if taxes rise.",
+          "meaning": "Các công ty nhỏ sẽ gặp khó nếu thuế tăng."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Despite he was tired, he kept working.",
+      "right": "Although he was tired, he kept working.",
+      "why": "“Mặc dù” trong tiếng Việt đi được với mọi thứ. Tiếng Anh: despite + danh từ, although + mệnh đề."
+    },
+    {
+      "wrong": "Because of the rent is high, many students live at home.",
+      "right": "Because the rent is high, many students live at home.",
+      "why": "Phía sau có động từ is nên là mệnh đề, phải dùng because. Because of chỉ đi với danh từ: because of the high rent."
+    },
+    {
+      "wrong": "Despite of the rain, the match went ahead.",
+      "right": "Despite the rain, the match went ahead.",
+      "why": "Lẫn với in spite of. Despite không bao giờ đi với of."
+    },
+    {
+      "wrong": "I study English so that to get a better job.",
+      "right": "I study English so that I can get a better job.",
+      "why": "Sau so that phải có chủ ngữ và động từ. Muốn dùng to thì bỏ so that: to get a better job."
+    },
+    {
+      "wrong": "When I will finish university, I will work abroad.",
+      "right": "When I finish university, I will work abroad.",
+      "why": "Việc ở tương lai nên ta hay thêm will vào cả hai vế. Tiếng Anh chỉ dùng will ở vế chính, sau when chỉ thời gian thì dùng hiện tại đơn."
+    },
+    {
+      "wrong": "I like coffee, whereas my wife tea.",
+      "right": "I like coffee, whereas my wife prefers tea.",
+      "why": "Vế sau whereas vẫn phải có động từ. Tiếng Việt nói “còn vợ tôi thì trà” nên hay bỏ mất."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "The flight was cancelled ___ the storm.",
+      "options": [
+        "because of",
+        "because",
+        "although",
+        "so"
+      ],
+      "answer": [
+        "because of"
+      ],
+      "why": "The storm là danh từ nên dùng because of. Because và although cần mệnh đề có động từ; so chỉ kết quả và cũng cần mệnh đề."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ (bởi vì, một từ) the road was flooded, the school closed early.",
+      "answer": [
+        "Because",
+        "As",
+        "Since"
+      ],
+      "why": "Phía sau là mệnh đề có động từ was flooded nên dùng because, as hoặc since. Because of chỉ đi với danh từ."
+    },
+    {
+      "type": "fix",
+      "prompt": "She moved to London because of she wanted a better job.",
+      "answer": [
+        "She moved to London because she wanted a better job.",
+        "She moved to London as she wanted a better job.",
+        "She moved to London since she wanted a better job.",
+        "She moved to London because of a better job."
+      ],
+      "why": "She wanted... là mệnh đề nên dùng because, bỏ of. Because of phải đi với danh từ."
+    },
+    {
+      "type": "choice",
+      "prompt": "The lecturer spoke slowly ___ everyone could take notes.",
+      "options": [
+        "so that",
+        "in order to",
+        "because of",
+        "despite"
+      ],
+      "answer": [
+        "so that"
+      ],
+      "why": "Phía sau là mệnh đề everyone could... chỉ mục đích nên dùng so that. In order to cần động từ nguyên mẫu, because of và despite cần danh từ."
+    },
+    {
+      "type": "fill",
+      "prompt": "We will start the meeting when everyone ___ (arrive).",
+      "answer": [
+        "arrives",
+        "has arrived"
+      ],
+      "why": "Sau when nói về tương lai không dùng will, chỉ dùng hiện tại đơn hoặc hiện tại hoàn thành. Everyone đi với động từ số ít."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "The roads were icy, so the schools closed.",
+      "cue": "Bắt đầu bằng Because the roads, nhớ dấu phẩy",
+      "answer": [
+        "Because the roads were icy, the schools closed."
+      ],
+      "why": "Đã có because thì bỏ so. Vế phụ đứng trước nên có dấu phẩy ngăn với vế chính."
+    },
+    {
+      "type": "choice",
+      "prompt": "Urban areas grew quickly, ___ rural areas lost population.",
+      "options": [
+        "whereas",
+        "despite",
+        "because of",
+        "in order to"
+      ],
+      "answer": [
+        "whereas"
+      ],
+      "why": "Hai xu hướng trái ngược được đặt cạnh nhau, và phía sau là mệnh đề, nên dùng whereas. Ba phương án kia không đi với mệnh đề có động từ đã chia."
+    },
+    {
+      "type": "fix",
+      "prompt": "Although the heavy traffic, we arrived on time.",
+      "answer": [
+        "Despite the heavy traffic, we arrived on time.",
+        "In spite of the heavy traffic, we arrived on time.",
+        "Notwithstanding the heavy traffic, we arrived on time.",
+        "Even with the heavy traffic, we arrived on time.",
+        "Although the traffic was heavy, we arrived on time.",
+        "Although traffic was heavy, we arrived on time.",
+        "Although there was heavy traffic, we arrived on time.",
+        "Though the traffic was heavy, we arrived on time.",
+        "Though traffic was heavy, we arrived on time.",
+        "Though there was heavy traffic, we arrived on time.",
+        "Even though the traffic was heavy, we arrived on time.",
+        "Even though traffic was heavy, we arrived on time.",
+        "Even though there was heavy traffic, we arrived on time.",
+        "Despite heavy traffic, we arrived on time.",
+        "In spite of heavy traffic, we arrived on time.",
+        "Despite the traffic being heavy, we arrived on time.",
+        "The traffic was heavy, but we arrived on time."
+      ],
+      "why": "The heavy traffic là cụm danh từ, không có động từ, nên dùng despite hoặc in spite of. Giữ although thì phải viết thành mệnh đề: the traffic was heavy."
+    },
+    {
+      "type": "fill",
+      "prompt": "In spite of ___ (be) tired, the nurses finished their shift.",
+      "answer": [
+        "being"
+      ],
+      "why": "Of là giới từ nên động từ theo sau ở dạng V-ing: being. In spite of không đi với mệnh đề they were tired."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ her lack of experience, she got the job.",
+      "options": [
+        "Despite",
+        "Although",
+        "Because",
+        "However"
+      ],
+      "answer": [
+        "Despite"
+      ],
+      "why": "Her lack of experience là cụm danh từ nên dùng Despite. Although và Because cần mệnh đề có động từ; However là trạng từ, không nối với danh từ."
+    },
+    {
+      "type": "fix",
+      "prompt": "Older people read newspapers, whereas younger people preferring social media.",
+      "answer": [
+        "Older people read newspapers, whereas younger people prefer social media.",
+        "Older people read newspapers, while younger people prefer social media.",
+        "Older people read newspapers whereas younger people prefer social media.",
+        "Older people read newspapers while younger people prefer social media.",
+        "Older people read newspapers, but younger people prefer social media.",
+        "Older people read newspapers, with younger people preferring social media."
+      ],
+      "why": "Vế sau whereas phải có động từ đã chia: prefer. Preferring một mình không làm động từ chính được."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Although the fees are high, many students apply.",
+      "cue": "Bắt đầu bằng Despite the high, nhớ dấu phẩy",
+      "answer": [
+        "Despite the high fees, many students apply."
+      ],
+      "why": "Despite đi với danh từ nên mệnh đề the fees are high đổi thành cụm the high fees, bỏ động từ are."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "___ the government has invested heavily in railways, most people still drive.",
+      "options": [
+        "Although",
+        "Despite",
+        "Because of",
+        "However"
+      ],
+      "answer": [
+        "Although"
+      ],
+      "why": "Phía sau là mệnh đề có động từ has invested và hai ý trái nhau nên dùng Although. Despite và Because of cần danh từ; However không nối được hai vế."
+    },
+    {
+      "type": "fill",
+      "prompt": "The factory closed ___ (because / because of) rising energy costs.",
+      "answer": [
+        "because of"
+      ],
+      "why": "Rising energy costs là cụm danh từ nên dùng because of. Because cần mệnh đề: because energy costs were rising."
+    }
+  ]
+}

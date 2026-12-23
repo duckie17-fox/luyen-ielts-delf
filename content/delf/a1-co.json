@@ -1,0 +1,186 @@
+{
+  "id": "a1-co",
+  "title": "Đề DELF A1: Compréhension de l'oral",
+  "parts": [
+    {
+      "title": "Exercice 1 : un message personnel",
+      "topic": "Tin nhắn cá nhân",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 1,
+              "text": "Qu'est-ce que Camille organise dimanche ?",
+              "options": [{ "key": "A", "text": "un match de football" }, { "key": "B", "text": "un pique-nique" }, { "key": "C", "text": "un anniversaire" }]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Écoutez et complétez. Écrivez une heure, par exemple 14h05.",
+          "limit": 2,
+          "title": "Le rendez-vous",
+          "lines": ["Rendez-vous à l'entrée du parc à {2}"]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 3,
+              "text": "Qu'est-ce que Martin doit apporter ?",
+              "options": [{ "key": "A", "text": "du fromage" }, { "key": "B", "text": "une salade" }, { "key": "C", "text": "des boissons" }]
+            },
+            {
+              "n": 4,
+              "text": "S'il pleut, où est-ce qu'on mange ?",
+              "options": [{ "key": "A", "text": "au restaurant" }, { "key": "B", "text": "chez Martin" }, { "key": "C", "text": "chez Camille" }]
+            },
+            {
+              "n": 5,
+              "text": "Quand est-ce que Martin doit téléphoner ?",
+              "options": [{ "key": "A", "text": "samedi après-midi" }, { "key": "B", "text": "samedi soir" }, { "key": "C", "text": "dimanche matin" }]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exercice 2 : des annonces publiques",
+      "topic": "Thông báo công cộng",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Annonce 1. Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 6,
+              "text": "Aujourd'hui, quels produits sont moins chers ?",
+              "options": [{ "key": "A", "text": "les légumes" }, { "key": "B", "text": "les poissons" }, { "key": "C", "text": "les fruits" }]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Annonce 1. Écoutez et complétez. Écrivez une heure, par exemple 14h05.",
+          "limit": 2,
+          "title": "Au supermarché",
+          "lines": ["Ce soir, le magasin ferme à {7}"]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Annonce 2. Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 8,
+              "text": "L'avion pour Genève est en retard. Pourquoi ?",
+              "options": [
+                { "key": "A", "text": "Il y a du vent." },
+                { "key": "B", "text": "Il y a de la neige." },
+                { "key": "C", "text": "Il y a un problème dans l'avion." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Annonce 2. Écoutez et complétez avec un nombre.",
+          "limit": 1,
+          "title": "À l'aéroport",
+          "lines": ["L'avion pour Genève part de la porte numéro {9}."]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Annonce 3. Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 10,
+              "text": "Le musée ferme dans combien de temps ?",
+              "options": [
+                { "key": "A", "text": "dans cinq minutes" },
+                { "key": "B", "text": "dans quinze minutes" },
+                { "key": "C", "text": "dans cinquante minutes" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exercice 3 : les informations à la radio",
+      "topic": "Bản tin trên đài",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 11,
+              "text": "Quel temps fait-il cet après-midi ?",
+              "options": [{ "key": "A", "text": "Il fait beau." }, { "key": "B", "text": "Il pleut." }, { "key": "C", "text": "Il fait froid." }]
+            },
+            { "n": 12, "text": "Il faut payer pour aller au concert.", "options": [{ "key": "A", "text": "Vrai" }, { "key": "B", "text": "Faux" }] }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Écoutez et complétez. Écrivez une heure, par exemple 14h05.",
+          "limit": 2,
+          "title": "Le concert",
+          "lines": ["Le concert commence à {13}"]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 14,
+              "text": "Comment est-ce qu'on peut aller au concert ?",
+              "options": [{ "key": "A", "text": "en voiture" }, { "key": "B", "text": "en bus" }, { "key": "C", "text": "en tramway" }]
+            },
+            {
+              "n": 15,
+              "text": "Où est le marché demain ?",
+              "options": [
+                { "key": "A", "text": "devant la mairie" },
+                { "key": "B", "text": "à côté du stade" },
+                { "key": "C", "text": "dans la rue de la Gare" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exercice 4 : cinq dialogues",
+      "topic": "Nối hội thoại với tình huống",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "match",
+          "instruction": "Vous écoutez cinq dialogues. Choisissez la situation, A à F, pour chaque dialogue. Attention, il y a six situations mais seulement cinq dialogues.",
+          "options": [
+            { "key": "A", "text": "Acheter un billet de train" },
+            { "key": "B", "text": "Commander un repas" },
+            { "key": "C", "text": "Demander son chemin" },
+            { "key": "D", "text": "Choisir des vêtements" },
+            { "key": "E", "text": "Parler à un médecin" },
+            { "key": "F", "text": "Arriver à l'hôtel" }
+          ],
+          "items": [
+            { "n": 16, "text": "Dialogue 1" },
+            { "n": 17, "text": "Dialogue 2" },
+            { "n": 18, "text": "Dialogue 3" },
+            { "n": 19, "text": "Dialogue 4" },
+            { "n": 20, "text": "Dialogue 5" }
+          ]
+        }
+      ]
+    }
+  ]
+}

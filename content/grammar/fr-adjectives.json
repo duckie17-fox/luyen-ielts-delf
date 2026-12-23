@@ -1,0 +1,263 @@
+{
+  "id": "fr-adjectives",
+  "lang": "fr",
+  "level": "A1",
+  "title": "Tính từ: hợp giống số và vị trí",
+  "summary": "Tả được người và đồ vật với tính từ đúng dạng, đúng chỗ.",
+  "rules": [
+    {
+      "title": "Tính từ đổi theo danh từ",
+      "body": "Giống cái thường thêm -e, số nhiều thường thêm -s: petit, petite, petits, petites. Sau être cũng phải đổi theo chủ ngữ. Tiếng Việt và tiếng Anh không đổi nên rất dễ quên.",
+      "examples": [
+        {
+          "text": "Le salon est petit.",
+          "meaning": "Phòng khách nhỏ."
+        },
+        {
+          "text": "Les chambres sont petites.",
+          "meaning": "Các phòng ngủ nhỏ."
+        }
+      ]
+    },
+    {
+      "title": "Vài dạng giống cái đặc biệt",
+      "body": "Đã có -e thì giữ nguyên: rouge, malade. Đuôi -eux thành -euse: heureux, heureuse. Đuôi -er thành -ère: cher, chère. Đuôi -ien thành -ienne: vietnamien, vietnamienne. Gentil thành gentille.",
+      "examples": [
+        {
+          "text": "Elle est vietnamienne.",
+          "meaning": "Cô ấy là người Việt Nam."
+        },
+        {
+          "text": "La chemise est chère.",
+          "meaning": "Cái áo sơ mi đắt."
+        }
+      ]
+    },
+    {
+      "title": "Thường đứng sau danh từ",
+      "body": "Màu sắc, quốc tịch và đa số tính từ đứng sau danh từ, giống tiếng Việt và ngược với tiếng Anh.",
+      "examples": [
+        {
+          "text": "une voiture rouge",
+          "meaning": "một chiếc ô tô màu đỏ"
+        },
+        {
+          "text": "un restaurant français",
+          "meaning": "một nhà hàng Pháp"
+        }
+      ]
+    },
+    {
+      "title": "Nhóm ngắn, hay gặp đứng trước",
+      "body": "Petit, grand, beau, bon, mauvais, jeune, vieux, nouveau, joli đứng trước danh từ. Đây là chỗ khác tiếng Việt.",
+      "examples": [
+        {
+          "text": "un petit jardin",
+          "meaning": "một khu vườn nhỏ"
+        },
+        {
+          "text": "une bonne idée",
+          "meaning": "một ý hay"
+        }
+      ]
+    },
+    {
+      "title": "beau, nouveau, vieux có ba dạng số ít",
+      "body": "Trước danh từ giống đực bắt đầu bằng nguyên âm hoặc h câm, dùng bel, nouvel, vieil. Giống cái là belle, nouvelle, vieille.",
+      "examples": [
+        {
+          "text": "un beau jardin, un bel hôtel",
+          "meaning": "một khu vườn đẹp, một khách sạn đẹp"
+        },
+        {
+          "text": "une belle maison",
+          "meaning": "một ngôi nhà đẹp"
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "J'ai une rouge voiture.",
+      "right": "J'ai une voiture rouge.",
+      "why": "Màu sắc đứng sau danh từ. Đây là lỗi dịch từ a red car."
+    },
+    {
+      "wrong": "Ma mère est grand.",
+      "right": "Ma mère est grande.",
+      "why": "Tính từ phải theo giống của chủ ngữ, kể cả sau être."
+    },
+    {
+      "wrong": "Elles sont malade.",
+      "right": "Elles sont malades.",
+      "why": "Chủ ngữ số nhiều thì tính từ thêm -s."
+    },
+    {
+      "wrong": "C'est un beau homme.",
+      "right": "C'est un bel homme.",
+      "why": "Trước h câm hoặc nguyên âm, beau thành bel."
+    },
+    {
+      "wrong": "C'est une vieux maison.",
+      "right": "C'est une vieille maison.",
+      "why": "Giống cái của vieux là vieille."
+    },
+    {
+      "wrong": "Il a un jardin petit.",
+      "right": "Il a un petit jardin.",
+      "why": "Petit đứng trước danh từ, không theo trật tự tiếng Việt."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Ma mère est ___.",
+      "options": [
+        "petit",
+        "petits",
+        "petite",
+        "petites"
+      ],
+      "answer": [
+        "petite"
+      ],
+      "why": "Ma mère là giống cái, số ít nên thêm -e."
+    },
+    {
+      "type": "fill",
+      "prompt": "Les chaises sont ___ (grand).",
+      "answer": [
+        "grandes"
+      ],
+      "why": "Chaises là giống cái, số nhiều nên thêm -es."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elle a une ___. (ô tô màu đỏ)",
+      "options": [
+        "rouge voiture",
+        "voiture rouge",
+        "voiture rouges"
+      ],
+      "answer": [
+        "voiture rouge"
+      ],
+      "why": "Màu sắc đứng sau danh từ. Rouge đã có -e nên giữ nguyên."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ces livres sont ___ (petit).",
+      "answer": [
+        "petits"
+      ],
+      "why": "Livres là giống đực, số nhiều nên chỉ thêm -s."
+    },
+    {
+      "type": "choice",
+      "prompt": "C'est une ___ femme.",
+      "options": [
+        "beau",
+        "bel",
+        "belle",
+        "beaux"
+      ],
+      "answer": [
+        "belle"
+      ],
+      "why": "Femme là giống cái, số ít. Giống cái của beau là belle."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ma mère est très ___ (heureux: vui, hạnh phúc).",
+      "answer": [
+        "heureuse"
+      ],
+      "why": "Đuôi -eux đổi thành -euse ở giống cái."
+    },
+    {
+      "type": "choice",
+      "prompt": "C'est un ___ hôtel. (khách sạn mới)",
+      "options": [
+        "nouveau",
+        "nouvel",
+        "nouvelle",
+        "nouveaux"
+      ],
+      "answer": [
+        "nouvel"
+      ],
+      "why": "Hôtel là giống đực, bắt đầu bằng h câm nên nouveau thành nouvel."
+    },
+    {
+      "type": "choice",
+      "prompt": "J'habite dans ___. (một căn hộ nhỏ)",
+      "options": [
+        "une petite appartement",
+        "un petit appartement",
+        "un petite appartement",
+        "une appartement petit"
+      ],
+      "answer": [
+        "un petit appartement"
+      ],
+      "why": "Appartement là giống đực: un petit. Petit đứng trước danh từ."
+    },
+    {
+      "type": "fill",
+      "prompt": "C'est un ___ (vieux) homme.",
+      "answer": [
+        "vieil"
+      ],
+      "why": "Homme là giống đực, bắt đầu bằng h câm nên vieux thành vieil."
+    },
+    {
+      "type": "fix",
+      "prompt": "Elle achète une verte chemise.",
+      "answer": [
+        "Elle achète une chemise verte."
+      ],
+      "why": "Màu sắc đứng sau danh từ: une chemise verte (áo sơ mi xanh lá)."
+    },
+    {
+      "type": "fix",
+      "prompt": "Mes chaussures sont très cher.",
+      "answer": [
+        "Mes chaussures sont très chères."
+      ],
+      "why": "Chaussures là giống cái, số nhiều. Cher thành chères."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Mon père est vietnamien et très gentil.",
+      "cue": "Thay Mon père bằng Ma mère",
+      "answer": [
+        "Ma mère est vietnamienne et très gentille."
+      ],
+      "why": "Cả hai tính từ đổi sang giống cái: vietnamienne, gentille."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Elle a une ___ maison.",
+      "options": [
+        "grand",
+        "grande",
+        "grands",
+        "grandes"
+      ],
+      "answer": [
+        "grande"
+      ],
+      "why": "Maison là giống cái, số ít nên dùng grande."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ma fille est ___ (content).",
+      "answer": [
+        "contente"
+      ],
+      "why": "Ma fille là giống cái, số ít nên content thêm -e."
+    }
+  ]
+}

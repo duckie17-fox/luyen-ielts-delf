@@ -4,7 +4,7 @@ import { requireSession } from "@/lib/auth";
 import { formatDate, todayInVietnam } from "@/lib/dates";
 import { LANGS } from "@/lib/resources";
 import type { Lang } from "@/lib/vocab/cards";
-import { DECKS, planSession, type Progress } from "@/lib/vocab/deck";
+import { DECKS, levelOf, planSession, type Progress } from "@/lib/vocab/deck";
 import { Session } from "./session";
 import { WordList } from "./word-list";
 
@@ -61,7 +61,7 @@ export default async function VocabPage({ searchParams }: {
           <ul className="rows">
             {topics.map((t) => (
               <li key={t.id}>
-                <Link href={href(t.id)} aria-current={t === topic ? "true" : undefined}>{t.title}</Link>
+                <Link href={href(t.id)} aria-current={t === topic ? "true" : undefined}>{lang === "fr" && `${levelOf(t)}: `}{t.title}</Link>
                 <span className="muted">{t.cards.filter((card) => progress.has(card.id)).length}/{t.cards.length}</span>
               </li>
             ))}

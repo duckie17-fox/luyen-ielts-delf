@@ -1,4 +1,5 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { clipUrl } from "@/lib/clips";
 
 const LOCALES = { fr: "fr-FR", en: "en-GB" } as const;
 const NAMES = { fr: "tiếng Pháp", en: "tiếng Anh" } as const;
@@ -11,29 +12,53 @@ function pickVoice(lang: SpeechLang) {
   return [...local, ...voices].find((voice) => voice.name.startsWith("Google")) ?? local[0] ?? voices[0];
 }
 
+/** Đọc một câu: dùng file đọc sẵn, không có file thì nhờ giọng của trình duyệt. */
 export function useSpeech() {
   const [problem, setProblem] = useState("");
+  const audio = useRef<HTMLAudioElement | null>(null);
+  const turn = useRef(0); // bấm câu mới thì câu cũ dừng và không được đọc bù
 
-  useEffect(() => {
-    if (!("speechSynthesis" in window)) return;
-    speechSynthesis.getVoices(); // Chrome tải danh sách giọng sau lần gọi đầu
-    return () => speechSynthesis.cancel();
+  const stop = useCallback(() => {
+    turn.current++;
+    audio.current?.pause();
+    if ("speechSynthesis" in window) speechSynthesis.cancel();
   }, []);
 
-  const say = useCallback((text: string, lang: SpeechLang) => {
+  useEffect(() => {
+    if ("speechSynthesis" in window) speechSynthesis.getVoices(); // Chrome tải danh sách giọng sau lần gọi đầu
+    return stop;
+  }, [stop]);
+
+  const browserVoice = useCallback((text: string, lang: SpeechLang, done: () => void) => {
     const voice = "speechSynthesis" in window ? pickVoice(lang) : undefined;
     if (!voice) {
-      setProblem(`Trình duyệt này chưa có giọng đọc ${NAMES[lang]}. Mở bằng Chrome hoặc Edge trên máy tính rồi thử lại.`);
-      return;
+      setProblem(`Chưa phát được giọng đọc ${NAMES[lang]}. Kiểm tra mạng, hoặc mở bằng Chrome hay Edge trên máy tính.`);
+      return done();
     }
-    setProblem("");
     const speech = new SpeechSynthesisUtterance(text);
     speech.voice = voice;
     speech.lang = voice.lang;
     speech.rate = 0.85;
-    speechSynthesis.cancel();
+    speech.onend = speech.onerror = done;
     speechSynthesis.speak(speech);
   }, []);
 
-  return { say, problem };
+  /** Xong khi đọc hết câu, hoặc khi bị ngắt. Trả về false nếu bị ngắt. */
+  const say = useCallback((text: string, lang: SpeechLang) => {
+    stop();
+    const mine = turn.current;
+    setProblem("");
+    return new Promise<boolean>((resolve) => {
+      const done = () => resolve(turn.current === mine);
+      const player = new Audio(clipUrl(text, lang));
+      audio.current = player;
+      player.onended = player.onpause = done;
+      player.play().catch(() => {
+        if (turn.current === mine) browserVoice(text, lang, done);
+        else done();
+      });
+    });
+  }, [stop, browserVoice]);
+
+  return { say, stop, problem };
 }

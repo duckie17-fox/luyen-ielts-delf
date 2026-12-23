@@ -5,10 +5,10 @@ import { useRef, useState } from "react";
 import { hint, sameButMarks, splitExample, type Lang } from "@/lib/vocab/cards";
 import type { SessionCard } from "@/lib/vocab/deck";
 import { sameAnswer } from "@/lib/writing/text";
+import { AccentInput } from "../accent-input";
 import { useSpeech } from "../use-speech";
 import { logVocab, rateCard } from "./actions";
 
-const ACCENTS = [..."éèêëàâçîïôùûœ"];
 const MAX_CARD_MS = 60_000; // rời máy giữa chừng thì không tính cả buổi
 type Entry = SessionCard & { again?: boolean };
 type Step = "ready" | "learn" | "type" | "right" | "wrong" | "done";
@@ -23,7 +23,6 @@ export function Session({ cards, lang, moreHref, empty }: {
   const [error, setError] = useState("");
   const [finished, setFinished] = useState(0);
   const [saving, setSaving] = useState(false);
-  const input = useRef<HTMLInputElement>(null);
   const time = useRef({ total: 0, since: 0 });
   const { say, problem } = useSpeech();
   const card = queue[index];
@@ -68,16 +67,6 @@ export function Session({ cards, lang, moreHref, empty }: {
     setIndex(index + 1);
     open(rest[index + 1]);
   }
-  function type(accent: string) {
-    const field = input.current!;
-    const start = field.selectionStart ?? answer.length;
-    setAnswer(answer.slice(0, start) + accent + answer.slice(field.selectionEnd ?? start));
-    requestAnimationFrame(() => {
-      field.focus();
-      field.setSelectionRange(start + accent.length, start + accent.length);
-    });
-  }
-
   if (step === "done") {
     return (
       <div className="section" role="status">
@@ -126,19 +115,10 @@ export function Session({ cards, lang, moreHref, empty }: {
         </>
       )}
       {step === "type" && (
-        <form className="form" onSubmit={(event) => { event.preventDefault(); if (answer.trim()) check(); }}>
+        <form key={index} className="form" onSubmit={(event) => { event.preventDefault(); if (answer.trim()) check(); }}>
           <p className="big">{card.meaning}</p>
           <p className="review-sentence" lang={lang}>{before}<span className="blank">{hint(hidden)}</span>{after}</p>
-          <label>
-            Gõ phần còn thiếu
-            <input ref={input} value={answer} onChange={(event) => setAnswer(event.target.value)} autoFocus
-              autoComplete="off" autoCapitalize="off" autoCorrect="off" spellCheck={false} lang={lang} />
-          </label>
-          {lang === "fr" && (
-            <div className="accents" role="group" aria-label="Chữ có dấu">
-              {ACCENTS.map((accent) => <button key={accent} type="button" onClick={() => type(accent)}>{accent}</button>)}
-            </div>
-          )}
+          <AccentInput label="Gõ phần còn thiếu" value={answer} onChange={setAnswer} lang={lang} />
           <div className="toolbar">
             <button className="button">Kiểm tra</button>
             <button type="button" className="link-button" onClick={() => { tick(); void rate(false); }}>Chưa nhớ</button>

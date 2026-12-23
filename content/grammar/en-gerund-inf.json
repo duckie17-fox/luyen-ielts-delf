@@ -1,0 +1,268 @@
+{
+  "id": "en-gerund-inf",
+  "lang": "en",
+  "level": "B1",
+  "title": "V-ing và to V",
+  "summary": "Học xong anh chọn đúng V-ing, to V hay động từ nguyên mẫu sau các động từ và giới từ hay gặp.",
+  "rules": [
+    {
+      "title": "Động từ nào đi với V-ing, động từ nào đi với to V",
+      "body": "Enjoy, avoid, consider, suggest, practise, finish, keep, mind đi với V-ing. Want, decide, hope, plan, agree, manage, tend, can afford đi với to V, thường vì việc sau chưa xảy ra. Học từ mới thì học luôn cả dạng đi kèm.",
+      "examples": [
+        {
+          "text": "Many commuters avoid driving during the rush hour.",
+          "meaning": "Nhiều người đi làm tránh lái xe vào giờ cao điểm."
+        },
+        {
+          "text": "Most young couples cannot afford to buy a house.",
+          "meaning": "Phần lớn các cặp vợ chồng trẻ không đủ tiền mua nhà."
+        }
+      ]
+    },
+    {
+      "title": "Sau giới từ luôn là V-ing, kể cả khi giới từ là to",
+      "body": "In, of, by, without, before... đều kéo theo V-ing. Trong be used to, get used to, look forward to, be committed to, object to thì to là giới từ, nên cũng cần V-ing. Mẹo thử: thay bằng danh từ được (used to the noise) thì to là giới từ. Riêng used to V nghĩa là \"trước đây thường\".",
+      "examples": [
+        {
+          "text": "Cities can cut pollution by investing in electric buses.",
+          "meaning": "Các thành phố có thể giảm ô nhiễm bằng cách đầu tư vào xe buýt điện."
+        },
+        {
+          "text": "My grandmother is not used to paying by phone.",
+          "meaning": "Bà tôi chưa quen trả tiền bằng điện thoại."
+        }
+      ]
+    },
+    {
+      "title": "Allow, encourage, enable, advise + người + to V",
+      "body": "Dùng khi muốn nói điều gì đó giúp hay khiến ai làm việc gì. Khi dùng to V ở câu chủ động thì phải có người ở giữa; allow và advise còn đi thẳng với V-ing khi không nêu ai, như allow parking. Suggest không theo mẫu này: anh nói suggest + V-ing hoặc suggest that + S + (should) + V nguyên mẫu.",
+      "examples": [
+        {
+          "text": "Scholarships enable poorer students to attend university.",
+          "meaning": "Học bổng giúp sinh viên nghèo hơn học được đại học."
+        },
+        {
+          "text": "Experts suggest that parents limit screen time.",
+          "meaning": "Các chuyên gia gợi ý cha mẹ nên giới hạn thời gian dùng màn hình."
+        }
+      ]
+    },
+    {
+      "title": "Make và let + người + động từ nguyên mẫu",
+      "body": "Sau make (khiến, bắt) và let (cho phép) là động từ không có to. Khi make ở bị động thì to quay lại: be made to V. Help dùng được cả hai kiểu: help sb do hoặc help sb to do.",
+      "examples": [
+        {
+          "text": "Strict deadlines make some employees work late.",
+          "meaning": "Hạn chót gắt gao khiến một số nhân viên phải làm việc muộn."
+        },
+        {
+          "text": "Pupils were made to wear a uniform.",
+          "meaning": "Học sinh bị bắt mặc đồng phục."
+        }
+      ]
+    },
+    {
+      "title": "V-ing làm chủ ngữ, to V chỉ mục đích",
+      "body": "Muốn đưa một việc lên làm chủ ngữ thì dùng V-ing, động từ theo sau ở số ít. Muốn nói \"để làm gì\" thì dùng to V hoặc in order to V, không dùng for + V-ing.",
+      "examples": [
+        {
+          "text": "Learning a second language takes years of practice.",
+          "meaning": "Học một ngôn ngữ thứ hai mất nhiều năm luyện tập."
+        },
+        {
+          "text": "People use credit cards to earn reward points.",
+          "meaning": "Người ta dùng thẻ tín dụng để tích điểm thưởng."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I am used to get up early.",
+      "right": "I am used to getting up early.",
+      "why": "Trong be used to thì to là giới từ nên theo sau là V-ing. Người Việt hay lẫn với used to V (trước đây thường)."
+    },
+    {
+      "wrong": "The teacher suggested us to read more.",
+      "right": "The teacher suggested that we read more.",
+      "why": "Tiếng Việt nói \"gợi ý chúng tôi đọc\" nên dễ dịch thẳng. Suggest không đi với người + to V."
+    },
+    {
+      "wrong": "Technology makes people to feel lonely.",
+      "right": "Technology makes people feel lonely.",
+      "why": "Sau make + người là động từ nguyên mẫu không to."
+    },
+    {
+      "wrong": "This policy allows to reduce traffic.",
+      "right": "This policy allows the city to reduce traffic.",
+      "why": "Tiếng Việt nói \"cho phép giảm\" mà không cần nêu ai. Tiếng Anh ở thể chủ động cần có người hoặc tổ chức sau allow."
+    },
+    {
+      "wrong": "I look forward to hear from you.",
+      "right": "I look forward to hearing from you.",
+      "why": "To trong look forward to là giới từ, giống look forward to the weekend, nên cần V-ing."
+    },
+    {
+      "wrong": "Many people move to cities for finding jobs.",
+      "right": "Many people move to cities to find jobs.",
+      "why": "\"Để tìm việc\" là mục đích nên dùng to V. For + V-ing nói công dụng của đồ vật (a knife for cutting bread) hoặc lý do (thank you for helping)."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Most children enjoy ___ outside with their friends.",
+      "options": [
+        "to play",
+        "play",
+        "to playing",
+        "playing"
+      ],
+      "answer": [
+        "playing"
+      ],
+      "why": "Enjoy đi với V-ing. To play và play là dạng sau động từ khác (want to, let); to playing không có trong mẫu này."
+    },
+    {
+      "type": "fill",
+      "prompt": "My brother has decided ___ (study) engineering at university.",
+      "answer": [
+        "to study"
+      ],
+      "why": "Decide đi với to V vì nói về việc sắp làm. Decide studying là sai."
+    },
+    {
+      "type": "fill",
+      "prompt": "She left the office without ___ (say) goodbye to anyone.",
+      "answer": [
+        "saying",
+        "having said"
+      ],
+      "why": "Without là giới từ nên theo sau là V-ing. To say hay say đều sai sau giới từ."
+    },
+    {
+      "type": "fix",
+      "prompt": "The company let its staff to work from home twice a week.",
+      "answer": [
+        "The company let its staff work from home twice a week.",
+        "The company lets its staff work from home twice a week.",
+        "The company allowed its staff to work from home twice a week.",
+        "The company allows its staff to work from home twice a week."
+      ],
+      "why": "Let + người + động từ nguyên mẫu, không có to. Muốn giữ to work thì đổi let thành allow."
+    },
+    {
+      "type": "choice",
+      "prompt": "After a year in Hanoi, I am used ___ in heavy traffic.",
+      "options": [
+        "to driving",
+        "to drive",
+        "driving",
+        "drive"
+      ],
+      "answer": [
+        "to driving"
+      ],
+      "why": "Be used to (đã quen) có to là giới từ nên cần V-ing. Used to drive chỉ đúng khi không có am, với nghĩa \"trước đây từng lái\"; hai lựa chọn còn lại thiếu to."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "It is difficult to find affordable housing in London.",
+      "cue": "Dùng V-ing làm chủ ngữ, bắt đầu: Finding",
+      "answer": [
+        "Finding affordable housing in London is difficult.",
+        "Finding affordable housing is difficult in London."
+      ],
+      "why": "Việc \"tìm nhà\" làm chủ ngữ nên dùng V-ing và động từ theo sau ở số ít (is). Bỏ chủ ngữ giả it."
+    },
+    {
+      "type": "choice",
+      "prompt": "Free museum entry encourages families ___ more time learning together.",
+      "options": [
+        "spending",
+        "spend",
+        "to spend",
+        "for spending"
+      ],
+      "answer": [
+        "to spend"
+      ],
+      "why": "Encourage + người + to V. Spend không to là dạng đi sau make, let; spending và for spending không theo mẫu của encourage."
+    },
+    {
+      "type": "fix",
+      "prompt": "The new app allows users booking a doctor's appointment online.",
+      "answer": [
+        "The new app allows users to book a doctor's appointment online.",
+        "The new app lets users book a doctor's appointment online."
+      ],
+      "why": "Allow + người + to V. Allow chỉ đi với V-ing khi không nêu người, như allow parking."
+    },
+    {
+      "type": "fix",
+      "prompt": "Many students go abroad for improving their English.",
+      "answer": [
+        "Many students go abroad to improve their English.",
+        "Many students go abroad in order to improve their English.",
+        "Many students go abroad so as to improve their English.",
+        "Many students go abroad so that they can improve their English."
+      ],
+      "why": "Nói mục đích của một hành động thì dùng to V, không dùng for + V-ing."
+    },
+    {
+      "type": "fill",
+      "prompt": "The organisation is committed to ___ (reduce) food waste in schools.",
+      "answer": [
+        "reducing"
+      ],
+      "why": "Trong be committed to, to là giới từ (committed to a goal) nên theo sau là V-ing. Reduce sai vì đây không phải to V."
+    },
+    {
+      "type": "choice",
+      "prompt": "During the strike, some nurses were made ___ extra shifts.",
+      "options": [
+        "work",
+        "to work",
+        "working",
+        "for working"
+      ],
+      "answer": [
+        "to work"
+      ],
+      "why": "Chủ động là make sb work, nhưng bị động thì to quay lại: be made to work. Working và for working không đi sau make."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "\"Let's take the early train,\" Nam said.",
+      "cue": "Dùng suggest + V-ing, bắt đầu: Nam suggested",
+      "answer": [
+        "Nam suggested taking the early train."
+      ],
+      "why": "Suggest đi thẳng với V-ing, không cần nhắc lại us vì ai cũng hiểu là cả nhóm. Suggested to take và suggested us to take đều sai."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "I look forward to ___ you at the conference next month.",
+      "options": [
+        "meet",
+        "met",
+        "be meeting",
+        "meeting"
+      ],
+      "answer": [
+        "meeting"
+      ],
+      "why": "To trong look forward to là giới từ nên cần V-ing. Meet, met và be meeting không đi sau giới từ."
+    },
+    {
+      "type": "fill",
+      "prompt": "The new law makes drivers ___ (pay) more for parking in the centre.",
+      "answer": [
+        "pay"
+      ],
+      "why": "Make + người + động từ nguyên mẫu không to. To pay chỉ dùng khi câu ở bị động: drivers are made to pay."
+    }
+  ]
+}

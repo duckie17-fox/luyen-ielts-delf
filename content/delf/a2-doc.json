@@ -1,0 +1,418 @@
+{
+  "id": "a2-doc",
+  "title": "Bài ngắn A2: Đọc",
+  "parts": [
+    {
+      "title": "Un courriel de Manon",
+      "topic": "Email hẹn gặp",
+      "paragraphs": [
+        { "text": "De : Manon. À : Lucas. Objet : notre samedi" },
+        { "text": "Salut Lucas," },
+        { "text": "J'ai bien reçu ton message et je suis très contente de te voir samedi ! Malheureusement, je ne peux plus venir à 11 heures : je dois emmener mon fils Théo chez le dentiste. Est-ce qu'on peut se retrouver à 13 heures ?" },
+        { "text": "Tu voulais manger dans le restaurant italien de la rue Pasteur, mais il est fermé jusqu'à la fin du mois. J'ai donc réservé une table dans un restaurant vietnamien, à côté du cinéma. J'y ai mangé avec mes collègues la semaine dernière et c'était délicieux." },
+        { "text": "Après le repas, on pourrait visiter l'exposition de photos à la mairie. L'entrée est gratuite." },
+        { "text": "Est-ce que tu peux m'apporter le livre de cuisine que je t'ai prêté à Noël ? J'en ai besoin pour l'anniversaire de ma mère." },
+        { "text": "Réponds-moi avant vendredi midi, parce que je dois confirmer la réservation." },
+        { "text": "Bises," },
+        { "text": "Manon" }
+      ],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 1,
+              "text": "Pourquoi Manon veut-elle changer l'heure du rendez-vous ?",
+              "options": [
+                { "key": "A", "text": "Elle travaille avec ses collègues." },
+                { "key": "B", "text": "Elle accompagne son fils chez le dentiste." },
+                { "key": "C", "text": "Le restaurant n'ouvre pas à 11 heures." }
+              ]
+            },
+            {
+              "n": 2,
+              "text": "Où Manon et Lucas vont-ils manger ?",
+              "options": [
+                { "key": "A", "text": "Dans un restaurant italien." },
+                { "key": "B", "text": "Au café du cinéma." },
+                { "key": "C", "text": "Dans un restaurant vietnamien." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Vrai ou faux ? Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 3,
+              "text": "Il faut payer pour voir l'exposition.",
+              "options": [{"key": "A", "text": "Vrai"}, {"key": "B", "text": "Faux"}]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complétez avec un mot ou un nombre.",
+          "limit": 1,
+          "title": "Pour Lucas",
+          "lines": ["Lucas doit apporter un {4} à Manon."]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 5,
+              "text": "Quand Lucas doit-il répondre ?",
+              "options": [
+                { "key": "A", "text": "Avant vendredi midi." },
+                { "key": "B", "text": "Samedi matin." },
+                { "key": "C", "text": "À la fin du mois." }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Le règlement de l'immeuble",
+      "topic": "Quy định tòa nhà",
+      "paragraphs": [
+        { "text": "Résidence Les Tilleuls. Chers habitants, pour bien vivre ensemble, merci de respecter ces règles." },
+        { "text": "Bruit : ne faites pas de bruit entre 22 heures et 7 heures. Si vous organisez une fête, prévenez vos voisins quelques jours avant. Les travaux sont interdits le dimanche." },
+        { "text": "Poubelles : elles se trouvent dans la cour. Le verre va dans le conteneur vert. Ne laissez pas vos vieux meubles sur le trottoir : téléphonez à la mairie, qui viendra les chercher gratuitement." },
+        { "text": "Vélos : rangez-les dans le local du sous-sol. Pour avoir une clé, adressez-vous à la gardienne, madame Costa." },
+        { "text": "Animaux : les chiens et les chats sont acceptés. Dans le jardin, les chiens doivent être en laisse." },
+        { "text": "Madame Costa est présente du lundi au vendredi, de 8 heures à midi. En cas d'urgence, appelez le numéro affiché dans l'ascenseur." }
+      ],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 6,
+              "text": "Vous voulez faire une fête. Qu'est-ce que vous devez faire ?",
+              "options": [
+                { "key": "A", "text": "Informer vos voisins." },
+                { "key": "B", "text": "Demander une clé à la gardienne." },
+                { "key": "C", "text": "Finir avant 20 heures." }
+              ]
+            },
+            {
+              "n": 7,
+              "text": "Vous ne voulez plus garder votre vieux canapé. Qu'est-ce que vous faites ?",
+              "options": [
+                { "key": "A", "text": "Vous le mettez dans la cour." },
+                { "key": "B", "text": "Vous le laissez sur le trottoir." },
+                { "key": "C", "text": "Vous appelez la mairie." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complétez avec un mot ou un nombre.",
+          "limit": 1,
+          "title": "Le local à vélos",
+          "lines": ["Le local à vélos se trouve au {8}."]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Vrai ou faux ? Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 9,
+              "text": "Les animaux sont interdits dans l'immeuble.",
+              "options": [{"key": "A", "text": "Vrai"}, {"key": "B", "text": "Faux"}]
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 10,
+              "text": "Quand la gardienne travaille-t-elle ?",
+              "options": [
+                { "key": "A", "text": "Tous les jours." },
+                { "key": "B", "text": "Le matin, en semaine." },
+                { "key": "C", "text": "L'après-midi, du lundi au vendredi." }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Une offre d'emploi",
+      "topic": "Quảng cáo việc làm",
+      "paragraphs": [
+        { "text": "La boulangerie Au Bon Grain, à Nantes, cherche un vendeur ou une vendeuse pour son nouveau magasin du centre-ville." },
+        { "text": "Votre travail : vous accueillez les clients, vous préparez les sandwichs et vous tenez la caisse. Vous ne faites pas le pain : nos deux boulangers s'en occupent !" },
+        { "text": "Votre profil : vous êtes souriant et dynamique. Vous parlez bien français ; l'anglais est utile, mais il n'est pas obligatoire. Vous avez déjà travaillé dans un magasin pendant au moins un an. Nous ne demandons pas de diplôme." },
+        { "text": "Conditions : contrat de six mois à partir du 1er avril. 30 heures par semaine, du mardi au samedi, de 6 h 30 à 12 h 30. Le petit déjeuner est offert." },
+        { "text": "Pour répondre : envoyez votre CV et une lettre de motivation à madame Leroy par courriel, avant le 10 mars. Merci de ne pas téléphoner au magasin." }
+      ],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 11,
+              "text": "Que va faire la personne ?",
+              "options": [
+                { "key": "A", "text": "Préparer le pain." },
+                { "key": "B", "text": "Livrer les commandes." },
+                { "key": "C", "text": "Servir les clients." }
+              ]
+            },
+            {
+              "n": 12,
+              "text": "Qu'est-ce qui est obligatoire pour ce travail ?",
+              "options": [
+                { "key": "A", "text": "Avoir un diplôme." },
+                { "key": "B", "text": "Avoir de l'expérience." },
+                { "key": "C", "text": "Parler anglais." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Vrai ou faux ? Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 13,
+              "text": "La personne est libre l'après-midi.",
+              "options": [{"key": "A", "text": "Vrai"}, {"key": "B", "text": "Faux"}]
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 14,
+              "text": "Quand le travail commence-t-il ?",
+              "options": [
+                { "key": "A", "text": "Le 1er avril." },
+                { "key": "B", "text": "Le 10 mars." },
+                { "key": "C", "text": "Dans six mois." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complétez avec un mot ou un nombre.",
+          "limit": 1,
+          "title": "Pour répondre à l'annonce",
+          "lines": ["Il faut écrire à madame {15}."]
+        }
+      ]
+    },
+    {
+      "title": "Le blog de Nora",
+      "topic": "Blog du lịch",
+      "paragraphs": [
+        { "text": "Le mois dernier, j'ai passé trois jours à Saint-Malo, en Bretagne, avec mon amie Clara. Nous sommes parties de Paris en train, un vendredi matin." },
+        { "text": "Notre hôtel était un peu loin du centre, mais la chambre était propre et calme. Le propriétaire nous a prêté deux vélos, c'était très pratique !" },
+        { "text": "Le samedi, nous avons fait le tour de la vieille ville à pied. La vue sur la mer était magnifique. À midi, nous avons mangé des crêpes près du port." },
+        { "text": "Le dimanche, nous voulions prendre un bateau pour visiter une île, mais il y avait trop de vent et le bateau n'est pas parti. Nous sommes donc allées à l'aquarium. Il y avait beaucoup de monde, mais Clara a adoré les poissons." },
+        { "text": "Mon conseil : ne partez pas en août, car les hôtels sont chers et les rues sont pleines. Choisissez plutôt le mois de juin. Et prenez un pull : même en été, il fait frais le soir !" }
+      ],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 16,
+              "text": "Comment Nora est-elle allée à Saint-Malo ?",
+              "options": [{"key": "A", "text": "En train."}, {"key": "B", "text": "En bateau."}, {"key": "C", "text": "À vélo."}]
+            },
+            {
+              "n": 17,
+              "text": "Que dit Nora de son hôtel ?",
+              "options": [
+                { "key": "A", "text": "Il était dans le centre." },
+                { "key": "B", "text": "Il était très cher." },
+                { "key": "C", "text": "La chambre était calme." }
+              ]
+            },
+            {
+              "n": 18,
+              "text": "Pourquoi Nora et Clara n'ont-elles pas visité l'île ?",
+              "options": [
+                { "key": "A", "text": "Il y avait trop de touristes." },
+                { "key": "B", "text": "Il y avait trop de vent." },
+                { "key": "C", "text": "Clara n'aime pas le bateau." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Vrai ou faux ? Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 19,
+              "text": "Nora conseille de visiter Saint-Malo en juin.",
+              "options": [{"key": "A", "text": "Vrai"}, {"key": "B", "text": "Faux"}]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complétez avec un mot ou un nombre.",
+          "limit": 1,
+          "title": "Dans la valise",
+          "lines": ["Pour les soirées, il faut prendre un {20}."]
+        }
+      ]
+    },
+    {
+      "title": "La tarte aux tomates de Jeanne",
+      "topic": "Công thức nấu ăn",
+      "paragraphs": [
+        { "text": "Pour six personnes. Préparation : 20 minutes. Cuisson : 35 minutes." },
+        { "text": "Ingrédients : une pâte à tarte, cinq tomates, deux cuillères de moutarde, 150 grammes de fromage râpé, un peu d'huile d'olive, du sel et du poivre." },
+        { "text": "1. Allumez le four à 200 degrés." },
+        { "text": "2. Coupez les tomates en tranches et ajoutez un peu de sel. Laissez-les dix minutes sur du papier : elles vont perdre leur eau et la pâte restera sèche." },
+        { "text": "3. Mettez la pâte dans un moule, puis ajoutez la moutarde avec une cuillère." },
+        { "text": "4. Mettez d'abord le fromage, ensuite les tomates. Finissez avec l'huile et le poivre." },
+        { "text": "5. Mettez la tarte au four pendant 35 minutes. Elle est prête quand le bord est bien doré." },
+        { "text": "Les conseils de Jeanne : cette tarte se mange chaude ou froide, avec une salade verte. Elle est parfaite pour un pique-nique ! Vous n'aimez pas la moutarde ? Remplacez-la par du fromage frais. Vous pouvez garder la tarte deux jours au réfrigérateur." }
+      ],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 21,
+              "text": "Pourquoi faut-il laisser les tomates sur du papier ?",
+              "options": [
+                { "key": "A", "text": "Pour enlever leur eau." },
+                { "key": "B", "text": "Pour les garder deux jours." },
+                { "key": "C", "text": "Pour les couper plus facilement." }
+              ]
+            },
+            {
+              "n": 22,
+              "text": "Qu'est-ce qu'on met juste après la moutarde ?",
+              "options": [
+                { "key": "A", "text": "Les tomates." },
+                { "key": "B", "text": "L'huile." },
+                { "key": "C", "text": "Le fromage." }
+              ]
+            },
+            {
+              "n": 23,
+              "text": "Quand la tarte est-elle prête ?",
+              "options": [
+                { "key": "A", "text": "Quand les tomates sont sèches." },
+                { "key": "B", "text": "Quand le bord est doré." },
+                { "key": "C", "text": "Quand la pâte est froide." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Vrai ou faux ? Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 24,
+              "text": "On peut manger cette tarte froide.",
+              "options": [{"key": "A", "text": "Vrai"}, {"key": "B", "text": "Faux"}]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complétez avec deux mots maximum.",
+          "limit": 2,
+          "title": "Les conseils de Jeanne",
+          "lines": ["Jeanne conseille de servir la tarte avec une {25}."]
+        }
+      ]
+    },
+    {
+      "title": "La Deuxième Roue",
+      "topic": "Hiệp hội",
+      "paragraphs": [
+        { "text": "Créée il y a cinq ans par trois voisins, l'association La Deuxième Roue s'occupe de vieux vélos dans un ancien garage de Dijon. Aujourd'hui, elle compte quatre-vingts bénévoles." },
+        { "text": "« Les gens nous donnent des vélos cassés. Nous les réparons, puis nous les vendons entre 30 et 60 euros », explique Malika Haddad, la présidente. L'argent sert à payer le loyer et à acheter des outils." },
+        { "text": "L'association propose aussi des cours. Chaque mercredi, des enfants de 8 à 12 ans apprennent à changer une roue. Les cours sont gratuits, mais il faut s'inscrire sur Internet." },
+        { "text": "Samedi prochain, La Deuxième Roue fêtera son anniversaire avec un concert, un repas et une promenade à vélo dans la ville. Le départ aura lieu à 10 heures devant la gare." },
+        { "text": "L'année prochaine, l'association va ouvrir un deuxième atelier et elle cherche de nouveaux bénévoles. « Pas besoin de savoir réparer un vélo, dit Malika en souriant, on vous apprendra ! »" }
+      ],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 26,
+              "text": "Que fait l'association avec les vieux vélos ?",
+              "options": [
+                { "key": "A", "text": "Elle les donne à des enfants." },
+                { "key": "B", "text": "Elle les répare et les vend." },
+                { "key": "C", "text": "Elle les loue à des touristes." }
+              ]
+            },
+            {
+              "n": 27,
+              "text": "À quoi sert l'argent de l'association ?",
+              "options": [
+                { "key": "A", "text": "À acheter du matériel." },
+                { "key": "B", "text": "À payer les bénévoles." },
+                { "key": "C", "text": "À acheter de nouveaux vélos." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Vrai ou faux ? Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 28,
+              "text": "Les parents doivent payer les cours des enfants.",
+              "options": [{"key": "A", "text": "Vrai"}, {"key": "B", "text": "Faux"}]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complétez avec un mot ou un nombre.",
+          "limit": 1,
+          "title": "La promenade à vélo",
+          "lines": ["La promenade commence devant la {29}."]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 30,
+              "text": "Qu'est-ce qui est vrai pour les nouveaux bénévoles ?",
+              "options": [
+                { "key": "A", "text": "Il faut avoir un vélo." },
+                { "key": "B", "text": "Il faut savoir réparer un vélo." },
+                { "key": "C", "text": "On peut apprendre sur place." }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

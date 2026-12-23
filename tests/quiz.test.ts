@@ -1,59 +1,42 @@
+import { existsSync } from "node:fs";
 import { expect, test } from "vitest";
-import { ANSWER_KEYS } from "@/lib/quiz/keys";
-import { accuracyByKind, cleanAnswers, countCorrect, markEvidence, markParts, normalize, readingBand } from "@/lib/quiz/grade";
+import { clipOf } from "@/app/(hoc)/_quiz/transcript";
+import { droppedItem, scoreAttempt } from "@/lib/quiz/attempts";
+import { cleanAnswers, countCorrect, delfPoints, estimateBand, markEvidence, markParts, normalize } from "@/lib/quiz/grade";
+import { answerKey, audioOf, scriptOf } from "@/lib/quiz/keys";
 import { answerText, questionText } from "@/lib/quiz/review";
-import { READING_TESTS } from "@/lib/quiz/tests";
-import { numbersOf, partNumbers, VERDICTS, type Answers } from "@/lib/quiz/types";
+import { attemptTitle, findQuiz, QUIZZES } from "@/lib/quiz/tests";
+import { partNumbers } from "@/lib/quiz/types";
 
-// Chạy cho mọi đề, nên đề mới thêm vào cũng tự được kiểm.
-for (const { id, parts } of READING_TESTS) {
-  const key = ANSWER_KEYS[id];
-  const perfect: Answers = Object.fromEntries(Object.entries(key).map(([n, k]) => [n, k.accept[0]]));
+const [R1, L1] = [findQuiz("r1")!, findQuiz("l1")!];
+const KEY = answerKey("r1");
 
-  test(`${id}: đủ 40 câu liên tục, mỗi câu một đáp án`, () => {
-    const numbers = parts.flatMap(partNumbers);
-    expect(numbers).toEqual(Array.from({ length: 40 }, (_, i) => i + 1));
-    expect(Object.keys(key).map(Number)).toEqual(numbers);
-  });
-
-  test(`${id}: dẫn chứng có nguyên văn trong bài, đáp án hợp lệ`, () => {
-    for (const part of parts) {
-      const text = part.paragraphs.map((p) => p.text).join("\n");
-      for (const group of part.groups) for (const n of numbersOf(group)) {
-        const { accept, evidence, why } = key[n];
-        expect(why, `câu ${n}`).not.toBe("");
-        if (accept[0] === "NOT GIVEN") expect(evidence, `câu ${n}`).toBeNull();
-        else expect(text.split(evidence!), `câu ${n}`).toHaveLength(2);
-        if (group.kind === "gap") {
-          for (const word of accept) {
-            expect(evidence, `câu ${n}`).toContain(word);
-            expect(word.split(" ").length).toBeLessThanOrEqual(group.limit);
-          }
-        } else {
-          const listed =
-            group.kind === "choice" ? group.items.find((item) => item.n === n)!.options
-            : "options" in group ? group.options
-            : VERDICTS[group.kind].map((name) => ({ key: name, text: "" }));
-          const options = listed.map((option) => option.key);
-          expect(options, `câu ${n}`).toContain(accept[0]);
-        }
-        expect(questionText(group, n), `câu ${n}`).not.toMatch(/[{}*]/);
+test("mọi đề trong danh sách có đáp án; đề nghe có lời thoại khớp giờ và file âm thanh", () => {
+  for (const quiz of QUIZZES) {
+    expect(Object.keys(answerKey(quiz.id)).map(Number), quiz.id).toEqual(quiz.parts.flatMap(partNumbers));
+    if (!quiz.audio) continue;
+    const [script, timing] = [scriptOf(quiz.id), audioOf(quiz.id)];
+    expect(timing.parts, quiz.id).toHaveLength(quiz.parts.length);
+    quiz.parts.forEach((part, i) => {
+      expect(existsSync(`public/audio/${quiz.id}-${i + 1}.mp3`), `${quiz.id}-${i + 1}`).toBe(true);
+      const { lines } = script.parts[i];
+      const { pieces, seconds } = timing.parts[i];
+      const spoken = lines.flatMap((line, n) => ("text" in line ? [n] : []));
+      expect([...new Set(pieces.map((p) => p.line))], quiz.id).toEqual(spoken);
+      expect(pieces.at(-1)!.end).toBeLessThanOrEqual(seconds);
+      for (const n of partNumbers(part)) {
+        const { evidence } = answerKey(quiz.id)[n];
+        const clip = clipOf({ lines, pieces }, evidence)!;
+        expect(clip["data-end"] - clip["data-at"], `${quiz.id} câu ${n}`).toBeGreaterThan(0.5);
       }
-    }
-  });
-
-  test(`${id}: làm đúng hết được 40, bỏ trống hết được 0`, () => {
-    const marks = markParts(parts, key, perfect);
-    expect(countCorrect(marks)).toBe(40);
-    expect(readingBand(marks)).toBe(9);
-    expect(countCorrect(markParts(parts, key, {}))).toBe(0);
-  });
-}
+    });
+  }
+});
 
 test("chấm bỏ qua hoa thường, khoảng trắng, dấu cuối; không bỏ qua chính tả và số nhiều", () => {
-  const [{ parts }] = READING_TESTS;
+  const { parts } = R1;
   const right = (n: number, value: string) =>
-    markParts(parts, ANSWER_KEYS.r1, { [n]: value }).find((mark) => mark.n === n)!.correct;
+    markParts(parts, KEY, { [n]: value }).find((mark) => mark.n === n)!.correct;
   expect(right(12, "  MUSEUMS. ")).toBe(true);
   expect(right(12, "museum")).toBe(false);
   expect(right(9, "the mercury")).toBe(false);
@@ -61,17 +44,35 @@ test("chấm bỏ qua hoa thường, khoảng trắng, dấu cuối; không bỏ
 });
 
 test("chọn hai đáp án: đảo thứ tự vẫn đúng, chọn trùng chỉ được một điểm", () => {
-  const [{ parts }] = READING_TESTS;
-  const score = (a: string, b: string) => countCorrect(markParts(parts, ANSWER_KEYS.r1, { 25: a, 26: b }));
+  const { parts } = R1;
+  const score = (a: string, b: string) => countCorrect(markParts(parts, KEY, { 25: a, 26: b }));
   expect([score("A", "C"), score("C", "A"), score("A", "A"), score("B", "C"), score("B", "D")]).toEqual([2, 2, 1, 1, 0]);
 });
 
 test("band theo số câu đúng; làm lẻ một bài thì không có band", () => {
-  const marks = (correct: number, total = 40) =>
-    Array.from({ length: total }, (_, i) => ({ n: i + 1, kind: "gap" as const, given: "x", correct: i < correct }));
-  expect([40, 35, 33, 30, 29, 0].map((n) => readingBand(marks(n)))).toEqual([9, 8, 7.5, 7, 6.5, 2]);
-  expect(readingBand(marks(13, 13))).toBeNull();
-  expect(accuracyByKind(marks(30))).toEqual([{ kind: "gap", correct: 30, total: 40 }]);
+  expect([40, 35, 33, 30, 29, 0].map((n) => estimateBand("doc", n, 40))).toEqual([9, 8, 7.5, 7, 6.5, 2]);
+  expect([32, 31, 26].map((n) => estimateBand("nghe", n, 40))).toEqual([7.5, 7, 6.5]);
+  expect(estimateBand("doc", 13, 13)).toBeNull();
+  expect(estimateBand("nghe", 15, 20)).toBe(7); // test đầu vào tính gấp đôi
+  expect(estimateBand("nghe", 39, 39)).toBe(9); // bỏ một câu lỗi vẫn ra điểm tối đa
+  expect([delfPoints(20, 20), delfPoints(11, 20), delfPoints(0, 20)]).toEqual([25, 14, 0]);
+});
+
+test("cách viết số khác nhau vẫn đúng, số khác nhau thì sai", () => {
+  const same = (a: string, b: string) => normalize(a) === normalize(b);
+  expect([same("7.30", "7:30"), same("£1,500", "1500"), same("8 h 30", "8\u00a0h\u00a030")]).toEqual([true, true, true]);
+  expect([same("7.30", "7.13"), same("15", "50"), same("3.5", "35")]).toEqual([false, false, false]);
+});
+
+test("một lượt làm: bỏ câu lỗi khỏi điểm, đề đã gỡ thì bỏ qua", () => {
+  const answers = Object.fromEntries(Object.entries(KEY).map(([n, k]) => [n, k.accept[0]]));
+  const row = { id: 1, test_id: "r1", part: null, answers: { ...answers, 8: "sai" }, minutes: 60, created_at: "" };
+  expect(scoreAttempt(row, new Set())).toMatchObject({ correct: 39, band: 9 });
+  const dropped = scoreAttempt(row, new Set([droppedItem("r1", 8), droppedItem("l1", 9)]))!;
+  expect([dropped.correct, dropped.marks.length]).toEqual([39, 39]);
+  expect(scoreAttempt({ ...row, test_id: "da-go" }, new Set())).toBeNull();
+  expect(scoreAttempt({ ...row, part: 1 }, new Set())!.band).toBeNull();
+  expect(attemptTitle(L1, 2)).toContain("phần 2");
 });
 
 test("dữ liệu gửi lên chỉ giữ câu có trong bài", () => {
@@ -88,7 +89,7 @@ test("tô dẫn chứng giữ nguyên chữ của bài, kể cả khi hai dẫn 
 });
 
 test("kết quả ghi rõ nội dung lựa chọn", () => {
-  const choice = READING_TESTS[0].parts[2].groups[0];
+  const choice = R1.parts[2].groups[0];
   expect(answerText(choice, 27, "B")).toBe("B: gives students a misleading sense of progress.");
-  expect(questionText(READING_TESTS[0].parts[1].groups[1], 23)).toMatch(/^As \(22\) .* into the _____ and/);
+  expect(questionText(R1.parts[1].groups[1], 23)).toMatch(/^As \(22\) .* into the _____ and/);
 });

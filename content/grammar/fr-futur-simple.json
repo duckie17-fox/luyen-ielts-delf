@@ -1,0 +1,263 @@
+{
+  "id": "fr-futur-simple",
+  "lang": "fr",
+  "level": "A2",
+  "title": "Futur simple và so với tương lai gần",
+  "summary": "Nói được dự định, dự đoán và lời hứa, biết khi nào dùng futur simple, khi nào dùng aller + nguyên thể.",
+  "rules": [
+    {
+      "title": "Cách chia",
+      "body": "Lấy nguyên thể rồi thêm -ai, -as, -a, -ons, -ez, -ont. Động từ đuôi -re bỏ e trước khi thêm: prendre → je prendrai.",
+      "examples": [
+        {
+          "text": "Je parlerai avec lui.",
+          "meaning": "Tôi sẽ nói chuyện với anh ấy."
+        },
+        {
+          "text": "Nous finirons demain.",
+          "meaning": "Ngày mai chúng tôi sẽ xong."
+        },
+        {
+          "text": "Ils prendront le train.",
+          "meaning": "Họ sẽ đi tàu."
+        }
+      ]
+    },
+    {
+      "title": "Các gốc bất quy tắc",
+      "body": "Đuôi không đổi, chỉ gốc đổi: être ser-, avoir aur-, aller ir-, faire fer-, venir viendr-, voir verr-, pouvoir pourr-, devoir devr-, vouloir voudr-, savoir saur-.",
+      "examples": [
+        {
+          "text": "Tu seras content.",
+          "meaning": "Em sẽ hài lòng."
+        },
+        {
+          "text": "Elle ira en France.",
+          "meaning": "Cô ấy sẽ sang Pháp."
+        },
+        {
+          "text": "Vous verrez la mer.",
+          "meaning": "Anh chị sẽ thấy biển."
+        }
+      ]
+    },
+    {
+      "title": "Khi nào dùng futur simple",
+      "body": "Dùng cho dự đoán, lời hứa, kế hoạch xa hoặc chưa chắc, và rất hay gặp khi viết hoặc trong dự báo thời tiết. Tương đương will trong tiếng Anh.",
+      "examples": [
+        {
+          "text": "En 2050, nous vivrons autrement.",
+          "meaning": "Năm 2050, chúng ta sẽ sống khác."
+        },
+        {
+          "text": "Je t'écrirai, c'est promis.",
+          "meaning": "Anh sẽ viết cho em, hứa đấy."
+        }
+      ]
+    },
+    {
+      "title": "Khi nào dùng tương lai gần",
+      "body": "aller + nguyên thể dùng cho việc sắp xảy ra, đã quyết định, hoặc có dấu hiệu trước mắt, giống be going to. Khi nói chuyện, nhiều trường hợp hai cách đều được.",
+      "examples": [
+        {
+          "text": "Attention, tu vas tomber !",
+          "meaning": "Cẩn thận, em sắp ngã đấy!"
+        },
+        {
+          "text": "Je vais prendre une douche.",
+          "meaning": "Tôi đi tắm đây."
+        }
+      ]
+    },
+    {
+      "title": "Sau quand và sau si",
+      "body": "Nói về tương lai, sau quand dùng futur simple (khác tiếng Anh: when I arrive). Sau si nghĩa là \"nếu\" thì dùng hiện tại, chỉ vế kia dùng tương lai.",
+      "examples": [
+        {
+          "text": "Quand j'arriverai, je t'appellerai.",
+          "meaning": "Khi nào đến nơi, anh sẽ gọi cho em."
+        },
+        {
+          "text": "S'il pleut, je resterai ici.",
+          "meaning": "Nếu trời mưa, tôi sẽ ở lại đây."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Je prenderai le bus.",
+      "right": "Je prendrai le bus.",
+      "why": "Động từ đuôi -re bỏ e trước khi thêm đuôi tương lai."
+    },
+    {
+      "wrong": "Demain, je allerai à Hué.",
+      "right": "Demain, j'irai à Hué.",
+      "why": "aller có gốc bất quy tắc ir-."
+    },
+    {
+      "wrong": "Quand je suis à Paris, je te téléphonerai.",
+      "right": "Quand je serai à Paris, je te téléphonerai.",
+      "why": "Sau quand nói về tương lai phải dùng futur, không dùng hiện tại như tiếng Anh."
+    },
+    {
+      "wrong": "Si j'aurai le temps, je viendrai.",
+      "right": "Si j'ai le temps, je viendrai.",
+      "why": "Sau si nghĩa là \"nếu\" không dùng futur."
+    },
+    {
+      "wrong": "Je vais viendrai demain.",
+      "right": "Je viendrai demain.",
+      "why": "Chọn một trong hai: aller + nguyên thể, hoặc futur simple. Không ghép cả hai."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Demain, nous ___ nos devoirs.",
+      "options": [
+        "finirons",
+        "finiront",
+        "finissions"
+      ],
+      "answer": [
+        "finirons"
+      ],
+      "why": "Futur simple của nous có đuôi -ons. finiront là dạng của ils, dù đọc giống nhau."
+    },
+    {
+      "type": "choice",
+      "prompt": "Dans dix ans, je ___ médecin.",
+      "options": [
+        "serai",
+        "sera",
+        "étais"
+      ],
+      "answer": [
+        "serai"
+      ],
+      "why": "être có gốc tương lai ser-; ngôi je thêm -ai."
+    },
+    {
+      "type": "choice",
+      "prompt": "Regarde ces nuages noirs ! Il ___ dans cinq minutes.",
+      "options": [
+        "va pleuvoir",
+        "a plu",
+        "pleuvait"
+      ],
+      "answer": [
+        "va pleuvoir"
+      ],
+      "why": "Có dấu hiệu trước mắt, sắp xảy ra: dùng aller + nguyên thể."
+    },
+    {
+      "type": "fill",
+      "prompt": "La semaine prochaine, Marc ___ (partir, futur simple) en vacances.",
+      "answer": [
+        "partira"
+      ],
+      "why": "Giữ nguyên thể partir, thêm -a cho ngôi il."
+    },
+    {
+      "type": "fill",
+      "prompt": "L'année prochaine, j'___ (avoir, futur simple) trente ans.",
+      "answer": [
+        "aurai"
+      ],
+      "why": "avoir có gốc tương lai aur-; ngôi je thêm -ai."
+    },
+    {
+      "type": "choice",
+      "prompt": "Quand tu ___ à Paris l'année prochaine, tu verras la tour Eiffel.",
+      "options": [
+        "iras",
+        "vas",
+        "allais"
+      ],
+      "answer": [
+        "iras"
+      ],
+      "why": "Sau quand nói về tương lai thì dùng futur simple; aller có gốc ir-."
+    },
+    {
+      "type": "choice",
+      "prompt": "S'il fait beau demain, nous ___ un pique-nique.",
+      "options": [
+        "ferons",
+        "feront",
+        "faisions"
+      ],
+      "answer": [
+        "ferons"
+      ],
+      "why": "Vế chính sau si + hiện tại dùng futur; faire có gốc fer-, nous thêm -ons."
+    },
+    {
+      "type": "fill",
+      "prompt": "Mes cousins ___ (venir, futur simple) nous voir à Noël.",
+      "answer": [
+        "viendront"
+      ],
+      "why": "venir có gốc tương lai viendr-; ngôi ba số nhiều thêm -ont."
+    },
+    {
+      "type": "fill",
+      "prompt": "Est-ce que tu ___ (pouvoir, futur simple) m'aider samedi ?",
+      "answer": [
+        "pourras"
+      ],
+      "why": "pouvoir có gốc tương lai pourr- với hai chữ r; tu thêm -as."
+    },
+    {
+      "type": "fix",
+      "prompt": "Demain, il prendera le train de huit heures.",
+      "answer": [
+        "Demain, il prendra le train de huit heures.",
+        "Demain, il va prendre le train de huit heures.",
+        "Demain, il prend le train de huit heures."
+      ],
+      "why": "Động từ đuôi -re bỏ e trước đuôi tương lai: prendr- + a."
+    },
+    {
+      "type": "fix",
+      "prompt": "Quand elle arrivera, nous mangeront ensemble.",
+      "answer": [
+        "Quand elle arrivera, nous mangerons ensemble."
+      ],
+      "why": "Chủ ngữ nous có đuôi -ons; -ont dành cho ils, elles."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Nous allons voir un film samedi.",
+      "cue": "Thay tương lai gần bằng futur simple, giữ nguyên các từ còn lại",
+      "answer": [
+        "Nous verrons un film samedi."
+      ],
+      "why": "voir có gốc tương lai verr-; nous thêm -ons."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "En 2050, les gens ___ moins de viande.",
+      "options": [
+        "mangeront",
+        "mangerons",
+        "mangeaient"
+      ],
+      "answer": [
+        "mangeront"
+      ],
+      "why": "Dự đoán xa dùng futur simple; les gens là ngôi ba số nhiều nên đuôi -ont."
+    },
+    {
+      "type": "fill",
+      "prompt": "Dépêchez-vous, sinon (nếu không) vous ___ (être, futur simple) en retard.",
+      "answer": [
+        "serez"
+      ],
+      "why": "être có gốc tương lai ser-; vous thêm -ez."
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "1": {
+    "accept": [
+      "TRUE"
+    ],
+    "evidence": "it left a clear mark on wool, so they could show which sheep belonged to them",
+    "why": "“identify their animals” là “show which sheep belonged to them”."
+  },
+  "2": {
+    "accept": [
+      "FALSE"
+    ],
+    "evidence": "Scientists did not correct the mistake until the late eighteenth century",
+    "why": "Graphite được tìm thấy từ thế kỷ 16 nhưng tới cuối thế kỷ 18 mới hết bị nhầm là một loại chì, nên không thể là “soon after”."
+  },
+  "3": {
+    "accept": [
+      "NOT GIVEN"
+    ],
+    "evidence": null,
+    "why": "Bài chỉ nói ăn cắp ở mỏ trở thành tội nặng, không nói graphite bị trộm được bán đi đâu."
+  },
+  "4": {
+    "accept": [
+      "TRUE"
+    ],
+    "evidence": "an inventor who also worked on balloons for the French army",
+    "why": "“only part of the work” ứng với chữ “also”: ngoài bút chì, Conté còn làm khinh khí cầu cho quân đội Pháp."
+  },
+  "5": {
+    "accept": [
+      "FALSE"
+    ],
+    "evidence": "Conté crushed low-quality graphite into powder",
+    "why": "“of a high standard” trái với “low-quality”. Cách của Conté hay ở chỗ dùng được cả graphite kém."
+  },
+  "6": {
+    "accept": [
+      "clay"
+    ],
+    "evidence": "The more clay he added, the harder the pencil became",
+    "why": "“the hardness depended on the amount of” là cấu trúc “The more … the harder”. Nước và bột graphite cũng có trong hỗn hợp nhưng bài không nói chúng quyết định độ cứng."
+  },
+  "7": {
+    "accept": [
+      "fences"
+    ],
+    "evidence": "some companies were even turning farmers' old cedar fences into pencils",
+    "why": "“became scarce” là “became difficult to find”, “on farms” ứng với “farmers'”. “cedar” sai vì là tên loại gỗ; thứ cũ được đem làm bút chì là hàng rào."
+  },
+  "8": {
+    "accept": [
+      "bread"
+    ],
+    "evidence": "people removed pencil marks with pieces of bread",
+    "why": "“Until the 1770s” là “Before rubber came into use … in the 1770s”. “rubber” chỉ được dùng từ sau mốc đó. “pieces” không đủ nghĩa."
+  },
+  "9": {
+    "accept": [
+      "invention"
+    ],
+    "evidence": "the product was not a true invention",
+    "why": "“a real” là “a true”, “ruled” là “decided”. Tòa cho rằng đây chỉ là ghép hai thứ có sẵn. “product” sai vì bài vẫn gọi nó là sản phẩm."
+  },
+  "10": {
+    "accept": [
+      "iv"
+    ],
+    "evidence": "The change of heart was real enough, but the story flatters the profession.",
+    "why": "“conversion” là “change of heart”; “less complete” vì Johnson vẫn chê từ này “low”, từ kia “bad” ngay trong cuốn từ điển."
+  },
+  "11": {
+    "accept": [
+      "iii"
+    ],
+    "evidence": "Yet beneath the bluster lay a fair complaint.",
+    "why": "“reasonable concerns” là “a fair complaint”, “largely misguided” là “Much of this was nonsense”. Tiêu đề v sai: báo chí phản đối, nhưng bài không nói họ tác động được tới người biên soạn."
+  },
+  "12": {
+    "accept": [
+      "vi"
+    ],
+    "evidence": "The comparison does not survive a visit to an editorial office.",
+    "why": "Từ điển tự nhận là tấm gương (“neutrality”) nhưng thật ra có người chọn văn bản và chọn từ. Tiêu đề ii dễ nhầm vì có “corpus” và “algorithm”, song công nghệ không giải quyết được tranh cãi nào."
+  },
+  "13": {
+    "accept": [
+      "i"
+    ],
+    "evidence": "Still, I have more sympathy for it than most linguists would confess to.",
+    "why": "“invited ridicule” là “easy to mock”, “merit” được nhắc lại ngay câu sau. Tiêu đề vii sai vì tác giả nói cái hay không nằm ở phán quyết của các chuyên gia."
+  },
+  "14": {
+    "accept": [
+      "NO"
+    ],
+    "evidence": "That he did not practise what he preached is no mark against him.",
+    "why": "“deserves criticism” trái với “is no mark against him”. Tác giả thấy có mâu thuẫn nhưng không trách Johnson."
+  },
+  "15": {
+    "accept": [
+      "YES"
+    ],
+    "evidence": "Some critics seem not to have noticed that the previous edition had also listed the word",
+    "why": "“incomplete knowledge” là “not to have noticed”: họ không biết bản trước đã có từ này và bản mới có ghi là nhiều người không thích."
+  },
+  "16": {
+    "accept": [
+      "NOT GIVEN"
+    ],
+    "evidence": null,
+    "why": "Tác giả chỉ kể rằng nhiều đời nay chữ in được coi trọng hơn lời nói, để cho thấy có sự lựa chọn. Ông không nói nên coi trọng bên nào hơn."
+  },
+  "17": {
+    "accept": [
+      "NO"
+    ],
+    "evidence": "nobody should wish to see them handed over to an algorithm",
+    "why": "“computers decided” là “handed over to an algorithm”, và tác giả nói không ai nên muốn vậy. Các biên tập viên nói chung đã quyết định hợp lý."
+  },
+  "18": {
+    "accept": [
+      "B"
+    ],
+    "evidence": "may decide for herself whether their reaction matters",
+    "why": "“base their own decisions” là “decide for herself”. C sai vì cái hay “not in the verdicts”. A và D bài không nói; ý kiến của họ phần lớn chỉ là điều được dạy ở trường."
+  },
+  "19": {
+    "accept": [
+      "D"
+    ],
+    "evidence": "both will be judged, and both are entitled to know it beforehand",
+    "why": "“without being an error” là “has not made a mistake”, “social consequences” là “will be judged”. C dễ nhầm nhưng tác giả không chê việc đánh giá, chỉ nói người ta có quyền biết trước."
+  },
+  "20": {
+    "accept": [
+      "A"
+    ],
+    "evidence": "only harder to hold to account",
+    "why": "“more difficult … to challenge” là “harder to hold to account”. B sai: “no more impartial than any other” nghĩa là không công bằng hơn, chứ không phải kém công bằng hơn. D trái với ý họ sẽ thuyết phục hơn nếu thừa nhận quyền của mình."
+  }
+}

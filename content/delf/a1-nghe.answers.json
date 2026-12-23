@@ -1,0 +1,17 @@
+{
+  "1": { "accept": ["B"], "evidence": "Je voudrais deux baguettes", "why": "Ông khách nói deux baguettes. Số ba (trois) là số bánh pains au chocolat." },
+  "2": { "accept": ["A"], "evidence": "il n'y a plus de croissants ce matin", "why": "“Il n'y a plus de” là đã hết. Baguette và pain au chocolat vẫn còn, ông khách mua cả hai." },
+  "3": { "accept": ["A"], "evidence": "Douze euros.", "why": "Vrai. Người bán đáp douze euros (12 euro) ngay sau câu hỏi giá bánh chanh. Ông khách thấy đắt nên không mua." },
+  "4": { "accept": ["6,50", "6.50", "6€50", "6 € 50", "6 euros 50", "6,50 euros", "6.50 euros", "6,5", "6.5", "six euros cinquante"], "evidence": "ça fait six euros cinquante", "why": "“Ça fait…” báo tổng tiền phải trả. Douze euros chỉ là giá cái bánh ông không mua." },
+  "5": { "accept": ["C"], "evidence": "la boulangerie est fermée le lundi", "why": "Ngày mai là thứ Hai và tiệm nghỉ thứ Hai. “À mardi” là hẹn gặp lại thứ Ba, lúc tiệm mở cửa." },
+  "6": { "accept": ["B"], "evidence": "On va au cinéma samedi soir ?", "why": "Thứ Sáu Sophie đi làm, Chủ nhật cô về nhà bố mẹ, nên cô rủ đi xem phim thứ Bảy." },
+  "7": { "accept": ["20h", "20 h", "20 heures", "20", "20h00", "20 h 00", "20h 00", "20 h00", "20:00", "vingt heures", "8 h du soir", "8h du soir", "8 heures du soir", "huit heures du soir"], "evidence": "On se retrouve à vingt heures devant le cinéma", "why": "“On se retrouve” là hẹn gặp nhau. Vingt heures trente là giờ phim bắt đầu, không phải giờ hẹn." },
+  "8": { "accept": ["C"], "evidence": "à côté de la poste", "why": "Rạp ở cạnh bưu điện. Nhà ga thì xa: “c'est loin de la gare”." },
+  "9": { "accept": ["A"], "evidence": "Prends le bus numéro douze", "why": "Sophie dặn đừng đi xe hơi vì không có chỗ đỗ (Ne prends pas ta voiture), và bảo đi xe buýt số 12." },
+  "10": { "accept": ["52", "cinquante-deux", "cinquante deux"], "evidence": "cinquante-deux", "why": "Số điện thoại Pháp đọc từng cặp: 06, 39, 98, 52, 45. Cặp còn thiếu là cinquante-deux." },
+  "11": { "accept": ["C"], "evidence": "Le train pour Lyon part à quatorze heures quinze", "why": "“Le train pour Lyon” là tàu đi Lyon. Paris là nơi đang đứng, còn tàu Marseille thì bị trễ." },
+  "12": { "accept": ["7", "sept"], "evidence": "Il part de la voie sept", "why": "Loa báo tàu không đi từ đường ray số 3 (trois) mà từ số 7 (sept)." },
+  "13": { "accept": ["30", "trente"], "evidence": "Le train pour Marseille a trente minutes de retard", "why": "“Avoir trente minutes de retard” là trễ 30 phút. Quinze nằm trong giờ của tàu đi Lyon." },
+  "14": { "accept": ["B"], "evidence": "aujourd'hui, le restaurant de la gare est fermé", "why": "Faux. Nhà hàng hôm nay đóng cửa: fermé trái nghĩa với ouvert." },
+  "15": { "accept": ["A"], "evidence": "Vous pouvez acheter des sandwichs et des boissons au petit magasin", "why": "Bánh mì bán ở cửa hàng nhỏ. Trên tàu không có, còn nhà hàng thì đóng cửa." }
+}

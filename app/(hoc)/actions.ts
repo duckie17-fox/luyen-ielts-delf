@@ -53,14 +53,17 @@ export async function deleteStudy(form: FormData) {
 export async function saveSettings(_previous: FormState, form: FormData): Promise<FormState> {
   const { supabase, userId } = await requireSession();
   const examDate = String(form.get("exam_date") ?? "");
+  const registrationDue = String(form.get("registration_due") ?? "");
   const hours = Number(form.get("hours_per_week"));
 
   if (examDate && !isIsoDate(examDate)) return { error: "Ngày thi chưa đúng." };
+  if (registrationDue && !isIsoDate(registrationDue)) return { error: "Hạn đăng ký chưa đúng." };
   if (!(hours >= 0.5 && hours <= 60)) return { error: "Số giờ mỗi tuần phải từ 0,5 đến 60." };
 
   const { error } = await supabase.from("settings").upsert({
     user_id: userId,
     exam_date: examDate || null,
+    registration_due: registrationDue || null,
     hours_per_week: hours,
     updated_at: new Date().toISOString(),
   });

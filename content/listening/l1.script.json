@@ -1,0 +1,650 @@
+{
+  "parts": [
+    {
+      "voices": {
+        "Nina": "bf_isabella",
+        "Martin": "bm_george"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part one. You will hear a woman phoning a shop to ask about hiring a bicycle. First, you have some time to look at questions 1 to 5."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions 1 to 5."
+        },
+        {
+          "who": "Martin",
+          "text": "Good morning, Quayside Cycles, Martin speaking."
+        },
+        {
+          "who": "Nina",
+          "text": "Oh, hello. I'm ringing about hiring a bike. I've seen the daily rates on your website, but I'm after something for, well, several months, really."
+        },
+        {
+          "who": "Martin",
+          "text": "No problem. Shall I take a few details first, and then we'll sort out the bike?"
+        },
+        {
+          "who": "Nina",
+          "text": "Yes, fine."
+        },
+        {
+          "who": "Martin",
+          "text": "So, what name is it, please?"
+        },
+        {
+          "who": "Nina",
+          "text": "It's Nina Brierley. That's B, R, I, E, R, L, E, Y. People tend to miss out the second E."
+        },
+        {
+          "who": "Martin",
+          "text": "Got it. And a phone number, ideally a mobile?"
+        },
+        {
+          "who": "Nina",
+          "text": "Sure. It's oh seven seven double oh, nine double oh, five eight three. Oh, no, hang on, that's my work phone, and I've got to hand that back. My own number starts the same way, but it ends in eight one six."
+        },
+        {
+          "who": "Martin",
+          "text": "So that's oh seven seven double oh, nine double oh, eight one six. Lovely. And what will you mainly be using the bike for? Just for fun, or getting to work?"
+        },
+        {
+          "who": "Nina",
+          "text": "Well, I used to ride all the way to the office, but they've moved us out to Fenbridge, which is miles away. So it's really just to get me to the station every morning, and then I'll do the rest by train."
+        },
+        {
+          "who": "Martin",
+          "text": "Right. A lot of people in your position go for an electric one."
+        },
+        {
+          "who": "Nina",
+          "text": "I did think about that, but they're so heavy to lift, and I'd have to take it on board with me, because there's nowhere safe to leave it."
+        },
+        {
+          "who": "Martin",
+          "text": "Ah, well, in the rush hour they'll only let you on with a folding bike, I'm afraid. You'd be turned away with an ordinary one."
+        },
+        {
+          "who": "Nina",
+          "text": "Ah. That settles it, then. I'll have one of those."
+        },
+        {
+          "who": "Martin",
+          "text": "Right. The lights are built in, and we give you a decent lock, so there's nothing to pay for those. Would you like to add anything else? People often ask about helmets, but we don't hire them out, for hygiene reasons."
+        },
+        {
+          "who": "Nina",
+          "text": "That's OK, I've got my own. What about a basket? I'll have a laptop and my lunch with me."
+        },
+        {
+          "who": "Martin",
+          "text": "Yes, we can put one on the front. It's six pounds, and you only pay that once."
+        },
+        {
+          "who": "Nina",
+          "text": "Great, let's do that."
+        },
+        {
+          "who": "narrator",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen and answer questions 6 to 10."
+        },
+        {
+          "who": "Martin",
+          "text": "Now then, when would you like to pick it up?"
+        },
+        {
+          "who": "Nina",
+          "text": "Could I come in on the twentieth of September?"
+        },
+        {
+          "who": "Martin",
+          "text": "Let me just look. The twentieth is, er, a Sunday, and we're shut then, I'm afraid."
+        },
+        {
+          "who": "Nina",
+          "text": "Oh, of course it is, I was looking at the wrong week. Could we make it the day after?"
+        },
+        {
+          "who": "Martin",
+          "text": "We could, yes. I'll put you down for Monday the twenty-first of September."
+        },
+        {
+          "who": "Nina",
+          "text": "And how early are you open? I'd like to do it before work."
+        },
+        {
+          "who": "Martin",
+          "text": "The shop doesn't open till nine, but there's always somebody in the workshop from seven."
+        },
+        {
+          "who": "Nina",
+          "text": "Well, my train's at ten past eight, so I don't need to be there quite as early as that."
+        },
+        {
+          "who": "Martin",
+          "text": "No, but do allow a good twenty minutes, because we have to adjust the saddle and show you how the thing folds. Shall we say half past seven?"
+        },
+        {
+          "who": "Nina",
+          "text": "Yes, perfect. And what does it all come to? I could only find the price per day."
+        },
+        {
+          "who": "Martin",
+          "text": "For that model it's fifty-two pounds a month. Oh, sorry, no, that's if you only want it for a single month. How long did you say you'd need it?"
+        },
+        {
+          "who": "Nina",
+          "text": "Six months, to begin with."
+        },
+        {
+          "who": "Martin",
+          "text": "In that case it comes down to forty-six pounds. There's a deposit of a hundred pounds as well, but you'll get that back, as long as the bike's in good condition."
+        },
+        {
+          "who": "Nina",
+          "text": "Oh, good. Do I need to bring anything?"
+        },
+        {
+          "who": "Martin",
+          "text": "Yes, some identification. A driving licence is fine, or a passport."
+        },
+        {
+          "who": "Nina",
+          "text": "I'll bring my passport."
+        },
+        {
+          "who": "Martin",
+          "text": "And then something that shows your address."
+        },
+        {
+          "who": "Nina",
+          "text": "Would a gas bill do?"
+        },
+        {
+          "who": "Martin",
+          "text": "It would, if it's got your name on it."
+        },
+        {
+          "who": "Nina",
+          "text": "Ah. It hasn't, my flatmate deals with all that. How about a bank statement?"
+        },
+        {
+          "who": "Martin",
+          "text": "That's fine, provided it's from the last three months."
+        },
+        {
+          "who": "Nina",
+          "text": "OK. And what if something goes wrong with the bike?"
+        },
+        {
+          "who": "Martin",
+          "text": "Just give us a ring. Repairs are included. Oh, and we ask everybody to come back after the first month. When they're new, the brakes tend to work a bit loose, so we tighten them up for you, and there's no charge for that."
+        },
+        {
+          "who": "Nina",
+          "text": "And do you see to the tyres at the same time?"
+        },
+        {
+          "who": "Martin",
+          "text": "No, you'll need to pump those up yourself, about once a week. We'll show you how when you come in."
+        },
+        {
+          "who": "Nina",
+          "text": "Fine. Well, thanks for your help."
+        },
+        {
+          "who": "Martin",
+          "text": "Not at all. We'll see you on the Monday, then."
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part one. You now have half a minute to check your answers."
+        },
+        {
+          "pause": 30
+        }
+      ]
+    },
+    {
+      "voices": {
+        "Graham": "bm_lewis"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part two. You will hear a volunteer talking to a group of visitors at a botanic garden which has recently reopened. First, you have some time to look at questions 11 to 14."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions 11 to 14."
+        },
+        {
+          "who": "Graham",
+          "text": "Good morning, everybody, and welcome back to Ashcombe Botanic Garden. My name's Graham, I'm one of the volunteers here, and before I let you loose, I'd just like to tell you what's changed, and how to find your way about."
+        },
+        {
+          "who": "Graham",
+          "text": "Now, we've been closed for nearly two years, and we'd hoped to open again last spring. There was a story in the local paper that we'd run out of money, but that was never true. The grant covered everything."
+        },
+        {
+          "who": "Graham",
+          "text": "And yes, we did lose a few trees in the January gales, but they were cleared within the week. No, what really held things up was that the builders, who were digging a trench for the new drains, came across the remains of a Victorian glasshouse that nobody knew was there. That stopped everything for four months."
+        },
+        {
+          "who": "Graham",
+          "text": "Next, a word about tickets, for those of you who live in the town. In the old days, you could come in free on a Monday. That arrangement has ended, I'm afraid. Some of us wanted to let you bring a friend along for nothing instead, but the trustees felt that would be difficult to manage."
+        },
+        {
+          "who": "Graham",
+          "text": "What they have agreed is that, if you can show us proof of your address, the ticket you buy today will let you back in as often as you like for the next twelve months."
+        },
+        {
+          "who": "Graham",
+          "text": "As for what's on, quite a few of you have asked about the photography classes. Well, every single place has gone until the new year. And there's the plant sale, which people always love, but that's not until the first weekend of next month."
+        },
+        {
+          "who": "Graham",
+          "text": "What I can recommend is Thursday evening, when one of our guides will be leading a walk. The garden's a different place once the sun's gone down, and you'll very likely see bats. We've still got about ten places, so do put your name down."
+        },
+        {
+          "who": "Graham",
+          "text": "We've also got a lovely new trail for children, but the booklets for it are still at the printer's, so that'll have to wait a week or two."
+        },
+        {
+          "who": "Graham",
+          "text": "On the other hand, at two o'clock every afternoon, starting today, one of the gardeners will take you round the nurseries, where we raise all our young plants. Visitors have never been allowed in there before."
+        },
+        {
+          "who": "narrator",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen and answer questions 15 to 20."
+        },
+        {
+          "who": "Graham",
+          "text": "Right, let's get you moving. If you look at your map, you'll see that we're standing at the main entrance, at the bottom, with the ticket office just ahead of us on the right, and the fountain straight in front, up the main avenue."
+        },
+        {
+          "who": "Graham",
+          "text": "First, the café, because that's what everybody asks about. It used to look out over the lake, but it's somewhere quite different now. Walk up the avenue, and take the first path you come to, on your left. You'll find the café about halfway along, on the left-hand side. So it's handy for the car park."
+        },
+        {
+          "who": "Graham",
+          "text": "Next, the medicinal garden. Walk up to the fountain and turn right, and it's there almost at once, on your right. We did try planting further along, down by the bend in the path, but the soil turned out to be too wet."
+        },
+        {
+          "who": "Graham",
+          "text": "For the Fern House, carry straight on past the fountain, all the way to the top of the avenue. At that point the path swings round to the left, but you don't want to follow it. The Fern House is just there on your right."
+        },
+        {
+          "who": "Graham",
+          "text": "If you like insects, do have a look at the bee garden. From the fountain, turn right, and stay on that path as it bends round to the left. You'll pass the Palm House, on your left, and the bee garden is directly opposite, on the other side of the path."
+        },
+        {
+          "who": "Graham",
+          "text": "Birdwatchers next. The old hide stood between the avenue and the lake, but the ducks never got any peace, so we've taken it down. To get to the new one, turn left at the fountain and follow the path round the corner. It's halfway up the far side of the lake, between the path and the water."
+        },
+        {
+          "who": "Graham",
+          "text": "And finally, for those of you with little ones, the play area. Again, you turn left at the fountain, but this time, stop just before you get to the corner. The lake will be on your right, and the play area's across the path from it, on your left."
+        },
+        {
+          "who": "Graham",
+          "text": "Well, that's quite enough from me. The gates close at half past five. Do enjoy your day."
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part two. You now have half a minute to check your answers."
+        },
+        {
+          "pause": 30
+        }
+      ]
+    },
+    {
+      "voices": {
+        "Dr Grant": "bf_lily",
+        "Owen": "bm_fable",
+        "Leila": "af_bella"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part three. You will hear two students, Owen and Leila, talking to their tutor, Dr Grant, about a survey they are designing. First, you have some time to look at questions 21 to 26."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions 21 to 26."
+        },
+        {
+          "who": "Dr Grant",
+          "text": "Come in, both of you, sit down. So, this is the survey on where students like to study. Remind me how you settled on that. Was it sheer annoyance at never finding a seat?"
+        },
+        {
+          "who": "Owen",
+          "text": "Everyone assumes that, but I work at home, to be honest, and Leila always seems to find somewhere."
+        },
+        {
+          "who": "Leila",
+          "text": "I do, yeah. No, what persuaded us is that the university's choosing a site for its new study centre this summer, and they've said they want to hear from students. So our findings could actually count for something."
+        },
+        {
+          "who": "Dr Grant",
+          "text": "That's a good reason. And you do know that the library ran something similar two years ago?"
+        },
+        {
+          "who": "Owen",
+          "text": "Yes, we came across that, so we can't claim to be the first."
+        },
+        {
+          "who": "Dr Grant",
+          "text": "Fine. Now, your first draft. Twenty-two questions. I was all set to tell you to cut it in half, but when I tried it, I was done in six minutes, so that's all right."
+        },
+        {
+          "who": "Leila",
+          "text": "We were a bit worried about the style as well. We thought it might sound too chatty."
+        },
+        {
+          "who": "Dr Grant",
+          "text": "No, I'd leave that alone. It's friendly, and it's clear. What did bother me is that you begin by asking for people's age, and their income, and who they live with. That's rather a lot before they've even warmed up. I'd move all of that to the end."
+        },
+        {
+          "who": "Owen",
+          "text": "OK, that's easily done."
+        },
+        {
+          "who": "Dr Grant",
+          "text": "And you've tried it out on a few people, have you?"
+        },
+        {
+          "who": "Owen",
+          "text": "On thirty, and twenty-six of them got to the end, which is more or less what we'd predicted."
+        },
+        {
+          "who": "Leila",
+          "text": "Yes, that was fine. The thing I wasn't prepared for was the comments box. I'd assumed people would just leave it blank, and some of them wrote half a page!"
+        },
+        {
+          "who": "Dr Grant",
+          "text": "How interesting. And did it matter whether they did it on paper or on a phone?"
+        },
+        {
+          "who": "Owen",
+          "text": "We did check that, but the answers were practically identical."
+        },
+        {
+          "who": "Dr Grant",
+          "text": "Good. So who's going to fill in the real thing?"
+        },
+        {
+          "who": "Owen",
+          "text": "Well, I was going to email every student in the university."
+        },
+        {
+          "who": "Dr Grant",
+          "text": "Hmm. They won't release the list, I'm afraid. And even if they did, you'd only hear from the keen ones."
+        },
+        {
+          "who": "Leila",
+          "text": "My idea was to catch people on their way into the library. But then we'd miss everyone who never goes there, wouldn't we? And they're the ones we really need."
+        },
+        {
+          "who": "Dr Grant",
+          "text": "Exactly. Have you thought about the first-year seminars? They're compulsory, so you'd get all sorts, and most tutors would let you have five minutes."
+        },
+        {
+          "who": "Owen",
+          "text": "Oh, that's much better. Shall we go for that, Leila?"
+        },
+        {
+          "who": "Leila",
+          "text": "Definitely. I'll write to the tutors tonight."
+        },
+        {
+          "who": "Dr Grant",
+          "text": "Now, there's one more thing before we get on to the questions themselves. The page at the front, the one people read before they begin. It needs a bit of work."
+        },
+        {
+          "who": "Owen",
+          "text": "It does tell them how long the survey takes."
+        },
+        {
+          "who": "Dr Grant",
+          "text": "It does, and that's good. But there's nothing about what you're going to do with the answers, you know, where they'll be kept, and when you'll delete them. That has to go in."
+        },
+        {
+          "who": "Leila",
+          "text": "OK. And should we put our names on it?"
+        },
+        {
+          "who": "Dr Grant",
+          "text": "I wouldn't. The department's address will do."
+        },
+        {
+          "who": "Owen",
+          "text": "And maybe say a bit more about what we're expecting to find?"
+        },
+        {
+          "who": "Dr Grant",
+          "text": "Please don't. People will very kindly give you whatever they think you're hoping for. What you must tell them, though, is that they're free to stop whenever they like, and they don't have to explain why."
+        },
+        {
+          "who": "narrator",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen and answer questions 27 to 30."
+        },
+        {
+          "who": "Dr Grant",
+          "text": "Right, let's go through the questions that didn't work in the trial. What was wrong with the one on noise?"
+        },
+        {
+          "who": "Leila",
+          "text": "We asked how many times people had been disturbed by noise since September. I was afraid that 'disturbed' might not be clear to everybody, but nobody queried it. The trouble was, they honestly couldn't think back that far, so they were just making up a number."
+        },
+        {
+          "who": "Dr Grant",
+          "text": "So ask about the past week instead. What else?"
+        },
+        {
+          "who": "Owen",
+          "text": "Then there was the one on travel time. The choices were up to ten minutes, ten to twenty, and twenty to thirty."
+        },
+        {
+          "who": "Dr Grant",
+          "text": "And what about people who live further out than that?"
+        },
+        {
+          "who": "Owen",
+          "text": "Oh, there was a box for over thirty as well, so nobody was left out. But if it takes you exactly twenty minutes, which one do you tick? There are two that fit."
+        },
+        {
+          "who": "Dr Grant",
+          "text": "Ah, yes. That's a very common slip. And the group study rooms?"
+        },
+        {
+          "who": "Leila",
+          "text": "We asked how satisfied people were with the size and the equipment."
+        },
+        {
+          "who": "Owen",
+          "text": "I did wonder if the word 'satisfied' might push them towards being positive, but the scale was evenly balanced, so I don't think it did."
+        },
+        {
+          "who": "Leila",
+          "text": "No, it was more that some people were delighted with the size but furious about the screens, and they only had one scale to cover both."
+        },
+        {
+          "who": "Dr Grant",
+          "text": "Then you need to split that up. And the last one was opening hours, wasn't it?"
+        },
+        {
+          "who": "Leila",
+          "text": "Yes. We wrote, 'Do you agree that the library should stay open later, as it does at the best universities?'"
+        },
+        {
+          "who": "Dr Grant",
+          "text": "Oh dear."
+        },
+        {
+          "who": "Owen",
+          "text": "I know. We thought at first that we'd forgotten to include a 'not sure', but it was there, and nobody used it. Twenty-five out of twenty-six said yes."
+        },
+        {
+          "who": "Dr Grant",
+          "text": "Well, of course they did. You'd practically told them to! So, rewrite those four, and let me see the new version by Friday."
+        },
+        {
+          "who": "Leila",
+          "text": "Will do. Thanks very much."
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part three. You now have half a minute to check your answers."
+        },
+        {
+          "pause": 30
+        }
+      ]
+    },
+    {
+      "voices": {
+        "Lecturer": "bf_alice"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part four. You will hear part of a lecture about the history of a material called linoleum. First, you have some time to look at questions 31 to 40."
+        },
+        {
+          "pause": 45
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions 31 to 40."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Good morning. We've spent the last two weeks on materials that changed the outside of buildings, so today I'd like to come indoors, and look down at the floor. I'm going to talk about linoleum, which most of us think of as something in our grandparents' kitchen."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Let's start with what came before it. In the middle of the nineteenth century, carpet was expensive, and hard to keep clean. So a household that wanted something it could simply wipe down would often buy what was known as floorcloth."
+        },
+        {
+          "who": "Lecturer",
+          "text": "That was really just heavy canvas, which was given coat after coat of oil paint. It was practical enough, but the pattern sat on the surface, and so, sooner or later, it wore away."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Now, the man who changed this was an English inventor called Frederick Walton. In the eighteen fifties, he noticed something that you may well have seen yourselves. When a tin of oil paint is left open, a skin forms on the top."
+        },
+        {
+          "who": "Lecturer",
+          "text": "It's tough, but you can bend it, and that's because the linseed oil in the paint has reacted with the air."
+        },
+        {
+          "who": "Lecturer",
+          "text": "What's interesting is that Walton wasn't thinking about floors at this stage. What he had in mind was a cheap substitute for rubber, something that could be used to make fabric waterproof. It was only later that he mixed it with other things, and realised that he had a floor covering."
+        },
+        {
+          "who": "Lecturer",
+          "text": "So he took out his patents, and then he needed something to call it. What he did was to put together two Latin words: linum, meaning flax, which is the plant that gives us linseed, and oleum, which is simply oil."
+        },
+        {
+          "who": "Lecturer",
+          "text": "So how was it made? Well, the slow part was the oil. In a tall shed, workers would hang up long sheets of thin cotton, and let the oil run down them. Jute came into it too, but only later on, as a backing for the finished product."
+        },
+        {
+          "who": "Lecturer",
+          "text": "The oil was left to harden, and then they'd do it again, and again, for months, until they'd built up a thick, rubbery layer. That was then taken down, ground up, and heated with resin, to make a kind of cement."
+        },
+        {
+          "who": "Lecturer",
+          "text": "On its own, though, that would have made a rather unforgiving floor. What gave it a bit of spring was cork, which was ground to a powder and mixed in. Some makers used wood flour as well. That's paler, so it was handy for light-coloured patterns, but it wasn't what made the floor comfortable to walk on."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Walton opened a factory at Staines, to the west of London, in eighteen sixty-four. And you might expect it to have been an instant success, but in fact, for the first five years or so, the business lost money."
+        },
+        {
+          "who": "Lecturer",
+          "text": "You might also think that the answer was a lower price, or a better design. But what's usually given the credit is advertising. Walton paid for an intensive campaign, and he set up two shops in London that sold nothing but linoleum."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Once it was selling well, of course, there were imitators. One was a Scottish firm, Michael Nairn, in Kirkcaldy.",
+          "say": "Once it was selling well, of course, there were imitators. One was a Scottish firm, Michael Nairn, in Kircoddy."
+        },
+        {
+          "who": "Lecturer",
+          "text": "By this time Walton's patent had run out, so he couldn't object to their copying his method. What he could object to, or so he thought, was the name."
+        },
+        {
+          "who": "Lecturer",
+          "text": "He took them to court, and in eighteen seventy-eight, he lost. The judge's view was that linoleum was simply what the stuff was called, and so anybody was free to say it."
+        },
+        {
+          "who": "Lecturer",
+          "text": "In time, linoleum turned up in some unexpected places. Artists took to it, because it's softer than wood and it has no grain. Matisse and Picasso both cut pictures into it and made prints."
+        },
+        {
+          "who": "Lecturer",
+          "text": "But a good deal of the early interest came from a teacher in Vienna, Franz Cizek, who had his classes making prints in the same way. And the people he taught weren't professional artists, or even students. They were children.",
+          "say": "But a good deal of the early interest came from a teacher in Vienna, Franz Cheezhek, who had his classes making prints in the same way. And the people he taught weren't professional artists, or even students. They were children."
+        },
+        {
+          "who": "Lecturer",
+          "text": "It went to sea as well. The American navy laid a heavy type, known as battleship linoleum, on the decks of its ships. Then, during the Second World War, a great deal of it was taken up again. Now, it wasn't that it had worn badly. The worry was fire, because linoleum is full of oil, and it burns."
+        },
+        {
+          "who": "Lecturer",
+          "text": "After the war, it lost ground at home too. Vinyl was cheaper, it came in brighter colours, and it was easier to look after. One factory after another closed, and by the nineteen seventies, linoleum looked like a thing of the past."
+        },
+        {
+          "who": "Lecturer",
+          "text": "And yet it's still being made today. That's partly because its ingredients are renewable. But if you've seen it recently, there's a good chance that you were in a hospital. And that's not because it's quiet, although it is. It's because the oil goes on reacting with the air for years, and that's thought to slow the growth of bacteria."
+        },
+        {
+          "who": "Lecturer",
+          "text": "So, not a bad career for the skin on a tin of old paint. Next week, we'll move on to the material that nearly finished it off, and that's vinyl."
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part four. You now have half a minute to check your answers."
+        },
+        {
+          "pause": 30
+        }
+      ]
+    }
+  ]
+}

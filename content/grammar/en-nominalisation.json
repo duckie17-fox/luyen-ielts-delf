@@ -1,0 +1,276 @@
+{
+  "id": "en-nominalisation",
+  "lang": "en",
+  "level": "C1",
+  "title": "Danh từ hóa: biến mệnh đề thành cụm danh từ",
+  "summary": "Học xong anh nén được một mệnh đề thành cụm danh từ với đúng giới từ, và biết khi nào nên giữ động từ cho dễ đọc.",
+  "rules": [
+    {
+      "title": "Động từ thành danh từ, kèm giới từ của nó",
+      "body": "Tân ngữ của động từ thường đi sau of: introduce a law thành the introduction of a law. Một số danh từ có giới từ hoặc dạng riêng: growth in, reliance on, demand for, decision to V, failure to V, attempt to V. Dùng khi anh muốn biến cả một sự việc thành chủ ngữ để nói tiếp về nó.",
+      "examples": [
+        {
+          "text": "The destruction of forests threatens many species.",
+          "meaning": "Việc phá rừng đe dọa nhiều loài."
+        },
+        {
+          "text": "The council's decision to close the pool surprised residents.",
+          "meaning": "Quyết định đóng cửa hồ bơi của hội đồng khiến người dân bất ngờ."
+        }
+      ]
+    },
+    {
+      "title": "Tính từ thành danh từ",
+      "body": "Important thành importance, able thành ability, available thành availability, poor thành poverty. Dùng khi muốn nói về chính đặc điểm đó thay vì tả người hay vật có nó.",
+      "examples": [
+        {
+          "text": "The availability of cheap flights has changed how people travel.",
+          "meaning": "Việc dễ mua vé máy bay giá rẻ đã thay đổi cách người ta đi lại."
+        },
+        {
+          "text": "Poverty often limits a child's choices.",
+          "meaning": "Nghèo đói thường làm hẹp lựa chọn của một đứa trẻ."
+        }
+      ]
+    },
+    {
+      "title": "Đổi mệnh đề nối thành cụm danh từ",
+      "body": "Because + mệnh đề đổi thành because of hoặc due to + cụm danh từ; although + mệnh đề đổi thành despite + cụm danh từ. Chọn một trong hai kiểu, không trộn because of với một mệnh đề đủ chủ ngữ và động từ.",
+      "examples": [
+        {
+          "text": "Due to the high cost of childcare, some parents stop working.",
+          "meaning": "Vì chi phí trông trẻ cao, một số phụ huynh nghỉ làm."
+        },
+        {
+          "text": "Despite a fall in demand, prices remained high.",
+          "meaning": "Dù nhu cầu giảm, giá vẫn cao."
+        }
+      ]
+    },
+    {
+      "title": "This + danh từ để nối hai câu",
+      "body": "Thay vì viết this chung chung, dùng this + danh từ tóm lại ý câu trước: this decline, this shift, this approach. Bài mạch lạc hơn và người đọc biết ngay this chỉ gì.",
+      "examples": [
+        {
+          "text": "Many families now live far from their relatives. This separation can leave older people isolated.",
+          "meaning": "Nhiều gia đình giờ sống xa họ hàng. Sự xa cách này có thể khiến người già cô đơn."
+        },
+        {
+          "text": "Shops are moving online. This shift has hurt small towns.",
+          "meaning": "Các cửa hàng đang chuyển lên mạng. Sự dịch chuyển này gây khó cho các thị trấn nhỏ."
+        }
+      ]
+    },
+    {
+      "title": "Khi nào không nên danh từ hóa",
+      "body": "Mỗi câu một, hai cụm là đủ; ba cụm of nối nhau thì khó đọc. Nếu động từ chỉ còn do, make, carry out + danh từ thì dùng thẳng động từ: investigate thay cho do an investigation. Khi kể ví dụ hoặc khi nói ở Speaking, động từ tự nhiên hơn.",
+      "examples": [
+        {
+          "text": "Schools should assess pupils regularly.",
+          "meaning": "Trường học nên đánh giá học sinh thường xuyên."
+        },
+        {
+          "text": "I moved here because the rent was lower.",
+          "meaning": "Tôi chuyển tới đây vì tiền thuê rẻ hơn."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The develop of technology has changed education.",
+      "right": "The development of technology has changed education.",
+      "why": "Tiếng Việt chỉ cần thêm \"sự\" trước động từ, còn tiếng Anh phải đổi đuôi từ. Sau the... of là chỗ của danh từ."
+    },
+    {
+      "wrong": "Despite the government tried to help, many shops closed.",
+      "right": "Despite the government's attempts to help, many shops closed.",
+      "why": "Despite đi với cụm danh từ hoặc V-ing. Muốn giữ mệnh đề thì dùng although."
+    },
+    {
+      "wrong": "Because of housing is expensive, young people live with their parents.",
+      "right": "Because of the high cost of housing, young people live with their parents.",
+      "why": "Tiếng Việt dùng \"vì\" cho cả hai trường hợp. Because of chỉ đi với cụm danh từ, because mới đi với mệnh đề."
+    },
+    {
+      "wrong": "Their decision of moving abroad was sudden.",
+      "right": "Their decision to move abroad was sudden.",
+      "why": "\"Quyết định của việc\" làm anh nghĩ tới of. Decision giữ mẫu của decide nên đi với to V."
+    },
+    {
+      "wrong": "The use of mobile phones in schools cause arguments.",
+      "right": "The use of mobile phones in schools causes arguments.",
+      "why": "Danh từ chính là use, số ít. Phones đứng gần động từ nhưng không phải chủ ngữ."
+    },
+    {
+      "wrong": "The authorities should make an investigation about the causes of the fire.",
+      "right": "The authorities should investigate the causes of the fire.",
+      "why": "Danh từ hóa ở đây chỉ làm câu dài ra, lại sai cả động từ lẫn giới từ đi kèm. Dùng thẳng investigate."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "The rapid ___ of tourism has changed the island.",
+      "options": [
+        "develop",
+        "developed",
+        "develops",
+        "development"
+      ],
+      "answer": [
+        "development"
+      ],
+      "why": "Sau the + tính từ và trước of là chỗ của danh từ. Develop, develops là động từ chia, developed là quá khứ hoặc tính từ."
+    },
+    {
+      "type": "fill",
+      "prompt": "The ___ (introduce) of a sugar tax led to lower sales of soft drinks.",
+      "answer": [
+        "introduction"
+      ],
+      "why": "Sau the và trước of cần danh từ của introduce. Tân ngữ a sugar tax đi sau of."
+    },
+    {
+      "type": "fill",
+      "prompt": "The ___ (able) to speak two languages is an advantage in the job market.",
+      "answer": [
+        "ability"
+      ],
+      "why": "Cần danh từ của able sau the. Ability giữ mẫu to V giống be able to."
+    },
+    {
+      "type": "fix",
+      "prompt": "The important of sleep is often underestimated by teenagers.",
+      "answer": [
+        "The importance of sleep is often underestimated by teenagers.",
+        "The important role of sleep is often underestimated by teenagers."
+      ],
+      "why": "Trước of cần danh từ importance. Important là tính từ, không tự đứng làm chủ ngữ được."
+    },
+    {
+      "type": "choice",
+      "prompt": "The country's heavy reliance ___ imported oil makes it vulnerable.",
+      "options": [
+        "on",
+        "in",
+        "to",
+        "of"
+      ],
+      "answer": [
+        "on"
+      ],
+      "why": "Reliance giữ giới từ của rely on. In, to và of không đi với reliance."
+    },
+    {
+      "type": "choice",
+      "prompt": "Their failure ___ the deadline cost the company a major client.",
+      "options": [
+        "of meeting",
+        "meet",
+        "to meet",
+        "for meeting"
+      ],
+      "answer": [
+        "to meet"
+      ],
+      "why": "Failure giữ mẫu của fail nên đi với to V. Of meeting là dịch từ \"việc thất bại của\"; meet thiếu to; for meeting không đúng mẫu."
+    },
+    {
+      "type": "fix",
+      "prompt": "The availability of online courses have made learning more flexible.",
+      "answer": [
+        "The availability of online courses has made learning more flexible.",
+        "The availability of online courses makes learning more flexible.",
+        "The availability of online courses made learning more flexible.",
+        "Online courses have made learning more flexible."
+      ],
+      "why": "Danh từ chính là availability, số ít, nên động từ ở số ít. Courses chỉ nằm trong cụm of."
+    },
+    {
+      "type": "fill",
+      "prompt": "The ___ (lose) of traditional jobs has forced many workers to retrain.",
+      "answer": [
+        "loss"
+      ],
+      "why": "Danh từ của lose là loss. Lost là dạng quá khứ, không đứng được giữa the và of."
+    },
+    {
+      "type": "fix",
+      "prompt": "Because of the factory closed, hundreds of people lost their jobs.",
+      "answer": [
+        "Because the factory closed, hundreds of people lost their jobs.",
+        "Because the factory was closed, hundreds of people lost their jobs.",
+        "Because of the closure of the factory, hundreds of people lost their jobs.",
+        "Because of the factory's closure, hundreds of people lost their jobs.",
+        "Because of the factory closure, hundreds of people lost their jobs.",
+        "Due to the closure of the factory, hundreds of people lost their jobs.",
+        "Due to the factory's closure, hundreds of people lost their jobs.",
+        "Due to the factory closure, hundreds of people lost their jobs.",
+        "Because of the factory closing, hundreds of people lost their jobs.",
+        "Because of the factory's closing, hundreds of people lost their jobs.",
+        "As the factory closed, hundreds of people lost their jobs.",
+        "Since the factory closed, hundreds of people lost their jobs.",
+        "Because the factory had closed, hundreds of people lost their jobs.",
+        "Due to the factory closing, hundreds of people lost their jobs."
+      ],
+      "why": "Because of đi với cụm danh từ, because đi với mệnh đề. Anh bỏ of, hoặc đổi mệnh đề thành the closure of the factory."
+    },
+    {
+      "type": "choice",
+      "prompt": "Far fewer teenagers smoke today than in 2000. This ___ is partly due to higher taxes.",
+      "options": [
+        "declining",
+        "decline",
+        "declined",
+        "to decline"
+      ],
+      "answer": [
+        "decline"
+      ],
+      "why": "This + danh từ tóm lại ý câu trước. Declining, declined và to decline không phải danh từ đứng được sau this ở đây."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "The city expanded rapidly, and this caused traffic problems.",
+      "cue": "Đổi expanded thành danh từ, giữ động từ caused, bắt đầu: The city's rapid",
+      "answer": [
+        "The city's rapid expansion caused traffic problems."
+      ],
+      "why": "Expand đổi thành expansion, trạng từ rapidly đổi thành tính từ rapid. Bỏ and this vì cụm danh từ đã là chủ ngữ của caused."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "The government decided to raise tuition fees, which angered many students.",
+      "cue": "Đổi decided thành danh từ, giữ động từ angered, bắt đầu: The government's decision",
+      "answer": [
+        "The government's decision to raise tuition fees angered many students."
+      ],
+      "why": "Decide to V đổi thành decision to V, không dùng decision of raising. Bỏ which vì cả cụm danh từ làm chủ ngữ của angered."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "The ___ of free school meals would help low-income families.",
+      "options": [
+        "provide",
+        "provided",
+        "provides",
+        "provision"
+      ],
+      "answer": [
+        "provision"
+      ],
+      "why": "Giữa the và of cần danh từ, và danh từ của provide là provision. Ba lựa chọn còn lại là các dạng của động từ."
+    },
+    {
+      "type": "fill",
+      "prompt": "There has been steady ___ (grow) in the number of online learners.",
+      "answer": [
+        "growth"
+      ],
+      "why": "Sau tính từ steady cần danh từ, và danh từ của grow là growth, đi với in + thứ tăng lên."
+    }
+  ]
+}

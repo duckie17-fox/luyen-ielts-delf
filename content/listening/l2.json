@@ -1,0 +1,346 @@
+{
+  "id": "l2",
+  "title": "Đề Listening 2",
+  "parts": [
+    {
+      "title": "Part 1",
+      "topic": "Thuê phòng họp mặt",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "table",
+          "instruction": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "limit": 1,
+          "number": true,
+          "title": "Harbour Lane Centre: rooms for hire on Sundays",
+          "head": [
+            "Room",
+            "Maximum number of guests",
+            "Price",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Garden Room",
+              "{1}",
+              "£140",
+              "Doors lead to a private {2}"
+            ],
+            [
+              "Reading Room",
+              "30",
+              "£90",
+              "Guests can use the {3}"
+            ],
+            [
+              "Main Hall",
+              "120",
+              "£{4}",
+              "Upstairs; the {5} is not working"
+            ]
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "limit": 1,
+          "number": true,
+          "title": "Booking form: Garden Room",
+          "lines": [
+            "Name: Daniel {6}",
+            "Date: Sunday {7}",
+            "Member's number (10% discount): {8}",
+            "Equipment to hire: {9}",
+            "Key to be collected from: the {10}"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Part 2",
+      "topic": "Tình nguyện viên lễ hội sách",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "multi",
+          "instruction": "Choose TWO letters, A–E. Which TWO things must volunteers have with them when they are working?",
+          "numbers": [
+            11,
+            12
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "proof of identity"
+            },
+            {
+              "key": "B",
+              "text": "a mobile phone"
+            },
+            {
+              "key": "C",
+              "text": "something to eat"
+            },
+            {
+              "key": "D",
+              "text": "a refillable drinks container"
+            },
+            {
+              "key": "E",
+              "text": "dark-coloured clothing"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "n": 13,
+              "text": "What is different about the shifts this year?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "They begin earlier in the day."
+                },
+                {
+                  "key": "B",
+                  "text": "They can be exchanged online."
+                },
+                {
+                  "key": "C",
+                  "text": "They have been made shorter."
+                }
+              ]
+            },
+            {
+              "n": 14,
+              "text": "If a visitor makes a complaint, volunteers should",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "take the visitor to the coordinator."
+                },
+                {
+                  "key": "B",
+                  "text": "have the visitor put the problem in writing."
+                },
+                {
+                  "key": "C",
+                  "text": "arrange for the visitor to get a refund."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "instruction": "What does the speaker say about each of the following jobs? Choose SIX answers from the list, A–H.",
+          "options": [
+            {
+              "key": "A",
+              "text": "It often involves being alone."
+            },
+            {
+              "key": "B",
+              "text": "It is always done in pairs."
+            },
+            {
+              "key": "C",
+              "text": "It requires training in advance."
+            },
+            {
+              "key": "D",
+              "text": "It gets busiest in the evening."
+            },
+            {
+              "key": "E",
+              "text": "It is unpleasant in bad weather."
+            },
+            {
+              "key": "F",
+              "text": "It is done differently from before."
+            },
+            {
+              "key": "G",
+              "text": "It is only for experienced volunteers."
+            },
+            {
+              "key": "H",
+              "text": "It can lead to paid employment."
+            }
+          ],
+          "items": [
+            {
+              "n": 15,
+              "text": "ticket desk"
+            },
+            {
+              "n": 16,
+              "text": "signing queue"
+            },
+            {
+              "n": 17,
+              "text": "children's tent"
+            },
+            {
+              "n": 18,
+              "text": "car park"
+            },
+            {
+              "n": 19,
+              "text": "green room"
+            },
+            {
+              "n": 20,
+              "text": "information point"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Part 3",
+      "topic": "Giấc ngủ và trí nhớ",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "multi",
+          "instruction": "Choose TWO letters, A–E. Which TWO problems did the students have with their pilot study?",
+          "numbers": [
+            21,
+            22
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "There was too much noise during the sessions."
+            },
+            {
+              "key": "B",
+              "text": "It was hard to find enough participants."
+            },
+            {
+              "key": "C",
+              "text": "Some of the sleep records were unreliable."
+            },
+            {
+              "key": "D",
+              "text": "Several participants left before the end."
+            },
+            {
+              "key": "E",
+              "text": "The memory test was not demanding enough."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "n": 23,
+              "text": "What did Chloe find surprising about the results of the pilot study?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the lack of any effect from drinking coffee"
+                },
+                {
+                  "key": "B",
+                  "text": "the importance of keeping regular bedtimes"
+                },
+                {
+                  "key": "C",
+                  "text": "the way participants misjudged their own sleep"
+                }
+              ]
+            },
+            {
+              "n": 24,
+              "text": "What do the students decide about the participants in the main study?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "They will not include people who often take naps."
+                },
+                {
+                  "key": "B",
+                  "text": "They will come from a wide range of age groups."
+                },
+                {
+                  "key": "C",
+                  "text": "They will be recruited from the students' own department."
+                }
+              ]
+            },
+            {
+              "n": 25,
+              "text": "What is Dr Marsh's main concern about sleep-tracking wristbands?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "They are too expensive for this project."
+                },
+                {
+                  "key": "B",
+                  "text": "They may prevent the wearer from sleeping."
+                },
+                {
+                  "key": "C",
+                  "text": "They do not identify types of sleep accurately."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "flow": true,
+          "instruction": "Complete the flow-chart below. Write ONE WORD ONLY for each answer.",
+          "limit": 1,
+          "title": "Procedure for the main study",
+          "lines": [
+            "Participants sign a consent form and complete a {26} about their recent sleep.",
+            "Participants learn the {27} that go with 40 pictures of faces.",
+            "Participants are tested at once to provide a {28} for each individual.",
+            "Group 1 sleeps for 90 minutes. Group 2 stays awake and does some {29}.",
+            "After a further 30 minutes, both groups take a second test.",
+            "Both groups take a final test one {30} later."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Part 4",
+      "topic": "Xác cá voi dưới biển sâu",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "gap",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "limit": 1,
+          "title": "Whale falls",
+          "lines": [
+            "**The deep-sea floor**",
+            "Main source of food: small pieces of dead matter, known as marine {31}",
+            "Dead whales in deep water do not rise again, mainly because of the {32}",
+            "**Stage 1: scavengers**",
+            "Hagfish have no jaws but can take in food through their {33}",
+            "**Stage 2: smaller animals**",
+            "Leftover food enriches the {34} around the skeleton, attracting huge numbers of worms",
+            "The bone-eating worm Osedax has neither a mouth nor a {35}",
+            "Its 'roots' get into the bone by producing {36}",
+            "The microscopic males live inside the female's {37}",
+            "**Stage 3: life from the bones**",
+            "Bacteria break down the {38} in the bones and release hydrogen sulphide",
+            "Mussels and clams depend on bacteria that use this gas",
+            "This stage may last for {39}",
+            "**Origins**",
+            "Fossils show that bone-eating worms once fed on ancient sea-going {40}"
+          ]
+        }
+      ]
+    }
+  ]
+}

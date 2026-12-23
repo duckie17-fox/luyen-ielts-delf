@@ -1,0 +1,247 @@
+{
+  "id": "fr-near-future",
+  "lang": "fr",
+  "level": "A1",
+  "title": "Sắp làm và vừa làm: aller, venir de",
+  "summary": "Nói được việc sắp làm và việc vừa mới xong.",
+  "rules": [
+    {
+      "title": "aller: đi",
+      "body": "Chia riêng, không theo nhóm -er: je vais, tu vas, il/elle/on va, nous allons, vous allez, ils/elles vont.",
+      "examples": [
+        {
+          "text": "Je vais au marché.",
+          "meaning": "Tôi đi chợ."
+        },
+        {
+          "text": "Ils vont à Paris.",
+          "meaning": "Họ đi Paris."
+        }
+      ]
+    },
+    {
+      "title": "Tương lai gần: aller + động từ nguyên mẫu",
+      "body": "Dùng cho việc sắp làm hoặc đã định làm, giống going to trong tiếng Anh. Chỉ chia aller, động từ sau giữ nguyên mẫu và không thêm à.",
+      "examples": [
+        {
+          "text": "Je vais travailler demain.",
+          "meaning": "Ngày mai tôi sẽ làm việc."
+        },
+        {
+          "text": "Nous allons manger.",
+          "meaning": "Chúng tôi sắp ăn."
+        }
+      ]
+    },
+    {
+      "title": "Phủ định ôm lấy aller",
+      "body": "Ne và pas đứng hai bên động từ đã chia là aller, không ôm động từ nguyên mẫu.",
+      "examples": [
+        {
+          "text": "Je ne vais pas sortir ce soir.",
+          "meaning": "Tối nay tôi sẽ không đi chơi."
+        }
+      ]
+    },
+    {
+      "title": "Vừa mới: venir de + động từ nguyên mẫu",
+      "body": "Dùng cho việc vừa xong. Chia venir: je viens, tu viens, il/elle/on vient, nous venons, vous venez, ils/elles viennent. Trước nguyên âm, de thành d'.",
+      "examples": [
+        {
+          "text": "Je viens de manger.",
+          "meaning": "Tôi vừa ăn xong."
+        },
+        {
+          "text": "Le train vient d'arriver.",
+          "meaning": "Tàu vừa tới."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Je vais mange au restaurant.",
+      "right": "Je vais manger au restaurant.",
+      "why": "Sau aller, động từ giữ nguyên mẫu, không chia."
+    },
+    {
+      "wrong": "Je vais à manger.",
+      "right": "Je vais manger.",
+      "why": "Đừng dịch chữ to của going to thành à."
+    },
+    {
+      "wrong": "Je va travailler.",
+      "right": "Je vais travailler.",
+      "why": "Với je là vais. Va dùng với il, elle, on."
+    },
+    {
+      "wrong": "Je ne vais sortir pas.",
+      "right": "Je ne vais pas sortir.",
+      "why": "Pas đứng ngay sau động từ đã chia là vais, trước động từ nguyên mẫu."
+    },
+    {
+      "wrong": "Je viens mangé.",
+      "right": "Je viens de manger.",
+      "why": "Vừa mới là venir de, theo sau là động từ nguyên mẫu."
+    },
+    {
+      "wrong": "Il vient de arriver.",
+      "right": "Il vient d'arriver.",
+      "why": "Trước nguyên âm, de thành d'."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Je ___ au marché.",
+      "options": [
+        "va",
+        "vais",
+        "vas",
+        "aller"
+      ],
+      "answer": [
+        "vais"
+      ],
+      "why": "Với je, aller chia là vais."
+    },
+    {
+      "type": "fill",
+      "prompt": "Nous ___ (aller, thì hiện tại) au restaurant ce soir.",
+      "answer": [
+        "allons"
+      ],
+      "why": "Với nous, aller chia là allons."
+    },
+    {
+      "type": "choice",
+      "prompt": "Demain, je vais ___ à ma mère.",
+      "options": [
+        "téléphone",
+        "à téléphoner",
+        "téléphoner",
+        "téléphoné"
+      ],
+      "answer": [
+        "téléphoner"
+      ],
+      "why": "Sau aller là động từ nguyên mẫu, không chia và không thêm à."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ils ___ (aller) acheter une maison.",
+      "answer": [
+        "vont"
+      ],
+      "why": "Với ils, aller chia là vont."
+    },
+    {
+      "type": "fill",
+      "prompt": "Tu vas ___ (faire) du sport demain ?",
+      "answer": [
+        "faire"
+      ],
+      "why": "Sau aller, động từ giữ nguyên mẫu: faire."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elle ___ sortir ce soir. (cô ấy sẽ không đi chơi)",
+      "options": [
+        "pas va",
+        "ne pas va",
+        "ne va pas",
+        "ne vais pas"
+      ],
+      "answer": [
+        "ne va pas"
+      ],
+      "why": "Ne và pas ôm động từ đã chia. Với elle, aller chia là va."
+    },
+    {
+      "type": "choice",
+      "prompt": "Je n'ai pas faim, je viens ___ manger. (tôi vừa ăn xong)",
+      "options": [
+        "à",
+        "du",
+        "de",
+        "en"
+      ],
+      "answer": [
+        "de"
+      ],
+      "why": "Vừa mới làm gì là venir de + động từ nguyên mẫu."
+    },
+    {
+      "type": "choice",
+      "prompt": "Le train vient ___. (tàu vừa tới)",
+      "options": [
+        "de arriver",
+        "arriver",
+        "d'arrive",
+        "d'arriver"
+      ],
+      "answer": [
+        "d'arriver"
+      ],
+      "why": "Venir de + nguyên mẫu, và de thành d' trước nguyên âm."
+    },
+    {
+      "type": "fill",
+      "prompt": "Nous ___ (venir) de finir le travail.",
+      "answer": [
+        "venons"
+      ],
+      "why": "Với nous, venir chia là venons."
+    },
+    {
+      "type": "fix",
+      "prompt": "Demain, je vas travailler.",
+      "answer": [
+        "Demain, je vais travailler.",
+        "Demain je vais travailler."
+      ],
+      "why": "Với je là vais. Vas dùng với tu."
+    },
+    {
+      "type": "fix",
+      "prompt": "Je vais à acheter du pain.",
+      "answer": [
+        "Je vais acheter du pain."
+      ],
+      "why": "Giữa aller và động từ nguyên mẫu không có à."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Il prend le bus.",
+      "cue": "Nói anh ấy vừa mới làm việc này, dùng venir de",
+      "answer": [
+        "Il vient de prendre le bus."
+      ],
+      "why": "Chia venir với il là vient, rồi de và động từ nguyên mẫu prendre."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Demain, nous allons ___ le train.",
+      "options": [
+        "prenons",
+        "prendre",
+        "pris",
+        "prenez"
+      ],
+      "answer": [
+        "prendre"
+      ],
+      "why": "Sau aller là động từ nguyên mẫu."
+    },
+    {
+      "type": "fill",
+      "prompt": "Il ___ (venir) de rentrer. (anh ấy vừa về nhà)",
+      "answer": [
+        "vient"
+      ],
+      "why": "Với il, venir chia là vient."
+    }
+  ]
+}

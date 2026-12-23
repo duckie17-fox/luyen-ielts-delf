@@ -1,0 +1,268 @@
+{
+  "id": "fr-questions",
+  "lang": "fr",
+  "level": "A1",
+  "title": "Đặt câu hỏi",
+  "summary": "Hỏi được có hay không, cái gì, ở đâu, khi nào, thế nào và bao nhiêu.",
+  "rules": [
+    {
+      "title": "Hỏi có hay không: est-ce que",
+      "body": "Thêm Est-ce que vào đầu câu kể, giữ nguyên trật tự từ. Trước nguyên âm viết est-ce qu'. Khi nói thân mật, chỉ cần lên giọng ở cuối câu.",
+      "examples": [
+        {
+          "text": "Est-ce que tu parles français ?",
+          "meaning": "Bạn có nói tiếng Pháp không?"
+        },
+        {
+          "text": "Est-ce qu'il travaille ici ?",
+          "meaning": "Anh ấy có làm ở đây không?"
+        }
+      ]
+    },
+    {
+      "title": "Hỏi cái gì: qu'est-ce que",
+      "body": "Dùng khi câu trả lời là một vật hoặc một việc, không phải có hay không.",
+      "examples": [
+        {
+          "text": "Qu'est-ce que tu manges ?",
+          "meaning": "Bạn ăn gì?"
+        },
+        {
+          "text": "Qu'est-ce que vous faites ?",
+          "meaning": "Anh làm gì?"
+        }
+      ]
+    },
+    {
+      "title": "Từ hỏi + est-ce que",
+      "body": "Où (ở đâu), quand (khi nào), comment (thế nào), combien (bao nhiêu), pourquoi (tại sao) đứng đầu, rồi tới est-ce que và câu thường. Trước danh từ dùng combien de.",
+      "examples": [
+        {
+          "text": "Où est-ce que vous habitez ?",
+          "meaning": "Anh sống ở đâu?"
+        },
+        {
+          "text": "Combien de frères est-ce que tu as ?",
+          "meaning": "Bạn có mấy anh em trai?"
+        }
+      ]
+    },
+    {
+      "title": "quel: nào, gì, đi với danh từ",
+      "body": "Quel đổi theo danh từ: quel (đực), quelle (cái), quels (đực, số nhiều), quelles (cái, số nhiều). Có thể đứng ngay trước danh từ hoặc trước être.",
+      "examples": [
+        {
+          "text": "Quelle heure est-il ?",
+          "meaning": "Mấy giờ rồi?"
+        },
+        {
+          "text": "Quel est votre nom ?",
+          "meaning": "Tên anh là gì?"
+        }
+      ]
+    },
+    {
+      "title": "Đảo động từ: nghe trang trọng hơn",
+      "body": "Trong đề thi và khi nói lịch sự, anh hay gặp động từ đứng trước chủ ngữ, có gạch nối. Đã đảo thì không dùng est-ce que nữa.",
+      "examples": [
+        {
+          "text": "Où habitez-vous ?",
+          "meaning": "Anh sống ở đâu?"
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Est-ce que habites-tu ici ?",
+      "right": "Est-ce que tu habites ici ?",
+      "why": "Đã có est-ce que thì giữ trật tự câu thường, không đảo."
+    },
+    {
+      "wrong": "Qu'est-ce que tu habites ?",
+      "right": "Où est-ce que tu habites ?",
+      "why": "Qu'est-ce que chỉ hỏi cái gì. Hỏi nơi chốn dùng où."
+    },
+    {
+      "wrong": "Quel âge es-tu ?",
+      "right": "Quel âge as-tu ?",
+      "why": "Hỏi tuổi dùng avoir, không dùng être như how old are you."
+    },
+    {
+      "wrong": "Quel heure est-il ?",
+      "right": "Quelle heure est-il ?",
+      "why": "Heure là giống cái nên dùng quelle."
+    },
+    {
+      "wrong": "Combien frères as-tu ?",
+      "right": "Combien de frères as-tu ?",
+      "why": "Trước danh từ, combien cần có de."
+    },
+    {
+      "wrong": "Est-ce que elle travaille ?",
+      "right": "Est-ce qu'elle travaille ?",
+      "why": "Trước nguyên âm, que rút thành qu'."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "___ tu parles français ? – Oui, un peu.",
+      "options": [
+        "Qu'est-ce que",
+        "Est-ce que",
+        "Où est-ce que"
+      ],
+      "answer": [
+        "Est-ce que"
+      ],
+      "why": "Câu trả lời là oui nên đây là câu hỏi có hay không: est-ce que."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ tu manges ? – Du riz.",
+      "options": [
+        "Est-ce que",
+        "Où est-ce que",
+        "Qu'est-ce que",
+        "Quand est-ce que"
+      ],
+      "answer": [
+        "Qu'est-ce que"
+      ],
+      "why": "Câu trả lời là một món ăn nên hỏi cái gì: qu'est-ce que."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ est la gare ? – À droite.",
+      "options": [
+        "Où",
+        "Quand",
+        "Combien",
+        "Quel"
+      ],
+      "answer": [
+        "Où"
+      ],
+      "why": "Câu trả lời chỉ vị trí nên hỏi bằng où. Nhớ dấu huyền trên ù."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ ça coûte ? – Dix euros. (một từ hỏi)",
+      "answer": [
+        "Combien"
+      ],
+      "why": "Hỏi giá tiền dùng combien."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ est-ce que vous partez ? – Demain matin. (một từ hỏi)",
+      "answer": [
+        "Quand"
+      ],
+      "why": "Câu trả lời là thời gian nên hỏi bằng quand."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ tu t'appelles ? – Je m'appelle Nam. (một từ hỏi)",
+      "answer": [
+        "Comment"
+      ],
+      "why": "Hỏi tên dùng comment, nghĩa đen là anh tự gọi mình thế nào."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ est votre adresse ?",
+      "options": [
+        "Quel",
+        "Qu'est-ce que",
+        "Quels",
+        "Quelle"
+      ],
+      "answer": [
+        "Quelle"
+      ],
+      "why": "Adresse là giống cái, số ít nên dùng quelle."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ est-ce que tu es triste ? – Parce que je suis malade. (parce que: bởi vì)",
+      "options": [
+        "Où",
+        "Pourquoi",
+        "Combien",
+        "Quand"
+      ],
+      "answer": [
+        "Pourquoi"
+      ],
+      "why": "Câu trả lời bắt đầu bằng parce que nên hỏi bằng pourquoi."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ langues est-ce que tu parles ? (dạng đúng của quel; langue: ngôn ngữ, giống cái)",
+      "answer": [
+        "Quelles"
+      ],
+      "why": "Langues là giống cái, số nhiều nên dùng quelles."
+    },
+    {
+      "type": "fix",
+      "prompt": "Est-ce que il travaille ici ?",
+      "answer": [
+        "Est-ce qu'il travaille ici ?",
+        "Est-ce qu'il travaille ici?",
+        "Est-ce qu'il travaille ici"
+      ],
+      "why": "Trước nguyên âm, est-ce que viết thành est-ce qu'."
+    },
+    {
+      "type": "fix",
+      "prompt": "Combien frères est-ce que tu as ?",
+      "answer": [
+        "Combien de frères est-ce que tu as ?",
+        "Combien de frères est-ce que tu as?",
+        "Combien de frères est-ce que tu as",
+        "Combien est-ce que tu as de frères ?",
+        "Combien est-ce que tu as de frères?",
+        "Combien est-ce que tu as de frères"
+      ],
+      "why": "Trước danh từ, combien phải có de."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Tu habites à Paris.",
+      "cue": "Hỏi về phần à Paris, bắt đầu bằng Où est-ce que",
+      "answer": [
+        "Où est-ce que tu habites ?",
+        "Où est-ce que tu habites?",
+        "Où est-ce que tu habites"
+      ],
+      "why": "Sau où est-ce que giữ trật tự câu thường: tu habites. Bỏ à Paris vì đó là phần đang hỏi."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "___ vous faites ce soir ? – Je regarde un film.",
+      "options": [
+        "Est-ce que",
+        "Qu'est-ce que",
+        "Où est-ce que",
+        "Quel"
+      ],
+      "answer": [
+        "Qu'est-ce que"
+      ],
+      "why": "Câu trả lời là một việc nên hỏi cái gì: qu'est-ce que."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ est-ce que tu habites ? – À Hanoï. (một từ hỏi)",
+      "answer": [
+        "Où"
+      ],
+      "why": "Câu trả lời là nơi chốn nên hỏi bằng où, có dấu huyền."
+    }
+  ]
+}

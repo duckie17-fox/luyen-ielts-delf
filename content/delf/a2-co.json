@@ -1,0 +1,257 @@
+{
+  "id": "a2-co",
+  "title": "Đề DELF A2: Compréhension de l'oral",
+  "parts": [
+    {
+      "title": "Des annonces publiques",
+      "topic": "Thông báo công cộng",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 1,
+              "text": "Que doivent faire les voyageurs pour Bordeaux ?",
+              "options": [
+                { "key": "A", "text": "Acheter un autre billet." },
+                { "key": "B", "text": "Prendre un autre train." },
+                { "key": "C", "text": "Aller au quai 7." }
+              ]
+            },
+            {
+              "n": 2,
+              "text": "Demain, le magasin sera…",
+              "options": [
+                { "key": "A", "text": "ouvert le matin." },
+                { "key": "B", "text": "fermé toute la journée." },
+                { "key": "C", "text": "ouvert l'après-midi." }
+              ]
+            },
+            {
+              "n": 3,
+              "text": "Pendant la visite du musée, qu'est-ce qui est interdit ?",
+              "options": [
+                { "key": "A", "text": "Prendre des photos." },
+                { "key": "B", "text": "Garder un grand sac." },
+                { "key": "C", "text": "Poser des questions." }
+              ]
+            },
+            {
+              "n": 4,
+              "text": "Comment peut-on aller à l'hôpital ?",
+              "options": [
+                { "key": "A", "text": "On prend un autre bus à la piscine." },
+                { "key": "B", "text": "On descend à la piscine et on marche." },
+                { "key": "C", "text": "On reste dans le bus." }
+              ]
+            },
+            {
+              "n": 5,
+              "text": "Quel est le problème à la bibliothèque ?",
+              "options": [
+                { "key": "A", "text": "L'accueil est fermé." },
+                { "key": "B", "text": "On ne peut pas emprunter de livres." },
+                { "key": "C", "text": "Les ordinateurs sont en panne." }
+              ]
+            },
+            {
+              "n": 6,
+              "text": "Qu'est-ce qui est annulé ?",
+              "options": [
+                { "key": "A", "text": "Le spectacle." },
+                { "key": "B", "text": "La promenade en petit train." },
+                { "key": "C", "text": "Le repas au restaurant." }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Un message et une annonce à la radio",
+      "topic": "Tin nhắn và radio",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 7,
+              "text": "Où va-t-on faire la fête ?",
+              "options": [
+                { "key": "A", "text": "Chez Nadia." },
+                { "key": "B", "text": "Chez le frère de Nadia." },
+                { "key": "C", "text": "Chez Paul." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complétez avec deux mots maximum.",
+          "limit": 2,
+          "title": "L'arrivée de Julien",
+          "lines": ["Nadia demande à Julien d'arriver à {8}."]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 9,
+              "text": "Qu'est-ce que Julien doit apporter ?",
+              "options": [
+                { "key": "A", "text": "Un dessert." },
+                { "key": "B", "text": "Une salade." },
+                { "key": "C", "text": "Des boissons." }
+              ]
+            },
+            {
+              "n": 10,
+              "text": "Comment Julien va-t-il rentrer après la fête ?",
+              "options": [{"key": "A", "text": "En bus."}, {"key": "B", "text": "À pied."}, {"key": "C", "text": "En voiture."}]
+            },
+            {
+              "n": 11,
+              "text": "Dimanche, dans le centre-ville, on ne peut pas…",
+              "options": [
+                { "key": "A", "text": "faire du vélo." },
+                { "key": "B", "text": "prendre sa voiture." },
+                { "key": "C", "text": "aller au parc." }
+              ]
+            },
+            {
+              "n": 12,
+              "text": "Que peut-on faire sur la place de la Mairie ?",
+              "options": [
+                { "key": "A", "text": "Faire réparer son vélo." },
+                { "key": "B", "text": "Regarder la course." },
+                { "key": "C", "text": "Prendre un goûter." }
+              ]
+            },
+            {
+              "n": 13,
+              "text": "Où faut-il s'inscrire pour la course des enfants ?",
+              "options": [
+                { "key": "A", "text": "Au parc." },
+                { "key": "B", "text": "À la mairie." },
+                { "key": "C", "text": "À l'office de tourisme." }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "L'interview d'Élodie",
+      "topic": "Phỏng vấn",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 14,
+              "text": "Avant, Élodie travaillait…",
+              "options": [
+                { "key": "A", "text": "dans une banque." },
+                { "key": "B", "text": "dans une librairie." },
+                { "key": "C", "text": "dans un café." }
+              ]
+            },
+            {
+              "n": 15,
+              "text": "Pourquoi Élodie a-t-elle choisi ce village ?",
+              "options": [
+                { "key": "A", "text": "Son mari y habitait." },
+                { "key": "B", "text": "Elle y a trouvé un travail." },
+                { "key": "C", "text": "Elle y allait quand elle était enfant." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Vrai ou faux ? Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 16,
+              "text": "Le café est ouvert depuis moins d'un an.",
+              "options": [{"key": "A", "text": "Vrai"}, {"key": "B", "text": "Faux"}]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complétez avec un mot ou un nombre.",
+          "limit": 1,
+          "title": "Les débuts du café",
+          "lines": ["Au début, il y avait peu de clients en {17}."]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 18,
+              "text": "Qui sont les principaux clients d'Élodie ?",
+              "options": [
+                { "key": "A", "text": "Des touristes." },
+                { "key": "B", "text": "Des familles." },
+                { "key": "C", "text": "Des étudiants." }
+              ]
+            },
+            {
+              "n": 19,
+              "text": "Que peut-on faire le vendredi soir ?",
+              "options": [
+                { "key": "A", "text": "Écouter des histoires." },
+                { "key": "B", "text": "Acheter des livres moins chers." },
+                { "key": "C", "text": "Rencontrer des écrivains." }
+              ]
+            },
+            {
+              "n": 20,
+              "text": "Quel est le projet d'Élodie pour l'année prochaine ?",
+              "options": [
+                { "key": "A", "text": "Retourner vivre à Lyon." },
+                { "key": "B", "text": "Ouvrir un deuxième café." },
+                { "key": "C", "text": "Recevoir des gens pour la nuit." }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cinq conversations",
+      "topic": "Nối tình huống",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "match",
+          "instruction": "Associez chaque dialogue à une situation. Il y a une situation en trop.",
+          "options": [
+            { "key": "A", "text": "Demander un service" },
+            { "key": "B", "text": "Faire une réservation" },
+            { "key": "C", "text": "Refuser une invitation" },
+            { "key": "D", "text": "Commander un repas" },
+            { "key": "E", "text": "S'excuser d'un retard" },
+            { "key": "F", "text": "Rendre un achat" }
+          ],
+          "items": [
+            { "n": 21, "text": "Dialogue 1" },
+            { "n": 22, "text": "Dialogue 2" },
+            { "n": 23, "text": "Dialogue 3" },
+            { "n": 24, "text": "Dialogue 4" },
+            { "n": 25, "text": "Dialogue 5" }
+          ]
+        }
+      ]
+    }
+  ]
+}

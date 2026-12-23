@@ -3,8 +3,8 @@ import type { NextConfig } from "next";
 // Mọi trang đều đọc dữ liệu riêng của người đăng nhập, nên không dùng Cache Components.
 const nextConfig: NextConfig = {
   poweredByHeader: false,
-  // Bài học đọc từ file lúc mở trang, nên phải đi kèm bản triển khai.
-  outputFileTracingIncludes: { "/bai-hoc/*": ["./content/lessons/*.md"] },
+  // Bài học, đáp án và lời thoại đọc từ file lúc mở trang, nên phải đi kèm bản triển khai.
+  outputFileTracingIncludes: { "/**": ["./content/**/*.md", "./content/**/*.json"] },
   async headers() {
     return [
       {

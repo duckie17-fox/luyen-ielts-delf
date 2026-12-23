@@ -1,0 +1,252 @@
+{
+  "id": "fr-passe-compose",
+  "lang": "fr",
+  "level": "A1",
+  "title": "Quá khứ: passé composé",
+  "summary": "Kể được những việc đã làm hôm qua, tuần trước.",
+  "rules": [
+    {
+      "title": "avoir + quá khứ phân từ",
+      "body": "Dùng để kể việc đã xong. Chia avoir ở hiện tại rồi thêm quá khứ phân từ. Tiếng Việt chỉ cần \"hôm qua tôi ăn\", tiếng Pháp bắt buộc đổi động từ. J'ai mangé dịch được cả I ate lẫn I have eaten.",
+      "examples": [
+        {
+          "text": "Hier, j'ai mangé du poisson.",
+          "meaning": "Hôm qua tôi ăn cá."
+        },
+        {
+          "text": "Nous avons regardé un film.",
+          "meaning": "Chúng tôi đã xem một bộ phim."
+        }
+      ]
+    },
+    {
+      "title": "Quá khứ phân từ hay gặp",
+      "body": "Đuôi -er thành -é: parlé, mangé. Đuôi -ir thường thành -i: fini, dormi. Học thuộc: faire → fait, prendre → pris, boire → bu, lire → lu, voir → vu, venir → venu, écrire → écrit, avoir → eu, être → été.",
+      "examples": [
+        {
+          "text": "J'ai fini le travail.",
+          "meaning": "Tôi đã xong việc."
+        },
+        {
+          "text": "Elle a pris le train.",
+          "meaning": "Cô ấy đã đi tàu."
+        }
+      ]
+    },
+    {
+      "title": "Vài động từ đi với être",
+      "body": "Chủ yếu là đi, đến, ở lại: aller, venir, arriver, partir, entrer, sortir, rentrer, rester. Khi đó quá khứ phân từ hợp với chủ ngữ: thêm -e cho giống cái, -s cho số nhiều.",
+      "examples": [
+        {
+          "text": "Paul est allé à la gare.",
+          "meaning": "Paul đã đi ra ga."
+        },
+        {
+          "text": "Marie est allée à la gare.",
+          "meaning": "Marie đã đi ra ga."
+        }
+      ]
+    },
+    {
+      "title": "Phủ định ôm avoir hoặc être",
+      "body": "Ne và pas ôm động từ đã chia, tức là avoir hoặc être. Quá khứ phân từ đứng sau pas.",
+      "examples": [
+        {
+          "text": "Je n'ai pas mangé.",
+          "meaning": "Tôi đã không ăn."
+        },
+        {
+          "text": "Il n'est pas venu.",
+          "meaning": "Anh ấy đã không tới."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Paul a allé au marché.",
+      "right": "Paul est allé au marché.",
+      "why": "Aller đi với être, không đi với avoir."
+    },
+    {
+      "wrong": "Hier, je travaille.",
+      "right": "Hier, j'ai travaillé.",
+      "why": "Có hier rồi vẫn phải đổi động từ, khác với tiếng Việt."
+    },
+    {
+      "wrong": "Je mangé du riz.",
+      "right": "J'ai mangé du riz.",
+      "why": "Thiếu avoir. Quá khứ phân từ không đứng một mình."
+    },
+    {
+      "wrong": "J'ai manger du riz.",
+      "right": "J'ai mangé du riz.",
+      "why": "Manger và mangé đọc giống nhau, nhưng sau avoir phải viết -é."
+    },
+    {
+      "wrong": "Marie est allé à Paris.",
+      "right": "Marie est allée à Paris.",
+      "why": "Đi với être thì quá khứ phân từ hợp với chủ ngữ. Marie là nữ nên thêm -e."
+    },
+    {
+      "wrong": "Je n'ai mangé pas.",
+      "right": "Je n'ai pas mangé.",
+      "why": "Pas đứng ngay sau avoir."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Hier, nous ___ mangé du poisson.",
+      "options": [
+        "sommes",
+        "avons",
+        "avez",
+        "ont"
+      ],
+      "answer": [
+        "avons"
+      ],
+      "why": "Manger đi với avoir. Với nous, avoir chia là avons."
+    },
+    {
+      "type": "fill",
+      "prompt": "Hier soir, elle a ___ (regarder) un film.",
+      "answer": [
+        "regardé"
+      ],
+      "why": "Đuôi -er đổi thành -é ở quá khứ phân từ."
+    },
+    {
+      "type": "choice",
+      "prompt": "Ce matin, j'ai ___ le bus.",
+      "options": [
+        "prendre",
+        "prends",
+        "pris",
+        "prendu"
+      ],
+      "answer": [
+        "pris"
+      ],
+      "why": "Quá khứ phân từ của prendre là pris."
+    },
+    {
+      "type": "fill",
+      "prompt": "Nous avons ___ (finir) le travail.",
+      "answer": [
+        "fini"
+      ],
+      "why": "Đuôi -ir của finir đổi thành -i: fini."
+    },
+    {
+      "type": "choice",
+      "prompt": "Hier, Paul ___ allé au marché.",
+      "options": [
+        "a",
+        "as",
+        "sont",
+        "est"
+      ],
+      "answer": [
+        "est"
+      ],
+      "why": "Aller đi với être. Với Paul, être chia là est."
+    },
+    {
+      "type": "fill",
+      "prompt": "Qu'est-ce que tu as ___ (faire) hier ?",
+      "answer": [
+        "fait"
+      ],
+      "why": "Quá khứ phân từ của faire là fait."
+    },
+    {
+      "type": "choice",
+      "prompt": "Marie est ___ au restaurant hier.",
+      "options": [
+        "allé",
+        "aller",
+        "allée",
+        "allées"
+      ],
+      "answer": [
+        "allée"
+      ],
+      "why": "Đi với être thì hợp với chủ ngữ. Marie là nữ, một người nên thêm -e."
+    },
+    {
+      "type": "choice",
+      "prompt": "Hier, je ___. (tôi không làm việc)",
+      "options": [
+        "n'ai travaillé pas",
+        "n'ai pas travaillé",
+        "ne suis pas travaillé",
+        "n'ai pas travailler"
+      ],
+      "answer": [
+        "n'ai pas travaillé"
+      ],
+      "why": "Travailler đi với avoir. Ne và pas ôm avoir, rồi mới tới travaillé."
+    },
+    {
+      "type": "fill",
+      "prompt": "Mes parents sont ___ (venir) à la maison hier.",
+      "answer": [
+        "venus"
+      ],
+      "why": "Quá khứ phân từ của venir là venu. Đi với être, chủ ngữ số nhiều nên thêm -s."
+    },
+    {
+      "type": "fix",
+      "prompt": "Hier, nous avons manger du riz.",
+      "answer": [
+        "Hier, nous avons mangé du riz.",
+        "Hier nous avons mangé du riz."
+      ],
+      "why": "Sau avoir phải là quá khứ phân từ mangé, không phải nguyên mẫu."
+    },
+    {
+      "type": "fix",
+      "prompt": "Hier, Paul a allé à la gare.",
+      "answer": [
+        "Hier, Paul est allé à la gare.",
+        "Hier Paul est allé à la gare."
+      ],
+      "why": "Aller đi với être trong passé composé."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Les filles rentrent à midi.",
+      "cue": "Chuyển sang passé composé",
+      "answer": [
+        "Les filles sont rentrées à midi."
+      ],
+      "why": "Rentrer đi với être. Les filles là giống cái, số nhiều nên thêm -es."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Hier, elle ___ du café.",
+      "options": [
+        "est bu",
+        "a boit",
+        "a bu",
+        "a boire"
+      ],
+      "answer": [
+        "a bu"
+      ],
+      "why": "Boire đi với avoir, quá khứ phân từ là bu."
+    },
+    {
+      "type": "fill",
+      "prompt": "Hier, Paul est ___ (aller) à l'école.",
+      "answer": [
+        "allé"
+      ],
+      "why": "Quá khứ phân từ của aller là allé. Paul là nam, một người nên không thêm gì."
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "id": "fr-pc-etre",
+  "lang": "fr",
+  "level": "A2",
+  "title": "Passé composé với être",
+  "summary": "Kể được việc đã qua với các động từ đi lại, thay đổi trạng thái và động từ phản thân, hợp đúng giống số.",
+  "rules": [
+    {
+      "title": "Động từ nào dùng être",
+      "body": "Hầu hết động từ dùng avoir, nhưng một nhóm nhỏ chỉ sự đi lại hoặc thay đổi trạng thái thì dùng être: aller, venir, arriver, partir, entrer, sortir, monter, descendre, passer, rester, tomber, naître, mourir, và các từ ghép như revenir, devenir, rentrer. Tiếng Anh luôn dùng have, nên anh phải học thuộc nhóm này.",
+      "examples": [
+        {
+          "text": "Paul est parti à midi.",
+          "meaning": "Paul đã đi lúc trưa."
+        },
+        {
+          "text": "Mon grand-père est né en 1945.",
+          "meaning": "Ông tôi sinh năm 1945."
+        }
+      ]
+    },
+    {
+      "title": "Phân từ hợp với chủ ngữ",
+      "body": "Khi dùng être, quá khứ phân từ đổi như tính từ: nữ thêm -e, số nhiều thêm -s, toàn nữ thêm -es. Nhóm có cả nam và nữ thì dùng dạng nam số nhiều.",
+      "examples": [
+        {
+          "text": "Julie est arrivée.",
+          "meaning": "Julie đã đến."
+        },
+        {
+          "text": "Paul et Julie sont arrivés.",
+          "meaning": "Paul và Julie đã đến."
+        },
+        {
+          "text": "Anne et Julie sont arrivées.",
+          "meaning": "Anne và Julie đã đến."
+        }
+      ]
+    },
+    {
+      "title": "Động từ phản thân cũng dùng être",
+      "body": "Mọi động từ có se (se lever, se coucher, se promener) đều dùng être, và đại từ đứng ngay trước être. Phân từ thường hợp với chủ ngữ, nhưng giữ nguyên khi phía sau có bổ ngữ trực tiếp như les mains.",
+      "examples": [
+        {
+          "text": "Elle s'est levée tôt.",
+          "meaning": "Cô ấy đã dậy sớm."
+        },
+        {
+          "text": "Nous nous sommes promenés.",
+          "meaning": "Chúng tôi đã đi dạo."
+        },
+        {
+          "text": "Elle s'est lavé les mains.",
+          "meaning": "Cô ấy đã rửa tay."
+        }
+      ]
+    },
+    {
+      "title": "Phủ định",
+      "body": "ne và pas ôm lấy être, phân từ đứng sau pas. Với động từ phản thân, đại từ nằm bên trong: ne + se + être + pas.",
+      "examples": [
+        {
+          "text": "Marc n'est pas venu.",
+          "meaning": "Marc đã không đến."
+        },
+        {
+          "text": "Il ne s'est pas réveillé.",
+          "meaning": "Anh ấy đã không thức dậy."
+        }
+      ]
+    },
+    {
+      "title": "Khi có bổ ngữ trực tiếp thì dùng avoir",
+      "body": "sortir, monter, descendre, passer, rentrer chuyển sang avoir khi theo sau là một vật (làm gì đó với cái gì). Lúc đó phân từ không hợp với chủ ngữ.",
+      "examples": [
+        {
+          "text": "Elle est sortie.",
+          "meaning": "Cô ấy đã ra ngoài."
+        },
+        {
+          "text": "Elle a sorti son téléphone.",
+          "meaning": "Cô ấy đã lấy điện thoại ra."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "J'ai allé au marché.",
+      "right": "Je suis allé au marché.",
+      "why": "aller luôn dùng être, dù tiếng Anh nói I have gone."
+    },
+    {
+      "wrong": "Ma mère est rentré.",
+      "right": "Ma mère est rentrée.",
+      "why": "Chủ ngữ là nữ nên phân từ thêm -e. Tiếng Việt không đổi động từ nên rất dễ quên."
+    },
+    {
+      "wrong": "Je m'ai levé à six heures.",
+      "right": "Je me suis levé à six heures.",
+      "why": "Động từ phản thân dùng être, không dùng avoir."
+    },
+    {
+      "wrong": "Ils ne sont venus pas.",
+      "right": "Ils ne sont pas venus.",
+      "why": "pas đứng ngay sau être, trước phân từ."
+    },
+    {
+      "wrong": "Elle est mangée une pomme.",
+      "right": "Elle a mangé une pomme.",
+      "why": "manger không thuộc nhóm être. Đừng dùng être cho mọi động từ."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Hier soir, nous ___ allés au cinéma.",
+      "options": [
+        "avons",
+        "sommes",
+        "avez"
+      ],
+      "answer": [
+        "sommes"
+      ],
+      "why": "aller chia passé composé với être; ngôi nous là sommes."
+    },
+    {
+      "type": "choice",
+      "prompt": "Ma grand-mère ___ née à Hanoï en 1950.",
+      "options": [
+        "a",
+        "est",
+        "es"
+      ],
+      "answer": [
+        "est"
+      ],
+      "why": "naître đi với être; chủ ngữ ngôi ba số ít nên dùng est."
+    },
+    {
+      "type": "choice",
+      "prompt": "Julie est ___ à huit heures.",
+      "options": [
+        "parti",
+        "partie",
+        "partis"
+      ],
+      "answer": [
+        "partie"
+      ],
+      "why": "Với être, phân từ hợp với chủ ngữ. Julie là nữ, số ít nên thêm -e."
+    },
+    {
+      "type": "choice",
+      "prompt": "Les enfants se ___ couchés tôt hier soir.",
+      "options": [
+        "ont",
+        "sont",
+        "avons"
+      ],
+      "answer": [
+        "sont"
+      ],
+      "why": "Động từ phản thân (se coucher) luôn dùng être."
+    },
+    {
+      "type": "choice",
+      "prompt": "Mes deux sœurs sont ___ en train.",
+      "options": [
+        "arrivé",
+        "arrivés",
+        "arrivée",
+        "arrivées"
+      ],
+      "answer": [
+        "arrivées"
+      ],
+      "why": "Chủ ngữ là nữ số nhiều nên phân từ thêm -es."
+    },
+    {
+      "type": "fill",
+      "prompt": "Mon père ___ (tomber, passé composé) dans l'escalier hier.",
+      "answer": [
+        "est tombé"
+      ],
+      "why": "tomber đi với être; chủ ngữ nam số ít nên phân từ giữ nguyên."
+    },
+    {
+      "type": "fill",
+      "prompt": "Paul et Marc ___ (rester, passé composé) à la maison hier.",
+      "answer": [
+        "sont restés"
+      ],
+      "why": "rester đi với être, dù nghĩa là ở lại. Hai người nam nên thêm -s."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ce matin, Claire ___ (se lever, passé composé) à six heures.",
+      "answer": [
+        "s'est levée"
+      ],
+      "why": "Động từ phản thân dùng être, se thành s' trước est; Claire là nữ nên thêm -e."
+    },
+    {
+      "type": "fill",
+      "prompt": "Anna et Linh (hai cô gái) disent : « Hier, nous ___ (sortir, passé composé) à vingt heures. »",
+      "answer": [
+        "sommes sorties"
+      ],
+      "why": "sortir không có bổ ngữ trực tiếp nên dùng être; nous ở đây là hai người nữ nên thêm -es."
+    },
+    {
+      "type": "fix",
+      "prompt": "Mes parents ont venus me voir dimanche.",
+      "answer": [
+        "Mes parents sont venus me voir dimanche."
+      ],
+      "why": "venir đi với être, không đi với avoir."
+    },
+    {
+      "type": "fix",
+      "prompt": "Sophie est arrivé en retard ce matin.",
+      "answer": [
+        "Sophie est arrivée en retard ce matin."
+      ],
+      "why": "Với être, phân từ hợp với chủ ngữ. Sophie là nữ nên thêm -e."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Marie ne se promène pas dans le parc.",
+      "cue": "Chuyển sang passé composé, giữ nguyên các từ còn lại",
+      "answer": [
+        "Marie ne s'est pas promenée dans le parc."
+      ],
+      "why": "Phủ định của động từ phản thân: ne + s' + est + pas + phân từ. Marie là nữ nên promenée."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Hier, mes amis ___ partis à midi.",
+      "options": [
+        "ont",
+        "sont",
+        "avons"
+      ],
+      "answer": [
+        "sont"
+      ],
+      "why": "partir đi với être; mes amis là ngôi ba số nhiều nên dùng sont."
+    },
+    {
+      "type": "fill",
+      "prompt": "Samedi dernier, Emma ___ (aller, passé composé) à la plage.",
+      "answer": [
+        "est allée"
+      ],
+      "why": "aller đi với être; Emma là nữ nên phân từ thêm -e."
+    }
+  ]
+}

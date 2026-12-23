@@ -1,0 +1,22 @@
+{
+  "1": { "accept": ["B"], "evidence": "je fais un pique-nique au parc avec des amis", "why": "Camille tổ chức buổi ăn ngoài trời. Bóng đá chỉ là trò chơi sau bữa ăn; không ai nói tới sinh nhật." },
+  "2": { "accept": ["11h30", "11 h 30", "11h 30", "11 h30", "11:30", "11 heures 30", "11 heures et demie", "onze heures et demie", "onze heures trente"], "evidence": "On se retrouve à onze heures et demie à l'entrée du parc", "why": "“Et demie” là thêm 30 phút. “Midi et demi” (12h30) là giờ ăn, không phải giờ hẹn." },
+  "3": { "accept": ["A"], "evidence": "tu peux apporter du fromage", "why": "“Et toi” báo phần việc của Martin là phô mai. Camille làm salad, anh em trai của cô mang đồ uống." },
+  "4": { "accept": ["C"], "evidence": "on mange chez moi", "why": "Người nói là Camille nên “chez moi” là nhà Camille." },
+  "5": { "accept": ["B"], "evidence": "Téléphone-moi samedi soir", "why": "Hẹn gọi tối thứ Bảy. Chiều thứ Bảy Camille đi làm, còn Chủ nhật là ngày đi chơi." },
+  "6": { "accept": ["C"], "evidence": "tous les fruits sont à petit prix", "why": "“À petit prix” là giá rẻ. Giá rau và cá không đổi: “ne changent pas”." },
+  "7": { "accept": ["19h30", "19 h 30", "19h 30", "19 h30", "19:30", "19 heures 30", "dix-neuf heures trente", "7h30 du soir", "7 h 30 du soir", "7 heures et demie du soir", "sept heures et demie du soir"], "evidence": "votre magasin ferme à dix-neuf heures trente", "why": "Dix-neuf là 19, trente là 30: cửa hàng đóng lúc 19h30, tức 7 rưỡi tối." },
+  "8": { "accept": ["A"], "evidence": "parce qu'il y a beaucoup de vent à Genève", "why": "“Parce que” đứng trước lý do: gió to. Thông báo không nhắc tới tuyết hay máy bay hỏng." },
+  "9": { "accept": ["9", "neuf"], "evidence": "porte numéro neuf", "why": "Máy bay đi từ cửa số 9. Cửa số 12 (douze) chỉ là chỗ quán cà phê." },
+  "10": { "accept": ["B"], "evidence": "le musée ferme dans quinze minutes", "why": "Quinze là 15. Dễ nghe lẫn với cinq (5) và cinquante (50)." },
+  "11": { "accept": ["A"], "evidence": "cet après-midi, il fait beau et chaud", "why": "Mưa là buổi sáng (ce matin). Từ “mais” báo buổi chiều khác: trời đẹp và nóng." },
+  "12": { "accept": ["B"], "evidence": "C'est gratuit pour tout le monde", "why": "Faux. “Gratuit” là miễn phí nên không phải trả tiền." },
+  "13": { "accept": ["21h", "21 h", "21 heures", "21", "21h00", "21 h 00", "21h 00", "21 h00", "21:00", "vingt et une heures", "vingt-et-une heures", "9 h du soir", "9h du soir", "9 heures du soir", "neuf heures du soir"], "evidence": "Le concert commence à vingt et une heures", "why": "Vingt et une heures là 21 giờ. Dùng une vì heure là giống cái." },
+  "14": { "accept": ["C"], "evidence": "Prenez le tramway", "why": "Đừng đi xe hơi vì đường đóng, buổi tối cũng không có xe buýt. Chỉ còn tàu điện." },
+  "15": { "accept": ["B"], "evidence": "Il est à côté du stade", "why": "Ngày mai chợ không ở trước tòa thị chính mà ở cạnh sân vận động. Rue de la Gare là con đường bị đóng." },
+  "16": { "accept": ["F"], "evidence": "J'ai une réservation pour deux nuits", "why": "Đặt chỗ hai đêm, nhận chìa khóa, hỏi giờ ăn sáng: khách vừa tới khách sạn." },
+  "17": { "accept": ["C"], "evidence": "je cherche la gare", "why": "Cô hỏi đường tới ga, ông chỉ “tout droit”, “à gauche”. Có từ gare nhưng không ai mua vé tàu." },
+  "18": { "accept": ["E"], "evidence": "Je suis malade depuis lundi", "why": "Người đàn ông gọi “docteur” và kể chỗ đau. Từ repas chỉ nằm trong lời dặn uống thuốc sau bữa ăn." },
+  "19": { "accept": ["D"], "evidence": "Je peux essayer la chemise et le pantalon ?", "why": "Chemise, pantalon và essayer (mặc thử) là ở cửa hàng quần áo." },
+  "20": { "accept": ["B"], "evidence": "Je voudrais le poisson avec du riz", "why": "“Vous avez choisi ?” là câu người phục vụ hỏi. Khách gọi món, đồ uống và món tráng miệng." }
+}

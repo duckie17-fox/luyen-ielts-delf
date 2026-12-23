@@ -1,0 +1,244 @@
+{
+  "id": "r0",
+  "title": "Test đầu vào: Đọc",
+  "parts": [
+    {
+      "title": "The Story of the Pencil",
+      "topic": "Lịch sử đồ dùng",
+      "paragraphs": [
+        {
+          "text": "In the sixteenth century, people in the valley of Borrowdale, in northern England, came across a dark, shiny mineral in the ground. Local farmers soon found a use for it: it left a clear mark on wool, so they could show which sheep belonged to them. Because it looked rather like lead, the substance was widely believed to be a type of that metal. In fact it was graphite, which is a form of carbon. Scientists did not correct the mistake until the late eighteenth century, and by then the habit was fixed. English speakers still talk about the “lead” in a pencil, although there is none in it."
+        },
+        {
+          "text": "The graphite from Borrowdale was unusually pure and solid, so it could be sawn into thin sticks. At first these were wrapped in string to keep the user's fingers clean; later they were placed inside wooden holders. However, the mineral also had a military use. It could stand great heat, and it was used to line the moulds in which cannonballs were made. This made the mine extremely valuable. It was opened only for limited periods, guards were employed to protect it, and stealing from it became a serious crime."
+        },
+        {
+          "text": "Graphite was found in other countries too, but most of it was of poor quality and broke into small pieces when it was cut. This became a problem for France in the 1790s, when war with Britain interrupted its supplies. The task of finding a solution was given to Nicolas-Jacques Conté, an inventor who also worked on balloons for the French army. Conté crushed low-quality graphite into powder, mixed it with clay and water, shaped the mixture into sticks and baked them in an oven. The method, which he patented in 1795, had another advantage. The more clay he added, the harder the pencil became and the paler the line it made. Manufacturers still use a similar process today."
+        },
+        {
+          "text": "In the United States, one of the firms that improved the local product belonged to the family of Henry David Thoreau. He is remembered as a writer, but he also spent time working on his father's pencils, which gained a reputation for quality. American makers liked to use the wood of the red cedar because it was soft and easy to sharpen. As demand grew, however, large trees became difficult to find, and by the early twentieth century some companies were even turning farmers' old cedar fences into pencils."
+        },
+        {
+          "text": "Correcting mistakes has a history of its own. Before rubber came into use for this purpose in the 1770s, people removed pencil marks with pieces of bread. In 1858 Hymen Lipman of Philadelphia patented a pencil with a piece of rubber fixed in one end, and he later sold his rights for a large sum. The buyer was unlucky. In 1875 the Supreme Court of the United States decided that the product was not a true invention, since it simply joined together two things that people already had."
+        }
+      ],
+      "groups": [
+        {
+          "kind": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage?",
+          "items": [
+            {
+              "n": 1,
+              "text": "Farmers in Borrowdale used the mineral to identify their animals."
+            },
+            {
+              "n": 2,
+              "text": "The true nature of graphite was understood soon after it was found in Borrowdale."
+            },
+            {
+              "n": 3,
+              "text": "Most of the graphite stolen from the Borrowdale mine was sold abroad."
+            },
+            {
+              "n": 4,
+              "text": "Pencils were only part of the work that Conté did for France."
+            },
+            {
+              "n": 5,
+              "text": "Conté's method depended on having graphite of a high standard."
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "limit": 1,
+          "title": "Making and improving pencils",
+          "lines": [
+            "**Conté's method**",
+            "The hardness of a pencil depended on the amount of {6} in the mixture.",
+            "**The United States**",
+            "When large trees became scarce, some companies used the wood from old {7} on farms.",
+            "**Removing pencil marks**",
+            "Until the 1770s, people used {8} to correct their mistakes.",
+            "In 1875 a court ruled that a pencil with rubber attached did not count as a real {9}."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Reluctant Judge",
+      "topic": "Ngôn ngữ và từ điển",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When Samuel Johnson set out to compile a dictionary of English in the 1740s, he hoped to fix the language in place. By the time the work appeared, in 1755, he had thought better of it. Any editor who imagined that his book could “embalm his language”, he wrote in the preface, deserved to be laughed at. This is usually presented as the moment at which dictionary-making grew up, exchanging the judge's robe for the naturalist's notebook. The change of heart was real enough, but the story flatters the profession. Within the very book whose preface declared such efforts futile, Johnson went on branding words he disliked as “low” or “bad”. That he did not practise what he preached is no mark against him. It suggests, rather, that the two roles have never been easy to separate."
+        },
+        {
+          "label": "B",
+          "text": "The cost of pretending otherwise became plain in 1961, with the publication in the United States of Webster's Third New International Dictionary. Its editor, Philip Gove, held that a dictionary should record usage and not pass sentence on it, and he used disapproving labels sparingly. The press reacted with something close to horror, seizing on the word “ain't” as proof that the guardians had deserted their post. Much of this was nonsense. Some critics seem not to have noticed that the previous edition had also listed the word, or that the new entry expressly mentioned that many people disapproved of it. Yet beneath the bluster lay a fair complaint. Readers who asked whether a word would count against them too often felt that they had been answered with a shrug."
+        },
+        {
+          "label": "C",
+          "text": "Those who favour strict description like to say that a dictionary is a mirror, and that anyone who dislikes the reflection should not blame the glass. The comparison does not survive a visit to an editorial office. Modern dictionaries draw on a corpus, a searchable collection of texts that may run to billions of words, and somebody has decided what should go into it. For generations, print counted for far more than conversation. Nor does any law of nature determine how often, or for how long, a word must be used before it earns an entry. Editors generally settle such matters sensibly, and nobody should wish to see them handed over to an algorithm. But a mirror does not choose what to stand in front of."
+        },
+        {
+          "label": "D",
+          "text": "One alternative is to consult the great and the good. The American Heritage Dictionary, first published in 1969, polled a panel of writers and scholars on disputed points and reported how many of them approved. The scheme was easy to mock, since the votes often revealed little beyond what the panellists had been taught at school. Still, I have more sympathy for it than most linguists would confess to. Its merit lay not in the verdicts but in the form they took. A reader who learns that two-thirds of a group of professional writers object to a phrase has received neither an order nor a shrug. She has been told something about how others will react, and may decide for herself whether their reaction matters."
+        },
+        {
+          "label": "E",
+          "text": "That is surely the principle to build on. A man who wears sandals to a funeral has not made a mistake about feet, and a speaker who says “ain't” has not made one about grammar; but both will be judged, and both are entitled to know it beforehand. To withhold this in the name of equality is a curious kindness, for those raised among the educated know it already. It is the newcomer who has to look it up. None of this means a return to embalming. Language will change whatever dictionaries say, and their editors are right to tell us so. They would be more persuasive, however, if they owned up to their authority. A judge who insists that he is merely a spectator is no more impartial than any other, only harder to hold to account."
+        }
+      ],
+      "groups": [
+        {
+          "kind": "headings",
+          "instruction": "The passage has five paragraphs, A–E. Choose the correct heading for paragraphs A–D from the list below.",
+          "options": [
+            {
+              "key": "i",
+              "text": "The unexpected merit of an idea that invited ridicule"
+            },
+            {
+              "key": "ii",
+              "text": "How technology has settled an old dispute"
+            },
+            {
+              "key": "iii",
+              "text": "Reasonable concerns within a largely misguided attack"
+            },
+            {
+              "key": "iv",
+              "text": "A conversion less complete than is commonly claimed"
+            },
+            {
+              "key": "v",
+              "text": "The growing influence of the press on dictionary editors"
+            },
+            {
+              "key": "vi",
+              "text": "Choices concealed behind a claim of neutrality"
+            },
+            {
+              "key": "vii",
+              "text": "Why questions of correctness are best left to experts"
+            }
+          ],
+          "items": [
+            {
+              "n": 10,
+              "text": "Paragraph A"
+            },
+            {
+              "n": 11,
+              "text": "Paragraph B"
+            },
+            {
+              "n": 12,
+              "text": "Paragraph C"
+            },
+            {
+              "n": 13,
+              "text": "Paragraph D"
+            }
+          ]
+        },
+        {
+          "kind": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer?",
+          "items": [
+            {
+              "n": 14,
+              "text": "Johnson deserves criticism for failing to follow the principle set out in his preface."
+            },
+            {
+              "n": 15,
+              "text": "Some of those who attacked Webster's Third had an incomplete knowledge of what dictionaries said."
+            },
+            {
+              "n": 16,
+              "text": "Dictionary editors today ought to rely more heavily on spoken language than on print."
+            },
+            {
+              "n": 17,
+              "text": "It would be an improvement if computers decided which words deserve an entry."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "n": 18,
+              "text": "What does the writer value about the panel used by the American Heritage Dictionary?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Its members were better informed about usage than most linguists."
+                },
+                {
+                  "key": "B",
+                  "text": "It gave readers information on which to base their own decisions."
+                },
+                {
+                  "key": "C",
+                  "text": "It established which disputed phrases were acceptable."
+                },
+                {
+                  "key": "D",
+                  "text": "Its members' opinions were typical of those of ordinary readers."
+                }
+              ]
+            },
+            {
+              "n": 19,
+              "text": "The writer mentions a man wearing sandals to a funeral in order to",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "show that rules about language are stricter than rules about dress."
+                },
+                {
+                  "key": "B",
+                  "text": "suggest that people are often unaware of how they appear to others."
+                },
+                {
+                  "key": "C",
+                  "text": "argue that it is unfair to judge people by outward signs."
+                },
+                {
+                  "key": "D",
+                  "text": "make the point that a choice can have social consequences without being an error."
+                }
+              ]
+            },
+            {
+              "n": 20,
+              "text": "According to the writer, editors who present themselves as mere observers",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "make it more difficult for others to challenge their influence."
+                },
+                {
+                  "key": "B",
+                  "text": "are less fair than editors who openly give rulings."
+                },
+                {
+                  "key": "C",
+                  "text": "underestimate the speed at which language is changing."
+                },
+                {
+                  "key": "D",
+                  "text": "are more likely than others to win the confidence of the public."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

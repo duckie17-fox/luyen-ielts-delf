@@ -1,0 +1,263 @@
+{
+  "id": "fr-etre-avoir",
+  "lang": "fr",
+  "level": "A1",
+  "title": "être và avoir",
+  "summary": "Nói được anh là ai, làm nghề gì, bao nhiêu tuổi, có gì và đang thấy thế nào.",
+  "rules": [
+    {
+      "title": "être: là, ở",
+      "body": "Dùng để nói ai là ai, tính chất, trạng thái hoặc đang ở đâu. Chia: je suis, tu es, il/elle/on est, nous sommes, vous êtes, ils/elles sont. Tiếng Việt nói \"tôi mệt\", còn tiếng Pháp bắt buộc có être ở giữa.",
+      "examples": [
+        {
+          "text": "Je suis fatigué.",
+          "meaning": "Tôi mệt. (người nói là nam)"
+        },
+        {
+          "text": "Nous sommes à la maison.",
+          "meaning": "Chúng tôi đang ở nhà."
+        }
+      ]
+    },
+    {
+      "title": "avoir: có",
+      "body": "Dùng khi có người thân, đồ vật. Chia: j'ai, tu as, il/elle/on a, nous avons, vous avez, ils/elles ont.",
+      "examples": [
+        {
+          "text": "J'ai deux enfants.",
+          "meaning": "Tôi có hai con."
+        },
+        {
+          "text": "Ils ont une voiture.",
+          "meaning": "Họ có một chiếc ô tô."
+        }
+      ]
+    },
+    {
+      "title": "Nói nghề: être + nghề, không mạo từ",
+      "body": "Khi chủ ngữ là người và anh chỉ nói tên nghề, bỏ un/une. Tiếng Anh nói a doctor, tiếng Pháp chỉ nói médecin.",
+      "examples": [
+        {
+          "text": "Il est médecin.",
+          "meaning": "Anh ấy là bác sĩ."
+        },
+        {
+          "text": "Elle est étudiante.",
+          "meaning": "Cô ấy là sinh viên."
+        }
+      ]
+    },
+    {
+      "title": "Nói tuổi: avoir + số + ans",
+      "body": "Tiếng Pháp nói \"có 30 năm\", không nói \"là 30\" như tiếng Anh. Luôn phải có chữ ans.",
+      "examples": [
+        {
+          "text": "J'ai trente ans.",
+          "meaning": "Tôi ba mươi tuổi."
+        },
+        {
+          "text": "Quel âge avez-vous ?",
+          "meaning": "Anh bao nhiêu tuổi?"
+        }
+      ]
+    },
+    {
+      "title": "avoir faim, avoir froid",
+      "body": "Đói, khát, nóng, lạnh, sợ của người đều dùng avoir: avoir faim, avoir soif, avoir chaud, avoir froid, avoir peur. Riêng thời tiết nóng lạnh dùng il fait.",
+      "examples": [
+        {
+          "text": "J'ai faim et j'ai soif.",
+          "meaning": "Tôi đói và khát."
+        },
+        {
+          "text": "Il fait froid, j'ai froid.",
+          "meaning": "Trời lạnh, tôi thấy lạnh."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Je suis trente ans.",
+      "right": "J'ai trente ans.",
+      "why": "Tuổi dùng avoir. Đây là lỗi dịch từ I am thirty."
+    },
+    {
+      "wrong": "Je suis faim.",
+      "right": "J'ai faim.",
+      "why": "Đói, khát, nóng, lạnh của người đi với avoir."
+    },
+    {
+      "wrong": "Il est un médecin.",
+      "right": "Il est médecin.",
+      "why": "Nói nghề sau il est, elle est thì bỏ mạo từ."
+    },
+    {
+      "wrong": "Je fatigué.",
+      "right": "Je suis fatigué.",
+      "why": "Tiếng Việt nói \"tôi mệt\" không cần động từ, tiếng Pháp phải có être."
+    },
+    {
+      "wrong": "Elle a vingt.",
+      "right": "Elle a vingt ans.",
+      "why": "Nói tuổi phải có ans ở cuối."
+    },
+    {
+      "wrong": "Je suis deux enfants.",
+      "right": "J'ai deux enfants.",
+      "why": "Có con dùng avoir. Je suis nghĩa là tôi là, tôi ở."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Nous ___ vietnamiens.",
+      "options": [
+        "avons",
+        "sommes",
+        "êtes",
+        "sont"
+      ],
+      "answer": [
+        "sommes"
+      ],
+      "why": "Nói quốc tịch dùng être. Với nous, être chia là sommes."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elle ___ deux frères.",
+      "options": [
+        "est",
+        "as",
+        "a",
+        "ont"
+      ],
+      "answer": [
+        "a"
+      ],
+      "why": "Có anh em dùng avoir. Với elle, avoir chia là a."
+    },
+    {
+      "type": "fill",
+      "prompt": "Vous ___ (être) fatigué, monsieur ?",
+      "answer": [
+        "êtes"
+      ],
+      "why": "Với vous, être chia là êtes, có dấu mũ trên ê."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ils ___ (avoir) une grande maison.",
+      "answer": [
+        "ont"
+      ],
+      "why": "Với ils, avoir chia là ont. Đừng nhầm với sont của être."
+    },
+    {
+      "type": "choice",
+      "prompt": "Mon père ___ soixante ans.",
+      "options": [
+        "est",
+        "a",
+        "as",
+        "sont"
+      ],
+      "answer": [
+        "a"
+      ],
+      "why": "Tuổi dùng avoir. Mon père tương đương il nên chia là a."
+    },
+    {
+      "type": "choice",
+      "prompt": "Il est ___. (nói nghề: anh ấy là sinh viên)",
+      "options": [
+        "un étudiant",
+        "le étudiant",
+        "étudiant",
+        "étudiants"
+      ],
+      "answer": [
+        "étudiant"
+      ],
+      "why": "Sau il est, tên nghề không có mạo từ. Một người nên không thêm -s."
+    },
+    {
+      "type": "fill",
+      "prompt": "Tu ___ (être hay avoir?) froid ? Voici un pull. (pull: áo len)",
+      "answer": [
+        "as"
+      ],
+      "why": "Người thấy lạnh dùng avoir froid. Với tu, avoir chia là as."
+    },
+    {
+      "type": "choice",
+      "prompt": "Il ___ froid aujourd'hui. (nói về thời tiết)",
+      "options": [
+        "est",
+        "a",
+        "fait"
+      ],
+      "answer": [
+        "fait"
+      ],
+      "why": "Trời nóng, lạnh dùng il fait. Người thấy lạnh mới dùng avoir."
+    },
+    {
+      "type": "fill",
+      "prompt": "Elles ___ (être hay avoir?) à l'hôtel.",
+      "answer": [
+        "sont"
+      ],
+      "why": "Ở đâu thì dùng être. Với elles, être chia là sont."
+    },
+    {
+      "type": "fix",
+      "prompt": "Je suis vingt ans.",
+      "answer": [
+        "J'ai vingt ans."
+      ],
+      "why": "Tuổi dùng avoir, và je rút thành j' trước ai."
+    },
+    {
+      "type": "fix",
+      "prompt": "Elle est faim et elle est fatiguée.",
+      "answer": [
+        "Elle a faim et elle est fatiguée."
+      ],
+      "why": "Đói là avoir faim. Mệt là tính từ nên vẫn dùng être."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Je suis étudiant et j'ai vingt ans.",
+      "cue": "Đổi cả hai chủ ngữ je thành il",
+      "answer": [
+        "Il est étudiant et il a vingt ans."
+      ],
+      "why": "Với il, être chia là est và avoir chia là a. Nghề vẫn không có mạo từ."
+    }
+  ],
+  "placement": [
+    {
+      "type": "fill",
+      "prompt": "Ma mère ___ (être hay avoir?) cinquante ans.",
+      "answer": [
+        "a"
+      ],
+      "why": "Tuổi dùng avoir. Ma mère tương đương elle nên chia là a."
+    },
+    {
+      "type": "choice",
+      "prompt": "Vous ___ malade ?",
+      "options": [
+        "avez",
+        "êtes",
+        "es",
+        "sont"
+      ],
+      "answer": [
+        "êtes"
+      ],
+      "why": "Malade (ốm) là tính từ nên dùng être. Với vous là êtes."
+    }
+  ]
+}

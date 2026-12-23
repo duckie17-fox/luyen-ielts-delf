@@ -1,0 +1,249 @@
+{
+  "id": "fr-articles",
+  "lang": "fr",
+  "level": "A1",
+  "title": "Mạo từ: un, le, du và de",
+  "summary": "Chọn đúng mạo từ khi nói về đồ vật, món ăn, sở thích và trong câu phủ định.",
+  "rules": [
+    {
+      "title": "un, une, des: một, vài (chưa rõ cái nào)",
+      "body": "Dùng khi nhắc tới lần đầu, giống a/an trong tiếng Anh. Un cho giống đực, une cho giống cái, des cho số nhiều. Tiếng Anh nói I have friends, tiếng Pháp vẫn phải có des.",
+      "examples": [
+        {
+          "text": "J'ai une voiture.",
+          "meaning": "Tôi có một chiếc ô tô."
+        },
+        {
+          "text": "J'ai des amis à Paris.",
+          "meaning": "Tôi có bạn ở Paris."
+        }
+      ]
+    },
+    {
+      "title": "le, la, les: cái đã rõ, hoặc nói chung",
+      "body": "Dùng khi cả hai người đều biết đang nói cái nào. Cũng dùng khi nói thích, ghét một thứ nói chung: sau aimer, adorer, détester, préférer. Trước nguyên âm hoặc h câm, le và la thành l'.",
+      "examples": [
+        {
+          "text": "La clé est sur la table.",
+          "meaning": "Chìa khóa ở trên bàn."
+        },
+        {
+          "text": "J'aime le café.",
+          "meaning": "Tôi thích cà phê."
+        }
+      ]
+    },
+    {
+      "title": "du, de la, de l': một ít, không đếm",
+      "body": "Dùng với đồ ăn, thức uống khi nói một lượng không rõ, hay đi sau manger, boire, acheter. Du cho giống đực, de la cho giống cái, de l' trước nguyên âm hoặc h câm.",
+      "examples": [
+        {
+          "text": "Je bois du café.",
+          "meaning": "Tôi uống cà phê."
+        },
+        {
+          "text": "Elle achète de la viande.",
+          "meaning": "Cô ấy mua thịt."
+        }
+      ]
+    },
+    {
+      "title": "Sau phủ định: đổi thành de",
+      "body": "Trong câu phủ định, un, une, des, du, de la, de l' đều đổi thành de (d' trước nguyên âm hoặc h câm). Còn le, la, les giữ nguyên. Với être cũng giữ nguyên: Ce n'est pas un café.",
+      "examples": [
+        {
+          "text": "Je n'ai pas de voiture.",
+          "meaning": "Tôi không có ô tô."
+        },
+        {
+          "text": "Je n'aime pas le café.",
+          "meaning": "Tôi không thích cà phê."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "J'aime café.",
+      "right": "J'aime le café.",
+      "why": "Danh từ tiếng Pháp hiếm khi đứng một mình. Sau aimer dùng le, la, les."
+    },
+    {
+      "wrong": "Je mange riz.",
+      "right": "Je mange du riz.",
+      "why": "Ăn một ít, không đếm, thì dùng du, de la, de l'."
+    },
+    {
+      "wrong": "Je n'ai pas une voiture.",
+      "right": "Je n'ai pas de voiture.",
+      "why": "Sau phủ định, un và une đổi thành de."
+    },
+    {
+      "wrong": "Je n'aime pas de café.",
+      "right": "Je n'aime pas le café.",
+      "why": "Sau aimer là le, la, les. Ba từ này không đổi khi phủ định."
+    },
+    {
+      "wrong": "J'ai amis à Paris.",
+      "right": "J'ai des amis à Paris.",
+      "why": "Số nhiều vẫn cần des, khác với tiếng Anh."
+    },
+    {
+      "wrong": "Je bois de le café.",
+      "right": "Je bois du café.",
+      "why": "De + le luôn viết gộp thành du."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "J'aime ___ café.",
+      "options": [
+        "le",
+        "du",
+        "un",
+        "–"
+      ],
+      "answer": [
+        "le"
+      ],
+      "why": "Nói thích một thứ nói chung thì dùng le, la, les sau aimer."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elle a ___ voiture rouge.",
+      "options": [
+        "un",
+        "une",
+        "des"
+      ],
+      "answer": [
+        "une"
+      ],
+      "why": "Voiture là giống cái, số ít nên dùng une."
+    },
+    {
+      "type": "fill",
+      "prompt": "Le soir, je mange ___ riz. (mạo từ: một ít, không đếm)",
+      "answer": [
+        "du"
+      ],
+      "why": "Riz là giống đực, không đếm nên dùng du."
+    },
+    {
+      "type": "fill",
+      "prompt": "Il y a ___ clés sur la table. (mạo từ: vài chiếc)",
+      "answer": [
+        "des"
+      ],
+      "why": "Số nhiều, chưa rõ chìa nào, thì dùng des."
+    },
+    {
+      "type": "choice",
+      "prompt": "Je voudrais ___ eau, s'il vous plaît.",
+      "options": [
+        "du",
+        "de la",
+        "de l'",
+        "des"
+      ],
+      "answer": [
+        "de l'"
+      ],
+      "why": "Eau bắt đầu bằng nguyên âm nên dùng de l'."
+    },
+    {
+      "type": "fill",
+      "prompt": "À midi, elle mange ___ viande. (mạo từ: một ít, không đếm)",
+      "answer": [
+        "de la"
+      ],
+      "why": "Viande là giống cái, không đếm nên dùng de la."
+    },
+    {
+      "type": "choice",
+      "prompt": "Nous n'avons pas ___ enfants.",
+      "options": [
+        "des",
+        "de",
+        "d'",
+        "un"
+      ],
+      "answer": [
+        "d'"
+      ],
+      "why": "Sau phủ định, des đổi thành de, rồi rút thành d' trước nguyên âm."
+    },
+    {
+      "type": "choice",
+      "prompt": "Mon fils n'aime pas ___ légumes.",
+      "options": [
+        "de",
+        "les",
+        "des",
+        "–"
+      ],
+      "answer": [
+        "les"
+      ],
+      "why": "Sau aimer dùng les, và les không đổi khi phủ định."
+    },
+    {
+      "type": "fill",
+      "prompt": "Il n'y a pas ___ lait dans mon café. (lait: sữa, giống đực)",
+      "answer": [
+        "de"
+      ],
+      "why": "Sau phủ định, du đổi thành de."
+    },
+    {
+      "type": "fix",
+      "prompt": "Je n'ai pas un travail.",
+      "answer": [
+        "Je n'ai pas de travail."
+      ],
+      "why": "Sau ne ... pas, un đổi thành de."
+    },
+    {
+      "type": "fix",
+      "prompt": "Je n'aime pas de lait.",
+      "answer": [
+        "Je n'aime pas le lait."
+      ],
+      "why": "Sau aimer dùng le để nói chung. Le không đổi thành de khi phủ định."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Nous avons des amis à Paris.",
+      "cue": "Chuyển sang phủ định với ne ... pas",
+      "answer": [
+        "Nous n'avons pas d'amis à Paris."
+      ],
+      "why": "Ne thành n' trước avons. Des đổi thành de, rồi thành d' trước amis."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "J'adore ___ fromage !",
+      "options": [
+        "du",
+        "le",
+        "un",
+        "–"
+      ],
+      "answer": [
+        "le"
+      ],
+      "why": "Adorer (rất thích) giống aimer: nói chung thì dùng le, la, les."
+    },
+    {
+      "type": "fill",
+      "prompt": "Elle n'a pas ___ voiture. (cô ấy không có chiếc nào)",
+      "answer": [
+        "de"
+      ],
+      "why": "Sau phủ định, une đổi thành de."
+    }
+  ]
+}

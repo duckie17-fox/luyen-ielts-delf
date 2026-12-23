@@ -1,0 +1,193 @@
+{
+  "id": "a1-ce",
+  "title": "Đề DELF A1: Compréhension des écrits",
+  "parts": [
+    {
+      "title": "Exercice 1 : suivre des instructions",
+      "topic": "Làm theo chỉ dẫn",
+      "paragraphs": [
+        { "text": "Bonjour Hugo," },
+        { "text": "Merci de garder mon appartement cette semaine ! Voici les instructions." },
+        { "text": "La clé : elle est chez la voisine, Mme Petit, au premier étage. Mme Petit est à la maison le matin." },
+        { "text": "Le chat : il mange deux fois par jour, le matin et le soir. Son repas est dans la cuisine, sous la table." },
+        { "text": "Les fenêtres : ouvre la fenêtre du salon une heure par jour. N'ouvre pas la fenêtre de la chambre, elle est cassée." },
+        { "text": "Les fleurs : donne de l'eau aux fleurs du salon mercredi et samedi. Ne donne pas d'eau aux fleurs du jardin, parce qu'il pleut beaucoup." },
+        { "text": "Tu peux manger les fruits et le fromage. Tu as une question ? Écris-moi un message. Je rentre dimanche soir." },
+        { "text": "Merci beaucoup !" },
+        { "text": "Anne" }
+      ],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 1,
+              "text": "Où est la clé de l'appartement ?",
+              "options": [{ "key": "A", "text": "sous la table" }, { "key": "B", "text": "chez Mme Petit" }, { "key": "C", "text": "dans la cuisine" }]
+            },
+            {
+              "n": 2,
+              "text": "Quand est-ce que le chat mange ?",
+              "options": [
+                { "key": "A", "text": "le matin et le soir" },
+                { "key": "B", "text": "le matin seulement" },
+                { "key": "C", "text": "le soir seulement" }
+              ]
+            },
+            {
+              "n": 3,
+              "text": "Quelle fenêtre est-ce qu'Hugo doit ouvrir ?",
+              "options": [
+                { "key": "A", "text": "la fenêtre de la chambre" },
+                { "key": "B", "text": "la fenêtre de la cuisine" },
+                { "key": "C", "text": "la fenêtre du salon" }
+              ]
+            },
+            {
+              "n": 4,
+              "text": "Hugo doit donner de l'eau aux fleurs du jardin.",
+              "options": [{ "key": "A", "text": "Vrai" }, { "key": "B", "text": "Faux" }]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Lisez et complétez. Copiez UN mot du texte.",
+          "limit": 1,
+          "title": "Le retour d'Anne",
+          "lines": ["Anne rentre {5} soir."]
+        }
+      ]
+    },
+    {
+      "title": "Exercice 2 : trouver une information",
+      "topic": "Tin rao vặt",
+      "paragraphs": [
+        { "label": "A", "text": "Professeur de piano donne des cours chez vous, le soir ou le week-end. 25 euros l'heure." },
+        { "label": "B", "text": "À vendre : vélo rouge pour enfant de 6 à 8 ans. Il est comme neuf. 40 euros." },
+        { "label": "C", "text": "Famille cherche une personne pour garder deux enfants après l'école, de 16 h 30 à 19 h, du lundi au vendredi." },
+        { "label": "D", "text": "À louer : studio avec cuisine et salle de bains, à cinq minutes de l'université. 450 euros par mois." },
+        { "label": "E", "text": "Je donne une petite table et deux chaises. C'est gratuit ! Venez avec une voiture." },
+        { "label": "F", "text": "Petit restaurant cherche un serveur ou une serveuse pour le week-end. Le repas est gratuit pour vous." }
+      ],
+      "groups": [
+        {
+          "kind": "match",
+          "instruction": "Quelle annonce est bien pour chaque personne ? Choisissez l'annonce A à F. Attention, il y a six annonces mais seulement cinq personnes.",
+          "options": [
+            { "key": "A", "text": "Annonce A" },
+            { "key": "B", "text": "Annonce B" },
+            { "key": "C", "text": "Annonce C" },
+            { "key": "D", "text": "Annonce D" },
+            { "key": "E", "text": "Annonce E" },
+            { "key": "F", "text": "Annonce F" }
+          ],
+          "items": [
+            { "n": 6, "text": "Karim est étudiant. Il cherche une chambre ou un petit appartement." },
+            { "n": 7, "text": "Mme Blanc veut acheter un cadeau pour son fils de sept ans." },
+            { "n": 8, "text": "Inès cherche un travail pour le samedi et le dimanche." },
+            { "n": 9, "text": "Marc veut apprendre la musique, mais il ne peut pas sortir de chez lui." },
+            { "n": 10, "text": "Julie n'a pas de table dans sa cuisine et elle n'a pas beaucoup d'argent." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exercice 3 : trouver son chemin",
+      "topic": "Tìm đường tới chỗ hẹn",
+      "paragraphs": [
+        { "text": "Bonjour Mai," },
+        { "text": "Voici le chemin pour venir à la réunion lundi matin." },
+        { "text": "Ne prends pas ta voiture, parce que le parking est fermé. Prends le métro, ligne 4, et descends à la station Beaux-Arts." },
+        { "text": "Dans la rue, tourne à gauche et va tout droit. Tu passes devant une banque. Après la pharmacie, prends la rue à droite. C'est la rue Pasteur." },
+        { "text": "Notre bureau est au numéro 15, en face de l'école. Il y a aussi un café à côté : on peut y déjeuner ensemble à midi." },
+        { "text": "Entre et monte au troisième étage. L'ascenseur ne marche pas cette semaine : prends l'escalier." },
+        { "text": "La réunion commence à 9 h 30 dans la salle bleue. À lundi !" },
+        { "text": "Paul" }
+      ],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 11,
+              "text": "Comment est-ce que Mai va au bureau ?",
+              "options": [{ "key": "A", "text": "en bus" }, { "key": "B", "text": "en métro" }, { "key": "C", "text": "en voiture" }]
+            },
+            {
+              "n": 12,
+              "text": "Que fait Mai après la pharmacie ?",
+              "options": [
+                { "key": "A", "text": "Elle va tout droit." },
+                { "key": "B", "text": "Elle tourne à gauche." },
+                { "key": "C", "text": "Elle tourne à droite." }
+              ]
+            },
+            {
+              "n": 13,
+              "text": "Le bureau est en face…",
+              "options": [{ "key": "A", "text": "de l'école." }, { "key": "B", "text": "du café." }, { "key": "C", "text": "de la banque." }]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Lisez et complétez. Copiez UN mot du texte.",
+          "limit": 1,
+          "title": "Dans l'immeuble",
+          "lines": ["La réunion est au {14} étage."]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [{ "n": 15, "text": "Lundi, Mai doit prendre l'escalier.", "options": [{ "key": "A", "text": "Vrai" }, { "key": "B", "text": "Faux" }] }]
+        }
+      ]
+    },
+    {
+      "title": "Exercice 4 : lire un petit article",
+      "topic": "Bài báo ngắn",
+      "paragraphs": [
+        { "text": "UN BUS PAS COMME LES AUTRES" },
+        { "text": "Émilie Garnier a 45 ans et elle conduit un grand bus jaune. Mais dans son bus, il n'y a pas de voyageurs : il y a 2 000 livres !" },
+        { "text": "Avant, Émilie était professeure dans une grande ville. Maintenant, elle habite à la campagne et elle va dans huit petits villages. Dans ces villages, il n'y a pas de magasin de livres." },
+        { "text": "Le mardi et le jeudi, le bus est devant l'école. Le samedi, il est au marché, et les parents viennent avec leurs enfants." },
+        { "text": "Prendre un livre, c'est gratuit. On peut prendre trois livres et les garder pendant un mois." },
+        { "text": "« J'aime lire, dit Émilie, mais j'aime surtout parler avec les gens. » En août, le bus ne roule pas : Émilie est en vacances." }
+      ],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 16,
+              "text": "Qu'est-ce qu'il y a dans le bus d'Émilie ?",
+              "options": [{ "key": "A", "text": "des vêtements" }, { "key": "B", "text": "des légumes" }, { "key": "C", "text": "des livres" }]
+            },
+            {
+              "n": 17,
+              "text": "Avant, quel était le travail d'Émilie ?",
+              "options": [{ "key": "A", "text": "professeure" }, { "key": "B", "text": "médecin" }, { "key": "C", "text": "vendeuse" }]
+            },
+            {
+              "n": 18,
+              "text": "Où est le bus le samedi ?",
+              "options": [{ "key": "A", "text": "devant l'école" }, { "key": "B", "text": "au marché" }, { "key": "C", "text": "à la gare" }]
+            },
+            { "n": 19, "text": "On peut prendre un livre sans payer.", "options": [{ "key": "A", "text": "Vrai" }, { "key": "B", "text": "Faux" }] }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Lisez et complétez. Copiez UN mot du texte.",
+          "limit": 1,
+          "title": "Les livres",
+          "lines": ["On peut garder les livres pendant un {20}."]
+        }
+      ]
+    }
+  ]
+}

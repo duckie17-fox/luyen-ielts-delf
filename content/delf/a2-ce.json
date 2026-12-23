@@ -1,0 +1,310 @@
+{
+  "id": "a2-ce",
+  "title": "Đề DELF A2: Compréhension des écrits",
+  "parts": [
+    {
+      "title": "Lire pour choisir une activité",
+      "topic": "Thông báo hoạt động",
+      "paragraphs": [
+        { "label": "A", "text": "Club de lecture. Nous nous retrouvons un jeudi soir par mois au café Voltaire. Chaque participant parle d'un roman qu'il a aimé. C'est gratuit !" },
+        { "label": "B", "text": "Cours de natation pour adultes. Vous débutez ? Il n'est jamais trop tard ! Nos groupes sont petits et le professeur est patient. Le samedi matin, à la piscine municipale." },
+        { "label": "C", "text": "Chorale du quartier. Nous cherchons des hommes et des femmes qui aiment chanter. Répétitions le mardi à 19 heures. Grand concert au théâtre en juin." },
+        { "label": "D", "text": "Sorties du dimanche. Marchez dix kilomètres dans la forêt avec un guide. Départ en bus à 9 heures. Prenez de bonnes chaussures et un pique-nique." },
+        { "label": "E", "text": "Atelier de cuisine en famille. Le mercredi après-midi, préparez un dessert avec votre enfant de 5 à 10 ans. Vous rapportez votre gâteau à la maison !" }
+      ],
+      "groups": [
+        {
+          "kind": "match",
+          "instruction": "Quelle annonce correspond à chaque personne ? Associez chaque personne à une annonce.",
+          "options": [
+            { "key": "A", "text": "Annonce A" },
+            { "key": "B", "text": "Annonce B" },
+            { "key": "C", "text": "Annonce C" },
+            { "key": "D", "text": "Annonce D" },
+            { "key": "E", "text": "Annonce E" }
+          ],
+          "items": [
+            { "n": 1, "text": "Fatou voudrait faire une activité avec sa fille de sept ans." },
+            { "n": 2, "text": "Nina adore la musique et rêve de monter sur scène devant un public." },
+            { "n": 3, "text": "Agathe voudrait échanger ses idées sur les livres avec d'autres personnes." },
+            { "n": 4, "text": "Paolo reste assis toute la semaine au bureau. Le week-end, il a besoin de nature." },
+            { "n": 5, "text": "Bruno a quarante-cinq ans et il a encore peur dans l'eau." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lire une lettre",
+      "topic": "Thư cá nhân",
+      "paragraphs": [
+        { "text": "Montpellier, le 12 octobre" },
+        { "text": "Chère Émilie," },
+        { "text": "Merci pour ta lettre et pour les photos de ton bébé : il est adorable ! Excuse-moi de répondre si tard, mais j'ai eu beaucoup de travail ces dernières semaines." },
+        { "text": "Comme tu le sais, je suis arrivée à Montpellier en septembre. Au début, je dormais chez un cousin, mais depuis dix jours, j'ai mon appartement. Il est petit et il n'y a pas d'ascenseur, mais j'ai un balcon et beaucoup de lumière." },
+        { "text": "Je travaille dans une école maternelle. Mes collègues sont sympathiques et les petits sont drôles. Le matin, je vais au travail à vélo : en quinze minutes, j'y suis !" },
+        { "text": "Samedi dernier, j'ai rencontré une voisine, Lucie, qui m'a invitée à dîner. Nous allons nous inscrire ensemble à un cours de guitare." },
+        { "text": "Ici, tout va bien, mais mes amis de Lille me manquent, surtout toi ! Est-ce que tu veux passer quelques jours chez moi pendant les vacances de Noël ? Mon canapé est très confortable et il y a un train direct." },
+        { "text": "Réponds-moi vite !" },
+        { "text": "Je t'embrasse," },
+        { "text": "Rosa" }
+      ],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 6,
+              "text": "Pourquoi Rosa demande-t-elle pardon à Émilie ?",
+              "options": [
+                { "key": "A", "text": "Parce qu'elle a oublié son anniversaire." },
+                { "key": "B", "text": "Parce qu'elle a mis longtemps à répondre." },
+                { "key": "C", "text": "Parce qu'elle n'a pas envoyé de photos." }
+              ]
+            },
+            {
+              "n": 7,
+              "text": "Où Rosa habite-t-elle maintenant ?",
+              "options": [
+                { "key": "A", "text": "Chez un cousin." },
+                { "key": "B", "text": "Chez sa voisine Lucie." },
+                { "key": "C", "text": "Dans son appartement." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Vrai ou faux ? Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 8,
+              "text": "L'appartement de Rosa est sombre.",
+              "options": [{"key": "A", "text": "Vrai"}, {"key": "B", "text": "Faux"}]
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 9,
+              "text": "Avec qui Rosa travaille-t-elle ?",
+              "options": [
+                { "key": "A", "text": "Avec des enfants." },
+                { "key": "B", "text": "Avec des musiciens." },
+                { "key": "C", "text": "Avec des personnes âgées." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complétez avec un mot ou un nombre.",
+          "limit": 1,
+          "title": "Le trajet de Rosa",
+          "lines": ["Pour aller au travail, Rosa prend son {10}."]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 11,
+              "text": "Qu'est-ce que Rosa va faire avec Lucie ?",
+              "options": [
+                { "key": "A", "text": "Chercher un appartement." },
+                { "key": "B", "text": "Voyager en train." },
+                { "key": "C", "text": "Apprendre à jouer de la guitare." }
+              ]
+            },
+            {
+              "n": 12,
+              "text": "Qu'est-ce que Rosa propose à Émilie pour Noël ?",
+              "options": [
+                { "key": "A", "text": "De venir chez elle." },
+                { "key": "B", "text": "De la retrouver à Lille." },
+                { "key": "C", "text": "De partir ensemble à l'étranger." }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lire des instructions",
+      "topic": "Hướng dẫn sử dụng",
+      "paragraphs": [
+        { "text": "Casiers à bagages de la gare : mode d'emploi" },
+        { "text": "Les casiers se trouvent au sous-sol, à côté des toilettes. Vous pouvez y aller tous les jours, de 6 heures à 23 heures." },
+        { "text": "1. Choisissez un casier libre : sa lumière est verte. Si la lumière est rouge, le casier est occupé." },
+        { "text": "2. Mettez vos bagages dans le casier et fermez bien la porte." },
+        { "text": "3. À la machine, tapez le numéro du casier et payez par carte bancaire. La machine n'accepte ni les pièces ni les billets." },
+        { "text": "4. Prenez votre ticket et gardez-le bien : il y a un code dessus." },
+        { "text": "5. Pour reprendre vos bagages, tapez ce code et la porte va s'ouvrir." },
+        { "text": "Prix pour 24 heures : 5 euros pour un petit casier, 9 euros pour un grand casier." },
+        { "text": "Attention : il est interdit de laisser de la nourriture ou des animaux dans les casiers. Après trois jours, nous ouvrons le casier et nous apportons vos bagages au bureau des objets trouvés." },
+        { "text": "Vous avez perdu votre ticket ? Allez à l'accueil avec votre passeport ou votre carte d'identité." }
+      ],
+      "groups": [
+        {
+          "kind": "gap",
+          "instruction": "Complétez avec un mot ou un nombre.",
+          "limit": 1,
+          "title": "Trouver un casier",
+          "lines": ["Quand un casier est libre, sa lumière est {13}."]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 14,
+              "text": "Comment peut-on payer ?",
+              "options": [
+                { "key": "A", "text": "Avec des pièces." },
+                { "key": "B", "text": "Avec une carte bancaire." },
+                { "key": "C", "text": "Avec des billets." }
+              ]
+            },
+            {
+              "n": 15,
+              "text": "Qu'est-ce qu'il faut pour ouvrir le casier et reprendre ses bagages ?",
+              "options": [
+                { "key": "A", "text": "Le code du ticket." },
+                { "key": "B", "text": "Une clé." },
+                { "key": "C", "text": "Un passeport." }
+              ]
+            },
+            {
+              "n": 16,
+              "text": "Qu'est-ce qu'on ne peut pas laisser dans un casier ?",
+              "options": [
+                { "key": "A", "text": "Un ordinateur." },
+                { "key": "B", "text": "Un manteau." },
+                { "key": "C", "text": "Un sandwich." }
+              ]
+            },
+            {
+              "n": 17,
+              "text": "Que se passe-t-il après trois jours ?",
+              "options": [
+                { "key": "A", "text": "Vous devez payer 9 euros." },
+                { "key": "B", "text": "Vos bagages changent de place." },
+                { "key": "C", "text": "Le casier reste fermé." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Vrai ou faux ? Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 18,
+              "text": "Si vous perdez votre ticket, vous devez aller à l'accueil.",
+              "options": [{"key": "A", "text": "Vrai"}, {"key": "B", "text": "Faux"}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lire pour s'informer",
+      "topic": "Bài báo ngắn",
+      "paragraphs": [
+        { "text": "Une épicerie sur quatre roues" },
+        { "text": "Depuis le mois de mars, un bus jaune roule dans la campagne autour de Cahors. Mais ce n'est pas un bus comme les autres : à l'intérieur, on achète des fruits, du pain, du fromage et même des journaux." },
+        { "text": "C'est Samuel Garnier, 34 ans, qui a eu cette idée. Avant, il était cuisinier dans un grand restaurant. « Un jour, la dernière épicerie du village de ma grand-mère a fermé. Elle ne conduit plus et elle ne pouvait plus faire ses courses », raconte-t-il." },
+        { "text": "Samuel a acheté un vieux bus et il l'a réparé avec des amis. Les travaux ont duré huit mois. Aujourd'hui, il s'arrête dans douze villages, du mardi au samedi." },
+        { "text": "Presque tous ses produits viennent des fermes de la région. « C'est un peu plus cher qu'au supermarché, mais c'est meilleur, dit Monique, 78 ans. Et puis, ici, je retrouve mes voisines et on discute ! »" },
+        { "text": "Quand un client est malade, Samuel apporte les courses chez lui, sans demander plus d'argent." },
+        { "text": "Son prochain projet ? Acheter un deuxième bus pour y installer une petite bibliothèque." }
+      ],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 19,
+              "text": "Qu'est-ce qu'il y a dans le bus jaune ?",
+              "options": [
+                { "key": "A", "text": "Un restaurant." },
+                { "key": "B", "text": "Une bibliothèque." },
+                { "key": "C", "text": "Un magasin." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complétez avec un mot ou un nombre.",
+          "limit": 1,
+          "title": "Samuel Garnier",
+          "lines": ["Avant, Samuel travaillait comme {20}."]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 21,
+              "text": "Pourquoi Samuel a-t-il eu cette idée ?",
+              "options": [
+                { "key": "A", "text": "Il avait perdu son travail." },
+                { "key": "B", "text": "Sa grand-mère n'avait plus de magasin près de chez elle." },
+                { "key": "C", "text": "Un ami lui a donné un vieux bus." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Vrai ou faux ? Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 22,
+              "text": "Les travaux dans le bus ont duré plus d'un an.",
+              "options": [{"key": "A", "text": "Vrai"}, {"key": "B", "text": "Faux"}]
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 23,
+              "text": "Que dit l'article sur les produits de Samuel ?",
+              "options": [
+                { "key": "A", "text": "Ils viennent surtout de la région." },
+                { "key": "B", "text": "Ils sont moins chers qu'au supermarché." },
+                { "key": "C", "text": "Ils sont préparés par sa grand-mère." }
+              ]
+            },
+            {
+              "n": 24,
+              "text": "Pourquoi Monique aime-t-elle aussi venir au bus ?",
+              "options": [
+                { "key": "A", "text": "Pour lire le journal." },
+                { "key": "B", "text": "Pour voir d'autres personnes." },
+                { "key": "C", "text": "Pour apprendre à cuisiner." }
+              ]
+            },
+            {
+              "n": 25,
+              "text": "Que fait Samuel pour les clients malades ?",
+              "options": [
+                { "key": "A", "text": "Il leur prête des livres." },
+                { "key": "B", "text": "Il leur fait un meilleur prix." },
+                { "key": "C", "text": "Il va chez eux avec leurs courses." }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

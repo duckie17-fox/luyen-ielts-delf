@@ -3,7 +3,7 @@ import { hint, sameButMarks, splitExample, type Card } from "@/lib/vocab/cards";
 import { DECKS, planSession, type Progress } from "@/lib/vocab/deck";
 import { sameAnswer } from "@/lib/writing/text";
 
-const SIZES = { en: [10, 20], fr: [10, 15] } as const;
+const SIZES = { en: [10, 20], fr: [24, 15], "fr-a2": 25 } as const;
 
 for (const lang of ["en", "fr"] as const) {
   const cards = DECKS[lang].flatMap((topic) => topic.cards.map((card) => ({ ...card, topic: topic.id })));
@@ -12,7 +12,7 @@ for (const lang of ["en", "fr"] as const) {
     expect(DECKS[lang]).toHaveLength(SIZES[lang][0]);
     for (const topic of DECKS[lang]) {
       expect(topic.cards.map((card) => card.id)).toEqual(
-        Array.from({ length: SIZES[lang][1] }, (_, i) => `${lang}-${topic.id}-${String(i + 1).padStart(2, "0")}`));
+        Array.from({ length: topic.id.startsWith("a2-") ? SIZES["fr-a2"] : SIZES[lang][1] }, (_, i) => `${lang}-${topic.id}-${String(i + 1).padStart(2, "0")}`));
     }
     expect(new Set(cards.map((card) => card.term.toLowerCase())).size).toBe(cards.length);
   });

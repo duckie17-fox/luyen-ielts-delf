@@ -1,0 +1,258 @@
+{
+  "id": "fr-imparfait",
+  "lang": "fr",
+  "level": "A2",
+  "title": "Imparfait: tả và kể thói quen trong quá khứ",
+  "summary": "Kể được ngày xưa mình thường làm gì và tả được khung cảnh, thời tiết, cảm xúc trong quá khứ.",
+  "rules": [
+    {
+      "title": "Cách chia",
+      "body": "Lấy dạng nous ở hiện tại, bỏ -ons, rồi thêm -ais, -ais, -ait, -ions, -iez, -aient. Bốn đuôi -ais, -ais, -ait, -aient đọc giống nhau nên khi viết phải nhìn chủ ngữ.",
+      "examples": [
+        {
+          "text": "nous parlons → je parlais",
+          "meaning": "tôi (đã từng) nói"
+        },
+        {
+          "text": "nous finissons → il finissait",
+          "meaning": "anh ấy (đã từng) hoàn thành"
+        },
+        {
+          "text": "nous prenons → ils prenaient",
+          "meaning": "họ (đã từng) lấy"
+        }
+      ]
+    },
+    {
+      "title": "Ngoại lệ duy nhất: être",
+      "body": "être dùng gốc ét-: j'étais, tu étais, il était, nous étions, vous étiez, ils étaient. Mọi động từ khác, kể cả avoir, aller, faire, đều theo quy tắc trên.",
+      "examples": [
+        {
+          "text": "J'étais étudiant.",
+          "meaning": "Hồi đó tôi là sinh viên."
+        },
+        {
+          "text": "Nous étions fatigués.",
+          "meaning": "Lúc đó chúng tôi mệt."
+        }
+      ]
+    },
+    {
+      "title": "Dùng khi kể thói quen",
+      "body": "Dùng imparfait cho việc ngày xưa lặp đi lặp lại, giống used to trong tiếng Anh. Dấu hiệu: avant, tous les jours, chaque été, quand j'étais petit.",
+      "examples": [
+        {
+          "text": "Avant, je fumais.",
+          "meaning": "Trước đây tôi hút thuốc."
+        },
+        {
+          "text": "Chaque été, nous allions à la mer.",
+          "meaning": "Mỗi mùa hè, chúng tôi đi biển."
+        }
+      ]
+    },
+    {
+      "title": "Dùng khi tả khung cảnh",
+      "body": "Dùng imparfait để tả thời tiết, giờ giấc, tuổi tác, cảm xúc, đồ vật và con người trong quá khứ. Câu này trả lời cho \"lúc đó như thế nào?\", không phải \"đã xảy ra chuyện gì?\".",
+      "examples": [
+        {
+          "text": "Il faisait beau et il y avait du monde.",
+          "meaning": "Trời đẹp và có đông người."
+        },
+        {
+          "text": "Elle avait vingt ans.",
+          "meaning": "Lúc đó cô ấy hai mươi tuổi."
+        }
+      ]
+    },
+    {
+      "title": "Chính tả: -ger và -cer",
+      "body": "Trước đuôi bắt đầu bằng a, manger giữ thêm e (je mangeais) và commencer đổi c thành ç (je commençais) để giữ âm. Với nous và vous thì không cần: nous mangions, vous commenciez.",
+      "examples": [
+        {
+          "text": "Il mangeait lentement.",
+          "meaning": "Anh ấy ăn chậm."
+        },
+        {
+          "text": "Le cours commençait à huit heures.",
+          "meaning": "Giờ học bắt đầu lúc tám giờ."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Quand j'étais petit, je joue au football.",
+      "right": "Quand j'étais petit, je jouais au football.",
+      "why": "Có trạng ngữ quá khứ rồi thì động từ vẫn phải chia quá khứ, khác tiếng Việt."
+    },
+    {
+      "wrong": "Ils était contents.",
+      "right": "Ils étaient contents.",
+      "why": "était và étaient đọc như nhau nhưng số nhiều viết -aient."
+    },
+    {
+      "wrong": "Avant, il boivait du café.",
+      "right": "Avant, il buvait du café.",
+      "why": "Gốc lấy từ dạng nous: nous buvons, nên là buv-, không phải boiv-."
+    },
+    {
+      "wrong": "Je mangais trop.",
+      "right": "Je mangeais trop.",
+      "why": "Phải giữ e trước a để g vẫn đọc là /ʒ/."
+    },
+    {
+      "wrong": "J'étais dix ans.",
+      "right": "J'avais dix ans.",
+      "why": "Tuổi dùng avoir, ở quá khứ cũng vậy."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Avant, j'___ dans un petit village.",
+      "options": [
+        "habite",
+        "habitais",
+        "habitait"
+      ],
+      "answer": [
+        "habitais"
+      ],
+      "why": "avant báo thói quen, tình trạng ngày xưa nên dùng imparfait; ngôi je có đuôi -ais."
+    },
+    {
+      "type": "choice",
+      "prompt": "Quand ils étaient petits, ils ___ au football tous les jours.",
+      "options": [
+        "jouait",
+        "jouaient",
+        "jouent"
+      ],
+      "answer": [
+        "jouaient"
+      ],
+      "why": "Thói quen trong quá khứ dùng imparfait; ils có đuôi -aient."
+    },
+    {
+      "type": "choice",
+      "prompt": "Hier matin, il ___ très froid et il y avait du vent.",
+      "options": [
+        "fait",
+        "faisait",
+        "faisais"
+      ],
+      "answer": [
+        "faisait"
+      ],
+      "why": "Tả thời tiết trong quá khứ dùng imparfait; il có đuôi -ait."
+    },
+    {
+      "type": "choice",
+      "prompt": "Dans les années 1990, nous n'___ pas de téléphone portable (điện thoại di động).",
+      "options": [
+        "avions",
+        "avons",
+        "aviez"
+      ],
+      "answer": [
+        "avions"
+      ],
+      "why": "Tả tình trạng ngày xưa dùng imparfait; nous có đuôi -ions."
+    },
+    {
+      "type": "fill",
+      "prompt": "Quand Léa ___ (être, imparfait) petite, elle avait un chat.",
+      "answer": [
+        "était"
+      ],
+      "why": "être dùng gốc ét-; ngôi elle có đuôi -ait."
+    },
+    {
+      "type": "fill",
+      "prompt": "Chaque été, on ___ (aller, imparfait) chez nos grands-parents.",
+      "answer": [
+        "allait"
+      ],
+      "why": "Gốc all- lấy từ nous allons; on chia như il nên đuôi -ait."
+    },
+    {
+      "type": "fill",
+      "prompt": "À cette époque (thời đó), je ___ (finir, imparfait) le travail à dix-huit heures.",
+      "answer": [
+        "finissais"
+      ],
+      "why": "Gốc finiss- lấy từ nous finissons, thêm -ais cho je."
+    },
+    {
+      "type": "choice",
+      "prompt": "Quand il était jeune, mon grand-père ___ du thé tous les matins.",
+      "options": [
+        "boivait",
+        "buvait",
+        "buvaient"
+      ],
+      "answer": [
+        "buvait"
+      ],
+      "why": "Gốc lấy từ nous buvons, bỏ -ons còn buv-; ngôi il có đuôi -ait."
+    },
+    {
+      "type": "fill",
+      "prompt": "Avant, nous ___ (manger, imparfait) à la cantine (nhà ăn) tous les midis.",
+      "answer": [
+        "mangions"
+      ],
+      "why": "Gốc mang- thêm -ions. Trước i không cần thêm e như trong je mangeais."
+    },
+    {
+      "type": "fix",
+      "prompt": "Avant, Paul et Marie avait un grand chien.",
+      "answer": [
+        "Avant, Paul et Marie avaient un grand chien."
+      ],
+      "why": "Chủ ngữ là hai người nên dùng đuôi số nhiều -aient, dù đọc giống -ait."
+    },
+    {
+      "type": "fix",
+      "prompt": "Quand j'avais dix ans, je mangais beaucoup de bonbons.",
+      "answer": [
+        "Quand j'avais dix ans, je mangeais beaucoup de bonbons."
+      ],
+      "why": "Động từ đuôi -ger giữ thêm e trước a: mangeais."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Aujourd'hui, il prend le bus pour aller au lycée.",
+      "cue": "Thay Aujourd'hui bằng Avant và chuyển động từ sang imparfait",
+      "answer": [
+        "Avant, il prenait le bus pour aller au lycée.",
+        "Avant il prenait le bus pour aller au lycée."
+      ],
+      "why": "Gốc pren- lấy từ nous prenons, thêm -ait. aller đứng sau pour nên giữ nguyên thể."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Avant, vous ___ à Lyon tous les jours.",
+      "options": [
+        "travailliez",
+        "travaillez",
+        "travaillaient"
+      ],
+      "answer": [
+        "travailliez"
+      ],
+      "why": "Thói quen ngày xưa dùng imparfait; vous có đuôi -iez, nên viết travailliez."
+    },
+    {
+      "type": "fill",
+      "prompt": "Quand j'étais enfant, je ___ (faire, imparfait) du vélo tous les jours.",
+      "answer": [
+        "faisais"
+      ],
+      "why": "Gốc fais- lấy từ nous faisons, thêm -ais cho je."
+    }
+  ]
+}

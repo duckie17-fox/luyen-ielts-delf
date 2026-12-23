@@ -1,0 +1,22 @@
+{
+  "1": { "accept": ["B"], "evidence": "elle est chez la voisine, Mme Petit", "why": "“Chez la voisine” là ở nhà bà hàng xóm. Dưới bàn trong bếp là đồ ăn của con mèo." },
+  "2": { "accept": ["A"], "evidence": "il mange deux fois par jour, le matin et le soir", "why": "“Deux fois par jour” là hai lần mỗi ngày. Mme Petit mới là người chỉ ở nhà buổi sáng." },
+  "3": { "accept": ["C"], "evidence": "ouvre la fenêtre du salon une heure par jour", "why": "Mở cửa sổ phòng khách. Cửa sổ phòng ngủ bị hỏng (cassée) nên không được mở." },
+  "4": { "accept": ["B"], "evidence": "Ne donne pas d'eau aux fleurs du jardin", "why": "Faux. Chỉ tưới hoa trong phòng khách; hoa ngoài vườn đã có mưa." },
+  "5": { "accept": ["dimanche"], "evidence": "Je rentre dimanche soir", "why": "“Rentrer” là về nhà. Mercredi và samedi là hai ngày tưới hoa." },
+  "6": { "accept": ["D"], "evidence": "À louer : studio avec cuisine et salle de bains, à cinq minutes de l'université", "why": "“À louer” là cho thuê, “studio” là căn hộ một phòng, lại gần trường đại học." },
+  "7": { "accept": ["B"], "evidence": "À vendre : vélo rouge pour enfant de 6 à 8 ans", "why": "Con trai bà bảy tuổi, nằm trong khoảng 6 đến 8. Annonce C cũng nói tới trẻ em nhưng là tìm người trông trẻ." },
+  "8": { "accept": ["F"], "evidence": "Petit restaurant cherche un serveur ou une serveuse pour le week-end", "why": "Thứ Bảy và Chủ nhật là le week-end. Annonce C cũng là việc làm nhưng từ thứ Hai tới thứ Sáu." },
+  "9": { "accept": ["A"], "evidence": "Professeur de piano donne des cours chez vous", "why": "“Chez vous” là thầy tới tận nhà, hợp với người không ra khỏi nhà được." },
+  "10": { "accept": ["E"], "evidence": "Je donne une petite table et deux chaises. C'est gratuit !", "why": "“Je donne” là cho, không bán. Julie cần bàn mà không có nhiều tiền." },
+  "11": { "accept": ["B"], "evidence": "Prends le métro, ligne 4", "why": "Paul bảo đi tàu điện ngầm. Bãi đỗ xe đóng nên không đi xe hơi; thư không nhắc tới xe buýt." },
+  "12": { "accept": ["C"], "evidence": "Après la pharmacie, prends la rue à droite", "why": "Qua hiệu thuốc thì rẽ phải. Rẽ trái và đi thẳng là hai bước trước đó." },
+  "13": { "accept": ["A"], "evidence": "Notre bureau est au numéro 15, en face de l'école", "why": "“En face de” là đối diện. Quán cà phê ở bên cạnh (à côté), ngân hàng nằm trên đường đi." },
+  "14": { "accept": ["troisième"], "evidence": "monte au troisième étage", "why": "“Monte au troisième étage” là lên lầu ba. Người Pháp không tính tầng trệt, nên đây là tầng thứ tư của tòa nhà." },
+  "15": { "accept": ["A"], "evidence": "L'ascenseur ne marche pas cette semaine : prends l'escalier", "why": "Vrai. “Ne marche pas” ở đây là thang máy bị hỏng, nên Mai phải đi cầu thang bộ." },
+  "16": { "accept": ["C"], "evidence": "il n'y a pas de voyageurs : il y a 2 000 livres !", "why": "Xe buýt chở sách, không chở khách. Từ marché chỉ là nơi xe đỗ ngày thứ Bảy." },
+  "17": { "accept": ["A"], "evidence": "Émilie était professeure dans une grande ville", "why": "“Avant” là trước đây, “était” là quá khứ của être. Trước đây Émilie là giáo viên." },
+  "18": { "accept": ["B"], "evidence": "Le samedi, il est au marché", "why": "Thứ Bảy xe đỗ ở chợ. Trước trường học là thứ Ba và thứ Năm." },
+  "19": { "accept": ["A"], "evidence": "Prendre un livre, c'est gratuit", "why": "Vrai. “Gratuit” là miễn phí, cùng nghĩa với sans payer (không trả tiền)." },
+  "20": { "accept": ["mois"], "evidence": "les garder pendant un mois", "why": "“Garder” là giữ, “pendant un mois” là trong một tháng. Trois là số sách, không phải thời gian." }
+}

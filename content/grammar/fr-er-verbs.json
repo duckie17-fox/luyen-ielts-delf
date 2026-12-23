@@ -1,0 +1,264 @@
+{
+  "id": "fr-er-verbs",
+  "lang": "fr",
+  "level": "A1",
+  "title": "Động từ đuôi -er ở hiện tại",
+  "summary": "Chia được nhóm động từ đông nhất để nói việc hằng ngày.",
+  "rules": [
+    {
+      "title": "Bỏ -er, thêm đuôi theo chủ ngữ",
+      "body": "Je -e, tu -es, il/elle/on -e, nous -ons, vous -ez, ils/elles -ent. Ví dụ parler: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. Đuôi -e, -es, -ent đều không đọc, nhưng viết phải đủ. Riêng aller không theo cách này.",
+      "examples": [
+        {
+          "text": "Tu parles français.",
+          "meaning": "Bạn nói tiếng Pháp."
+        },
+        {
+          "text": "Ils travaillent à Lyon.",
+          "meaning": "Họ làm việc ở Lyon."
+        }
+      ]
+    },
+    {
+      "title": "je thành j' trước nguyên âm",
+      "body": "Động từ bắt đầu bằng nguyên âm hoặc h câm thì je rút thành j'. Hay gặp: j'aime, j'habite, j'écoute, j'achète.",
+      "examples": [
+        {
+          "text": "J'habite à Hanoï.",
+          "meaning": "Tôi sống ở Hà Nội."
+        },
+        {
+          "text": "J'écoute la radio.",
+          "meaning": "Tôi nghe đài."
+        }
+      ]
+    },
+    {
+      "title": "nous mangeons, nous commençons",
+      "body": "Động từ đuôi -ger thêm e trước -ons, đuôi -cer đổi c thành ç. Chỉ xảy ra với nous, để giữ nguyên âm đọc.",
+      "examples": [
+        {
+          "text": "Nous mangeons à midi.",
+          "meaning": "Chúng tôi ăn lúc 12 giờ trưa."
+        },
+        {
+          "text": "Nous commençons demain.",
+          "meaning": "Ngày mai chúng tôi bắt đầu."
+        }
+      ]
+    },
+    {
+      "title": "s'appeler, acheter: gốc thay đổi",
+      "body": "S'appeler viết hai chữ l, trừ nous và vous: je m'appelle, tu t'appelles, il s'appelle, nous nous appelons, vous vous appelez. Acheter đổi e thành è, cũng trừ nous và vous: j'achète, nous achetons.",
+      "examples": [
+        {
+          "text": "Je m'appelle Nam.",
+          "meaning": "Tôi tên là Nam."
+        },
+        {
+          "text": "Elle achète du pain.",
+          "meaning": "Cô ấy mua bánh mì."
+        }
+      ]
+    },
+    {
+      "title": "Một dạng cho cả hai nghĩa",
+      "body": "Je travaille vừa là tôi làm việc, vừa là tôi đang làm việc. Tiếng Pháp không ghép être kiểu I am working.",
+      "examples": [
+        {
+          "text": "Je travaille le lundi.",
+          "meaning": "Thứ hai nào tôi cũng đi làm."
+        },
+        {
+          "text": "Je travaille maintenant.",
+          "meaning": "Bây giờ tôi đang làm việc."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Je suis travaille.",
+      "right": "Je travaille.",
+      "why": "Đừng dịch từng chữ I am working. Một động từ chia là đủ."
+    },
+    {
+      "wrong": "Ils parle français.",
+      "right": "Ils parlent français.",
+      "why": "Đuôi -ent không đọc nhưng bắt buộc viết."
+    },
+    {
+      "wrong": "Je habite à Hanoï.",
+      "right": "J'habite à Hanoï.",
+      "why": "Trước nguyên âm hoặc h câm, je rút thành j'."
+    },
+    {
+      "wrong": "Nous mangons à midi.",
+      "right": "Nous mangeons à midi.",
+      "why": "Động từ đuôi -ger thêm e trước -ons."
+    },
+    {
+      "wrong": "Je m'appele Nam.",
+      "right": "Je m'appelle Nam.",
+      "why": "S'appeler viết hai chữ l, trừ nous và vous."
+    },
+    {
+      "wrong": "J'écoute à la radio.",
+      "right": "J'écoute la radio.",
+      "why": "Écouter đi thẳng với thứ được nghe, không có à như to trong listen to."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Nous ___ français.",
+      "options": [
+        "parlez",
+        "parlons",
+        "parlent",
+        "parle"
+      ],
+      "answer": [
+        "parlons"
+      ],
+      "why": "Với nous, động từ đuôi -er đổi thành -ons."
+    },
+    {
+      "type": "fill",
+      "prompt": "Tu ___ (travailler) le samedi ?",
+      "answer": [
+        "travailles"
+      ],
+      "why": "Với tu, đuôi là -es. Chữ s không đọc nhưng phải viết."
+    },
+    {
+      "type": "choice",
+      "prompt": "___ à Hanoï.",
+      "options": [
+        "Je habite",
+        "J'habites",
+        "J'habite",
+        "Je habites"
+      ],
+      "answer": [
+        "J'habite"
+      ],
+      "why": "Habiter bắt đầu bằng h câm nên je thành j'. Đuôi của je là -e."
+    },
+    {
+      "type": "fill",
+      "prompt": "Mes parents ___ (regarder) la télévision.",
+      "answer": [
+        "regardent"
+      ],
+      "why": "Mes parents tương đương ils nên đuôi là -ent."
+    },
+    {
+      "type": "choice",
+      "prompt": "Vous ___ la radio ?",
+      "options": [
+        "écouter",
+        "écoutes",
+        "écoutez",
+        "écoutent"
+      ],
+      "answer": [
+        "écoutez"
+      ],
+      "why": "Với vous, đuôi là -ez. Đuôi -er là dạng chưa chia."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elle ___ Marie.",
+      "options": [
+        "s'appele",
+        "s'appelle",
+        "t'appelles",
+        "s'appeler"
+      ],
+      "answer": [
+        "s'appelle"
+      ],
+      "why": "Với elle dùng s', và appelle viết hai chữ l."
+    },
+    {
+      "type": "fill",
+      "prompt": "Nous ___ (manger) au restaurant.",
+      "answer": [
+        "mangeons"
+      ],
+      "why": "Động từ đuôi -ger giữ chữ e trước -ons: mangeons."
+    },
+    {
+      "type": "fill",
+      "prompt": "Nous ___ (commencer) le cours à neuf heures.",
+      "answer": [
+        "commençons"
+      ],
+      "why": "Động từ đuôi -cer đổi c thành ç trước -ons."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elle ___ en ce moment. (cô ấy đang làm việc)",
+      "options": [
+        "est travaille",
+        "travaille",
+        "est travailler",
+        "travailles"
+      ],
+      "answer": [
+        "travaille"
+      ],
+      "why": "Đang làm cũng dùng thì hiện tại, không ghép với être."
+    },
+    {
+      "type": "fix",
+      "prompt": "Paul et Marie joue dans le jardin.",
+      "answer": [
+        "Paul et Marie jouent dans le jardin."
+      ],
+      "why": "Hai người tương đương ils nên động từ có đuôi -ent."
+    },
+    {
+      "type": "fix",
+      "prompt": "Nous écoutons à la radio.",
+      "answer": [
+        "Nous écoutons la radio."
+      ],
+      "why": "Écouter không cần à, khác với listen to của tiếng Anh."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "J'achète du pain.",
+      "cue": "Đổi chủ ngữ thành Nous",
+      "answer": [
+        "Nous achetons du pain."
+      ],
+      "why": "Với nous, acheter không có dấu è: nous achetons."
+    }
+  ],
+  "placement": [
+    {
+      "type": "fill",
+      "prompt": "Ils ___ (habiter, thì hiện tại) à Paris.",
+      "answer": [
+        "habitent"
+      ],
+      "why": "Với ils, đuôi là -ent, viết đủ dù không đọc."
+    },
+    {
+      "type": "choice",
+      "prompt": "Nous ___ du riz à midi.",
+      "options": [
+        "mangons",
+        "mangez",
+        "mangeons",
+        "mangent"
+      ],
+      "answer": [
+        "mangeons"
+      ],
+      "why": "Động từ đuôi -ger thêm e trước -ons."
+    }
+  ]
+}

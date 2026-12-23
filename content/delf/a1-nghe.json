@@ -1,0 +1,135 @@
+{
+  "id": "a1-nghe",
+  "title": "Bài ngắn A1: Nghe",
+  "parts": [
+    {
+      "title": "À la boulangerie",
+      "topic": "Ở tiệm bánh",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 1,
+              "text": "Le client achète combien de baguettes ?",
+              "options": [{ "key": "A", "text": "une" }, { "key": "B", "text": "deux" }, { "key": "C", "text": "trois" }]
+            },
+            {
+              "n": 2,
+              "text": "Ce matin, dans la boulangerie, il n'y a plus de…",
+              "options": [{ "key": "A", "text": "croissants." }, { "key": "B", "text": "baguettes." }, { "key": "C", "text": "pains au chocolat." }]
+            },
+            { "n": 3, "text": "Le gâteau au citron coûte douze euros.", "options": [{ "key": "A", "text": "Vrai" }, { "key": "B", "text": "Faux" }] }
+          ]
+        },
+        { "kind": "gap", "instruction": "Écoutez et complétez avec un prix.", "limit": 2, "title": "Le client paie", "lines": ["Prix total : {4} €"] },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 5,
+              "text": "Quel jour est-ce que la boulangerie est fermée ?",
+              "options": [{ "key": "A", "text": "le dimanche" }, { "key": "B", "text": "le mardi" }, { "key": "C", "text": "le lundi" }]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Le message de Sophie",
+      "topic": "Tin nhắn hẹn gặp",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 6,
+              "text": "Quel jour est-ce que Sophie veut aller au cinéma ?",
+              "options": [{ "key": "A", "text": "vendredi" }, { "key": "B", "text": "samedi" }, { "key": "C", "text": "dimanche" }]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Écoutez et complétez. Écrivez une heure, par exemple 14h05.",
+          "limit": 2,
+          "title": "Le rendez-vous",
+          "lines": ["Rendez-vous devant le cinéma à {7}"]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 8,
+              "text": "Où est le cinéma ?",
+              "options": [
+                { "key": "A", "text": "à côté de la gare" },
+                { "key": "B", "text": "à côté du restaurant" },
+                { "key": "C", "text": "à côté de la poste" }
+              ]
+            },
+            {
+              "n": 9,
+              "text": "Comment est-ce que Karim doit venir ?",
+              "options": [{ "key": "A", "text": "en bus" }, { "key": "B", "text": "en voiture" }, { "key": "C", "text": "à pied" }]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Écoutez et complétez avec un nombre.",
+          "limit": 1,
+          "title": "Le nouveau numéro de Sophie",
+          "lines": ["06 39 98 {10} 45"]
+        }
+      ]
+    },
+    {
+      "title": "Une annonce à la gare",
+      "topic": "Thông báo ở ga",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 11,
+              "text": "Où va le train de quatorze heures quinze ?",
+              "options": [{ "key": "A", "text": "à Marseille" }, { "key": "B", "text": "à Paris" }, { "key": "C", "text": "à Lyon" }]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Écoutez et complétez avec un nombre.",
+          "limit": 1,
+          "title": "Informations sur les trains",
+          "lines": ["Le train pour Lyon part de la voie numéro {12}.", "Le train pour Marseille a {13} minutes de retard."]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 14,
+              "text": "Aujourd'hui, le restaurant de la gare est ouvert.",
+              "options": [{ "key": "A", "text": "Vrai" }, { "key": "B", "text": "Faux" }]
+            },
+            {
+              "n": 15,
+              "text": "Où est-ce qu'on peut acheter un sandwich ?",
+              "options": [{ "key": "A", "text": "au petit magasin" }, { "key": "B", "text": "dans le train" }, { "key": "C", "text": "au restaurant" }]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

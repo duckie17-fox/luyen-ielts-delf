@@ -1,28 +1,42 @@
+import Link from "next/link";
+import { findTopic, topicFor } from "@/lib/grammar/topics";
 import { categoryName, SEVERITIES, type ErrorDetail } from "@/lib/writing/feedback";
 
 export type ErrorView = {
-  quote: string; fix: string; category: string; severity: keyof typeof SEVERITIES; detail: ErrorDetail;
+  quote: string; fix: string; category: string; severity: keyof typeof SEVERITIES;
+  /** Lỗi từ bài ngữ pháp chỉ có why; lỗi từ bài viết có đủ. */
+  detail: Pick<ErrorDetail, "why"> & Partial<ErrorDetail>;
+  lang?: string; sentence?: string; source?: string | null;
 };
 
+/** Lỗi từ bài ngữ pháp mang tên chủ điểm. */
+export const errorName = (category: string) => findTopic(category)?.title ?? categoryName(category);
+
 /** Phần giải thích, dùng chung cho trang kết quả, sổ lỗi và lúc ôn. */
-export function ErrorExplanation({ detail }: { detail: ErrorDetail }) {
+export function ErrorExplanation({ detail, category }: Pick<ErrorView, "detail" | "category">) {
+  const topic = topicFor(category);
   return (
     <dl className="explain">
       <div><dt>Vì sao sai</dt><dd>{detail.why}</dd></div>
-      <div><dt>Cách dùng</dt><dd>{detail.usage}</dd></div>
-      <div>
-        <dt>Ví dụ</dt>
-        <dd lang="en">{detail.examples.map((example) => <p key={example}>{example}</p>)}</dd>
-      </div>
+      {detail.usage && <div><dt>Cách dùng</dt><dd>{detail.usage}</dd></div>}
+      {detail.examples && (
+        <div>
+          <dt>Ví dụ</dt>
+          <dd lang="en">{detail.examples.map((example) => <p key={example}>{example}</p>)}</dd>
+        </div>
+      )}
       {detail.confusable && <div><dt>Dễ nhầm với</dt><dd>{detail.confusable}</dd></div>}
       {detail.from_vietnamese && <div><dt>Do tiếng Việt</dt><dd>{detail.from_vietnamese}</dd></div>}
-      <div>
-        <dt>Tập ngay</dt>
-        <dd>
-          <p lang="en">{detail.practice.question}</p>
-          <details><summary>Đáp án</summary><p lang="en">{detail.practice.answer}</p></details>
-        </dd>
-      </div>
+      {detail.practice && (
+        <div>
+          <dt>Tập ngay</dt>
+          <dd>
+            <p lang="en">{detail.practice.question}</p>
+            <details><summary>Đáp án</summary><p lang="en">{detail.practice.answer}</p></details>
+          </dd>
+        </div>
+      )}
+      {topic && <div><dt>Học lại</dt><dd><Link href={`/ngu-phap/${topic.id}`}>{topic.title}</Link></dd></div>}
     </dl>
   );
 }
@@ -32,13 +46,17 @@ export function ErrorCard({ error, label, anchor }: { error: ErrorView; label?: 
   return (
     <details className="card">
       <summary>
-        {label && <b>{label}</b>} <span className="wrong" lang="en">{error.quote}</span>
-        <span className="muted">{categoryName(error.category)}, {SEVERITIES[error.severity].toLowerCase()}</span>
+        {label && <b>{label}</b>}{" "}
+        {error.source && error.sentence !== error.quote && <span lang={error.lang}>{error.sentence}: </span>}
+        <span className="wrong" lang={error.lang ?? "en"}>{error.quote || "(bỏ trống)"}</span>
+        <span className="muted">
+          {errorName(error.category)}{error.source ? ", bài tập ngữ pháp" : `, ${SEVERITIES[error.severity].toLowerCase()}`}
+        </span>
       </summary>
       {/* id nằm trong phần gập để bấm vào chỗ gạch lỗi thì trình duyệt tự mở thẻ. */}
       <div id={anchor} className="card-body">
-        <p>Sửa thành <strong lang="en">{error.fix || "(bỏ đi)"}</strong></p>
-        <ErrorExplanation detail={error.detail} />
+        <p>Sửa thành <strong lang={error.lang ?? "en"}>{error.fix || "(bỏ đi)"}</strong></p>
+        <ErrorExplanation detail={error.detail} category={error.category} />
       </div>
     </details>
   );

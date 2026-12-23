@@ -1,8 +1,13 @@
 import { numbersOf, type AnswerKey, type Answers, type Kind, type Part } from "./types";
 
-/** Bỏ khác biệt không tính điểm: hoa thường, khoảng trắng, kiểu nháy, dấu chấm phẩy ở hai đầu. */
+/**
+ * Bỏ khác biệt không tính điểm: hoa thường, khoảng trắng, kiểu nháy, dấu chấm phẩy ở hai đầu,
+ * và cách viết số (7.30 và 7:30, 1,500 và 1500, £45 và 45).
+ */
 export const normalize = (text: string) =>
-  text.normalize("NFC").toLowerCase().replace(/[‘’]/g, "'").replace(/\s+/g, " ").replace(/^[\s.,;:"“”]+|[\s.,;:"“”]+$/g, "");
+  text.normalize("NFC").toLowerCase().replace(/[‘’]/g, "'").replace(/[\u00a0\u202f\s]+/g, " ")
+    .replace(/^[\s.,;:"“”£$€]+|[\s.,;:"“”€]+$/g, "")
+    .replace(/(\d),(?=\d{3}\b)/g, "$1").replace(/(\d)[.:](?=\d\d\b)/g, "$1:");
 
 export type Marked = { n: number; kind: Kind; given: string; correct: boolean };
 
@@ -26,18 +31,30 @@ export function markParts(parts: Part[], key: AnswerKey, answers: Answers): Mark
 
 export const countCorrect = (marks: Marked[]) => marks.filter((mark) => mark.correct).length;
 
-// Bảng quy đổi gần đúng cho Academic Reading; mốc thật thay đổi theo từng đề.
-const READING_BANDS: [number, number][] = [
-  [39, 9], [37, 8.5], [35, 8], [33, 7.5], [30, 7], [27, 6.5], [23, 6], [19, 5.5], [15, 5], [13, 4.5], [10, 4],
-  [8, 3.5], [6, 3], [4, 2.5],
-];
+// Bảng quy đổi gần đúng cho đề Academic; mốc thật thay đổi theo từng đề.
+const BANDS: Record<"doc" | "nghe", [number, number][]> = {
+  doc: [
+    [39, 9], [37, 8.5], [35, 8], [33, 7.5], [30, 7], [27, 6.5], [23, 6], [19, 5.5], [15, 5], [13, 4.5], [10, 4],
+    [8, 3.5], [6, 3], [4, 2.5],
+  ],
+  nghe: [
+    [39, 9], [37, 8.5], [35, 8], [32, 7.5], [30, 7], [26, 6.5], [23, 6], [18, 5.5], [16, 5], [13, 4.5], [11, 4],
+    [8, 3.5], [6, 3], [4, 2.5],
+  ],
+};
 
-/** Band ước lượng, chỉ có nghĩa khi làm đủ 40 câu. */
-export function readingBand(marks: Marked[]): number | null {
-  if (marks.length !== 40) return null;
-  const correct = countCorrect(marks);
-  return READING_BANDS.find(([least]) => correct >= least)?.[1] ?? 2;
+/**
+ * Band ước lượng, chỉ có nghĩa khi làm đủ đề 40 câu, hoặc test đầu vào 20 câu (tính gấp đôi).
+ * Đã bỏ vài câu lỗi khỏi bài thì tính theo tỉ lệ trên số câu còn lại.
+ */
+export function estimateBand(section: "doc" | "nghe", correct: number, total: number): number | null {
+  if (total < 15) return null;
+  const scaled = Math.round((correct / total) * 40);
+  return BANDS[section].find(([least]) => scaled >= least)?.[1] ?? 2;
 }
+
+/** Điểm một phần DELF trên thang 25, làm tròn tới 0,5. Dưới 5 là bị loại dù tổng đủ 50. */
+export const delfPoints = (correct: number, total: number) => (total === 0 ? 0 : Math.round((correct / total) * 50) / 2);
 
 /** Chỉ giữ câu trả lời của các câu có trong bài, dạng chữ, không quá dài. */
 export function cleanAnswers(numbers: number[], input: unknown): Answers {

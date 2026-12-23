@@ -1,0 +1,254 @@
+{
+  "id": "fr-possessives",
+  "lang": "fr",
+  "level": "A1",
+  "title": "Tính từ sở hữu: mon, ton, son, notre",
+  "summary": "Nói được của tôi, của bạn, của họ khi kể về gia đình và đồ vật.",
+  "rules": [
+    {
+      "title": "Hợp với vật, không theo người chủ",
+      "body": "Mon, ma, mes chọn theo giống và số của danh từ đứng sau. Vì vậy son frère là anh em trai của anh ấy hoặc của cô ấy, khác his/her của tiếng Anh.",
+      "examples": [
+        {
+          "text": "Paul aime sa mère.",
+          "meaning": "Paul yêu mẹ của anh ấy."
+        },
+        {
+          "text": "Marie aime son père.",
+          "meaning": "Marie yêu bố của cô ấy."
+        }
+      ]
+    },
+    {
+      "title": "Một người chủ: mon, ton, son",
+      "body": "Của tôi: mon, ma, mes. Của bạn (tu): ton, ta, tes. Của anh ấy, cô ấy: son, sa, ses. Thứ tự là giống đực, giống cái, số nhiều.",
+      "examples": [
+        {
+          "text": "Je cherche ma clé.",
+          "meaning": "Tôi tìm chìa khóa của tôi."
+        },
+        {
+          "text": "Où sont tes chaussures ?",
+          "meaning": "Giày của bạn đâu?"
+        }
+      ]
+    },
+    {
+      "title": "mon, ton, son trước nguyên âm",
+      "body": "Danh từ giống cái bắt đầu bằng nguyên âm hoặc h câm vẫn dùng mon, ton, son cho dễ đọc.",
+      "examples": [
+        {
+          "text": "Voici mon amie Lan.",
+          "meaning": "Đây là Lan, bạn (nữ) của tôi."
+        },
+        {
+          "text": "Quelle est ton adresse ?",
+          "meaning": "Địa chỉ của bạn là gì?"
+        }
+      ]
+    },
+    {
+      "title": "Nhiều người chủ: notre, votre, leur",
+      "body": "Số ít không phân biệt giống: notre, votre, leur. Số nhiều: nos, vos, leurs. Votre và vos cũng dùng khi nói lịch sự với một người.",
+      "examples": [
+        {
+          "text": "Notre maison est petite.",
+          "meaning": "Nhà của chúng tôi nhỏ."
+        },
+        {
+          "text": "Ils parlent avec leurs enfants.",
+          "meaning": "Họ nói chuyện với các con của họ."
+        }
+      ]
+    },
+    {
+      "title": "Của Paul: dùng de",
+      "body": "Tiếng Pháp không có 's. Nói vật trước, rồi de và tên người, đúng trật tự \"xe của Paul\" trong tiếng Việt.",
+      "examples": [
+        {
+          "text": "C'est la voiture de Paul.",
+          "meaning": "Đây là xe của Paul."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "C'est ma adresse.",
+      "right": "C'est mon adresse.",
+      "why": "Adresse là giống cái nhưng bắt đầu bằng nguyên âm nên dùng mon."
+    },
+    {
+      "wrong": "Marie aime sa père.",
+      "right": "Marie aime son père.",
+      "why": "Père là giống đực nên dùng son, dù Marie là nữ."
+    },
+    {
+      "wrong": "Ils aiment leur enfants.",
+      "right": "Ils aiment leurs enfants.",
+      "why": "Nhiều đứa con thì leur phải thêm -s."
+    },
+    {
+      "wrong": "C'est Paul voiture.",
+      "right": "C'est la voiture de Paul.",
+      "why": "Đừng dịch theo Paul's car. Nói vật trước, rồi de và người chủ."
+    },
+    {
+      "wrong": "C'est le mon livre.",
+      "right": "C'est mon livre.",
+      "why": "Đã có mon thì không dùng thêm mạo từ."
+    },
+    {
+      "wrong": "Notres parents sont ici.",
+      "right": "Nos parents sont ici.",
+      "why": "Số nhiều của notre là nos."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Je cherche ___ clé. (của tôi)",
+      "options": [
+        "mon",
+        "ma",
+        "mes"
+      ],
+      "answer": [
+        "ma"
+      ],
+      "why": "Clé là giống cái, số ít nên dùng ma."
+    },
+    {
+      "type": "choice",
+      "prompt": "Paul habite avec ___ mère. (mẹ của anh ấy)",
+      "options": [
+        "son",
+        "sa",
+        "ses"
+      ],
+      "answer": [
+        "sa"
+      ],
+      "why": "Theo danh từ mère, giống cái số ít, nên dùng sa."
+    },
+    {
+      "type": "fill",
+      "prompt": "Tu habites avec ___ parents ? (của bạn, dạng tu)",
+      "answer": [
+        "tes"
+      ],
+      "why": "Parents là số nhiều nên dùng tes."
+    },
+    {
+      "type": "fill",
+      "prompt": "Nous aimons ___ travail. (của chúng tôi)",
+      "answer": [
+        "notre"
+      ],
+      "why": "Của chúng tôi, danh từ số ít thì dùng notre."
+    },
+    {
+      "type": "choice",
+      "prompt": "Voici ___ amie Claire. (của tôi)",
+      "options": [
+        "ma",
+        "mes",
+        "mon"
+      ],
+      "answer": [
+        "mon"
+      ],
+      "why": "Amie là giống cái nhưng bắt đầu bằng nguyên âm nên dùng mon."
+    },
+    {
+      "type": "choice",
+      "prompt": "Anna aime ___ mari. (chồng của cô ấy)",
+      "options": [
+        "sa",
+        "son",
+        "ses"
+      ],
+      "answer": [
+        "son"
+      ],
+      "why": "Mari là giống đực nên dùng son, dù Anna là nữ."
+    },
+    {
+      "type": "fill",
+      "prompt": "Monsieur, où est ___ voiture ? (của ông, dạng vous)",
+      "answer": [
+        "votre"
+      ],
+      "why": "Nói lịch sự với một người, danh từ số ít thì dùng votre."
+    },
+    {
+      "type": "fill",
+      "prompt": "Paul et Marie jouent avec ___ enfants. (của họ)",
+      "answer": [
+        "leurs"
+      ],
+      "why": "Nhiều người chủ và nhiều đứa con nên dùng leurs."
+    },
+    {
+      "type": "choice",
+      "prompt": "Mes voisins vendent ___ maison. (họ có chung một căn; vendre: bán)",
+      "options": [
+        "leurs",
+        "ses",
+        "leur"
+      ],
+      "answer": [
+        "leur"
+      ],
+      "why": "Nhiều người chủ nhưng chỉ một căn nhà nên dùng leur, không có -s."
+    },
+    {
+      "type": "fix",
+      "prompt": "Ma école est près de la gare.",
+      "answer": [
+        "Mon école est près de la gare."
+      ],
+      "why": "École là giống cái nhưng bắt đầu bằng nguyên âm nên dùng mon."
+    },
+    {
+      "type": "fix",
+      "prompt": "Marie téléphone à sa mari.",
+      "answer": [
+        "Marie téléphone à son mari."
+      ],
+      "why": "Mari là giống đực nên dùng son. Không chọn theo giới tính của Marie."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "C'est la voiture de mes parents.",
+      "cue": "Thay la và de mes parents bằng một từ nghĩa là của họ",
+      "answer": [
+        "C'est leur voiture."
+      ],
+      "why": "Của họ, danh từ số ít thì dùng leur. Có leur rồi thì bỏ la."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Marie cherche ___ livre. (sách của cô ấy)",
+      "options": [
+        "sa",
+        "son",
+        "ses"
+      ],
+      "answer": [
+        "son"
+      ],
+      "why": "Livre là giống đực, số ít nên dùng son."
+    },
+    {
+      "type": "fill",
+      "prompt": "Où habitent ___ parents ? (của tôi)",
+      "answer": [
+        "mes"
+      ],
+      "why": "Parents là số nhiều nên dùng mes."
+    }
+  ]
+}

@@ -6,7 +6,7 @@ import { LESSONS, lessonItem } from "@/lib/lesson-list";
 import { findLesson, lessonHtml } from "@/lib/lessons";
 import { readMarks } from "@/lib/marks";
 import { DoneButton } from "../../marks";
-import { SayArea } from "./say-area";
+import { SayArea } from "../../say-area";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -26,7 +26,7 @@ export default async function LessonPage({ params }: Params) {
   return (
     <>
       <div>
-        <p><Link href="/bai-hoc">Bài học</Link></p>
+        <p>{lesson.lang === "fr" ? <Link href="/delf">Tiếng Pháp</Link> : <Link href="/bai-hoc">Bài giảng IELTS</Link>}</p>
         <h1>{lesson.title}</h1>
       </div>
       <SayArea html={html} />

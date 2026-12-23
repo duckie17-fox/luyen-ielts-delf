@@ -1,0 +1,254 @@
+{
+  "id": "fr-gender-number",
+  "lang": "fr",
+  "level": "A1",
+  "title": "Giống và số của danh từ",
+  "summary": "Đoán được danh từ giống đực hay cái qua đuôi, và viết đúng số nhiều.",
+  "rules": [
+    {
+      "title": "Danh từ nào cũng có giống",
+      "body": "Danh từ tiếng Pháp là giống đực (un, le) hoặc giống cái (une, la). Đồ vật thì không suy từ nghĩa được, nên anh học từ mới luôn kèm un hoặc une.",
+      "examples": [
+        {
+          "text": "C'est un livre.",
+          "meaning": "Đây là một quyển sách."
+        },
+        {
+          "text": "C'est une table.",
+          "meaning": "Đây là một cái bàn."
+        }
+      ]
+    },
+    {
+      "title": "Nhìn đuôi để đoán giống",
+      "body": "Thường là giống đực: -age, -ment, -eau (un voyage, un appartement, un bureau). Thường là giống cái: -tion, -sion, -ion, -té, -ette (une addition, une réunion). Có ngoại lệ: une plage (bãi biển), une image, và eau (nước) là giống cái.",
+      "examples": [
+        {
+          "text": "J'ai un appartement à Paris.",
+          "meaning": "Tôi có một căn hộ ở Paris."
+        },
+        {
+          "text": "Il y a une réunion lundi.",
+          "meaning": "Thứ hai có một cuộc họp."
+        }
+      ]
+    },
+    {
+      "title": "Người: dạng nữ thường thêm -e",
+      "body": "Với người, giống thường theo giới tính. Nhiều từ chỉ cần thêm -e: un ami, une amie; un étudiant, une étudiante; un voisin, une voisine.",
+      "examples": [
+        {
+          "text": "Paul est un ami.",
+          "meaning": "Paul là một người bạn (nam)."
+        },
+        {
+          "text": "Marie est une amie.",
+          "meaning": "Marie là một người bạn (nữ)."
+        }
+      ]
+    },
+    {
+      "title": "Số nhiều: thêm -s",
+      "body": "Từ hai trở lên thì danh từ thêm -s. Chữ -s này không đọc, nên khi nghe anh dựa vào les, des hoặc con số. Tiếng Việt không đổi danh từ nên rất dễ quên.",
+      "examples": [
+        {
+          "text": "J'ai trois enfants.",
+          "meaning": "Tôi có ba đứa con."
+        },
+        {
+          "text": "Les chaises sont dans le jardin.",
+          "meaning": "Những cái ghế ở trong vườn."
+        }
+      ]
+    },
+    {
+      "title": "Số nhiều đặc biệt: -x và không đổi",
+      "body": "Đuôi -eau thêm -x: un bureau, des bureaux. Đuôi -al thường thành -aux: un hôpital, des hôpitaux. Đã tận cùng bằng -s, -x, -z thì giữ nguyên: un prix, des prix.",
+      "examples": [
+        {
+          "text": "Il y a deux hôpitaux ici.",
+          "meaning": "Ở đây có hai bệnh viện."
+        },
+        {
+          "text": "Les prix sont bas.",
+          "meaning": "Giá thấp."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "J'ai deux frère.",
+      "right": "J'ai deux frères.",
+      "why": "Có con số từ hai trở lên thì danh từ phải thêm -s, dù khi đọc không nghe thấy."
+    },
+    {
+      "wrong": "C'est un table.",
+      "right": "C'est une table.",
+      "why": "Table là giống cái. Học từ mới luôn kèm un hoặc une."
+    },
+    {
+      "wrong": "Il y a deux hôpitals.",
+      "right": "Il y a deux hôpitaux.",
+      "why": "Đuôi -al thường đổi thành -aux ở số nhiều."
+    },
+    {
+      "wrong": "Les prixs sont bas.",
+      "right": "Les prix sont bas.",
+      "why": "Từ đã tận cùng bằng -x thì số nhiều giữ nguyên."
+    },
+    {
+      "wrong": "Marie est un amie.",
+      "right": "Marie est une amie.",
+      "why": "Người bạn là nữ nên cả mạo từ lẫn danh từ đều ở giống cái."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Je cherche ___ chaise.",
+      "options": [
+        "un",
+        "une",
+        "des"
+      ],
+      "answer": [
+        "une"
+      ],
+      "why": "Chaise (cái ghế) là giống cái, số ít nên dùng une."
+    },
+    {
+      "type": "choice",
+      "prompt": "C'est ___ appartement.",
+      "options": [
+        "un",
+        "une",
+        "des"
+      ],
+      "answer": [
+        "un"
+      ],
+      "why": "Danh từ đuôi -ment thường là giống đực: un appartement."
+    },
+    {
+      "type": "fill",
+      "prompt": "J'ai deux ___ (frère).",
+      "answer": [
+        "frères"
+      ],
+      "why": "Sau deux, danh từ thêm -s."
+    },
+    {
+      "type": "choice",
+      "prompt": "J'ai ___ réunion ce matin. (réunion: cuộc họp)",
+      "options": [
+        "un",
+        "des",
+        "une"
+      ],
+      "answer": [
+        "une"
+      ],
+      "why": "Danh từ đuôi -ion thường là giống cái: une réunion."
+    },
+    {
+      "type": "fill",
+      "prompt": "Il y a trois ___ (bureau) dans la maison.",
+      "answer": [
+        "bureaux"
+      ],
+      "why": "Đuôi -eau lên số nhiều thêm -x, không thêm -s."
+    },
+    {
+      "type": "choice",
+      "prompt": "Lan est ___. (Lan là nữ)",
+      "options": [
+        "étudiant",
+        "étudiante",
+        "étudiantes"
+      ],
+      "answer": [
+        "étudiante"
+      ],
+      "why": "Lan là nữ và chỉ có một người nên dùng giống cái số ít: étudiante."
+    },
+    {
+      "type": "fill",
+      "prompt": "Les ___ (prix) sont bas dans ce magasin. (bas: thấp)",
+      "answer": [
+        "prix"
+      ],
+      "why": "Prix đã tận cùng bằng -x nên số nhiều không đổi."
+    },
+    {
+      "type": "choice",
+      "prompt": "Il y a deux ___ dans cette ville. (bệnh viện)",
+      "options": [
+        "hôpital",
+        "hôpitals",
+        "hôpitales",
+        "hôpitaux"
+      ],
+      "answer": [
+        "hôpitaux"
+      ],
+      "why": "Đuôi -al thường đổi thành -aux ở số nhiều."
+    },
+    {
+      "type": "fill",
+      "prompt": "Elle a deux ___ (cheval: con ngựa).",
+      "answer": [
+        "chevaux"
+      ],
+      "why": "Cheval đuôi -al nên số nhiều là chevaux."
+    },
+    {
+      "type": "fix",
+      "prompt": "Mes parents ont trois enfant.",
+      "answer": [
+        "Mes parents ont trois enfants."
+      ],
+      "why": "Sau trois, danh từ phải thêm -s."
+    },
+    {
+      "type": "fix",
+      "prompt": "Le voisine est très gentille.",
+      "answer": [
+        "La voisine est très gentille."
+      ],
+      "why": "Voisine và gentille đều là dạng giống cái nên mạo từ phải là la."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Il achète un journal.",
+      "cue": "Thay un bằng deux (journal: tờ báo)",
+      "answer": [
+        "Il achète deux journaux."
+      ],
+      "why": "Journal đuôi -al nên số nhiều là journaux."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "C'est ___ maison.",
+      "options": [
+        "un",
+        "une",
+        "des"
+      ],
+      "answer": [
+        "une"
+      ],
+      "why": "Maison (ngôi nhà) là giống cái, số ít nên dùng une."
+    },
+    {
+      "type": "fill",
+      "prompt": "Elle a deux ___ (manteau: áo khoác).",
+      "answer": [
+        "manteaux"
+      ],
+      "why": "Đuôi -eau lên số nhiều thêm -x."
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "id": "fr-imperative",
+  "lang": "fr",
+  "level": "A2",
+  "title": "Mệnh lệnh và lời khuyên",
+  "summary": "Nhờ, chỉ dẫn, cấm và khuyên người khác bằng mệnh lệnh, il faut và tu devrais.",
+  "rules": [
+    {
+      "title": "Cách tạo mệnh lệnh",
+      "body": "Dùng để ra lệnh, chỉ đường, mời hoặc rủ. Lấy dạng tu, nous, vous ở hiện tại rồi bỏ chủ ngữ; động từ đuôi -er và aller bỏ -s ở dạng tu (trừ trước y, en: vas-y). Dạng nous nghĩa là \"chúng ta hãy\".",
+      "examples": [
+        {
+          "text": "Tourne à gauche.",
+          "meaning": "Rẽ trái đi."
+        },
+        {
+          "text": "Prenez le métro.",
+          "meaning": "Anh chị hãy đi tàu điện ngầm."
+        },
+        {
+          "text": "Allons au cinéma !",
+          "meaning": "Mình đi xem phim đi!"
+        }
+      ]
+    },
+    {
+      "title": "être và avoir",
+      "body": "Hai động từ này có dạng riêng. être: sois, soyons, soyez; avoir: aie, ayons, ayez.",
+      "examples": [
+        {
+          "text": "Sois prudent.",
+          "meaning": "Hãy cẩn thận."
+        },
+        {
+          "text": "N'ayez pas peur.",
+          "meaning": "Đừng sợ."
+        }
+      ]
+    },
+    {
+      "title": "Đại từ trong mệnh lệnh",
+      "body": "Câu khẳng định đặt đại từ sau động từ, có gạch nối, me thành moi. Câu phủ định đặt đại từ trước động từ như bình thường.",
+      "examples": [
+        {
+          "text": "Donne-moi ton sac.",
+          "meaning": "Đưa túi của em cho anh."
+        },
+        {
+          "text": "Prends-le.",
+          "meaning": "Lấy nó đi."
+        },
+        {
+          "text": "Ne le prends pas.",
+          "meaning": "Đừng lấy nó."
+        }
+      ]
+    },
+    {
+      "title": "il faut + nguyên thể",
+      "body": "Dùng cho điều cần làm nói chung, không chỉ rõ ai. il ne faut pas nghĩa là \"không được\", không phải \"không cần\".",
+      "examples": [
+        {
+          "text": "Il faut réserver.",
+          "meaning": "Phải đặt chỗ trước."
+        },
+        {
+          "text": "Il ne faut pas fumer ici.",
+          "meaning": "Không được hút thuốc ở đây."
+        }
+      ]
+    },
+    {
+      "title": "tu devrais, vous devriez + nguyên thể",
+      "body": "Dùng để khuyên nhẹ nhàng, giống you should. Lịch sự hơn mệnh lệnh, hợp khi khuyên bạn bè hoặc viết thư trong bài thi.",
+      "examples": [
+        {
+          "text": "Tu devrais dormir plus.",
+          "meaning": "Em nên ngủ nhiều hơn."
+        },
+        {
+          "text": "Vous devriez voir un médecin.",
+          "meaning": "Anh nên đi khám bác sĩ."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Manges ta soupe !",
+      "right": "Mange ta soupe !",
+      "why": "Mệnh lệnh ngôi tu của động từ đuôi -er bỏ -s."
+    },
+    {
+      "wrong": "Il faut tu travailles.",
+      "right": "Il faut travailler.",
+      "why": "Ở mức này, sau il faut dùng thẳng động từ nguyên thể."
+    },
+    {
+      "wrong": "Donne-me le livre.",
+      "right": "Donne-moi le livre.",
+      "why": "Trong mệnh lệnh khẳng định, me đổi thành moi."
+    },
+    {
+      "wrong": "Tu devrais de partir.",
+      "right": "Tu devrais partir.",
+      "why": "devoir đi thẳng với nguyên thể, không có de."
+    },
+    {
+      "wrong": "Êtes calmes !",
+      "right": "Soyez calmes !",
+      "why": "être có dạng mệnh lệnh riêng là soyez."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Tu es malade, Léo : ___ à la maison.",
+      "options": [
+        "reste",
+        "restes",
+        "rester"
+      ],
+      "answer": [
+        "reste"
+      ],
+      "why": "Mệnh lệnh ngôi tu của động từ đuôi -er bỏ -s."
+    },
+    {
+      "type": "choice",
+      "prompt": "Il faut ___ beaucoup d'eau quand il fait chaud.",
+      "options": [
+        "boire",
+        "bois",
+        "buvez"
+      ],
+      "answer": [
+        "boire"
+      ],
+      "why": "Sau il faut dùng động từ nguyên thể."
+    },
+    {
+      "type": "fill",
+      "prompt": "Paul, ___ (fermer, mệnh lệnh với tu) la porte, s'il te plaît.",
+      "answer": [
+        "ferme"
+      ],
+      "why": "Bỏ chủ ngữ tu và bỏ -s vì fermer có đuôi -er."
+    },
+    {
+      "type": "choice",
+      "prompt": "Les enfants, ___ sages (ngoan) !",
+      "options": [
+        "soyez",
+        "êtes",
+        "sois"
+      ],
+      "answer": [
+        "soyez"
+      ],
+      "why": "être có mệnh lệnh riêng; nói với nhiều người nên dùng soyez."
+    },
+    {
+      "type": "choice",
+      "prompt": "Tu as mal aux dents ? Tu ___ aller chez le dentiste.",
+      "options": [
+        "devrais",
+        "devrait",
+        "devriez"
+      ],
+      "answer": [
+        "devrais"
+      ],
+      "why": "Lời khuyên nhẹ với tu dùng tu devrais + nguyên thể."
+    },
+    {
+      "type": "fill",
+      "prompt": "Nous sommes en retard, les amis ! ___ (prendre, mệnh lệnh với nous) un taxi.",
+      "answer": [
+        "Prenons"
+      ],
+      "why": "Rủ cả nhóm: lấy dạng nous prenons rồi bỏ chủ ngữ."
+    },
+    {
+      "type": "fill",
+      "prompt": "Marie, n'___ (avoir, mệnh lệnh với tu) pas peur.",
+      "answer": [
+        "aie"
+      ],
+      "why": "avoir có dạng mệnh lệnh riêng với tu là aie, không có -s."
+    },
+    {
+      "type": "fill",
+      "prompt": "Vous êtes fatigué, monsieur. Vous ___ (devoir, conditionnel, để khuyên nhẹ) dormir plus.",
+      "answer": [
+        "devriez"
+      ],
+      "why": "Lời khuyên nhẹ với vous là vous devriez + nguyên thể."
+    },
+    {
+      "type": "choice",
+      "prompt": "Ces gâteaux sont pour les invités, Léo. Ne ___ pas !",
+      "options": [
+        "les mange",
+        "mange-les",
+        "manges les"
+      ],
+      "answer": [
+        "les mange"
+      ],
+      "why": "Mệnh lệnh phủ định đặt đại từ trước động từ; ngôi tu của manger bỏ -s."
+    },
+    {
+      "type": "fix",
+      "prompt": "Marc, ferme ton livre et écoutes bien.",
+      "answer": [
+        "Marc, ferme ton livre et écoute bien."
+      ],
+      "why": "Mệnh lệnh ngôi tu của động từ đuôi -er bỏ -s."
+    },
+    {
+      "type": "fix",
+      "prompt": "Il ne faut pas parles fort ici.",
+      "answer": [
+        "Il ne faut pas parler fort ici.",
+        "Il ne faut pas que tu parles fort ici."
+      ],
+      "why": "Sau il faut, il ne faut pas dùng động từ nguyên thể."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Vous me donnez votre adresse.",
+      "cue": "Chuyển thành mệnh lệnh khẳng định, vẫn nói với vous",
+      "answer": [
+        "Donnez-moi votre adresse.",
+        "Donnez-moi votre adresse !",
+        "Donnez-moi votre adresse!"
+      ],
+      "why": "Bỏ chủ ngữ, đại từ chuyển ra sau động từ có gạch nối, me thành moi."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "___ à droite, monsieur, puis continuez tout droit.",
+      "options": [
+        "Tournez",
+        "Tourne",
+        "Tourner"
+      ],
+      "answer": [
+        "Tournez"
+      ],
+      "why": "Nói với monsieur và có continuez phía sau nên dùng dạng vous."
+    },
+    {
+      "type": "fill",
+      "prompt": "Paul, ne ___ (parler, mệnh lệnh với tu) pas si fort.",
+      "answer": [
+        "parle"
+      ],
+      "why": "Mệnh lệnh ngôi tu của động từ đuôi -er bỏ -s, phủ định cũng vậy."
+    }
+  ]
+}

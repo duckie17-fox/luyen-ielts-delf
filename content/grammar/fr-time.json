@@ -1,0 +1,252 @@
+{
+  "id": "fr-time",
+  "lang": "fr",
+  "level": "A2",
+  "title": "Diễn đạt thời gian: depuis, pendant, il y a, dans, pour, en",
+  "summary": "Nói đúng một việc kéo dài bao lâu, xảy ra cách đây bao lâu và bao lâu nữa.",
+  "rules": [
+    {
+      "title": "depuis: bắt đầu trong quá khứ, vẫn còn tiếp",
+      "body": "Dùng depuis + mốc hoặc khoảng thời gian, động từ thường chia hiện tại. Tiếng Anh dùng have done với since và for, tiếng Việt nói \"đã … được\", nhưng tiếng Pháp chỉ cần hiện tại.",
+      "examples": [
+        {
+          "text": "J'habite ici depuis 2019.",
+          "meaning": "Tôi sống ở đây từ năm 2019."
+        },
+        {
+          "text": "Il dort depuis deux heures.",
+          "meaning": "Anh ấy ngủ được hai tiếng rồi (vẫn đang ngủ)."
+        }
+      ]
+    },
+    {
+      "title": "pendant: kéo dài bao lâu",
+      "body": "Dùng pendant + khoảng thời gian có đầu có cuối. Kể việc đã xong thì đi với passé composé.",
+      "examples": [
+        {
+          "text": "J'ai travaillé pendant six heures.",
+          "meaning": "Tôi đã làm việc sáu tiếng."
+        },
+        {
+          "text": "Elle a vécu à Rome pendant un an.",
+          "meaning": "Cô ấy đã sống ở Rome một năm."
+        }
+      ]
+    },
+    {
+      "title": "il y a và dans: cách đây và nữa",
+      "body": "il y a + khoảng thời gian nhìn về quá khứ, giống ago nhưng đứng trước. dans + khoảng thời gian nhìn tới tương lai, tính từ bây giờ.",
+      "examples": [
+        {
+          "text": "Il est parti il y a deux jours.",
+          "meaning": "Anh ấy đi cách đây hai ngày."
+        },
+        {
+          "text": "Je reviens dans cinq minutes.",
+          "meaning": "Năm phút nữa tôi quay lại."
+        }
+      ]
+    },
+    {
+      "title": "pour: khoảng thời gian dự định",
+      "body": "Dùng pour + khoảng thời gian khi nói định đi hoặc ở bao lâu, thường sau partir, venir, être là.",
+      "examples": [
+        {
+          "text": "Elle part à Londres pour un mois.",
+          "meaning": "Cô ấy sang London một tháng."
+        }
+      ]
+    },
+    {
+      "title": "en: mất bao lâu để xong",
+      "body": "en + khoảng thời gian cho biết thời gian cần để hoàn thành một việc. Đừng nhầm với dans, là thời gian chờ tới khi việc bắt đầu.",
+      "examples": [
+        {
+          "text": "J'ai fait cet exercice en dix minutes.",
+          "meaning": "Tôi làm xong bài này trong mười phút."
+        },
+        {
+          "text": "Je commence dans dix minutes.",
+          "meaning": "Mười phút nữa tôi bắt đầu."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "J'ai habité ici depuis trois ans.",
+      "right": "J'habite ici depuis trois ans.",
+      "why": "Việc vẫn còn tiếp thì sau depuis dùng hiện tại, không dịch từ have lived."
+    },
+    {
+      "wrong": "Je suis arrivé deux ans il y a.",
+      "right": "Je suis arrivé il y a deux ans.",
+      "why": "il y a đứng trước khoảng thời gian, ngược với ago."
+    },
+    {
+      "wrong": "J'ai dormi depuis huit heures cette nuit.",
+      "right": "J'ai dormi pendant huit heures cette nuit.",
+      "why": "Giấc ngủ đã kết thúc nên dùng pendant."
+    },
+    {
+      "wrong": "Le bus arrive en deux minutes.",
+      "right": "Le bus arrive dans deux minutes.",
+      "why": "\"Hai phút nữa\" là dans. en là thời gian cần để làm xong."
+    },
+    {
+      "wrong": "J'ai acheté ce vélo depuis un an.",
+      "right": "J'ai acheté ce vélo il y a un an.",
+      "why": "Mua là việc xảy ra một lần trong quá khứ nên dùng il y a."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "J'habite à Paris ___ 2020.",
+      "options": [
+        "depuis",
+        "pendant",
+        "il y a"
+      ],
+      "answer": [
+        "depuis"
+      ],
+      "why": "Việc bắt đầu năm 2020 và vẫn còn tiếp nên dùng depuis."
+    },
+    {
+      "type": "choice",
+      "prompt": "Vite ! Le train part ___ dix minutes.",
+      "options": [
+        "dans",
+        "il y a",
+        "depuis"
+      ],
+      "answer": [
+        "dans"
+      ],
+      "why": "Mười phút nữa tính từ bây giờ: dùng dans."
+    },
+    {
+      "type": "choice",
+      "prompt": "Il a acheté cette voiture ___ trois mois.",
+      "options": [
+        "il y a",
+        "dans",
+        "depuis"
+      ],
+      "answer": [
+        "il y a"
+      ],
+      "why": "Mua xe là việc xảy ra một lần, cách đây ba tháng: dùng il y a."
+    },
+    {
+      "type": "choice",
+      "prompt": "Hier, nous avons attendu le bus ___ une heure.",
+      "options": [
+        "pendant",
+        "depuis",
+        "dans"
+      ],
+      "answer": [
+        "pendant"
+      ],
+      "why": "Việc chờ kéo dài một tiếng và đã kết thúc nên dùng pendant."
+    },
+    {
+      "type": "fill",
+      "prompt": "Elle travaille ici ___ cinq ans et elle est toujours contente. (được năm năm rồi, vẫn đang làm; một từ)",
+      "answer": [
+        "depuis"
+      ],
+      "why": "Động từ ở hiện tại, việc còn tiếp nên dùng depuis."
+    },
+    {
+      "type": "fill",
+      "prompt": "J'ai rencontré ma femme ___ dix ans. (cách đây mười năm; ba từ)",
+      "answer": [
+        "il y a"
+      ],
+      "why": "Việc xảy ra một lần trong quá khứ, cách đây bao lâu: dùng il y a."
+    },
+    {
+      "type": "choice",
+      "prompt": "La semaine prochaine, je pars au Japon ___ quinze jours.",
+      "options": [
+        "pour",
+        "depuis",
+        "il y a"
+      ],
+      "answer": [
+        "pour"
+      ],
+      "why": "Khoảng thời gian dự định ở lại sau partir thì dùng pour."
+    },
+    {
+      "type": "fill",
+      "prompt": "C'est un petit livre : je l'ai lu ___ deux heures. (hai tiếng là đọc xong; một từ)",
+      "answer": [
+        "en"
+      ],
+      "why": "Thời gian cần để hoàn thành một việc dùng en."
+    },
+    {
+      "type": "fill",
+      "prompt": "Nous ___ (apprendre) le français depuis six mois et nous continuons. (chia đúng thì)",
+      "answer": [
+        "apprenons"
+      ],
+      "why": "Việc còn tiếp với depuis nên chia hiện tại, không dùng passé composé."
+    },
+    {
+      "type": "fix",
+      "prompt": "J'ai étudié l'anglais depuis 2018 et je continue.",
+      "answer": [
+        "J'étudie l'anglais depuis 2018 et je continue."
+      ],
+      "why": "Việc bắt đầu trong quá khứ và còn tiếp: depuis đi với hiện tại."
+    },
+    {
+      "type": "fix",
+      "prompt": "Dépêche-toi, le film commence en cinq minutes.",
+      "answer": [
+        "Dépêche-toi, le film commence dans cinq minutes."
+      ],
+      "why": "Năm phút nữa tính từ bây giờ thì dùng dans, không dùng en."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Nous sommes en 2026. Paul est arrivé à Lyon en 2023.",
+      "cue": "Viết lại thành một câu dùng il y a, bắt đầu bằng Paul est arrivé",
+      "answer": [
+        "Paul est arrivé à Lyon il y a trois ans.",
+        "Paul est arrivé à Lyon il y a 3 ans.",
+        "Paul est arrivé il y a trois ans à Lyon.",
+        "Paul est arrivé il y a 3 ans à Lyon."
+      ],
+      "why": "Từ 2023 đến 2026 là ba năm: il y a đứng trước khoảng thời gian."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Mes parents sont mariés ___ trente ans.",
+      "options": [
+        "depuis",
+        "il y a",
+        "dans"
+      ],
+      "answer": [
+        "depuis"
+      ],
+      "why": "Tình trạng bắt đầu trong quá khứ và vẫn còn nên dùng depuis."
+    },
+    {
+      "type": "fill",
+      "prompt": "Mes cousins arrivent ___ deux jours : je prépare leur chambre. (hai ngày nữa; một từ)",
+      "answer": [
+        "dans"
+      ],
+      "why": "Khoảng thời gian từ bây giờ tới một việc trong tương lai dùng dans."
+    }
+  ]
+}

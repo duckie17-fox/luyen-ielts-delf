@@ -1,0 +1,109 @@
+{
+  "lang": "fr",
+  "speed": 0.95,
+  "parts": [
+    {
+      "voices": { "Léa": "fr_jessica", "Passant": "fr_pierre" },
+      "lines": [
+        { "who": "narrator", "text": "Exercice un. Vous allez entendre une conversation dans la rue. Lisez les questions." },
+        { "pause": 20 },
+        { "who": "Léa", "text": "Pardon monsieur, je cherche le musée de la Mer. C'est loin d'ici ?" },
+        { "who": "Passant", "text": "À pied, oui, c'est un peu loin : environ trente-cinq minutes. Je vous conseille de prendre le tramway." },
+        { "who": "Léa", "text": "D'accord. Quelle ligne est-ce que je dois prendre ?" },
+        { "who": "Passant", "text": "Normalement, c'est la ligne deux, mais elle est fermée aujourd'hui à cause des travaux. Prenez plutôt la ligne quatre." },
+        { "who": "Léa", "text": "Et où est l'arrêt ?" },
+        { "who": "Passant", "text": "Allez tout droit, puis tournez à gauche après la pharmacie. L'arrêt est juste en face de la bibliothèque." },
+        { "who": "Léa", "text": "Je descends où ?" },
+        { "who": "Passant", "text": "Au troisième arrêt, place du Marché. Ensuite, vous traversez le pont et le musée est sur votre droite." },
+        { "who": "Léa", "text": "Et pour le billet ?" },
+        { "who": "Passant", "text": "Vous pouvez l'acheter dans le tramway. Il coûte un euro quatre-vingts." },
+        { "who": "Léa", "text": "Merci beaucoup, monsieur. Bonne journée !" },
+        { "pause": 20 }
+      ]
+    },
+    {
+      "voices": { "Secrétaire": "fr_jessica", "Monsieur Morel": "fr_pierre" },
+      "lines": [
+        { "who": "narrator", "text": "Exercice deux. Vous allez entendre une conversation au téléphone. Lisez les questions." },
+        { "pause": 20 },
+        { "who": "Secrétaire", "text": "Cabinet du docteur Vidal, bonjour." },
+        { "who": "Monsieur Morel", "text": "Bonjour madame. Je voudrais un rendez-vous, s'il vous plaît. J'ai mal au dos depuis trois jours." },
+        { "who": "Secrétaire", "text": "Demain, mardi, c'est complet. Est-ce que vous êtes libre jeudi matin, à neuf heures ?" },
+        { "who": "Monsieur Morel", "text": "Ah non, le jeudi matin, je travaille. Vous n'avez rien l'après-midi ?" },
+        { "who": "Secrétaire", "text": "Si, jeudi à seize heures quinze. Ça vous va ?" },
+        { "who": "Monsieur Morel", "text": "C'est parfait. Je m'appelle Antoine Morel. C'est la première fois que je viens chez vous." },
+        { "who": "Secrétaire", "text": "Alors, arrivez dix minutes en avance pour remplir une fiche, et apportez votre carte Vitale." },
+        { "who": "Monsieur Morel", "text": "Très bien. Où est le cabinet exactement ?" },
+        { "who": "Secrétaire", "text": "Nous sommes au douze, rue des Lilas, au deuxième étage, juste au-dessus de la boulangerie." },
+        { "who": "Monsieur Morel", "text": "Merci, madame. À jeudi !" },
+        { "pause": 20 }
+      ]
+    },
+    {
+      "voices": { "Présentatrice": "fr_jessica" },
+      "lines": [
+        { "who": "narrator", "text": "Exercice trois. Vous allez entendre un bulletin météo à la radio. Lisez les questions." },
+        { "pause": 20 },
+        { "who": "Présentatrice", "text": "Bonjour à tous ! Voici la météo de ce samedi." },
+        { "who": "Présentatrice", "text": "Ce matin, il y a du brouillard dans le nord du pays. Faites attention si vous prenez la voiture !" },
+        { "who": "Présentatrice", "text": "Dans l'ouest, il va pleuvoir toute la journée, alors n'oubliez pas votre parapluie." },
+        { "who": "Présentatrice", "text": "Dans le sud, le ciel sera bleu, mais il y aura beaucoup de vent au bord de la mer. Les petits bateaux doivent rester au port." },
+        { "who": "Présentatrice", "text": "Dans les montagnes de l'est, il neige depuis hier soir et il va faire très froid cette nuit." },
+        { "who": "Présentatrice", "text": "Cet après-midi, il fera neuf degrés à Lille, onze à Brest et dix-sept à Marseille." },
+        { "who": "Présentatrice", "text": "Et demain ? Bonne nouvelle : le soleil va revenir dans toutes les régions. C'est le jour idéal pour une promenade en famille !" },
+        { "who": "Présentatrice", "text": "Prochain bulletin à midi trente. Bonne journée !" },
+        { "pause": 20 }
+      ]
+    },
+    {
+      "voices": { "Journaliste": "fr_pierre", "Inès": "fr_jessica" },
+      "lines": [
+        { "who": "narrator", "text": "Exercice quatre. Vous allez entendre une interview à la radio. Lisez les questions." },
+        { "pause": 20 },
+        { "who": "Journaliste", "text": "Bonjour Inès. Vous êtes infirmière. Qu'est-ce que vous faites pendant votre temps libre ?" },
+        { "who": "Inès", "text": "Ma grande passion, c'est la poterie. Je fais des tasses, des assiettes, des vases." },
+        { "who": "Journaliste", "text": "Vous avez commencé quand ?" },
+        { "who": "Inès", "text": "Il y a deux ans. Avant, je faisais de la danse, mais je me suis blessée au genou et j'ai dû arrêter." },
+        { "who": "Journaliste", "text": "Comment est-ce que vous avez découvert la poterie ?" },
+        { "who": "Inès", "text": "Grâce à ma voisine. Elle m'a invitée dans son atelier et j'ai tout de suite adoré !" },
+        { "who": "Journaliste", "text": "Et qu'est-ce que vous faites de tous ces objets ? Vous les vendez ?" },
+        { "who": "Inès", "text": "Ah non, je les offre à mes amis pour leur anniversaire." },
+        { "who": "Journaliste", "text": "Vous avez un projet ?" },
+        { "who": "Inès", "text": "Oui ! L'été prochain, je vais faire un stage d'une semaine au Portugal avec ma sœur." },
+        { "who": "Journaliste", "text": "Merci Inès, et bon voyage !" },
+        { "pause": 20 }
+      ]
+    },
+    {
+      "voices": { "Thomas": "fr_pierre" },
+      "lines": [
+        { "who": "narrator", "text": "Exercice cinq. Vous allez entendre un message sur un répondeur. Lisez les questions." },
+        { "pause": 20 },
+        { "who": "Thomas", "text": "Bonjour Camille, c'est Thomas, du bureau. Demain, la réunion ne sera pas à dix heures, parce que le train du directeur arrive plus tard." },
+        { "who": "Thomas", "text": "On va donc commencer à quatorze heures, toujours dans la grande salle du premier étage." },
+        { "who": "Thomas", "text": "Est-ce que tu peux imprimer le dossier du client espagnol ? Moi, je m'occupe de l'ordinateur et des cafés." },
+        { "who": "Thomas", "text": "Autre chose : Julie est malade. Elle ne pourra pas aller chercher les clients à la gare vendredi. Tu peux y aller à sa place ? Tu prendras la voiture de l'entreprise. Les clés sont dans mon bureau." },
+        { "who": "Thomas", "text": "Rappelle-moi ce soir au zéro six, vingt-deux, quarante et un, quinze, trente-sept. Merci et bonne soirée !" },
+        { "pause": 20 }
+      ]
+    },
+    {
+      "voices": { "Hugo": "fr_pierre", "Sarah": "fr_jessica" },
+      "lines": [
+        { "who": "narrator", "text": "Exercice six. Vous allez entendre une conversation entre deux amis. Lisez les questions." },
+        { "pause": 20 },
+        { "who": "Hugo", "text": "Alors Sarah, on part où cet été ? Moi, je voudrais retourner à la mer." },
+        { "who": "Sarah", "text": "Ah non ! L'année dernière, il y avait trop de monde sur la plage. Je préfère la montagne." },
+        { "who": "Hugo", "text": "Pourquoi pas... Mais pas de camping, j'ai très mal dormi la dernière fois !" },
+        { "who": "Sarah", "text": "J'ai trouvé une petite maison près d'un lac. C'est trois cents euros pour la semaine." },
+        { "who": "Hugo", "text": "Cent cinquante euros chacun, ce n'est pas cher ! Et on y va comment ?" },
+        { "who": "Sarah", "text": "En train. Et sur place, on peut louer des vélos." },
+        { "who": "Hugo", "text": "Super. On part début juillet ?" },
+        { "who": "Sarah", "text": "Impossible, je travaille jusqu'au vingt. On peut partir le vingt-deux juillet." },
+        { "who": "Hugo", "text": "Parfait ! Je réserve les billets de train ce soir." },
+        { "who": "Sarah", "text": "Et moi, j'appelle la propriétaire de la maison." },
+        { "pause": 20 }
+      ]
+    }
+  ]
+}

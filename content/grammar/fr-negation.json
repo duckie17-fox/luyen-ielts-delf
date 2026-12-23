@@ -1,0 +1,257 @@
+{
+  "id": "fr-negation",
+  "lang": "fr",
+  "level": "A1",
+  "title": "Phủ định: ne ... pas, jamais, plus",
+  "summary": "Nói được không, không bao giờ và không còn nữa.",
+  "rules": [
+    {
+      "title": "ne + động từ + pas",
+      "body": "Hai từ ôm lấy động từ đã chia. Tiếng Việt chỉ cần một chữ \"không\" trước động từ, tiếng Pháp cần cả hai.",
+      "examples": [
+        {
+          "text": "Je ne parle pas anglais.",
+          "meaning": "Tôi không nói tiếng Anh."
+        },
+        {
+          "text": "Nous ne travaillons pas le dimanche.",
+          "meaning": "Chủ nhật chúng tôi không làm việc."
+        }
+      ]
+    },
+    {
+      "title": "ne thành n' trước nguyên âm",
+      "body": "Động từ bắt đầu bằng nguyên âm hoặc h câm thì viết n'. Hay gặp nhất là n'ai, n'est, n'aime, n'habite.",
+      "examples": [
+        {
+          "text": "Elle n'est pas malade.",
+          "meaning": "Cô ấy không ốm."
+        },
+        {
+          "text": "Il n'habite pas ici.",
+          "meaning": "Anh ấy không sống ở đây."
+        }
+      ]
+    },
+    {
+      "title": "jamais và plus thay chỗ pas",
+      "body": "Ne ... jamais là không bao giờ. Ne ... plus là không còn nữa: trước có, giờ hết. Đã có jamais hoặc plus thì bỏ pas.",
+      "examples": [
+        {
+          "text": "Je ne fume jamais.",
+          "meaning": "Tôi không bao giờ hút thuốc."
+        },
+        {
+          "text": "Il n'habite plus à Paris.",
+          "meaning": "Anh ấy không còn sống ở Paris nữa."
+        }
+      ]
+    },
+    {
+      "title": "Có hai động từ: ôm động từ đầu",
+      "body": "Khi có hai động từ liền nhau, ne và pas ôm động từ đã chia. Động từ nguyên mẫu đứng sau pas.",
+      "examples": [
+        {
+          "text": "Je n'aime pas danser.",
+          "meaning": "Tôi không thích nhảy."
+        }
+      ]
+    },
+    {
+      "title": "Sau phủ định, un và du thành de",
+      "body": "Un, une, des, du, de la, de l' đổi thành de, hoặc d' trước nguyên âm (trừ khi động từ là être). Khi nói nhanh, người Pháp hay bỏ ne, nhưng viết bài thi thì anh phải giữ.",
+      "examples": [
+        {
+          "text": "Je n'ai pas de frère.",
+          "meaning": "Tôi không có anh em trai."
+        },
+        {
+          "text": "Il n'y a plus de pain.",
+          "meaning": "Hết bánh mì rồi."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Je ne suis fatigué.",
+      "right": "Je ne suis pas fatigué.",
+      "why": "Thiếu pas. Khi viết, phủ định cần đủ cả hai phần."
+    },
+    {
+      "wrong": "Je pas parle anglais.",
+      "right": "Je ne parle pas anglais.",
+      "why": "Pas đứng sau động từ, không đứng trước như \"không\" trong tiếng Việt."
+    },
+    {
+      "wrong": "Il ne habite pas ici.",
+      "right": "Il n'habite pas ici.",
+      "why": "Trước nguyên âm hoặc h câm, ne thành n'."
+    },
+    {
+      "wrong": "Je ne fume pas jamais.",
+      "right": "Je ne fume jamais.",
+      "why": "Jamais đã thay cho pas nên không dùng cả hai."
+    },
+    {
+      "wrong": "Je n'ai pas des amis ici.",
+      "right": "Je n'ai pas d'amis ici.",
+      "why": "Sau phủ định, des đổi thành de hoặc d'."
+    },
+    {
+      "wrong": "Je n'aime danser pas.",
+      "right": "Je n'aime pas danser.",
+      "why": "Pas đứng ngay sau động từ đã chia."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Je ne parle ___ anglais.",
+      "options": [
+        "non",
+        "pas",
+        "no"
+      ],
+      "answer": [
+        "pas"
+      ],
+      "why": "Phủ định thường gồm ne trước động từ và pas sau động từ."
+    },
+    {
+      "type": "choice",
+      "prompt": "Elle ___ est pas malade.",
+      "options": [
+        "ne",
+        "non",
+        "n'"
+      ],
+      "answer": [
+        "n'"
+      ],
+      "why": "Est bắt đầu bằng nguyên âm nên ne thành n'."
+    },
+    {
+      "type": "fill",
+      "prompt": "Il ___ travaille pas le dimanche. (điền phần còn thiếu của phủ định)",
+      "answer": [
+        "ne"
+      ],
+      "why": "Khi viết phải đủ ne và pas. Trước phụ âm t thì giữ nguyên ne."
+    },
+    {
+      "type": "choice",
+      "prompt": "Je ___. (tôi không thích nhảy)",
+      "options": [
+        "n'aime danser pas",
+        "ne aime pas danser",
+        "n'aime pas danser",
+        "pas aime danser"
+      ],
+      "answer": [
+        "n'aime pas danser"
+      ],
+      "why": "Ne và pas ôm động từ đã chia là aime. Ne thành n' trước nguyên âm."
+    },
+    {
+      "type": "fill",
+      "prompt": "Je suis végétarien : je ne mange ___ de viande. (không bao giờ)",
+      "answer": [
+        "jamais"
+      ],
+      "why": "Không bao giờ là ne ... jamais. Jamais đứng vào chỗ của pas."
+    },
+    {
+      "type": "choice",
+      "prompt": "C'est fini : elle ne fume ___. (trước đây có hút thuốc, nay đã thôi)",
+      "options": [
+        "encore",
+        "plus",
+        "non"
+      ],
+      "answer": [
+        "plus"
+      ],
+      "why": "Trước có, giờ không còn nữa thì dùng ne ... plus. Encore nghĩa ngược lại: vẫn còn."
+    },
+    {
+      "type": "fill",
+      "prompt": "Nous n'avons pas ___ voiture. (không có chiếc nào)",
+      "answer": [
+        "de"
+      ],
+      "why": "Sau phủ định, une đổi thành de."
+    },
+    {
+      "type": "fill",
+      "prompt": "Tu habites encore à Paris ? – Non, je n'habite ___ à Paris. (không còn nữa)",
+      "answer": [
+        "plus"
+      ],
+      "why": "Trái với encore (vẫn còn) là ne ... plus."
+    },
+    {
+      "type": "choice",
+      "prompt": "Il n'y a ___ lait. (hết sữa rồi)",
+      "options": [
+        "plus du",
+        "plus de",
+        "plus des",
+        "pas du"
+      ],
+      "answer": [
+        "plus de"
+      ],
+      "why": "Không còn nữa là ne ... plus, và du đổi thành de sau phủ định."
+    },
+    {
+      "type": "fix",
+      "prompt": "Il ne habite pas à Paris.",
+      "answer": [
+        "Il n'habite pas à Paris."
+      ],
+      "why": "Habiter bắt đầu bằng h câm nên ne thành n'."
+    },
+    {
+      "type": "fix",
+      "prompt": "Je ne jamais mange de poisson.",
+      "answer": [
+        "Je ne mange jamais de poisson."
+      ],
+      "why": "Jamais đứng sau động từ đã chia, không đứng trước như never trong tiếng Anh."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "J'ai un ordinateur.",
+      "cue": "Chuyển sang phủ định với ne ... pas",
+      "answer": [
+        "Je n'ai pas d'ordinateur."
+      ],
+      "why": "Je n'ai pas, rồi un đổi thành de và rút thành d' trước nguyên âm."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Ils ___ français.",
+      "options": [
+        "parlent ne pas",
+        "ne pas parlent",
+        "ne parlent pas",
+        "pas parlent"
+      ],
+      "answer": [
+        "ne parlent pas"
+      ],
+      "why": "Ne đứng trước, pas đứng sau động từ đã chia."
+    },
+    {
+      "type": "fill",
+      "prompt": "Je ne bois ___ de café. (không bao giờ)",
+      "answer": [
+        "jamais"
+      ],
+      "why": "Không bao giờ là ne ... jamais."
+    }
+  ]
+}

@@ -1,0 +1,672 @@
+{
+  "parts": [
+    {
+      "voices": {
+        "Priya": "bf_alice",
+        "Daniel": "am_michael"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part one. You will hear a man phoning a community centre about hiring a room for a family party. First, you have some time to look at questions 1 to 5."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions 1 to 5."
+        },
+        {
+          "who": "Priya",
+          "text": "Good morning, Harbour Lane Centre, Priya speaking. How can I help?"
+        },
+        {
+          "who": "Daniel",
+          "text": "Oh, hi. I'm, uh, I'm looking for somewhere to hold a family reunion next June. People are flying in from all over, so I'm starting early."
+        },
+        {
+          "who": "Priya",
+          "text": "Lovely. What day of the week were you thinking of? The prices depend on that, you see."
+        },
+        {
+          "who": "Daniel",
+          "text": "It'd be a Sunday. The afternoon, probably running into the evening."
+        },
+        {
+          "who": "Priya",
+          "text": "Right, well, there are three rooms you could have. The most popular is the Garden Room, on the ground floor."
+        },
+        {
+          "who": "Daniel",
+          "text": "And how many people does that take?"
+        },
+        {
+          "who": "Priya",
+          "text": "Sixty. Oh, no, hang on, I'm looking at last year's sheet. The fire regulations have changed, so it's down to forty-five now."
+        },
+        {
+          "who": "Daniel",
+          "text": "OK, that's still enough. There'll be about forty of us."
+        },
+        {
+          "who": "Priya",
+          "text": "It's a hundred and forty pounds. And the nice thing is, there are big glass doors at the back, so your guests can wander straight out into the courtyard."
+        },
+        {
+          "who": "Daniel",
+          "text": "Oh, is that the place with the pond? I saw a picture on your website."
+        },
+        {
+          "who": "Priya",
+          "text": "No, the pond's in the park, over the road. This is just for whoever's hired the room."
+        },
+        {
+          "who": "Daniel",
+          "text": "Nice. And what about the others?"
+        },
+        {
+          "who": "Priya",
+          "text": "There's the Reading Room, which is smaller. It holds thirty, and it's ninety pounds."
+        },
+        {
+          "who": "Daniel",
+          "text": "Hm, that might be a squeeze. Does it have anything special, though? My mom was hoping to show some old home movies."
+        },
+        {
+          "who": "Priya",
+          "text": "Ah. There was a projector on the ceiling, but that's been moved to the school. What's still in there is a piano, if anyone in your family plays."
+        },
+        {
+          "who": "Daniel",
+          "text": "My uncle does, actually. We'd never get him to stop. OK, and the third one?"
+        },
+        {
+          "who": "Priya",
+          "text": "That's the Main Hall. It's a big space, room for a hundred and twenty, up on the first floor. That one's a hundred and ninety-five pounds."
+        },
+        {
+          "who": "Daniel",
+          "text": "Wow. Is that for a Sunday?"
+        },
+        {
+          "who": "Priya",
+          "text": "Oh, sorry, no, that's the Saturday rate. Sundays are a hundred and sixty-five."
+        },
+        {
+          "who": "Daniel",
+          "text": "That's not so bad. My grandmother uses a wheelchair, though. Is there, like, an elevator?"
+        },
+        {
+          "who": "Priya",
+          "text": "There is a lift, but I'm afraid it's out of action. We're waiting for a part, and I can't promise it'll be fixed by the summer."
+        },
+        {
+          "who": "Daniel",
+          "text": "Then I guess that one's no good for us. Let's go with the Garden Room."
+        },
+        {
+          "who": "narrator",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen and answer questions 6 to 10."
+        },
+        {
+          "who": "Priya",
+          "text": "Right, let me start a form for you. Could I take your name, please?"
+        },
+        {
+          "who": "Daniel",
+          "text": "Sure, it's Daniel Ashdowne."
+        },
+        {
+          "who": "Priya",
+          "text": "Is that the same as Ashdown Forest?"
+        },
+        {
+          "who": "Daniel",
+          "text": "Nearly. There's an extra letter on the end. It's A, S, H, D, O, W, N, E."
+        },
+        {
+          "who": "Priya",
+          "text": "Got it. And which Sunday did you want?"
+        },
+        {
+          "who": "Daniel",
+          "text": "The sixth of June. Uh, actually, wait. My sister's flight doesn't get in until the ninth, so it'd have to be the following Sunday, the thirteenth."
+        },
+        {
+          "who": "Priya",
+          "text": "Let me just check June. Yes, you're in luck. There's a yoga class that morning, but they're always out by noon."
+        },
+        {
+          "who": "Daniel",
+          "text": "Perfect."
+        },
+        {
+          "who": "Priya",
+          "text": "Now, are you a member here at all? There's ten per cent off if you are."
+        },
+        {
+          "who": "Daniel",
+          "text": "I'm not, I live in Chicago. But my aunt's just down the street from you, and she's a member. She said I could use her number."
+        },
+        {
+          "who": "Priya",
+          "text": "That's fine, as long as she's coming to the party."
+        },
+        {
+          "who": "Daniel",
+          "text": "Oh, she's doing most of the cooking. OK, it's L, K, seven, oh, double four, five. No, sorry, her handwriting's terrible, that's not a five at the end. It's L, K, seven, oh, double four, nine."
+        },
+        {
+          "who": "Priya",
+          "text": "Lovely, she's come up on the screen. Now, is there anything you'd like to hire on top of the room? Tables and chairs are included."
+        },
+        {
+          "who": "Daniel",
+          "text": "How about plates and glasses?"
+        },
+        {
+          "who": "Priya",
+          "text": "We don't supply those, I'm afraid."
+        },
+        {
+          "who": "Daniel",
+          "text": "No problem, we'll bring our own. We did talk about a screen, for the movies, but I guess a laptop will do. Oh, but my dad wants to say a few words, and he has a really quiet voice. So could we get a microphone?"
+        },
+        {
+          "who": "Priya",
+          "text": "We can do that. It's eight pounds for the day, so I'll add it on."
+        },
+        {
+          "who": "Daniel",
+          "text": "And on the day, do I just come to the front desk?"
+        },
+        {
+          "who": "Priya",
+          "text": "There's nobody on the desk on Sundays, so you'd have to pick up a key. The café opposite used to keep them for us, but it's changed hands. So now it's the bakery, two doors along. They're open from eight."
+        },
+        {
+          "who": "Daniel",
+          "text": "Great. Do you need any money from me now?"
+        },
+        {
+          "who": "Priya",
+          "text": "Just a thirty-pound deposit, and then the rest a week before. I'll email you a link."
+        },
+        {
+          "who": "Daniel",
+          "text": "That's great. Thanks so much for your help."
+        },
+        {
+          "who": "Priya",
+          "text": "You're welcome. We'll look forward to meeting you all."
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part one. You now have half a minute to check your answers."
+        },
+        {
+          "pause": 30
+        }
+      ]
+    },
+    {
+      "voices": {
+        "Graham": "bm_george"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part two. You will hear the volunteer coordinator of a book festival talking to a group of volunteers on their first day. First, you have some time to look at questions 11 to 14."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions 11 to 14."
+        },
+        {
+          "who": "Graham",
+          "text": "Morning, everyone. Can you hear me at the back? Good. I'm Graham, I look after the volunteers here at the Wexley Book Festival, and it's lovely to see some new faces, as well as a few old friends. I'll keep this short."
+        },
+        {
+          "who": "Graham",
+          "text": "So, practical things first. We checked your identity documents when you applied, so passports can stay at home. And clothes. We used to ask people to turn up in black, but this year there's a bright orange T-shirt for each of you, so please wear that."
+        },
+        {
+          "who": "Graham",
+          "text": "We can't give you plastic cups any more. There are taps behind the main tent, so have something with you that you can fill up. Food's taken care of, by the way. There'll be sandwiches for everybody, whichever shift you're on."
+        },
+        {
+          "who": "Graham",
+          "text": "And then, keeping in touch. Last year we handed out radios, and, well, half of them never worked. So this time all the messages are going out on a group chat, which means you'll need your mobile on you, and charged, please."
+        },
+        {
+          "who": "Graham",
+          "text": "Now, shifts. We start at half past nine, same as always. But I did listen to the feedback. People told me six hours was simply too much, so nobody's down for more than four."
+        },
+        {
+          "who": "Graham",
+          "text": "If you can't make one of yours, please don't sort it out among yourselves. We did hope to have a page on the website where you could swap, but, um, it isn't ready. So ring Helen in the office, and she'll find somebody."
+        },
+        {
+          "who": "Graham",
+          "text": "One more thing before we get on to the different jobs, and that's complaints. People do get cross when a talk's full. The golden rule is, don't promise anybody their money back, because that isn't up to you."
+        },
+        {
+          "who": "Graham",
+          "text": "In the past I'd have said, come and find me. But there's one of me and sixty of you, so I'd rather you didn't. There's a pile of yellow cards at every entrance. Give the person one, ask them to note down what went wrong, and they'll hear from us the next day."
+        },
+        {
+          "who": "narrator",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen and answer questions 15 to 20."
+        },
+        {
+          "who": "Graham",
+          "text": "Right, so, the jobs. You'll each do two or three of these over the week."
+        },
+        {
+          "who": "Graham",
+          "text": "Let's start with the ticket desk. If you've helped on that before, forget everything you know. The printed lists have gone, and it's all done on a tablet now. Nobody needs a course for it, you'll pick it up in five minutes."
+        },
+        {
+          "who": "Graham",
+          "text": "Then there's the signing queue, where people line up to get their books signed. You won't be chatting to famous writers, I'm afraid, because you'll be at the far end of the line. And it's a funny old job, this. For most of the day it's dead quiet, and the three of you will be wondering why you're there."
+        },
+        {
+          "who": "Graham",
+          "text": "Then the big names come on after six, and suddenly you've got three hundred people in front of you."
+        },
+        {
+          "who": "Graham",
+          "text": "Next, the children's tent. It's noisy, it's sticky, and most people love it. You don't need any background in teaching, just patience. But I am strict about one thing. You'll always be working with a partner, and if one of you needs a break, you wait until I've sent somebody over."
+        },
+        {
+          "who": "Graham",
+          "text": "Now, everyone pulls a face when I mention the car park. They imagine standing out in the rain, but there's a nice little hut with a heater, so you'll be perfectly comfortable. What you will be short of is conversation. Once the first rush is over, you might not see another person for an hour."
+        },
+        {
+          "who": "Graham",
+          "text": "Then we've got the green room, which is where the speakers wait before they go on stage. Some of them get terribly nervous, and they need somebody who knows how this place runs. So I only put people in there once they've done a festival or two with us."
+        },
+        {
+          "who": "Graham",
+          "text": "Oh, and there's a story going round that the green room will get you a job in publishing. One girl did end up at a publisher's, but that was her cousin's doing, not ours."
+        },
+        {
+          "who": "Graham",
+          "text": "And finally, the information point. It's just inside the front doors, so you won't need a coat. Mostly it's, where are the toilets? But it's also where everybody runs if there's an emergency, so you have to know the exits and the alarm system."
+        },
+        {
+          "who": "Graham",
+          "text": "That's why there's a session with the fire officer on Thursday evening, and you can't go on the desk until you've done it."
+        },
+        {
+          "who": "Graham",
+          "text": "OK, that's quite enough from me. Grab yourselves a drink, and we'll have a walk round the site."
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part two. You now have half a minute to check your answers."
+        },
+        {
+          "pause": 30
+        }
+      ]
+    },
+    {
+      "voices": {
+        "Dr Marsh": "bf_lily",
+        "Chloe": "af_heart",
+        "Ravi": "bm_daniel"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part three. You will hear two psychology students, Chloe and Ravi, talking to their tutor, Dr Marsh, about a study of sleep and memory. First, you have some time to look at questions 21 to 25."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions 21 to 25."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "Come in, both of you. So, you've finished the pilot for your sleep study. How did it go?"
+        },
+        {
+          "who": "Chloe",
+          "text": "Mostly OK. We wanted twenty people, and I was sure we'd only get about ten, but they'd all signed up in two days, so that side of it was fine."
+        },
+        {
+          "who": "Ravi",
+          "text": "Yeah, the trouble came later. We'd asked everyone to keep a diary, you know, what time they went to bed, what time they got up. And then a few of them admitted they'd filled in the whole week in one go, on the Sunday night."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "Ah. So they were guessing, basically. And did you keep everybody to the end? People do tend to drift away."
+        },
+        {
+          "who": "Chloe",
+          "text": "One guy missed the second session because he had the flu, but he came in the week after. So, yeah, we got all twenty."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "That's impressive. What about the room? I know there's building work over there."
+        },
+        {
+          "who": "Ravi",
+          "text": "We were worried about that, but they put us in the basement and you couldn't hear a thing. No, the other headache was the word lists. Nearly everybody got eighteen or nineteen out of twenty."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "Well, that's what pilots are for. Did anything in the results stand out?"
+        },
+        {
+          "who": "Ravi",
+          "text": "For me, it was the coffee. I'd assumed that people who drank a lot of it would do worse, and there was just no difference."
+        },
+        {
+          "who": "Chloe",
+          "text": "See, I kind of expected that. What I couldn't get over was that the people who slept the longest weren't the ones who did best. It was the ones who went to bed at the same time every night, even if they only got, like, six and a half hours."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "Interesting. And I imagine they were hopeless at judging how well they'd slept?"
+        },
+        {
+          "who": "Chloe",
+          "text": "Oh, totally, but I'd read about that, so I was ready for it."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "Good. Now, the main study. You're testing whether a nap helps, is that right? Who are you going to recruit?"
+        },
+        {
+          "who": "Ravi",
+          "text": "I was thinking our own department, because they're easy to get hold of."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "They are, but they've all sat through my lectures on memory. They'll work out what you're looking for."
+        },
+        {
+          "who": "Ravi",
+          "text": "Hm, true. OK, not psychologists, then."
+        },
+        {
+          "who": "Chloe",
+          "text": "I wanted to bring in some older adults as well, but we'd need far more people if we're comparing age groups, so I guess that's one for the future."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "Probably. And what about students who go to sleep every afternoon as it is?"
+        },
+        {
+          "who": "Ravi",
+          "text": "Well, their bodies are used to it, aren't they? So it might work differently for them. I'd say we leave them out."
+        },
+        {
+          "who": "Chloe",
+          "text": "Yeah, agreed. Oh, and we were hoping to use those wristbands that track your sleep."
+        },
+        {
+          "who": "Ravi",
+          "text": "Except I looked them up, and they cost a fortune."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "Oh, there's a box of them in the lab."
+        },
+        {
+          "who": "Chloe",
+          "text": "I did wonder if they'd keep people awake, having something on your arm."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "No, you stop noticing after a minute or two. What bothers me is this. They're fairly good at telling you whether somebody's asleep or awake. But light sleep, deep sleep, dreaming sleep, they often get those mixed up. And isn't that what you want to know about?"
+        },
+        {
+          "who": "Ravi",
+          "text": "It is, yeah. So we need the proper lab equipment."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "I can arrange that."
+        },
+        {
+          "who": "narrator",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen and answer questions 26 to 30."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "Right, let's go through the procedure, because you'll need it for the ethics committee."
+        },
+        {
+          "who": "Chloe",
+          "text": "OK. So, people arrive around noon, and they give us their written consent. Then we were going to interview each of them about how they'd been sleeping lately."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "With sixty people? You'd be there all day."
+        },
+        {
+          "who": "Ravi",
+          "text": "A questionnaire, then. Five or six questions, and they can do it while they wait."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "Better. And then the learning task. You said the words were too easy."
+        },
+        {
+          "who": "Chloe",
+          "text": "So we're switching to photographs of people's faces. Forty of them. At first we were going to give each one a job, you know, this one's a baker, this one's a nurse."
+        },
+        {
+          "who": "Ravi",
+          "text": "But jobs tend to stick. What everybody forgets is names, so we've gone for those instead."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "Good, that's much harder. And then do they go off and sleep?"
+        },
+        {
+          "who": "Ravi",
+          "text": "Not yet. We check how much they know as soon as they've finished learning."
+        },
+        {
+          "who": "Chloe",
+          "text": "Could we just take the average for the whole group there?"
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "No, because people vary so much. You want a baseline for every single person, or you won't know how much they've lost later on."
+        },
+        {
+          "who": "Chloe",
+          "text": "Got it. Then we split them up. Half of them go to bed in the lab for an hour and a half, and the others don't."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "So what will the others be doing?"
+        },
+        {
+          "who": "Ravi",
+          "text": "Reading, maybe? Or they could just sit on their phones."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "Either way, you're filling their heads with new information, and that could interfere with what they've just learned."
+        },
+        {
+          "who": "Chloe",
+          "text": "What about drawing, then? There's no language in it, and it's kind of relaxing."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "Yes, I like that."
+        },
+        {
+          "who": "Ravi",
+          "text": "Then we wake the sleepers up, but we give them half an hour before we test anybody. People can be pretty slow when they've just opened their eyes."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "Quite right. So they do the second test, and that's it?"
+        },
+        {
+          "who": "Chloe",
+          "text": "Not quite. We want to know if the difference lasts, so we're bringing everyone back. I suggested a month."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "By then most of them will have gone home for the summer."
+        },
+        {
+          "who": "Ravi",
+          "text": "And a day's too short to tell us much. So shall we say two weeks? Oh, no, that's when the exams start. A week, then."
+        },
+        {
+          "who": "Chloe",
+          "text": "Yeah, that works for me."
+        },
+        {
+          "who": "Dr Marsh",
+          "text": "Good. Write that up and send it to me by Friday."
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part three. You now have half a minute to check your answers."
+        },
+        {
+          "pause": 30
+        }
+      ]
+    },
+    {
+      "voices": {
+        "Lecturer": "bm_lewis"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part four. You will hear part of a lecture about what happens in the deep sea when a whale dies. First, you have some time to look at questions 31 to 40."
+        },
+        {
+          "pause": 45
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions 31 to 40."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Good afternoon. Last week we looked at life near the surface of the ocean. Today I want to go down, a very long way down, and look at what happens when a whale dies and sinks to the bottom. Biologists call this a whale fall."
+        },
+        {
+          "who": "Lecturer",
+          "text": "To see why it matters, you have to picture the deep-sea floor. It's dark, it's close to freezing, and above all there's hardly anything to eat. No plants can grow there. What the animals live on, for the most part, is a slow drizzle of stuff from above. Dead plankton, waste, that sort of thing."
+        },
+        {
+          "who": "Lecturer",
+          "text": "In the lights of a submarine it drifts down in white flakes, so we call it marine snow. Most of it gets eaten on the way down. So when forty tonnes of whale arrives all at once, that's centuries' worth of food for one small patch of the sea floor."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Now, you may have seen pictures of dead whales floating, or washed up on a beach. That's because gas builds up inside as the body decays, and near the surface, the gas lifts it like a balloon. But if a whale sinks deep enough, it stays down."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Why is that? The cold helps, since it slows the decay, but the real reason is the pressure. It squeezes the gas so hard that there's very little lift, and so the body never comes back up."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Scientists came across the first of these communities more or less by luck, in nineteen eighty-seven, off the coast of California. Those studied since then seem to go through three stages, although, I should say, the stages do overlap."
+        },
+        {
+          "who": "Lecturer",
+          "text": "First come the scavengers, which strip away the flesh. Sleeper sharks, crabs, and above all hagfish. A hagfish looks rather like an eel, and since it has no jaws, you'd expect it to be a slow eater. But it pushes its head and body right into the meat, and, remarkably, it can absorb food directly through its skin."
+        },
+        {
+          "who": "Lecturer",
+          "text": "With all of these at work, the soft parts may be gone in a few months, or, in the case of a really big whale, a couple of years."
+        },
+        {
+          "who": "Lecturer",
+          "text": "In the second stage we get much smaller creatures. The scavengers are messy eaters, you see, and there are scraps scattered all round the skeleton. You won't find much change in the water. But the mud gets so rich that worms crowd into it, sometimes tens of thousands of them to the square metre."
+        },
+        {
+          "who": "Lecturer",
+          "text": "And then there's my own favourite, a worm called Osedax, which was only discovered in two thousand and two. The name means bone eater, and that is, that's exactly what it does."
+        },
+        {
+          "who": "Lecturer",
+          "text": "But here's the puzzle. It feeds on bone, and yet it has no mouth. Nor does it have a stomach. What it has instead is a set of soft, branching growths that spread down into the skeleton, very much like the roots of a plant."
+        },
+        {
+          "who": "Lecturer",
+          "text": "How do they get through something as hard as bone? The obvious guess was that they drilled their way in. In fact, they give off acid, which dissolves the hard material, so that the worm can reach the food inside. And there are bacteria living in the roots that seem to help it feed."
+        },
+        {
+          "who": "Lecturer",
+          "text": "There was a second puzzle, too. All the worms in the first samples turned out to be female. So where were the males? Living somewhere else altogether, perhaps? Well, no. The female lives in a sort of see-through tube, and when somebody put one under a microscope, there were dozens of tiny males inside it."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Right, the third stage, which is the longest. A whale's bones aren't like yours and mine. They're packed with oil, and that's an enormous store of energy."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Bacteria gradually break it down, and as they do so, they give off hydrogen sulphide. That's the gas that smells of rotten eggs, and it's poisonous to us. But other bacteria can live on it, and mussels and clams, in turn, live on those bacteria."
+        },
+        {
+          "who": "Lecturer",
+          "text": "How long can that go on? When I was a student, the answer was a few years. It now looks as if the skeleton of a large whale can feed a community for decades. I have colleagues who'd say a century, but, um, I'd want to see better evidence."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Finally, how old is this way of life? You'd suppose it couldn't be older than whales, so about fifty million years. But holes made by bone-eating worms have turned up in fossil skeletons that are roughly a hundred million years old."
+        },
+        {
+          "who": "Lecturer",
+          "text": "So whose skeletons were they? Not dinosaurs, before anybody asks, because those lived on land. And not giant fish either. They belonged to reptiles, great long-necked swimmers that died out long before there were any whales."
+        },
+        {
+          "who": "Lecturer",
+          "text": "So a whale's death isn't an ending so much as the start of several other stories. And that raises an uncomfortable question. In the twentieth century, the whaling industry took nearly three million whales out of the ocean. What did that do to life on the sea floor? We'll come back to that next week."
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part four. You now have half a minute to check your answers."
+        },
+        {
+          "pause": 30
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "id": "en-hedging",
+  "lang": "en",
+  "level": "C1",
+  "title": "Nói giảm mức chắc chắn",
+  "summary": "Học xong anh nêu nhận định vừa đủ chắc chắn như văn học thuật, không còn khẳng định quá đà bằng always, all hay prove.",
+  "rules": [
+    {
+      "title": "May, might, could, can + động từ nguyên mẫu",
+      "body": "Dùng khi nêu hệ quả hoặc nguyên nhân mà anh không thể chứng minh trong bài. May, might, could nói một khả năng cụ thể; can nói điều đôi khi xảy ra. Sau chúng luôn là động từ nguyên mẫu, không to, không -s.",
+      "examples": [
+        {
+          "text": "Long working hours may damage family relationships.",
+          "meaning": "Làm việc nhiều giờ có thể gây tổn hại cho quan hệ gia đình."
+        },
+        {
+          "text": "Moving to a new school can be stressful for children.",
+          "meaning": "Chuyển sang trường mới có thể gây căng thẳng cho trẻ."
+        }
+      ]
+    },
+    {
+      "title": "Tend to và be likely to",
+      "body": "Tend to V nói về xu hướng chung của một nhóm. Be likely to V và be unlikely to V nói khả năng cao hay thấp. Tend là động từ thường, likely là tính từ nên phải có be.",
+      "examples": [
+        {
+          "text": "People with savings tend to worry less about the future.",
+          "meaning": "Người có tiền tiết kiệm thường ít lo về tương lai hơn."
+        },
+        {
+          "text": "Electric cars are likely to become cheaper.",
+          "meaning": "Xe điện có khả năng sẽ rẻ hơn."
+        }
+      ]
+    },
+    {
+      "title": "It appears that, research suggests that",
+      "body": "Dùng khi rút ra kết luận từ số liệu hoặc nhắc tới bằng chứng. It appears/seems that + mệnh đề, hoặc chủ ngữ + appear/seem + to V. Thay prove và show bằng suggest hoặc indicate khi bằng chứng chưa tuyệt đối.",
+      "examples": [
+        {
+          "text": "It appears that the campaign has had little effect.",
+          "meaning": "Có vẻ chiến dịch này không mấy tác dụng."
+        },
+        {
+          "text": "Recent studies suggest that short breaks improve productivity.",
+          "meaning": "Các nghiên cứu gần đây gợi ý rằng nghỉ ngắn giúp tăng năng suất."
+        }
+      ]
+    },
+    {
+      "title": "Thu hẹp phạm vi: some, many, often, in many cases",
+      "body": "Một ngoại lệ là đủ làm sai câu có all, always, never, everyone. Thay bằng some, many, most, often, generally, in many cases thì nhận định khó bị bác hơn.",
+      "examples": [
+        {
+          "text": "In many cases, smaller classes lead to better results.",
+          "meaning": "Trong nhiều trường hợp, lớp nhỏ hơn cho kết quả tốt hơn."
+        },
+        {
+          "text": "Some employers still prefer candidates with a degree.",
+          "meaning": "Một số nhà tuyển dụng vẫn thích ứng viên có bằng đại học hơn."
+        }
+      ]
+    },
+    {
+      "title": "Mỗi ý chỉ rào một lần",
+      "body": "It may possibly perhaps nghe như anh không chắc điều gì cả. Một từ là đủ. Riêng câu nêu quan điểm của mình ở mở bài và kết bài Task 2 thì nói dứt khoát, vì đề yêu cầu anh có lập trường.",
+      "examples": [
+        {
+          "text": "This approach could reduce waste.",
+          "meaning": "Cách làm này có thể giảm rác thải."
+        },
+        {
+          "text": "I firmly believe that museums should be free.",
+          "meaning": "Tôi tin chắc rằng bảo tàng nên miễn phí."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Stress may be lead to serious illness.",
+      "right": "Stress may lead to serious illness.",
+      "why": "May đã là \"có thể\", theo sau là động từ nguyên mẫu. Thêm be là thừa vì câu đã có động từ lead."
+    },
+    {
+      "wrong": "Young people are tend to change jobs often.",
+      "right": "Young people tend to change jobs often.",
+      "why": "Tend là động từ thường nên không có be. Người Việt hay lẫn với be likely to."
+    },
+    {
+      "wrong": "Prices likely to rise next year.",
+      "right": "Prices are likely to rise next year.",
+      "why": "Tiếng Việt nói \"giá có khả năng tăng\" không cần động từ to be. Likely ở đây là tính từ nên phải có are."
+    },
+    {
+      "wrong": "Poverty maybe a cause of crime.",
+      "right": "Poverty may be a cause of crime.",
+      "why": "Maybe viết liền là trạng từ, nghĩa là \"có lẽ\", thường đứng đầu câu. Ở vị trí động từ phải là may be, hai từ."
+    },
+    {
+      "wrong": "It is seem that tourism has recovered.",
+      "right": "It seems that tourism has recovered.",
+      "why": "Seem là động từ thường: it seems that, không thêm is."
+    },
+    {
+      "wrong": "This survey proves that all teenagers are addicted to their phones.",
+      "right": "This survey suggests that many teenagers are addicted to their phones.",
+      "why": "Một khảo sát không chứng minh được điều gì về tất cả mọi người. Hạ prove thành suggest, all thành many."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Eating late at night ___ poor sleep.",
+      "options": [
+        "may causes",
+        "may be cause",
+        "may cause",
+        "may to cause"
+      ],
+      "answer": [
+        "may cause"
+      ],
+      "why": "Sau may là động từ nguyên mẫu. May causes thừa -s, may be cause thừa be, may to cause thừa to."
+    },
+    {
+      "type": "fill",
+      "prompt": "Older drivers tend ___ (drive) more slowly at night.",
+      "answer": [
+        "to drive"
+      ],
+      "why": "Tend đi với to V để nói xu hướng chung. Tend driving là sai."
+    },
+    {
+      "type": "fix",
+      "prompt": "The new airport may leads to higher noise levels.",
+      "answer": [
+        "The new airport may lead to higher noise levels.",
+        "The new airport leads to higher noise levels."
+      ],
+      "why": "Sau may là động từ nguyên mẫu nên bỏ -s. Bỏ may thì đúng ngữ pháp nhưng câu thành khẳng định chắc chắn."
+    },
+    {
+      "type": "choice",
+      "prompt": "(Chọn cách nói thận trọng nhất) This small survey ___ that online lessons suit shy learners.",
+      "options": [
+        "proves",
+        "guarantees",
+        "confirms",
+        "suggests"
+      ],
+      "answer": [
+        "suggests"
+      ],
+      "why": "Một khảo sát nhỏ chỉ đủ để gợi ý, nên dùng suggest. Prove, guarantee và confirm đều khẳng định chắc chắn, quá sức của bằng chứng này."
+    },
+    {
+      "type": "fix",
+      "prompt": "Students who work part-time are tend to get lower grades.",
+      "answer": [
+        "Students who work part-time tend to get lower grades.",
+        "Students who work part-time are likely to get lower grades.",
+        "Students who work part-time are more likely to get lower grades.",
+        "Students who work part-time are inclined to get lower grades."
+      ],
+      "why": "Tend là động từ thường nên không có are. Muốn giữ are thì dùng likely."
+    },
+    {
+      "type": "fill",
+      "prompt": "House prices are unlikely ___ (fall) in the near future.",
+      "answer": [
+        "to fall"
+      ],
+      "why": "Be likely/unlikely đi với to V. Không dùng fall trần hay falling."
+    },
+    {
+      "type": "choice",
+      "prompt": "It ___ that the new bus lanes have reduced congestion.",
+      "options": [
+        "appears",
+        "is appeared",
+        "appear",
+        "is appear"
+      ],
+      "answer": [
+        "appears"
+      ],
+      "why": "Mẫu là it appears that. Appear không có bị động nên is appeared sai; appear thiếu -s với chủ ngữ it; is appear ghép hai động từ."
+    },
+    {
+      "type": "fix",
+      "prompt": "Climate change maybe one reason for the longer dry seasons.",
+      "answer": [
+        "Climate change may be one reason for the longer dry seasons.",
+        "Climate change might be one reason for the longer dry seasons.",
+        "Climate change could be one reason for the longer dry seasons.",
+        "Climate change is maybe one reason for the longer dry seasons.",
+        "Climate change is perhaps one reason for the longer dry seasons.",
+        "Climate change is probably one reason for the longer dry seasons.",
+        "Climate change is possibly one reason for the longer dry seasons.",
+        "Maybe climate change is one reason for the longer dry seasons.",
+        "Perhaps climate change is one reason for the longer dry seasons."
+      ],
+      "why": "Câu gốc không có động từ vì maybe là trạng từ. Viết may be thành hai từ, hoặc thêm is."
+    },
+    {
+      "type": "choice",
+      "prompt": "Playing chess ___ improve children's concentration, but the evidence is still limited.",
+      "options": [
+        "will definitely",
+        "must",
+        "might",
+        "is certain to"
+      ],
+      "answer": [
+        "might"
+      ],
+      "why": "Bằng chứng còn ít nên chỉ dùng might. Will definitely, must và is certain to đều khẳng định chắc chắn, mâu thuẫn với vế sau."
+    },
+    {
+      "type": "fill",
+      "prompt": "The drop in sales appears ___ (be) the result of poor advertising.",
+      "answer": [
+        "to be",
+        "to have been"
+      ],
+      "why": "Khi chủ ngữ là một danh từ cụ thể, appear đi với to V. Dùng that thì phải bắt đầu bằng it: it appears that..."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Social media makes teenagers anxious.",
+      "cue": "Giảm mức khẳng định bằng can và some, giữ động từ make, bắt đầu: Social media can",
+      "answer": [
+        "Social media can make some teenagers anxious.",
+        "Social media can make some teenagers feel anxious."
+      ],
+      "why": "Can cho biết việc này đôi khi xảy ra, some cho biết không phải mọi thiếu niên. Sau can dùng make, không phải makes."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "It is likely that robots will replace many factory workers.",
+      "cue": "Chuyển sang be likely to ở bị động, bắt đầu: Many factory workers are",
+      "answer": [
+        "Many factory workers are likely to be replaced by robots."
+      ],
+      "why": "Chủ ngữ mới là người bị thay thế nên sau likely to dùng bị động be replaced. Không giữ will vì likely to đã nói về tương lai."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Children from large families ___ to share things more easily.",
+      "options": [
+        "are tend",
+        "tend",
+        "tending",
+        "are tended"
+      ],
+      "answer": [
+        "tend"
+      ],
+      "why": "Tend là động từ thường nên đứng ngay sau chủ ngữ. Are tend và are tended thừa be; tending không phải động từ chia."
+    },
+    {
+      "type": "fill",
+      "prompt": "In the future, working from home may ___ (reduce) stress for some employees.",
+      "answer": [
+        "reduce"
+      ],
+      "why": "Sau may là động từ nguyên mẫu, không to, không -s."
+    }
+  ]
+}

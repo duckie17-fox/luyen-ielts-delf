@@ -4,39 +4,39 @@ import { requireSession } from "@/lib/auth";
 import { LESSONS, lessonItem } from "@/lib/lesson-list";
 import { readMarks } from "@/lib/marks";
 
-export const metadata: Metadata = { title: "Bài học" };
+export const metadata: Metadata = { title: "Bài giảng IELTS" };
 
 const GROUPS = [
-  { lang: "en", title: "IELTS" },
-  { lang: "fr", title: "Tiếng Pháp A1" },
-] as const;
+  { title: "Nghe và Đọc", slugs: /^(listening|reading|true-false|headings)/ },
+  { title: "Viết và Nói", slugs: /^(writing|task-|speaking)/ },
+  { title: "Từ vựng và ngày thi", slugs: /^(vocabulary|exam-day)/ },
+];
 
 export default async function LessonsPage() {
   const { supabase } = await requireSession();
   const marks = await readMarks(supabase);
+  const lessons = LESSONS.filter((lesson) => lesson.lang === "en");
+  const done = lessons.filter((lesson) => marks.get(lessonItem(lesson.slug))?.done).length;
   return (
     <>
-      <h1>Bài học ngắn</h1>
+      <div>
+        <h1>Bài giảng IELTS</h1>
+        <p className="muted">Đã học {done}/{lessons.length} bài. Bài tiếng Pháp nằm ở mục <Link href="/delf">Tiếng Pháp</Link>.</p>
+      </div>
       <div className="columns">
-        {GROUPS.map(({ lang, title }) => {
-          const lessons = LESSONS.filter((lesson) => lesson.lang === lang);
-          const done = lessons.filter((lesson) => marks.get(lessonItem(lesson.slug))?.done).length;
-          return (
-            <section className="section" key={lang}>
-              <h2>{title}, đã học {done}/{lessons.length}</h2>
-              <ul className="rows">
-                {lessons.map((lesson) => (
-                  <li key={lesson.slug}>
-                    <Link href={`/bai-hoc/${lesson.slug}`}>{lesson.title}</Link>
-                    <span className="muted">
-                      {marks.get(lessonItem(lesson.slug))?.done ? "✓ đã học" : `${lesson.minutes} phút`}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          );
-        })}
+        {GROUPS.map(({ title, slugs }) => (
+          <section className="section" key={title}>
+            <h2>{title}</h2>
+            <ul className="rows">
+              {lessons.filter((lesson) => slugs.test(lesson.slug)).map((lesson) => (
+                <li key={lesson.slug}>
+                  <Link href={`/bai-hoc/${lesson.slug}`}>{lesson.title}</Link>
+                  <span className="muted">{marks.get(lessonItem(lesson.slug))?.done ? "✓ đã học" : `${lesson.minutes} phút`}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
       </div>
     </>
   );

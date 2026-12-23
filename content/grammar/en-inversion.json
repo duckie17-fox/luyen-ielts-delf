@@ -1,0 +1,267 @@
+{
+  "id": "en-inversion",
+  "lang": "en",
+  "level": "C1",
+  "title": "Đảo ngữ và câu chẻ",
+  "summary": "Học xong anh nhấn mạnh được một ý quan trọng bằng đảo ngữ hoặc câu chẻ mà không sai trật tự từ.",
+  "rules": [
+    {
+      "title": "Not only + trợ động từ + chủ ngữ + động từ",
+      "body": "Khi Not only đứng đầu câu, vế đầu đảo như câu hỏi: do, does, did, is, can... đứng trước chủ ngữ. Vế sau giữ trật tự thường: but + chủ ngữ + also. Dùng khi muốn nói ý thứ hai còn mạnh hơn ý thứ nhất.",
+      "examples": [
+        {
+          "text": "Not only do parks improve air quality, but they also bring people together.",
+          "meaning": "Công viên không chỉ cải thiện không khí mà còn gắn kết mọi người."
+        },
+        {
+          "text": "Not only is the train faster, but it is also cheaper.",
+          "meaning": "Tàu không chỉ nhanh hơn mà còn rẻ hơn."
+        }
+      ]
+    },
+    {
+      "title": "Rarely, seldom, never, under no circumstances",
+      "body": "Những từ mang nghĩa phủ định này đứng đầu câu thì phần ngay sau phải đảo. Có trợ động từ sẵn (has, can, should) thì đưa nó lên; không có thì thêm do/does/did và động từ chính về nguyên mẫu.",
+      "examples": [
+        {
+          "text": "Rarely does a new law please everyone.",
+          "meaning": "Hiếm khi một luật mới làm hài lòng tất cả."
+        },
+        {
+          "text": "Never have consumers had so much choice.",
+          "meaning": "Chưa bao giờ người tiêu dùng có nhiều lựa chọn đến thế."
+        }
+      ]
+    },
+    {
+      "title": "Only when, only after, only by: đảo ở vế chính",
+      "body": "Phần đi ngay sau only giữ trật tự thường; chỉ vế chính phía sau mới đảo, và không có dấu phẩy ở giữa. Dùng khi muốn nói đây là điều kiện duy nhất.",
+      "examples": [
+        {
+          "text": "Only when prices rise do people think about saving energy.",
+          "meaning": "Chỉ khi giá tăng người ta mới nghĩ tới việc tiết kiệm năng lượng."
+        },
+        {
+          "text": "Only by raising awareness can we protect the oceans.",
+          "meaning": "Chỉ bằng cách nâng cao nhận thức ta mới bảo vệ được đại dương."
+        }
+      ]
+    },
+    {
+      "title": "It is ... that: nêu đúng thủ phạm",
+      "body": "Đặt phần muốn nhấn mạnh giữa it is/was và that, phần còn lại của câu giữ nguyên. Chỉ người thì dùng who hoặc that. Dùng khi muốn sửa một hiểu lầm: chính cái này, không phải cái kia.",
+      "examples": [
+        {
+          "text": "It is parents, not schools, who shape a child's values.",
+          "meaning": "Chính cha mẹ, không phải nhà trường, định hình giá trị sống của trẻ."
+        },
+        {
+          "text": "It was in the 1990s that the industry began to decline.",
+          "meaning": "Chính vào thập niên 1990 ngành này bắt đầu đi xuống."
+        }
+      ]
+    },
+    {
+      "title": "What ... is: dồn trọng tâm về cuối",
+      "body": "Cả cụm What + (chủ ngữ) + động từ làm chủ ngữ của câu, rồi tới is và điều quan trọng nhất. Trật tự sau what là trật tự thường, không đảo như câu hỏi. Cả bài chỉ nên có một, hai câu đảo hoặc chẻ; nhiều hơn sẽ gượng.",
+      "examples": [
+        {
+          "text": "What worries me most is the cost of living.",
+          "meaning": "Điều làm tôi lo nhất là chi phí sinh hoạt."
+        },
+        {
+          "text": "What rural areas need is reliable public transport.",
+          "meaning": "Thứ vùng nông thôn cần là giao thông công cộng đáng tin cậy."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Not only cars pollute the air, but they also cause accidents.",
+      "right": "Not only do cars pollute the air, but they also cause accidents.",
+      "why": "Tiếng Việt nói \"không chỉ ô tô gây ô nhiễm\" mà không đảo. Not only đứng đầu một mệnh đề thì phải có trợ động từ trước chủ ngữ."
+    },
+    {
+      "wrong": "Not only does the plan saves money, but it also creates jobs.",
+      "right": "Not only does the plan save money, but it also creates jobs.",
+      "why": "Does đã mang -s nên động từ chính trở về nguyên mẫu."
+    },
+    {
+      "wrong": "Rarely people read the instructions.",
+      "right": "Rarely do people read the instructions.",
+      "why": "\"Hiếm khi người ta đọc\" không cần đảo trong tiếng Việt. Tiếng Anh thì phải đảo khi rarely đứng đầu câu."
+    },
+    {
+      "wrong": "Only when do students practise, they improve.",
+      "right": "Only when students practise do they improve.",
+      "why": "Đảo nhầm vế. Phần sau only when giữ nguyên, vế chính mới đảo."
+    },
+    {
+      "wrong": "It is poverty causes most of these problems.",
+      "right": "It is poverty that causes most of these problems.",
+      "why": "Dịch từ \"chính nghèo đói gây ra\" nên thiếu that. Câu chẻ cần that để nối với động từ thứ hai."
+    },
+    {
+      "wrong": "What do students need is more practice.",
+      "right": "What students need is more practice.",
+      "why": "Đây không phải câu hỏi mà là chủ ngữ của is, nên sau what là trật tự thường."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Not only ___ energy, but it also lowers household bills.",
+      "options": [
+        "insulation saves",
+        "does insulation saves",
+        "saves insulation",
+        "does insulation save"
+      ],
+      "answer": [
+        "does insulation save"
+      ],
+      "why": "Not only đứng đầu nên cần trợ động từ trước chủ ngữ, động từ chính ở nguyên mẫu. Insulation saves không đảo, does insulation saves thừa -s, saves insulation đảo cả động từ thường."
+    },
+    {
+      "type": "choice",
+      "prompt": "It is poor planning ___ causes most delays on building sites.",
+      "options": [
+        "that",
+        "what",
+        "it",
+        "who"
+      ],
+      "answer": [
+        "that"
+      ],
+      "why": "Câu chẻ dùng that sau phần nhấn mạnh. What không dùng trong mẫu it is...; it làm thừa chủ ngữ; who chỉ dùng cho người."
+    },
+    {
+      "type": "fill",
+      "prompt": "What many small businesses need ___ (be) better access to loans.",
+      "answer": [
+        "is"
+      ],
+      "why": "Cả mệnh đề What many small businesses need là chủ ngữ số ít, và need ở hiện tại nên dùng is. Businesses không phải chủ ngữ của động từ này."
+    },
+    {
+      "type": "fill",
+      "prompt": "Rarely ___ (tourists / visit, hiện tại đơn) this part of the city.",
+      "answer": [
+        "do tourists visit"
+      ],
+      "why": "Rarely đứng đầu câu nên phải đảo. Chủ ngữ số nhiều và thì hiện tại đơn nên thêm do trước chủ ngữ."
+    },
+    {
+      "type": "fix",
+      "prompt": "What do parents want is a safe place for their children to play.",
+      "answer": [
+        "What parents want is a safe place for their children to play.",
+        "Parents want a safe place for their children to play.",
+        "What parents do want is a safe place for their children to play."
+      ],
+      "why": "What parents want là chủ ngữ của is chứ không phải câu hỏi, nên bỏ do."
+    },
+    {
+      "type": "fix",
+      "prompt": "Never the city has experienced such a severe drought.",
+      "answer": [
+        "Never has the city experienced such a severe drought.",
+        "The city has never experienced such a severe drought.",
+        "Never before has the city experienced such a severe drought."
+      ],
+      "why": "Never đứng đầu câu thì has phải lên trước chủ ngữ. Cách khác là đưa never về vị trí thường, sau has."
+    },
+    {
+      "type": "choice",
+      "prompt": "Under no circumstances ___ their passwords with strangers.",
+      "options": [
+        "children should share",
+        "should share children",
+        "should children share",
+        "children share"
+      ],
+      "answer": [
+        "should children share"
+      ],
+      "why": "Cụm phủ định đứng đầu nên đưa should lên trước chủ ngữ. Children should share và children share không đảo; should share children đặt sai chỗ chủ ngữ."
+    },
+    {
+      "type": "fill",
+      "prompt": "Seldom ___ (a single solution / work, hiện tại đơn) for every country.",
+      "answer": [
+        "does a single solution work"
+      ],
+      "why": "Seldom đứng đầu câu nên phải đảo. Chủ ngữ số ít nên dùng does, và work không thêm -s nữa."
+    },
+    {
+      "type": "choice",
+      "prompt": "Only after the law changed ___ to recycle seriously.",
+      "options": [
+        "companies began",
+        "did companies begin",
+        "companies did begin",
+        "did companies began"
+      ],
+      "answer": [
+        "did companies begin"
+      ],
+      "why": "Only after đứng đầu thì vế chính đảo với did. Companies began và companies did begin không đảo; did companies began chia quá khứ hai lần."
+    },
+    {
+      "type": "fix",
+      "prompt": "Only by working together countries can solve this problem.",
+      "answer": [
+        "Only by working together can countries solve this problem.",
+        "Countries can solve this problem only by working together.",
+        "Countries can only solve this problem by working together.",
+        "By working together, countries can solve this problem."
+      ],
+      "why": "Only by... đứng đầu câu thì can phải lên trước chủ ngữ ở vế chính. Có thể đưa cụm này về cuối câu để khỏi đảo."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "The scheme creates jobs, and it also protects forests.",
+      "cue": "Dùng đảo ngữ với Not only, vế sau dùng but it also, bắt đầu: Not only does the scheme",
+      "answer": [
+        "Not only does the scheme create jobs, but it also protects forests.",
+        "Not only does the scheme create jobs but it also protects forests."
+      ],
+      "why": "Does đứng trước chủ ngữ nên create không còn -s. Vế sau không đảo và giữ protects."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "We did not understand the problem until we saw the data.",
+      "cue": "Dùng đảo ngữ, bắt đầu: Only when we saw the data",
+      "answer": [
+        "Only when we saw the data did we understand the problem."
+      ],
+      "why": "Only when mang nghĩa \"mãi tới khi\" nên bỏ not. Vế chính đảo với did, và understand ở nguyên mẫu."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Not only ___ less fuel, but they also make streets quieter.",
+      "options": [
+        "electric buses use",
+        "electric buses do use",
+        "does electric buses use",
+        "do electric buses use"
+      ],
+      "answer": [
+        "do electric buses use"
+      ],
+      "why": "Not only đứng đầu nên trợ động từ phải lên trước chủ ngữ. Electric buses use và electric buses do use không đảo; does không hợp với chủ ngữ số nhiều."
+    },
+    {
+      "type": "fill",
+      "prompt": "Only when people feel safe ___ (they / use, hiện tại đơn) public transport at night.",
+      "answer": [
+        "do they use"
+      ],
+      "why": "Only when đứng đầu thì vế chính phải đảo: do + they + use. Phần people feel safe vẫn giữ trật tự thường."
+    }
+  ]
+}

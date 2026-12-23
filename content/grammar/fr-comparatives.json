@@ -1,0 +1,249 @@
+{
+  "id": "fr-comparatives",
+  "lang": "fr",
+  "level": "A2",
+  "title": "So sánh hơn, bằng, kém và nhất",
+  "summary": "So sánh được người, đồ vật, cách làm và số lượng, dùng đúng meilleur và mieux.",
+  "rules": [
+    {
+      "title": "Với tính từ và trạng từ",
+      "body": "plus (hơn), moins (kém), aussi (bằng) + tính từ hoặc trạng từ + que. Tính từ vẫn hợp với danh từ; sau que dùng moi, toi, lui, elle, eux.",
+      "examples": [
+        {
+          "text": "Léa est plus grande que moi.",
+          "meaning": "Léa cao hơn tôi."
+        },
+        {
+          "text": "Le bus est moins cher que le taxi.",
+          "meaning": "Xe buýt rẻ hơn taxi."
+        },
+        {
+          "text": "Il court aussi vite que toi.",
+          "meaning": "Anh ấy chạy nhanh bằng em."
+        }
+      ]
+    },
+    {
+      "title": "Với danh từ và động từ",
+      "body": "Với danh từ, dùng plus de, moins de, autant de (nhiều bằng) + danh từ + que. Với động từ, đặt plus que, moins que, autant que sau động từ.",
+      "examples": [
+        {
+          "text": "J'ai autant de travail que toi.",
+          "meaning": "Tôi có nhiều việc bằng em."
+        },
+        {
+          "text": "Il dort moins que moi.",
+          "meaning": "Anh ấy ngủ ít hơn tôi."
+        }
+      ]
+    },
+    {
+      "title": "bon thành meilleur, bien thành mieux",
+      "body": "Tiếng Anh chỉ có better, tiếng Pháp có hai từ. meilleur là tính từ, tả danh từ và đổi giống số (meilleure, meilleurs, meilleures); mieux là trạng từ, đi với động từ và không đổi.",
+      "examples": [
+        {
+          "text": "Cette pizza est meilleure que l'autre.",
+          "meaning": "Pizza này ngon hơn cái kia."
+        },
+        {
+          "text": "Tu parles mieux que moi.",
+          "meaning": "Em nói tốt hơn tôi."
+        }
+      ]
+    },
+    {
+      "title": "So sánh nhất",
+      "body": "Dùng le, la, les + plus hoặc moins + tính từ; phạm vi so sánh đi với de, không dùng dans như tiếng Anh in. Nhất của bon là le meilleur, của bien là le mieux.",
+      "examples": [
+        {
+          "text": "C'est la plus grande ville du pays.",
+          "meaning": "Đó là thành phố lớn nhất nước."
+        },
+        {
+          "text": "C'est Paul qui chante le mieux.",
+          "meaning": "Paul là người hát hay nhất."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Il est plus grand de moi.",
+      "right": "Il est plus grand que moi.",
+      "why": "\"Hơn\" trong tiếng Pháp cần que, không dùng de."
+    },
+    {
+      "wrong": "Ce café est plus bon.",
+      "right": "Ce café est meilleur.",
+      "why": "Không nói plus bon; so sánh hơn của bon là meilleur."
+    },
+    {
+      "wrong": "Elle chante meilleur que moi.",
+      "right": "Elle chante mieux que moi.",
+      "why": "Bổ nghĩa cho động từ chanter thì dùng mieux."
+    },
+    {
+      "wrong": "J'ai plus livres que toi.",
+      "right": "J'ai plus de livres que toi.",
+      "why": "Trước danh từ phải có de."
+    },
+    {
+      "wrong": "Il est aussi grand comme son père.",
+      "right": "Il est aussi grand que son père.",
+      "why": "aussi luôn đi với que, không dịch từ \"như\" thành comme."
+    },
+    {
+      "wrong": "C'est le plus belle ville.",
+      "right": "C'est la plus belle ville.",
+      "why": "Mạo từ cũng phải hợp với danh từ: ville là giống cái."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Paul est plus grand ___ son frère.",
+      "options": [
+        "que",
+        "de",
+        "comme"
+      ],
+      "answer": [
+        "que"
+      ],
+      "why": "So sánh hơn luôn có dạng plus + tính từ + que."
+    },
+    {
+      "type": "choice",
+      "prompt": "Le train est ___ rapide que l'avion.",
+      "options": [
+        "moins",
+        "meilleur",
+        "autant"
+      ],
+      "answer": [
+        "moins"
+      ],
+      "why": "Tàu chậm hơn máy bay nên dùng moins + tính từ. autant không đứng trước tính từ."
+    },
+    {
+      "type": "fill",
+      "prompt": "Linh a vingt ans et Nam a vingt ans : Linh est ___ âgée que Nam. (so sánh bằng, một từ)",
+      "answer": [
+        "aussi"
+      ],
+      "why": "So sánh bằng với tính từ dùng aussi + tính từ + que."
+    },
+    {
+      "type": "choice",
+      "prompt": "Cette soupe est ___ que l'autre.",
+      "options": [
+        "meilleure",
+        "meilleur",
+        "plus bonne"
+      ],
+      "answer": [
+        "meilleure"
+      ],
+      "why": "So sánh hơn của bonne là meilleure; soupe là giống cái nên có -e."
+    },
+    {
+      "type": "choice",
+      "prompt": "Marie chante ___ que moi.",
+      "options": [
+        "mieux",
+        "meilleure",
+        "plus bien"
+      ],
+      "answer": [
+        "mieux"
+      ],
+      "why": "Bổ nghĩa cho động từ chanter thì dùng trạng từ mieux."
+    },
+    {
+      "type": "fill",
+      "prompt": "C'est la rue la ___ longue de Paris. (con phố dài nhất, một từ)",
+      "answer": [
+        "plus"
+      ],
+      "why": "So sánh nhất: la rue la plus + tính từ + de."
+    },
+    {
+      "type": "choice",
+      "prompt": "C'est ___ restaurant de la ville.",
+      "options": [
+        "le meilleur",
+        "le mieux",
+        "la meilleure"
+      ],
+      "answer": [
+        "le meilleur"
+      ],
+      "why": "Trước danh từ dùng tính từ meilleur; restaurant là giống đực nên le meilleur."
+    },
+    {
+      "type": "fill",
+      "prompt": "Il y a cinq chaises ici et dix là-bas : il y a ___ chaises ici que là-bas. (so sánh kém, hai từ)",
+      "answer": [
+        "moins de"
+      ],
+      "why": "Ít hơn, đi với danh từ: moins de + danh từ + que."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ces pommes sont bonnes, mais les pommes de mon jardin sont ___. (so sánh hơn của bon, một từ)",
+      "answer": [
+        "meilleures"
+      ],
+      "why": "So sánh hơn của bon là meilleur; pommes là giống cái số nhiều nên meilleures."
+    },
+    {
+      "type": "fix",
+      "prompt": "Ma valise est plus lourde de ta valise.",
+      "answer": [
+        "Ma valise est plus lourde que ta valise."
+      ],
+      "why": "So sánh hơn dùng que, không dùng de."
+    },
+    {
+      "type": "fix",
+      "prompt": "Aujourd'hui, je vais plus bien qu'hier.",
+      "answer": [
+        "Aujourd'hui, je vais mieux qu'hier."
+      ],
+      "why": "So sánh hơn của bien là mieux, không nói plus bien."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Le thé coûte deux euros. Le café coûte trois euros.",
+      "cue": "So sánh hai thứ trong một câu, bắt đầu bằng Le café, dùng plus và cher",
+      "answer": [
+        "Le café est plus cher que le thé.",
+        "Le café coûte plus cher que le thé."
+      ],
+      "why": "Cấu trúc plus + cher + que. café là giống đực nên cher không thêm -e."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Elle cuisine ___ que son frère.",
+      "options": [
+        "mieux",
+        "meilleur",
+        "meilleure"
+      ],
+      "answer": [
+        "mieux"
+      ],
+      "why": "Bổ nghĩa cho động từ cuisiner thì dùng trạng từ mieux."
+    },
+    {
+      "type": "fill",
+      "prompt": "Lan a trois chats et Nam a trois chats : Lan a ___ chats que Nam. (so sánh bằng, hai từ)",
+      "answer": [
+        "autant de"
+      ],
+      "why": "So sánh bằng với danh từ dùng autant de + danh từ + que."
+    }
+  ]
+}

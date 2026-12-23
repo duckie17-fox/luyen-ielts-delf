@@ -1,0 +1,57 @@
+{
+  "lang": "fr",
+  "speed": 0.85,
+  "parts": [
+    {
+      "voices": { "Vendeuse": "fr_jessica", "Client": "fr_pierre" },
+      "lines": [
+        { "who": "narrator", "text": "Première partie. Vous écoutez un dialogue à la boulangerie. Lisez les questions un à cinq." },
+        { "pause": 20 },
+        { "who": "Vendeuse", "text": "Bonjour monsieur ! Vous désirez ?" },
+        { "who": "Client", "text": "Bonjour madame. Je voudrais deux baguettes, s'il vous plaît." },
+        { "who": "Vendeuse", "text": "Voilà. Et avec ça ?" },
+        { "who": "Client", "text": "Vous avez des croissants ?" },
+        { "who": "Vendeuse", "text": "Ah non, désolée, il n'y a plus de croissants ce matin. Mais j'ai des pains au chocolat." },
+        { "who": "Client", "text": "Très bien. Alors, trois pains au chocolat pour mes enfants. Et ce gâteau au citron, il coûte combien ?" },
+        { "who": "Vendeuse", "text": "Douze euros." },
+        { "who": "Client", "text": "Oh, c'est un peu cher. Alors non merci, pas de gâteau aujourd'hui." },
+        { "who": "Vendeuse", "text": "D'accord. Deux baguettes et trois pains au chocolat, ça fait six euros cinquante." },
+        { "who": "Client", "text": "Voilà. Vous êtes ouverts demain ?" },
+        { "who": "Vendeuse", "text": "Non, demain, c'est lundi, et la boulangerie est fermée le lundi. À mardi, monsieur !" },
+        { "who": "Client", "text": "À mardi ! Au revoir." },
+        { "pause": 20 }
+      ]
+    },
+    {
+      "voices": { "Sophie": "fr_jessica" },
+      "lines": [
+        { "who": "narrator", "text": "Deuxième partie. Vous écoutez un message sur un téléphone. Lisez les questions six à dix." },
+        { "pause": 20 },
+        { "who": "Sophie", "text": "Salut Karim, c'est Sophie. Ça va ?" },
+        { "who": "Sophie", "text": "Vendredi soir, je travaille, et dimanche, je vais chez mes parents. On va au cinéma samedi soir ?" },
+        { "who": "Sophie", "text": "Le film commence à vingt heures trente. On se retrouve à vingt heures devant le cinéma ?" },
+        { "who": "Sophie", "text": "C'est le cinéma de la rue Victor Hugo, à côté de la poste." },
+        { "who": "Sophie", "text": "Attention, c'est loin de la gare et de ta maison. Ne prends pas ta voiture, il n'y a pas de place dans la rue. Prends le bus numéro douze." },
+        { "who": "Sophie", "text": "Après le film, on peut manger une pizza au restaurant." },
+        { "who": "Sophie", "text": "Téléphone-moi ce soir, s'il te plaît. J'ai un nouveau numéro. C'est le zéro six, trente-neuf, quatre-vingt-dix-huit, cinquante-deux, quarante-cinq." },
+        { "who": "Sophie", "text": "Bises, et à bientôt !" },
+        { "pause": 20 }
+      ]
+    },
+    {
+      "voices": { "Agent": "fr_pierre" },
+      "lines": [
+        { "who": "narrator", "text": "Troisième partie. Vous écoutez une annonce à la gare. Lisez les questions onze à quinze." },
+        { "pause": 20 },
+        { "who": "Agent", "text": "Mesdames et messieurs, votre attention, s'il vous plaît. Bienvenue à la gare de Paris." },
+        { "who": "Agent", "text": "Le train pour Lyon part à quatorze heures quinze." },
+        { "who": "Agent", "text": "Attention, il ne part pas de la voie trois aujourd'hui. Il part de la voie sept." },
+        { "who": "Agent", "text": "Le train pour Marseille a trente minutes de retard, parce qu'il neige." },
+        { "who": "Agent", "text": "Il n'y a pas de sandwichs dans les trains. Et aujourd'hui, le restaurant de la gare est fermé." },
+        { "who": "Agent", "text": "Vous pouvez acheter des sandwichs et des boissons au petit magasin, à côté des toilettes." },
+        { "who": "Agent", "text": "Merci, et bon voyage !" },
+        { "pause": 20 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "en-countable",
+  "lang": "en",
+  "level": "B1",
+  "title": "Danh từ đếm được, không đếm được và số nhiều",
+  "summary": "Học xong anh dùng đúng information, research, advice, equipment và chọn đúng much, many, amount, number.",
+  "rules": [
+    {
+      "title": "Những danh từ không đếm được hay gặp",
+      "body": "Information, advice, research, equipment, evidence, knowledge, furniture, traffic, homework không thêm -s, không đi với a/an, và động từ chia số ít (riêng knowledge có cụm a good knowledge of). Tiếng Việt vẫn nói “một thông tin”, “nhiều nghiên cứu” nên nhóm này phải học thuộc.",
+      "examples": [
+        {
+          "text": "This equipment is expensive to repair.",
+          "meaning": "Thiết bị này sửa rất tốn kém."
+        },
+        {
+          "text": "Reliable information helps voters make better decisions.",
+          "meaning": "Thông tin đáng tin cậy giúp cử tri quyết định tốt hơn."
+        }
+      ]
+    },
+    {
+      "title": "Muốn đếm thì thêm a piece of",
+      "body": "Khi cần nói một, hai, nhiều món, dùng a piece of, two pieces of, hoặc đổi sang danh từ đếm được: a study thay cho research, a suggestion thay cho advice.",
+      "examples": [
+        {
+          "text": "The gym bought six new pieces of equipment.",
+          "meaning": "Phòng tập mua sáu thiết bị mới."
+        },
+        {
+          "text": "Several studies support this view.",
+          "meaning": "Nhiều nghiên cứu ủng hộ quan điểm này."
+        }
+      ]
+    },
+    {
+      "title": "Từ chỉ lượng phải khớp với danh từ",
+      "body": "Đếm được số nhiều đi với many, a few, fewer, the number of. Không đếm được đi với much, a little, less, the amount of. A lot of dùng được cho cả hai.",
+      "examples": [
+        {
+          "text": "The amount of electricity used at night fell.",
+          "meaning": "Lượng điện dùng vào ban đêm giảm."
+        },
+        {
+          "text": "Fewer people buy printed newspapers now.",
+          "meaning": "Giờ ít người mua báo giấy hơn."
+        },
+        {
+          "text": "I don't have much free time during the week.",
+          "meaning": "Trong tuần tôi không có nhiều thời gian rảnh."
+        }
+      ]
+    },
+    {
+      "title": "Every, each đi với số ít",
+      "body": "Sau every và each là danh từ số ít và động từ số ít, dù nghĩa là tất cả. Sau all, both, several và các số từ hai trở lên thì danh từ đếm được ở số nhiều.",
+      "examples": [
+        {
+          "text": "Every citizen has the right to vote.",
+          "meaning": "Mọi công dân đều có quyền bầu cử."
+        },
+        {
+          "text": "All citizens have the right to vote.",
+          "meaning": "Tất cả công dân đều có quyền bầu cử."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Our teacher gives us many homeworks.",
+      "right": "Our teacher gives us a lot of homework.",
+      "why": "Homework không đếm được nên không thêm -s và không đi với many. Tiếng Việt nói “nhiều bài tập” nên dễ nhầm."
+    },
+    {
+      "wrong": "The hospital needs modern equipments.",
+      "right": "The hospital needs modern equipment.",
+      "why": "Equipment đã chỉ chung các loại thiết bị, không có dạng số nhiều."
+    },
+    {
+      "wrong": "My uncle gave me an advice.",
+      "right": "My uncle gave me a piece of advice.",
+      "why": "Advice không đếm được. “Một lời khuyên” là a piece of advice hoặc some advice."
+    },
+    {
+      "wrong": "A large amount of students work part-time.",
+      "right": "A large number of students work part-time.",
+      "why": "Students đếm được nên dùng number. Tiếng Việt dùng chung “lượng” hay “số lượng” cho cả hai loại."
+    },
+    {
+      "wrong": "Every students has a library card.",
+      "right": "Every student has a library card.",
+      "why": "Every nghĩa là “mọi” nên ta hay thêm -s, nhưng tiếng Anh xét từng người một, danh từ ở số ít."
+    },
+    {
+      "wrong": "I have two sister.",
+      "right": "I have two sisters.",
+      "why": "Tiếng Việt nói “hai chị gái”, danh từ không đổi. Tiếng Anh bắt buộc thêm -s sau số từ hai trở lên."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "The website provides useful ___ about local bus routes.",
+      "options": [
+        "information",
+        "informations",
+        "an information"
+      ],
+      "answer": [
+        "information"
+      ],
+      "why": "Information không đếm được: không có dạng informations và không đi với an."
+    },
+    {
+      "type": "fill",
+      "prompt": "More than a hundred ___ (woman) took part in the survey.",
+      "answer": [
+        "women"
+      ],
+      "why": "Sau a hundred là danh từ số nhiều. Woman đổi bất quy tắc thành women, không phải womans hay womens."
+    },
+    {
+      "type": "choice",
+      "prompt": "There are only ___ seats left on the morning train.",
+      "options": [
+        "a few",
+        "a little",
+        "much"
+      ],
+      "answer": [
+        "a few"
+      ],
+      "why": "Seats đếm được số nhiều nên đi với a few. A little và much chỉ đi với danh từ không đếm được."
+    },
+    {
+      "type": "fill",
+      "prompt": "The teacher gave me two ___ (piece) of advice on my essay.",
+      "answer": [
+        "pieces"
+      ],
+      "why": "Advice không đếm được nên phải đếm bằng piece. Có two nên piece thêm -s, còn advice giữ nguyên."
+    },
+    {
+      "type": "fix",
+      "prompt": "There is too many traffic in the city centre.",
+      "answer": [
+        "There is too much traffic in the city centre.",
+        "There's too much traffic in the city centre."
+      ],
+      "why": "Traffic không đếm được nên đi với much. Many chỉ đi với danh từ số nhiều như cars."
+    },
+    {
+      "type": "choice",
+      "prompt": "The factory now produces ___ waste than it did ten years ago.",
+      "options": [
+        "less",
+        "fewer",
+        "little",
+        "few"
+      ],
+      "answer": [
+        "less"
+      ],
+      "why": "Có than nên cần dạng so sánh, và waste không đếm được nên dùng less. Fewer dành cho danh từ số nhiều; little và few không phải dạng so sánh."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "All the rooms have a balcony.",
+      "cue": "Bắt đầu bằng Every room",
+      "answer": [
+        "Every room has a balcony.",
+        "Every room has got a balcony."
+      ],
+      "why": "Sau every là danh từ số ít và động từ số ít, nên have đổi thành has."
+    },
+    {
+      "type": "fix",
+      "prompt": "Scientists still need more evidences to support this theory.",
+      "answer": [
+        "Scientists still need more evidence to support this theory.",
+        "Scientists still need more pieces of evidence to support this theory."
+      ],
+      "why": "Evidence không đếm được nên không thêm -s. Muốn đếm thì dùng pieces of evidence."
+    },
+    {
+      "type": "choice",
+      "prompt": "The company has received a large ___ of complaints this year.",
+      "options": [
+        "number",
+        "amount",
+        "deal"
+      ],
+      "answer": [
+        "number"
+      ],
+      "why": "Complaints đếm được số nhiều nên dùng a large number of. Amount đi với danh từ không đếm được; deal chỉ có trong a great deal of, cũng cho danh từ không đếm được."
+    },
+    {
+      "type": "fill",
+      "prompt": "Recent research ___ (show, hiện tại đơn) that sleep improves memory.",
+      "answer": [
+        "shows"
+      ],
+      "why": "Research không đếm được nên động từ chia số ít: shows. Viết show là do nghĩ “nhiều nghiên cứu” theo tiếng Việt."
+    },
+    {
+      "type": "fix",
+      "prompt": "Each participants was given a short questionnaire.",
+      "answer": [
+        "Each participant was given a short questionnaire.",
+        "Every participant was given a short questionnaire.",
+        "Each of the participants was given a short questionnaire.",
+        "All participants were given a short questionnaire.",
+        "All the participants were given a short questionnaire.",
+        "All of the participants were given a short questionnaire.",
+        "The participants were given a short questionnaire.",
+        "The participants were each given a short questionnaire.",
+        "Participants were each given a short questionnaire."
+      ],
+      "why": "Ngay sau each là danh từ số ít: each participant. Muốn giữ số nhiều thì phải viết each of the participants, động từ vẫn là was."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "There are fewer cars on the roads today.",
+      "cue": "Thay cars bằng traffic",
+      "answer": [
+        "There is less traffic on the roads today.",
+        "There's less traffic on the roads today."
+      ],
+      "why": "Traffic không đếm được nên phải đổi cả hai chỗ: are thành is, fewer thành less."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Students need ___ before they choose a career.",
+      "options": [
+        "some advice",
+        "an advice",
+        "some advices",
+        "many advice"
+      ],
+      "answer": [
+        "some advice"
+      ],
+      "why": "Advice không đếm được: không đi với an, không thêm -s, không đi với many. Some dùng được."
+    },
+    {
+      "type": "fill",
+      "prompt": "The ___ (amount / number) of plastic waste in the sea is growing every year.",
+      "answer": [
+        "amount"
+      ],
+      "why": "Waste không đếm được nên dùng amount. Number chỉ đi với danh từ số nhiều, ví dụ the number of bottles."
+    }
+  ]
+}

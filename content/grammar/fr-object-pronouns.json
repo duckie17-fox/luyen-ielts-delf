@@ -1,0 +1,259 @@
+{
+  "id": "fr-object-pronouns",
+  "lang": "fr",
+  "level": "A2",
+  "title": "Đại từ bổ ngữ: me, te, le, la, les, lui, leur",
+  "summary": "Tránh lặp danh từ bằng đại từ đúng loại và đặt nó đúng chỗ trong câu.",
+  "rules": [
+    {
+      "title": "le, la, l', les: bổ ngữ trực tiếp",
+      "body": "Dùng khi động từ đi thẳng vào danh từ, không có à: voir, connaître, aimer, acheter, inviter, attendre. Chọn theo giống số của danh từ được thay, kể cả đồ vật; tiếng Việt chỉ cần \"nó\" còn tiếng Pháp phải phân biệt.",
+      "examples": [
+        {
+          "text": "Ce film ? Je le connais.",
+          "meaning": "Phim này à? Tôi biết nó."
+        },
+        {
+          "text": "Cette robe ? Je la prends.",
+          "meaning": "Cái váy này à? Tôi lấy nó."
+        },
+        {
+          "text": "Mes clés ? Je les cherche.",
+          "meaning": "Chìa khóa của tôi à? Tôi đang tìm chúng."
+        }
+      ]
+    },
+    {
+      "title": "lui, leur: bổ ngữ gián tiếp",
+      "body": "Dùng khi động từ cần à + người: parler à, téléphoner à, demander à, donner à, répondre à. lui dùng cho cả nam lẫn nữ số ít, leur cho số nhiều.",
+      "examples": [
+        {
+          "text": "Je parle à Marie. Je lui parle.",
+          "meaning": "Tôi nói chuyện với Marie. Tôi nói chuyện với cô ấy."
+        },
+        {
+          "text": "Il téléphone à ses parents. Il leur téléphone.",
+          "meaning": "Anh ấy gọi cho bố mẹ. Anh ấy gọi cho họ."
+        }
+      ]
+    },
+    {
+      "title": "me, te, nous, vous: dùng cho cả hai loại",
+      "body": "Bốn đại từ này không phân biệt trực tiếp hay gián tiếp. Trước nguyên âm hoặc h câm, me và te thành m' và t'; le và la cũng thành l'.",
+      "examples": [
+        {
+          "text": "Elle m'invite.",
+          "meaning": "Cô ấy mời tôi."
+        },
+        {
+          "text": "Je te réponds demain.",
+          "meaning": "Mai tôi trả lời em."
+        }
+      ]
+    },
+    {
+      "title": "Vị trí: ngay trước động từ",
+      "body": "Đại từ đứng trước động từ đã chia, không đứng sau như tiếng Việt và tiếng Anh (trừ mệnh lệnh khẳng định: Prends-le !). Phủ định thì ne đứng trước đại từ; nếu có động từ nguyên thể thì đại từ đứng trước nguyên thể đó.",
+      "examples": [
+        {
+          "text": "Je ne le vois pas.",
+          "meaning": "Tôi không thấy anh ấy."
+        },
+        {
+          "text": "Je vais lui parler.",
+          "meaning": "Tôi sẽ nói chuyện với cô ấy."
+        }
+      ]
+    },
+    {
+      "title": "Với passé composé",
+      "body": "Đại từ đứng trước avoir. Nếu là le, la, les thì phân từ hợp giống số với nó; với lui, leur thì phân từ không đổi.",
+      "examples": [
+        {
+          "text": "Ces photos, je les ai prises hier.",
+          "meaning": "Những tấm ảnh này, tôi chụp hôm qua."
+        },
+        {
+          "text": "Je leur ai écrit.",
+          "meaning": "Tôi đã viết cho họ."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Je vois le.",
+      "right": "Je le vois.",
+      "why": "Đại từ đứng trước động từ, ngược với tiếng Việt \"tôi thấy nó\"."
+    },
+    {
+      "wrong": "Je le téléphone.",
+      "right": "Je lui téléphone.",
+      "why": "Nói téléphoner à quelqu'un nên phải dùng lui."
+    },
+    {
+      "wrong": "Je lui attends.",
+      "right": "Je l'attends.",
+      "why": "attendre đi thẳng với người, không có à, nên dùng le, la."
+    },
+    {
+      "wrong": "Je leurs parle.",
+      "right": "Je leur parle.",
+      "why": "Đại từ leur không bao giờ thêm -s. leurs là tính từ sở hữu, đứng trước danh từ."
+    },
+    {
+      "wrong": "Je le veux acheter.",
+      "right": "Je veux l'acheter.",
+      "why": "Đại từ đứng trước động từ nguyên thể mà nó làm bổ ngữ."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Tu connais Marie ? — Oui, je ___ connais bien.",
+      "options": [
+        "la",
+        "lui",
+        "le",
+        "les"
+      ],
+      "answer": [
+        "la"
+      ],
+      "why": "connaître đi thẳng với người (không có à); Marie là nữ số ít nên dùng la."
+    },
+    {
+      "type": "choice",
+      "prompt": "Ces chaussures sont belles. Je ___ achète.",
+      "options": [
+        "les",
+        "leur",
+        "la"
+      ],
+      "answer": [
+        "les"
+      ],
+      "why": "acheter đi thẳng với đồ vật; chaussures là số nhiều nên dùng les."
+    },
+    {
+      "type": "choice",
+      "prompt": "Mon père habite loin. Je ___ téléphone tous les soirs.",
+      "options": [
+        "le",
+        "lui",
+        "leur"
+      ],
+      "answer": [
+        "lui"
+      ],
+      "why": "téléphoner à + một người nên dùng lui."
+    },
+    {
+      "type": "fill",
+      "prompt": "Où est mon téléphone ? Je ne ___ trouve pas. (một đại từ)",
+      "answer": [
+        "le"
+      ],
+      "why": "trouver đi thẳng với đồ vật; téléphone là giống đực số ít nên dùng le."
+    },
+    {
+      "type": "choice",
+      "prompt": "Tu parles à tes voisins ? — Oui, je ___ parle souvent.",
+      "options": [
+        "les",
+        "leur",
+        "leurs",
+        "lui"
+      ],
+      "answer": [
+        "leur"
+      ],
+      "why": "parler à + nhiều người nên dùng leur, không có -s."
+    },
+    {
+      "type": "fill",
+      "prompt": "J'écris à ma grand-mère. Je ___ envoie une carte postale (bưu thiếp). (một đại từ, thay à ma grand-mère)",
+      "answer": [
+        "lui"
+      ],
+      "why": "envoyer à + một người nên dùng lui, cả với nữ."
+    },
+    {
+      "type": "fill",
+      "prompt": "Tu as mon numéro, alors tu peux ___ téléphoner ce soir. (một đại từ, thay à moi)",
+      "answer": [
+        "me"
+      ],
+      "why": "Ngôi thứ nhất dùng me, đứng trước động từ nguyên thể téléphoner."
+    },
+    {
+      "type": "choice",
+      "prompt": "Paul veut voir ce film. Il va ___ ce soir.",
+      "options": [
+        "le regarder",
+        "regarder le",
+        "lui regarder"
+      ],
+      "answer": [
+        "le regarder"
+      ],
+      "why": "regarder đi thẳng với đồ vật nên dùng le, đặt trước động từ nguyên thể."
+    },
+    {
+      "type": "fix",
+      "prompt": "Je vois le souvent au bureau.",
+      "answer": [
+        "Je le vois souvent au bureau."
+      ],
+      "why": "Đại từ đứng ngay trước động từ đã chia."
+    },
+    {
+      "type": "fix",
+      "prompt": "Paul est sympa. Je lui invite ce soir.",
+      "answer": [
+        "Paul est sympa. Je l'invite ce soir."
+      ],
+      "why": "inviter đi thẳng với người nên dùng le, thành l' trước nguyên âm."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Elle ne donne pas son adresse à ses collègues.",
+      "cue": "Thay à ses collègues bằng một đại từ, giữ nguyên các từ còn lại",
+      "answer": [
+        "Elle ne leur donne pas son adresse."
+      ],
+      "why": "à + nhiều người thay bằng leur; khi phủ định, đại từ nằm giữa ne và động từ."
+    },
+    {
+      "type": "fill",
+      "prompt": "J'ai trouvé tes clés (giống cái, số nhiều). Je les ai ___ (laisser, participe passé) sur la table.",
+      "answer": [
+        "laissées"
+      ],
+      "why": "les đứng trước avoir và thay clés nên phân từ hợp theo giống cái số nhiều: -ées."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "J'aime mes parents et je ___ téléphone chaque semaine.",
+      "options": [
+        "les",
+        "leur",
+        "lui"
+      ],
+      "answer": [
+        "leur"
+      ],
+      "why": "téléphoner à + nhiều người nên dùng leur."
+    },
+    {
+      "type": "fill",
+      "prompt": "Cette veste est jolie. Je vais ___ prendre. (một đại từ)",
+      "answer": [
+        "la"
+      ],
+      "why": "prendre đi thẳng với đồ vật; veste là giống cái số ít nên dùng la, đặt trước nguyên thể."
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": "fr-relatives",
+  "lang": "fr",
+  "level": "A2",
+  "title": "Mệnh đề quan hệ: qui, que, où",
+  "summary": "Nối được hai câu ngắn thành một câu để tả người, vật, nơi chốn.",
+  "rules": [
+    {
+      "title": "qui: làm chủ ngữ",
+      "body": "Dùng qui khi từ được nói tới là người hoặc vật thực hiện động từ phía sau. Mẹo: ngay sau qui là động từ (có thể có ne hoặc đại từ xen giữa).",
+      "examples": [
+        {
+          "text": "J'ai un ami qui parle chinois.",
+          "meaning": "Tôi có một người bạn nói tiếng Trung."
+        },
+        {
+          "text": "C'est un bus qui va à la gare.",
+          "meaning": "Đó là xe buýt đi ra ga."
+        }
+      ]
+    },
+    {
+      "title": "que: làm bổ ngữ",
+      "body": "Dùng que khi từ được nói tới chịu tác động của động từ phía sau. Mẹo: ngay sau que thường là một chủ ngữ mới (je, tu, Paul, mes parents).",
+      "examples": [
+        {
+          "text": "Le livre que je lis est long.",
+          "meaning": "Quyển sách tôi đang đọc dài."
+        },
+        {
+          "text": "C'est un chanteur que mes parents adorent.",
+          "meaning": "Đó là ca sĩ mà bố mẹ tôi rất thích."
+        }
+      ]
+    },
+    {
+      "title": "où: nơi chốn và thời gian",
+      "body": "Dùng où cho nơi việc xảy ra, và cả cho thời điểm: le jour où, l'année où. Tiếng Anh tách where và when, tiếng Pháp dùng chung một từ.",
+      "examples": [
+        {
+          "text": "La ville où j'habite est calme.",
+          "meaning": "Thành phố nơi tôi ở yên tĩnh."
+        },
+        {
+          "text": "Le jour où je suis arrivé, il pleuvait.",
+          "meaning": "Ngày tôi đến, trời mưa."
+        }
+      ]
+    },
+    {
+      "title": "Không chọn theo người hay vật, không được bỏ",
+      "body": "qui dùng cho cả vật, que dùng cho cả người, khác với who và which. Tiếng Anh và tiếng Việt hay bỏ từ nối này, tiếng Pháp luôn phải có.",
+      "examples": [
+        {
+          "text": "La femme que tu vois est ma tante.",
+          "meaning": "Người phụ nữ em thấy là dì tôi."
+        }
+      ]
+    },
+    {
+      "title": "Rút gọn và hợp phân từ",
+      "body": "Trước nguyên âm hoặc h câm, que thành qu', còn qui không bao giờ rút gọn. Với passé composé dùng avoir, phân từ hợp với danh từ đứng trước que.",
+      "examples": [
+        {
+          "text": "C'est le film qu'il préfère.",
+          "meaning": "Đó là phim anh ấy thích nhất."
+        },
+        {
+          "text": "La robe que j'ai achetée est bleue.",
+          "meaning": "Cái váy tôi mua màu xanh."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Le livre je lis est intéressant.",
+      "right": "Le livre que je lis est intéressant.",
+      "why": "Tiếng Việt nói \"quyển sách tôi đọc\" không cần từ nối, tiếng Pháp bắt buộc có que."
+    },
+    {
+      "wrong": "La femme que parle est ma mère.",
+      "right": "La femme qui parle est ma mère.",
+      "why": "Người phụ nữ là chủ ngữ của parle nên dùng qui."
+    },
+    {
+      "wrong": "Les gens qu'habitent ici sont gentils.",
+      "right": "Les gens qui habitent ici sont gentils.",
+      "why": "qui không rút gọn trước nguyên âm."
+    },
+    {
+      "wrong": "La ville que je travaille est loin.",
+      "right": "La ville où je travaille est loin.",
+      "why": "Ý là \"nơi tôi làm việc\" nên dùng où."
+    },
+    {
+      "wrong": "Le jour quand il est parti, j'ai pleuré.",
+      "right": "Le jour où il est parti, j'ai pleuré.",
+      "why": "Sau danh từ chỉ thời gian dùng où, không dịch từ when."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "C'est un ami ___ habite à Marseille.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": [
+        "qui"
+      ],
+      "why": "Người bạn là chủ ngữ của habite, sau chỗ trống là động từ nên dùng qui."
+    },
+    {
+      "type": "choice",
+      "prompt": "Le livre ___ je lis est intéressant.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": [
+        "que"
+      ],
+      "why": "Quyển sách là bổ ngữ của lis, sau chỗ trống là chủ ngữ je nên dùng que."
+    },
+    {
+      "type": "choice",
+      "prompt": "La ville ___ je suis né est petite.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": [
+        "où"
+      ],
+      "why": "Nói về nơi việc xảy ra (sinh ra ở đó) nên dùng où."
+    },
+    {
+      "type": "fill",
+      "prompt": "J'ai une voisine ___ parle trois langues. (qui, que hoặc où)",
+      "answer": [
+        "qui"
+      ],
+      "why": "Người hàng xóm là chủ ngữ của parle nên dùng qui."
+    },
+    {
+      "type": "fill",
+      "prompt": "Le restaurant ___ nous dînons ce soir est italien. (qui, que hoặc où)",
+      "answer": [
+        "où"
+      ],
+      "why": "Ăn tối ở nhà hàng: đây là nơi chốn nên dùng où."
+    },
+    {
+      "type": "choice",
+      "prompt": "C'est une actrice ___ il adore.",
+      "options": [
+        "qu'",
+        "qui",
+        "où"
+      ],
+      "answer": [
+        "qu'"
+      ],
+      "why": "Diễn viên là bổ ngữ của adore nên dùng que, thành qu' trước il."
+    },
+    {
+      "type": "choice",
+      "prompt": "Je me souviens du jour ___ nous avons déménagé (chuyển nhà).",
+      "options": [
+        "où",
+        "qui",
+        "quand"
+      ],
+      "answer": [
+        "où"
+      ],
+      "why": "Sau danh từ chỉ thời gian như le jour thì dùng où, không dùng quand."
+    },
+    {
+      "type": "fill",
+      "prompt": "Les photos ___ tu as prises sont belles. (qui, que hoặc où)",
+      "answer": [
+        "que"
+      ],
+      "why": "Những tấm ảnh là bổ ngữ của as prises, sau chỗ trống là chủ ngữ tu nên dùng que."
+    },
+    {
+      "type": "fill",
+      "prompt": "Comment s'appelle le garçon ___ t'a téléphoné hier ? (qui, que hoặc où)",
+      "answer": [
+        "qui"
+      ],
+      "why": "Cậu bé là chủ ngữ của a téléphoné; t' chỉ là đại từ bổ ngữ xen giữa."
+    },
+    {
+      "type": "fix",
+      "prompt": "Le film que passe ce soir est français.",
+      "answer": [
+        "Le film qui passe ce soir est français."
+      ],
+      "why": "Bộ phim là chủ ngữ của passe (được chiếu) nên dùng qui."
+    },
+    {
+      "type": "fix",
+      "prompt": "C'est le parc que je cours le matin.",
+      "answer": [
+        "C'est le parc où je cours le matin.",
+        "C'est le parc dans lequel je cours le matin.",
+        "C'est dans le parc que je cours le matin.",
+        "C'est au parc que je cours le matin."
+      ],
+      "why": "Chạy ở trong công viên: nơi chốn nên dùng où."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "J'ai acheté une veste. Cette veste est trop grande.",
+      "cue": "Nối thành một câu bằng từ quan hệ, bắt đầu bằng J'ai acheté",
+      "answer": [
+        "J'ai acheté une veste qui est trop grande.",
+        "J'ai acheté une veste, qui est trop grande."
+      ],
+      "why": "Cái áo là chủ ngữ của est nên dùng qui thay cho cette veste."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Les gens ___ travaillent ici sont gentils.",
+      "options": [
+        "qui",
+        "que",
+        "où"
+      ],
+      "answer": [
+        "qui"
+      ],
+      "why": "Les gens là chủ ngữ của travaillent nên dùng qui."
+    },
+    {
+      "type": "fill",
+      "prompt": "Le gâteau ___ tu as fait est délicieux. (qui, que hoặc où)",
+      "answer": [
+        "que"
+      ],
+      "why": "Cái bánh là bổ ngữ của as fait, sau chỗ trống là chủ ngữ tu nên dùng que."
+    }
+  ]
+}

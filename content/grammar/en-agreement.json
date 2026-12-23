@@ -1,0 +1,255 @@
+{
+  "id": "en-agreement",
+  "lang": "en",
+  "level": "B1",
+  "title": "Hòa hợp chủ ngữ và động từ",
+  "summary": "Học xong anh chia đúng động từ cả khi chủ ngữ dài, và không còn lẫn the number of với a number of.",
+  "rules": [
+    {
+      "title": "Chủ ngữ dài: tìm danh từ chính",
+      "body": "Động từ chia theo danh từ chính, không theo danh từ đứng sát nó. Khi soát bài, anh gạch bỏ cụm of..., in..., who... rồi nhìn danh từ còn lại.",
+      "examples": [
+        {
+          "text": "The price of basic goods has risen.",
+          "meaning": "Giá các mặt hàng thiết yếu đã tăng."
+        },
+        {
+          "text": "Workers in the service sector earn less.",
+          "meaning": "Người lao động trong ngành dịch vụ kiếm được ít hơn."
+        }
+      ]
+    },
+    {
+      "title": "The number of và a number of",
+      "body": "The number of là “con số”, động từ số ít. A number of là “một số, nhiều”, động từ số nhiều. Task 1 dùng cụm đầu rất thường xuyên.",
+      "examples": [
+        {
+          "text": "The number of international flights was higher in 2019.",
+          "meaning": "Số chuyến bay quốc tế cao hơn vào năm 2019."
+        },
+        {
+          "text": "A number of flights were delayed.",
+          "meaning": "Một số chuyến bay bị hoãn."
+        }
+      ]
+    },
+    {
+      "title": "One of, everyone, each đi với số ít",
+      "body": "One of + danh từ số nhiều + động từ số ít, vì chỉ nói tới một. Everyone, everybody, nobody và each, every + danh từ cũng đi với động từ số ít.",
+      "examples": [
+        {
+          "text": "One of the main advantages is flexibility.",
+          "meaning": "Một trong những lợi ích chính là sự linh hoạt."
+        },
+        {
+          "text": "Nobody wants to live next to a motorway.",
+          "meaning": "Không ai muốn sống cạnh đường cao tốc."
+        }
+      ]
+    },
+    {
+      "title": "There is hay there are",
+      "body": "Nhìn danh từ đứng sau: số ít hoặc không đếm được thì there is, số nhiều thì there are. Tiếng Việt chỉ có một chữ “có” nên phải tự nhắc mình.",
+      "examples": [
+        {
+          "text": "There is little evidence for this claim.",
+          "meaning": "Có rất ít bằng chứng cho nhận định này."
+        },
+        {
+          "text": "There are several ways to reduce waste.",
+          "meaning": "Có nhiều cách để giảm rác thải."
+        }
+      ]
+    },
+    {
+      "title": "V-ing làm chủ ngữ thì số ít, people thì số nhiều",
+      "body": "Cả một hoạt động bắt đầu bằng V-ing tính là một việc, động từ số ít. Ngược lại, people, children, the police và hai danh từ nối bằng and đi với động từ số nhiều.",
+      "examples": [
+        {
+          "text": "Reading novels improves vocabulary.",
+          "meaning": "Đọc tiểu thuyết giúp tăng vốn từ."
+        },
+        {
+          "text": "Most people in my town know each other.",
+          "meaning": "Hầu hết mọi người ở thị trấn tôi đều biết nhau."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "People in my city spends hours in traffic.",
+      "right": "People in my city spend hours in traffic.",
+      "why": "People là số nhiều. Danh từ city ở sát động từ làm ta chia nhầm."
+    },
+    {
+      "wrong": "One of the main reason is cost.",
+      "right": "One of the main reasons is cost.",
+      "why": "“Một trong những lý do” hàm ý có nhiều lý do, nên reason phải có -s, còn động từ vẫn là is."
+    },
+    {
+      "wrong": "Everyone have the right to education.",
+      "right": "Everyone has the right to education.",
+      "why": "Nghĩa là “mọi người” nên dễ tưởng số nhiều, nhưng everyone luôn đi với động từ số ít."
+    },
+    {
+      "wrong": "There is many ways to save energy.",
+      "right": "There are many ways to save energy.",
+      "why": "Ways số nhiều nên dùng are. Tiếng Việt chỉ có “có”, không phân biệt số ít, số nhiều."
+    },
+    {
+      "wrong": "My sister work in a bank.",
+      "right": "My sister works in a bank.",
+      "why": "Động từ tiếng Việt không đổi theo người nên hay quên -s ở ngôi thứ ba số ít."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "There ___ three main reasons for this trend.",
+      "options": [
+        "is",
+        "are",
+        "has",
+        "have"
+      ],
+      "answer": [
+        "are"
+      ],
+      "why": "Danh từ phía sau là three reasons, số nhiều, nên dùng are. Tiếng Anh dùng there + be để nói “có”, không dùng there has/have."
+    },
+    {
+      "type": "fill",
+      "prompt": "The woman who lives next to my parents ___ (teach, hiện tại đơn) chemistry.",
+      "answer": [
+        "teaches"
+      ],
+      "why": "Danh từ chính là the woman, số ít, nên dùng teaches. My parents nằm trong mệnh đề who..., không quyết định động từ này."
+    },
+    {
+      "type": "fix",
+      "prompt": "There was over fifty people at the meeting.",
+      "answer": [
+        "There were over fifty people at the meeting.",
+        "Over fifty people were at the meeting."
+      ],
+      "why": "Fifty people là số nhiều nên was phải đổi thành were."
+    },
+    {
+      "type": "choice",
+      "prompt": "Everyone in the two villages ___ clean water now.",
+      "options": [
+        "has",
+        "have",
+        "are having"
+      ],
+      "answer": [
+        "has"
+      ],
+      "why": "Everyone đi với động từ số ít nên dùng has. Two villages chỉ nằm trong cụm chỉ nơi chốn, không phải chủ ngữ."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Two of my friends live abroad.",
+      "cue": "Thay Two bằng One",
+      "answer": [
+        "One of my friends lives abroad."
+      ],
+      "why": "One of + danh từ số nhiều + động từ số ít: friends giữ -s, còn live thành lives."
+    },
+    {
+      "type": "fill",
+      "prompt": "The causes of climate change ___ (be, hiện tại đơn) well known.",
+      "answer": [
+        "are"
+      ],
+      "why": "Danh từ chính là causes, số nhiều. Change chỉ nằm trong cụm of nên không dùng is."
+    },
+    {
+      "type": "fix",
+      "prompt": "The students in my class comes from five different countries.",
+      "answer": [
+        "The students in my class come from five different countries."
+      ],
+      "why": "Chủ ngữ là the students, số nhiều, nên dùng come. Danh từ class đứng sát động từ dễ làm anh chia nhầm."
+    },
+    {
+      "type": "choice",
+      "prompt": "The quality of public services ___ a great deal from one region to another.",
+      "options": [
+        "varies",
+        "vary",
+        "are varying",
+        "varying"
+      ],
+      "answer": [
+        "varies"
+      ],
+      "why": "Danh từ chính là quality, số ít, nên dùng varies. Vary và are varying chia nhầm theo services; varying đứng một mình không phải động từ chính."
+    },
+    {
+      "type": "fill",
+      "prompt": "People who work from home often ___ (feel, hiện tại đơn) isolated.",
+      "answer": [
+        "feel"
+      ],
+      "why": "People là số nhiều nên dùng feel, không thêm -s. Home chỉ là một phần của mệnh đề who..."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "It takes time to learn a language.",
+      "cue": "Bắt đầu bằng Learning",
+      "answer": [
+        "Learning a language takes time."
+      ],
+      "why": "Cả cụm Learning a language là một việc nên động từ số ít: takes, không phải take."
+    },
+    {
+      "type": "fix",
+      "prompt": "The number of electric cars have doubled since 2020.",
+      "answer": [
+        "The number of electric cars has doubled since 2020.",
+        "The numbers of electric cars have doubled since 2020."
+      ],
+      "why": "Chủ ngữ là the number, một con số, nên dùng has. Have chia nhầm theo cars."
+    },
+    {
+      "type": "choice",
+      "prompt": "A number of experts ___ the new policy.",
+      "options": [
+        "have criticised",
+        "has criticised",
+        "is criticising",
+        "criticises"
+      ],
+      "answer": [
+        "have criticised"
+      ],
+      "why": "A number of experts nghĩa là nhiều chuyên gia, động từ số nhiều. Ba phương án kia đều chia số ít, chỉ hợp với the number of."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "The number of people who work from home ___ sharply since 2019.",
+      "options": [
+        "has risen",
+        "have risen",
+        "are rising",
+        "rise"
+      ],
+      "answer": [
+        "has risen"
+      ],
+      "why": "Chủ ngữ là the number nên động từ số ít, và since 2019 cần hiện tại hoàn thành. Các phương án kia chia theo people."
+    },
+    {
+      "type": "fill",
+      "prompt": "One of the most common causes of accidents ___ (be, hiện tại đơn) tiredness.",
+      "answer": [
+        "is"
+      ],
+      "why": "Chủ ngữ là one, tức một nguyên nhân, nên dùng is. Causes và accidents là số nhiều nhưng không quyết định động từ."
+    }
+  ]
+}

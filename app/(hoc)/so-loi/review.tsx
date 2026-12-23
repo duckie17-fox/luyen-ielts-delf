@@ -2,12 +2,15 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { categoryName } from "@/lib/writing/feedback";
+import { isRight } from "@/lib/grammar/check";
+import type { Exercise } from "@/lib/grammar/types";
 import { locate, sameAnswer } from "@/lib/writing/text";
-import { ErrorExplanation, type ErrorView } from "../error-card";
+import { AccentInput } from "../accent-input";
+import { ErrorExplanation, errorName, type ErrorView } from "../error-card";
+import { ExerciseForm } from "../exercise-form";
 import { rateError } from "./actions";
 
-export type DueError = ErrorView & { id: number; box: number; sentence: string; lang: string };
+export type DueError = ErrorView & { id: number; box: number; sentence: string; lang: string; exercise: Exercise | null };
 
 export function Review({ due }: { due: DueError[] }) {
   const router = useRouter();
@@ -34,10 +37,15 @@ export function Review({ due }: { due: DueError[] }) {
   if (!card) {
     return <p>Xong {queue.length} lỗi. Lỗi sửa đúng quay lại sau 1, 3, 7, 21 rồi 60 ngày; lỗi sửa sai quay lại ngày mai.</p>;
   }
+  const { exercise } = card;
   const place = locate(card.sentence, card.quote);
   return (
     <div className="section">
-      <p className="muted">Câu {index + 1}/{queue.length} · {categoryName(card.category)}</p>
+      <p className="muted">Câu {index + 1}/{queue.length} · {errorName(card.category)}</p>
+      {exercise ? (
+        <ExerciseForm key={card.id} exercise={exercise} lang={card.lang} locked={result !== null}
+          onAnswer={(given) => void rate(isRight(exercise, given))} />
+      ) : <>
       <p className="review-sentence" lang={card.lang}>
         {place ? (
           <>{card.sentence.slice(0, place.start)}<span className="wrong">{place.quote}</span>{card.sentence.slice(place.end)}</>
@@ -47,20 +55,18 @@ export function Review({ due }: { due: DueError[] }) {
         event.preventDefault();
         if (result === null && answer.trim()) void rate(sameAnswer(answer, card.fix));
       }}>
-        <label>
-          Viết lại phần gạch chân cho đúng
-          <input value={answer} onChange={(e) => setAnswer(e.target.value)} readOnly={result !== null}
-            autoFocus autoComplete="off" autoCapitalize="off" spellCheck={false} lang={card.lang} />
-        </label>
+        <AccentInput label="Viết lại phần gạch chân cho đúng" value={answer} onChange={setAnswer} lang={card.lang}
+          readOnly={result !== null} />
         {result === null && <button className="button">Kiểm tra</button>}
       </form>
+      </>}
       <div role="status" className="section">
         {result !== null && (
           <>
             <p className={result === "wrong" ? "error" : undefined}>
-              {result === "right" ? "Đúng: " : "Đáp án: "}<strong lang={card.lang}>{card.fix || "(bỏ đi)"}</strong>
+              {result === "right" ? "Đúng: " : "Đáp án: "}<strong lang={card.lang}>{(exercise ? exercise.answer[0] : card.fix) || "(bỏ đi)"}</strong>
             </p>
-            <ErrorExplanation detail={card.detail} />
+            <ErrorExplanation detail={exercise ? { why: exercise.why } : card.detail} category={card.category} />
             <div className="toolbar">
               <button className="button" onClick={next}>{index + 1 < queue.length ? "Câu tiếp" : "Kết thúc"}</button>
               {result === "wrong" && (

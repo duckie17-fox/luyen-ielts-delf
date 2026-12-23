@@ -3,13 +3,19 @@
 import { useActionState } from "react";
 import { saveSettings } from "../actions";
 
-export function SettingsForm({ examDate, hours }: { examDate: string; hours: number }) {
+export function SettingsForm({ examDate, registrationDue, hours }: {
+  examDate: string; registrationDue: string; hours: number;
+}) {
   const [state, action, pending] = useActionState(saveSettings, {});
   return (
     <form action={action} className="form">
       <label>
         Ngày thi IELTS dự kiến
         <input name="exam_date" type="date" defaultValue={examDate} />
+      </label>
+      <label>
+        Hạn đăng ký kỳ thi gần nhất, IELTS hoặc DELF
+        <input name="registration_due" type="date" defaultValue={registrationDue} />
       </label>
       <label>
         Số giờ học mỗi tuần

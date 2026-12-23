@@ -1,0 +1,231 @@
+{
+  "id": "l1",
+  "title": "Đề Listening 1",
+  "parts": [
+    {
+      "title": "Hiring a bicycle",
+      "topic": "Thuê xe đạp dài hạn",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "gap",
+          "instruction": "Complete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "limit": 2,
+          "number": true,
+          "title": "Quayside Cycles: long-term hire",
+          "lines": [
+            "**Customer details**",
+            "Name: Nina {1}",
+            "Mobile number: {2}",
+            "Main use: daily journey to the {3}",
+            "**Bicycle**",
+            "Type required: {4}",
+            "Lights and lock: supplied free of charge",
+            "Extra item, at additional cost: a {5}"
+          ]
+        },
+        {
+          "kind": "table",
+          "instruction": "Complete the table below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "limit": 2,
+          "number": true,
+          "title": "Hire arrangements",
+          "head": ["Item", "Details"],
+          "rows": [
+            ["Collection date", "{6}"],
+            ["Collection time", "{7} am"],
+            ["Cost", "£{8} per month, plus a £100 deposit"],
+            ["Documents to bring", "Passport and a recent {9}"],
+            ["One month later", "Free adjustment of the {10}"]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ashcombe Botanic Garden",
+      "topic": "Vườn thực vật mở lại",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "n": 11,
+              "text": "Why did the garden reopen later than planned?",
+              "options": [
+                {"key": "A", "text": "Bad weather had caused serious damage."},
+                {"key": "B", "text": "Something was discovered under the ground."},
+                {"key": "C", "text": "There was not enough money to finish the work."}
+              ]
+            },
+            {
+              "n": 12,
+              "text": "What can people who live in the town now do?",
+              "options": [
+                {"key": "A", "text": "enter without paying on one day of the week"},
+                {"key": "B", "text": "bring a guest without paying extra"},
+                {"key": "C", "text": "return many times after paying once"}
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "multi",
+          "instruction": "Choose TWO letters, A–E. Which TWO activities can visitors take part in this week?",
+          "numbers": [13, 14],
+          "options": [
+            {"key": "A", "text": "a photography class"},
+            {"key": "B", "text": "a tour of an area that used to be closed to visitors"},
+            {"key": "C", "text": "a children's trail"},
+            {"key": "D", "text": "a plant sale"},
+            {"key": "E", "text": "a walk after dark"}
+          ]
+        },
+        {
+          "kind": "map",
+          "instruction": "Label the map below. Write the correct letter, A–H, next to questions 15–20.",
+          "letters": ["A", "B", "C", "D", "E", "F", "G", "H"],
+          "items": [
+            {"n": 15, "text": "café"},
+            {"n": 16, "text": "medicinal garden"},
+            {"n": 17, "text": "Fern House"},
+            {"n": 18, "text": "bee garden"},
+            {"n": 19, "text": "bird hide"},
+            {"n": 20, "text": "play area"}
+          ],
+          "figure": [
+            {"path": [[320, 388], [320, 248]]},
+            {"path": [[320, 310], [50, 310]]},
+            {"path": [[320, 212], [320, 50], [60, 50], [60, 230], [280, 230]]},
+            {"path": [[360, 230], [540, 230], [540, 45]]},
+            {"rect": [280, 212, 80, 36], "text": "Fountain"},
+            {"rect": [350, 340, 110, 40], "text": "Ticket office"},
+            {"rect": [30, 350, 110, 45], "text": "Car park"},
+            {"rect": [395, 105, 110, 60], "text": "Palm House"},
+            {"water": [130, 90, 120, 95], "text": "Lake"},
+            {"label": [320, 406], "text": "Main entrance"},
+            {"key": [100, 270], "text": "A"},
+            {"key": [190, 350], "text": "B"},
+            {"key": [285, 137], "text": "C"},
+            {"key": [95, 137], "text": "D"},
+            {"key": [370, 55], "text": "E"},
+            {"key": [585, 135], "text": "F"},
+            {"key": [405, 275], "text": "G"},
+            {"key": [540, 275], "text": "H"},
+            {"north": [605, 370]}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Designing a survey",
+      "topic": "Thiết kế khảo sát",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "n": 21,
+              "text": "Why did Owen and Leila choose to investigate study spaces?",
+              "options": [
+                {"key": "A", "text": "They had had trouble finding places to work."},
+                {"key": "B", "text": "Nobody at their university had looked at the subject before."},
+                {"key": "C", "text": "Their results might influence a decision."}
+              ]
+            },
+            {
+              "n": 22,
+              "text": "What does Dr Grant criticise about the first draft of the survey?",
+              "options": [
+                {"key": "A", "text": "its length"},
+                {"key": "B", "text": "the order of the questions"},
+                {"key": "C", "text": "the style of the language"}
+              ]
+            },
+            {
+              "n": 23,
+              "text": "What surprised Leila when they tried out the survey?",
+              "options": [
+                {"key": "A", "text": "how much some people chose to write"},
+                {"key": "B", "text": "how many people failed to finish it"},
+                {"key": "C", "text": "how far the answers on paper and on phones differed"}
+              ]
+            },
+            {
+              "n": 24,
+              "text": "How do the students decide to find people for the full survey?",
+              "options": [
+                {"key": "A", "text": "by sending an email to all students"},
+                {"key": "B", "text": "by stopping people outside a building"},
+                {"key": "C", "text": "by going to classes that students have to attend"}
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "multi",
+          "instruction": "Choose TWO letters, A–E. Which TWO pieces of information does Dr Grant tell the students to add to the front page?",
+          "numbers": [25, 26],
+          "options": [
+            {"key": "A", "text": "the time needed to complete the survey"},
+            {"key": "B", "text": "the names of the researchers"},
+            {"key": "C", "text": "how the responses will be stored"},
+            {"key": "D", "text": "the results that the researchers expect"},
+            {"key": "E", "text": "the right to give up part-way through"}
+          ]
+        },
+        {
+          "kind": "match",
+          "instruction": "What was the problem with each of the following questions in the trial survey? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.",
+          "options": [
+            {"key": "A", "text": "It asked about two things at once."},
+            {"key": "B", "text": "It encouraged people to give a particular answer."},
+            {"key": "C", "text": "Its answer choices overlapped."},
+            {"key": "D", "text": "It contained a word that people did not understand."},
+            {"key": "E", "text": "It lacked an answer choice that some people needed."},
+            {"key": "F", "text": "It expected people to remember too much."}
+          ],
+          "items": [
+            {"n": 27, "text": "the question about noise"},
+            {"n": 28, "text": "the question about travel time"},
+            {"n": 29, "text": "the question about group study rooms"},
+            {"n": 30, "text": "the question about opening hours"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The story of linoleum",
+      "topic": "Lịch sử vật liệu lót sàn",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "gap",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "limit": 1,
+          "title": "Linoleum",
+          "lines": [
+            "**Origins**",
+            "An earlier floor covering, floorcloth, consisted of {31} coated with paint.",
+            "Frederick Walton first hoped to use the skin from old paint in place of {32}.",
+            "The name he chose comes from the Latin words for {33} and oil.",
+            "**Production**",
+            "Oil was repeatedly poured over hanging sheets of {34}.",
+            "Powdered {35} was added so that the floor would feel softer underfoot.",
+            "**Business**",
+            "The company made a loss until Walton invested heavily in {36}.",
+            "In 1878, Walton failed in his legal attempt to protect the product's {37}.",
+            "**Other uses**",
+            "Franz Cizek, in Vienna, taught {38} to make prints with linoleum.",
+            "The US Navy removed linoleum from many ships because of concern about {39}.",
+            "**Today**",
+            "Linoleum is often chosen for hospitals because of its effect on {40}."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -77,6 +77,8 @@ test("người khác không đọc, xóa hay ghi hộ được", async () => {
   await as(ME, "insert into public.quiz_attempts (test_id, answers) values ('r1', '{\"1\": \"TRUE\"}')");
   await as(ME, "insert into public.marks (item_id, done) values ('en-01', true)");
   await as(ME, "insert into public.vocab_cards (card_id, box, due_on) values ('en-education-01', 1, '2027-01-01')");
+  await as(ME, "insert into public.practice_results (kind, item_id, correct, total) values ('grammar', 'en-articles', 9, 12)");
+  await as(ME, "insert into public.external_scores (exam, kind, taken_on, listening) values ('ielts', 'mock', '2027-01-01', 7.5)");
   for (const table of Object.keys(EXPORT_TABLES)) {
     expect(await as(OTHER, `select * from public.${table}`)).toEqual([]);
     expect(await as(ME, `select * from public.${table}`)).toHaveLength(1);
@@ -87,6 +89,10 @@ test("người khác không đọc, xóa hay ghi hộ được", async () => {
   await as(OTHER, "delete from public.quiz_attempts");
   await as(OTHER, "update public.marks set done = false");
   await as(OTHER, "update public.vocab_cards set box = 5");
+  await as(OTHER, "delete from public.practice_results");
+  await as(OTHER, "delete from public.external_scores");
+  expect(await as(ME, "select 1 from public.practice_results")).toHaveLength(1);
+  expect(await as(ME, "select 1 from public.external_scores")).toHaveLength(1);
   expect(await as(ME, "select 1 from public.vocab_cards where box = 1")).toHaveLength(1);
   expect(await as(ME, "select 1 from public.quiz_attempts")).toHaveLength(1);
   expect(await as(ME, "select 1 from public.marks where done")).toHaveLength(1);
@@ -159,4 +165,23 @@ test("lượt làm bài không sửa được sau khi nộp", async () => {
   await as(ME, "insert into public.quiz_attempts (test_id, answers) values ('r1', '{}')");
   await expect(as(ME, "update public.quiz_attempts set answers = '{\"1\": \"TRUE\"}'")).rejects.toThrow(/permission denied/);
   await expect(as(ME, "insert into public.quiz_attempts (test_id, answers) values ('r1', '[]')")).rejects.toThrow(/check constraint/);
+});
+
+test("câu ngữ pháp làm sai vào Sổ lỗi một lần, làm sai lại thì đưa về đầu lịch ôn", async () => {
+  const add = () => as(ME, `insert into public.errors (source, position, lang, category, severity, quote, fix, sentence, detail, due_on)
+    values ('en-articles:3', 0, 'en', 'en-articles', 'minor', 'a', 'the', '___ sun', '{"why": "w"}', '2027-01-02')`);
+  await add();
+  await expect(add()).rejects.toThrow(/errors_source_once/);
+  await as(ME, "update public.errors set box = 0, due_on = '2027-01-05' where source = 'en-articles:3'");
+  expect(await as(ME, "select 1 from public.errors where due_on = '2027-01-05'")).toHaveLength(1);
+  await expect(as(OTHER, `insert into public.errors (user_id, source, position, lang, category, severity, quote, fix, sentence, detail, due_on)
+    values ('${ME}', 'en-articles:4', 0, 'en', 'en-articles', 'minor', 'a', 'the', 's', '{}', '2027-01-02')`)).rejects.toThrow(/row-level security/);
+});
+
+test("điểm nhập tay phải đúng thang và có ít nhất một kỹ năng", async () => {
+  const add = (exam: string, reading: number | null) =>
+    as(ME, "insert into public.external_scores (exam, kind, taken_on, reading) values ($1, 'mock', '2027-01-01', $2)", [exam, reading]);
+  await expect(add("ielts", 9.5)).rejects.toThrow(/check constraint/);
+  await expect(add("ielts", null)).rejects.toThrow(/check constraint/);
+  await add("delf-a2", 21.5);
 });

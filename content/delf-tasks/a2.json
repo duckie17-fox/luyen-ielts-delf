@@ -1,0 +1,163 @@
+{
+  "level": "A2",
+  "writing": [
+    {
+      "title": "Exercice 1 : raconter une expérience",
+      "minutes": 25,
+      "minWords": 60,
+      "instruction": "Vous avez passé un week-end à la campagne avec des collègues. Vous écrivez un courriel à une amie française. Vous racontez où vous êtes allé(e), ce que vous avez fait et vous donnez vos impressions. (60 mots minimum)",
+      "help": "Anh vừa đi chơi cuối tuần ở vùng quê cùng đồng nghiệp. Viết email cho một cô bạn người Pháp: đã đi đâu, đã làm gì, cảm thấy thế nào. Tối thiểu 60 từ.",
+      "sample": "Salut Julie,\nLe week-end dernier, je suis allé à Mai Chau avec cinq collègues. Nous avons pris le bus samedi matin et nous avons dormi dans une maison traditionnelle. Le soir, nous avons mangé du poulet grillé et nous avons chanté. Dimanche, nous avons fait du vélo entre les rizières. Il faisait chaud, mais le paysage était magnifique. J'étais fatigué, mais très content ! Et toi, qu'est-ce que tu as fait ce week-end ?\nÀ bientôt,\nMinh",
+      "notes": [
+        "Passé composé kể việc đã làm: “nous avons pris”, “nous avons dormi”. Riêng “aller” đi với “être”: “je suis allé” (nữ viết “allée”).",
+        "Imparfait tả khung cảnh và cảm giác: “il faisait chaud”, “le paysage était magnifique”, “j'étais fatigué”.",
+        "Các mốc thời gian xếp bài theo thứ tự: “le week-end dernier”, “samedi matin”, “le soir”, “dimanche”.",
+        "“Faire du vélo” là đi xe đạp để chơi. Môn thể thao giống đực dùng “du”: faire du vélo, faire du ski."
+      ],
+      "checklist": [
+        "Có lời chào, lời kết và tên người viết.",
+        "Trả lời đủ ba ý: đi đâu, làm gì, cảm nhận ra sao.",
+        "Việc đã làm dùng passé composé, cảnh và cảm giác dùng imparfait.",
+        "Có ít nhất hai mốc thời gian và hai từ nối (et, mais, parce que, ensuite).",
+        "Đủ 60 từ và đã soát dấu, giống, số."
+      ]
+    },
+    {
+      "title": "Exercice 2 : répondre à une invitation",
+      "minutes": 20,
+      "minWords": 60,
+      "instruction": "Vous recevez ce message : « Bonjour ! Samedi prochain, je fais une petite fête dans mon nouvel appartement. Rendez-vous à 19 heures ! Est-ce que tu peux apporter quelque chose à manger ? Bises, Camille ». Vous répondez à Camille. Vous la remerciez, vous vous excusez de ne pas pouvoir venir, vous expliquez pourquoi et vous proposez une autre date. (60 mots minimum)",
+      "help": "Camille mời anh tới tiệc mừng nhà mới tối thứ bảy tuần tới và nhờ mang đồ ăn. Anh viết trả lời: cảm ơn, xin lỗi vì không tới được, nêu lý do, đề nghị một ngày khác. Tối thiểu 60 từ.",
+      "sample": "Bonjour Camille,\nMerci beaucoup pour ton invitation ! Malheureusement, je ne peux pas venir samedi, parce que mes parents arrivent de Hué et je dois aller les chercher à l'aéroport à 20 heures. Je suis vraiment désolé. Est-ce que tu es libre le samedi suivant ? Je peux passer chez toi vers 18 heures et apporter des nems. Comme ça, tu pourras me montrer ton appartement ! Dis-moi si ça te va.\nAmuse-toi bien samedi !\nÀ bientôt,\nMinh",
+      "notes": [
+        "“Merci pour” đi với danh từ: “merci pour ton invitation”. Trước danh từ giống cái bắt đầu bằng nguyên âm dùng “ton”, không dùng “ta”.",
+        "Từ chối lịch sự theo ba bước: “Malheureusement, je ne peux pas…”, “parce que…”, “Je suis vraiment désolé” (nữ viết “désolée”).",
+        "“Aller chercher quelqu'un” là đi đón ai. Đại từ đứng trước “chercher”: “je dois aller les chercher”.",
+        "Camille xưng hô “tu” nên trả lời cũng dùng “tu”, “ton”, “toi” trong cả bài."
+      ],
+      "checklist": [
+        "Có lời chào, lời kết và tên người viết.",
+        "Đủ bốn việc: cảm ơn, xin lỗi, nêu lý do, đề nghị ngày khác.",
+        "Lý do cụ thể: việc gì, với ai, lúc nào.",
+        "Dùng “tu” từ đầu tới cuối, không lẫn “vous”.",
+        "Đủ 60 từ và đã soát dấu, giống, số."
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "title": "Partie 1 : entretien dirigé",
+      "minutes": 2,
+      "instruction": "Vous vous présentez. Vous parlez de vous, de votre famille, de votre travail et de vos goûts. L'examinateur vous pose ensuite quelques questions.",
+      "help": "Phần này không có thời gian chuẩn bị. Anh tự giới thiệu, rồi giám khảo hỏi thêm vài câu đơn giản về bản thân, gia đình, công việc, sở thích.",
+      "prompts": [
+        "Est-ce que vous pouvez vous présenter ?",
+        "Parlez-moi de votre famille.",
+        "Qu'est-ce que vous faites dans la vie ?",
+        "Qu'est-ce que vous aimez faire le week-end ?",
+        "Pourquoi est-ce que vous apprenez le français ?",
+        "Qu'est-ce que vous avez fait hier soir ?"
+      ],
+      "sample": [
+        { "who": "Examinateur", "text": "Bonjour. Est-ce que vous pouvez vous présenter ?" },
+        { "who": "Candidat", "text": "Bonjour. Je m'appelle Minh, j'ai trente-deux ans et je suis vietnamien. J'habite à Hanoï avec ma femme et notre fils. Il a quatre ans. Je travaille dans une entreprise d'informatique." },
+        { "who": "Examinateur", "text": "Qu'est-ce que vous aimez faire le week-end ?" },
+        { "who": "Candidat", "text": "Le samedi, je joue au football avec mes amis. Le dimanche, nous déjeunons chez mes parents, parce que ma mère cuisine très bien !" },
+        { "who": "Examinateur", "text": "Pourquoi est-ce que vous apprenez le français ?" },
+        { "who": "Candidat", "text": "J'apprends le français depuis un an. J'aime cette langue et je voudrais voyager en France l'année prochaine." },
+        { "who": "Examinateur", "text": "Et hier soir, qu'est-ce que vous avez fait ?" },
+        { "who": "Candidat", "text": "Hier soir, j'ai préparé le dîner et j'ai regardé un film avec ma femme. C'était drôle." }
+      ],
+      "notes": [
+        "Quốc tịch và nghề đứng sau “être” không có mạo từ: “je suis vietnamien”, “je suis ingénieur”.",
+        "Việc bắt đầu trong quá khứ và còn tiếp diễn dùng thì hiện tại với “depuis”: “j'apprends le français depuis un an”.",
+        "“Le samedi” là mọi thứ bảy; “samedi” không mạo từ là một thứ bảy cụ thể."
+      ],
+      "checklist": [
+        "Nói được tên, tuổi, nơi ở, gia đình và công việc mà không đọc thuộc.",
+        "Mỗi câu trả lời có thêm một chi tiết hoặc một lý do.",
+        "Trả lời đúng thì của câu hỏi: hỏi quá khứ thì đáp bằng passé composé.",
+        "Dùng “vous” với giám khảo.",
+        "Khi không hiểu, hỏi lại được: “Vous pouvez répéter, s'il vous plaît ?”"
+      ]
+    },
+    {
+      "title": "Partie 2 : monologue suivi",
+      "minutes": 2,
+      "instruction": "Parlez d'un lieu que vous aimez dans votre ville. Où est-ce ? Qu'est-ce que vous y faites ? Pourquoi est-ce que vous aimez ce lieu ? L'examinateur vous pose ensuite une ou deux questions.",
+      "help": "Nói liền khoảng 2 phút về một nơi anh thích trong thành phố: ở đâu, tới đó làm gì, vì sao thích. Sau đó giám khảo hỏi thêm. Khi thi thật, anh bốc thăm chủ đề và có 10 phút chuẩn bị chung cho phần 2 và phần 3.",
+      "prompts": [
+        "Où se trouve ce lieu ?",
+        "Quand et avec qui est-ce que vous y allez ?",
+        "Qu'est-ce que vous y faites ?",
+        "Pourquoi est-ce que vous aimez ce lieu ?",
+        "Racontez un bon souvenir de ce lieu."
+      ],
+      "sample": [
+        { "who": "Candidat", "text": "Je vais vous parler d'un petit parc près de chez moi, à Hanoï. Il est au bord d'un lac, à dix minutes à pied de ma maison." },
+        { "who": "Candidat", "text": "J'y vais trois ou quatre fois par semaine, le matin, avant le travail. D'abord, je cours pendant une demi-heure. Ensuite, je bois un café avec mon voisin. Le week-end, j'y vais avec mon fils. Il fait du vélo et moi, je lis un peu." },
+        { "who": "Candidat", "text": "J'aime ce parc parce qu'il est calme et qu'il y a beaucoup d'arbres. En été, il y fait moins chaud que dans la rue. Et puis, on y rencontre des gens de tous les âges." },
+        { "who": "Candidat", "text": "J'ai un très bon souvenir de ce parc. L'année dernière, nous avons fêté l'anniversaire de mon fils au bord du lac. Il y avait des ballons et un grand gâteau. Tout le monde était content !" },
+        { "who": "Examinateur", "text": "Qu'est-ce qu'on pourrait améliorer dans ce parc ?" },
+        { "who": "Candidat", "text": "À mon avis, il n'y a pas assez de bancs. Le dimanche, il y a beaucoup de monde et on ne trouve pas de place." }
+      ],
+      "notes": [
+        "“Y” thay cho nơi chốn vừa nhắc tới và đứng trước động từ: “j'y vais”, “il y fait moins chaud”.",
+        "Mở bài gọn bằng “Je vais vous parler de…”, rồi dùng “d'abord”, “ensuite”, “et puis” để nối ý.",
+        "So sánh: “moins chaud que”, “plus calme que”. Nêu ý kiến: “à mon avis”.",
+        "Kể kỷ niệm: việc xảy ra dùng passé composé (“nous avons fêté”), khung cảnh dùng imparfait (“il y avait”, “était”)."
+      ],
+      "checklist": [
+        "Có câu mở đầu nói rõ chủ đề.",
+        "Trả lời đủ: ở đâu, làm gì, vì sao thích.",
+        "Có một kỷ niệm kể bằng thì quá khứ.",
+        "Nói được khoảng một phút rưỡi mà không đọc giấy nháp.",
+        "Có từ nối giữa các ý, không chỉ liệt kê câu rời."
+      ]
+    },
+    {
+      "title": "Partie 3 : exercice en interaction",
+      "minutes": 4,
+      "instruction": "Vous êtes en France et vous voulez faire du sport. Vous allez dans un club de sport pour demander des informations : activités, horaires, prix, documents nécessaires. Puis vous choisissez une activité et vous vous inscrivez. L'examinateur joue le rôle de l'employé.",
+      "help": "Đóng vai: anh ở Pháp, tới một câu lạc bộ thể thao hỏi về các môn, giờ giấc, giá, giấy tờ cần có, rồi chọn một môn và đăng ký. Giám khảo đóng vai nhân viên. Anh phải chủ động hỏi, không chỉ trả lời.",
+      "prompts": [
+        "Quelles activités ?",
+        "Jours et horaires ?",
+        "Prix ? Réduction ?",
+        "Documents à apporter ?",
+        "Cours d'essai ?",
+        "Choix et inscription"
+      ],
+      "sample": [
+        { "who": "Candidat", "text": "Bonjour monsieur. Je voudrais faire du sport et j'ai quelques questions, s'il vous plaît." },
+        { "who": "Examinateur", "text": "Bonjour ! Bien sûr. Quel sport est-ce que vous aimez ?" },
+        { "who": "Candidat", "text": "J'aime la natation et le badminton. Quelles activités est-ce que vous proposez ?" },
+        { "who": "Examinateur", "text": "Nous n'avons pas de piscine, mais il y a un cours de badminton le mardi et le jeudi." },
+        { "who": "Candidat", "text": "Très bien. C'est à quelle heure ?" },
+        { "who": "Examinateur", "text": "Le mardi à dix-huit heures et le jeudi à vingt heures." },
+        { "who": "Candidat", "text": "Le mardi, ce n'est pas possible, parce que je finis le travail à dix-neuf heures. Je préfère le jeudi. Ça coûte combien ?" },
+        { "who": "Examinateur", "text": "C'est trente euros par mois." },
+        { "who": "Candidat", "text": "D'accord. Est-ce que je peux essayer un cours avant de payer ?" },
+        { "who": "Examinateur", "text": "Oui, le premier cours est gratuit." },
+        { "who": "Candidat", "text": "Parfait ! Et qu'est-ce que je dois apporter ?" },
+        { "who": "Examinateur", "text": "Une pièce d'identité et des chaussures de sport propres." },
+        { "who": "Candidat", "text": "Alors, je voudrais m'inscrire au cours du jeudi, s'il vous plaît. Je m'appelle Minh Tran." },
+        { "who": "Examinateur", "text": "C'est noté. À jeudi !" },
+        { "who": "Candidat", "text": "Merci beaucoup, monsieur. Bonne journée et à jeudi !" }
+      ],
+      "notes": [
+        "Mở lời lịch sự bằng “Je voudrais…” và “s'il vous plaît”, luôn dùng “vous” với nhân viên.",
+        "Hỏi thông tin: “C'est à quelle heure ?”, “Ça coûte combien ?”, “Qu'est-ce que je dois apporter ?”.",
+        "“Avant de” đi với động từ nguyên mẫu: “avant de payer”.",
+        "Từ chối một phương án thì nêu lý do rồi đưa ra lựa chọn khác: “ce n'est pas possible, parce que… Je préfère…”."
+      ],
+      "checklist": [
+        "Có chào, cảm ơn và tạm biệt.",
+        "Đặt ít nhất bốn câu hỏi về bốn việc khác nhau.",
+        "Phản ứng với câu trả lời (d'accord, très bien, parfait), không đọc một mạch danh sách câu hỏi.",
+        "Có nói lý do khi chọn hoặc từ chối.",
+        "Kết thúc bằng một quyết định rõ ràng."
+      ]
+    }
+  ]
+}

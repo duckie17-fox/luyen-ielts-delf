@@ -1,0 +1,245 @@
+{
+  "id": "en-perfect-past",
+  "lang": "en",
+  "level": "B2",
+  "title": "Hiện tại hoàn thành, quá khứ đơn, quá khứ hoàn thành",
+  "summary": "Học xong anh chọn đúng thì khi kể trải nghiệm trong Speaking và khi tả số liệu trong Task 1.",
+  "rules": [
+    {
+      "title": "Quá khứ đơn: thời điểm đã khép lại",
+      "body": "Dùng khi có mốc đã kết thúc: in 2010, last year, two weeks ago, between 1990 and 2000. Biểu đồ Task 1 chỉ có các năm đã qua thì gần như cả bài dùng quá khứ đơn.",
+      "examples": [
+        {
+          "text": "Car sales peaked in 2007.",
+          "meaning": "Doanh số ô tô đạt đỉnh vào năm 2007."
+        },
+        {
+          "text": "I started learning the guitar three years ago.",
+          "meaning": "Tôi bắt đầu học guitar cách đây ba năm."
+        }
+      ]
+    },
+    {
+      "title": "Hiện tại hoàn thành: nối quá khứ với bây giờ",
+      "body": "Dùng khi việc kéo dài tới hiện tại hoặc kết quả còn quan trọng, không nêu lúc xảy ra. Dấu hiệu: since, so far, over the past ten years, already, never, this is the first time.",
+      "examples": [
+        {
+          "text": "Working hours have fallen over the past ten years.",
+          "meaning": "Giờ làm việc đã giảm trong mười năm qua."
+        },
+        {
+          "text": "I have been to Da Nang twice.",
+          "meaning": "Tôi đã đến Đà Nẵng hai lần."
+        }
+      ]
+    },
+    {
+      "title": "Quá khứ hoàn thành: xảy ra trước một mốc quá khứ",
+      "body": "Dùng had + V3 khi đang kể ở quá khứ mà cần lùi lại thêm một bước. Trong Task 1, hay gặp nhất với by + năm đã qua. Nếu chỉ kể lần lượt việc này rồi việc kia thì quá khứ đơn là đủ.",
+      "examples": [
+        {
+          "text": "By 1980, the population had doubled.",
+          "meaning": "Đến năm 1980, dân số đã tăng gấp đôi."
+        },
+        {
+          "text": "The meeting had finished before I got there.",
+          "meaning": "Cuộc họp đã kết thúc trước khi tôi đến."
+        }
+      ]
+    },
+    {
+      "title": "Chọn thì cho Task 1 bằng cách nhìn mốc thời gian",
+      "body": "Năm đã qua: quá khứ đơn. Từ một năm tới nay: hiện tại hoàn thành với since. Năm tương lai: is expected to hoặc is projected to. Không kể số liệu năm cũ bằng hiện tại đơn.",
+      "examples": [
+        {
+          "text": "In 1995, only 10% of homes had a computer.",
+          "meaning": "Năm 1995, chỉ 10% hộ gia đình có máy tính."
+        },
+        {
+          "text": "The figure is expected to reach 80% by 2050.",
+          "meaning": "Con số này dự kiến đạt 80% vào năm 2050."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I have visited Japan last year.",
+      "right": "I visited Japan last year.",
+      "why": "Last year đã khép lại nên dùng quá khứ đơn. Chữ “đã” trong tiếng Việt dùng cho cả hai thì nên dễ lẫn."
+    },
+    {
+      "wrong": "She lives here since 2018.",
+      "right": "She has lived here since 2018.",
+      "why": "Tiếng Việt nói “sống ở đây từ 2018”, không đổi động từ. Tiếng Anh đi với since thì cần hiện tại hoàn thành."
+    },
+    {
+      "wrong": "In 2005, the figure has increased to 30%.",
+      "right": "In 2005, the figure increased to 30%.",
+      "why": "In 2005 là mốc đã xong. Hiện tại hoàn thành không đi với một năm cụ thể đã qua."
+    },
+    {
+      "wrong": "I already finish my homework.",
+      "right": "I have already finished my homework.",
+      "why": "“Đã... rồi” trong tiếng Việt không làm động từ thay đổi, còn tiếng Anh cần have + V3."
+    },
+    {
+      "wrong": "In 2000, 40% of families own a car.",
+      "right": "In 2000, 40% of families owned a car.",
+      "why": "Năm 2000 đã qua nên động từ phải ở quá khứ, dù tiếng Việt vẫn nói “sở hữu”."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "fill",
+      "prompt": "My parents ___ (move) to this town in 1998.",
+      "answer": [
+        "moved"
+      ],
+      "why": "In 1998 là mốc đã khép lại nên dùng quá khứ đơn. Have moved không đi được với một năm cụ thể đã qua."
+    },
+    {
+      "type": "choice",
+      "prompt": "The number of smartphone users ___ steadily since 2010.",
+      "options": [
+        "has grown",
+        "grew",
+        "grows",
+        "grow"
+      ],
+      "answer": [
+        "has grown"
+      ],
+      "why": "Since 2010 nối từ năm đó tới bây giờ nên dùng hiện tại hoàn thành. Quá khứ đơn và hiện tại đơn đều không diễn tả được khoảng này."
+    },
+    {
+      "type": "fix",
+      "prompt": "I have met my wife at a conference in 2016.",
+      "answer": [
+        "I met my wife at a conference in 2016."
+      ],
+      "why": "In 2016 đã khép lại nên dùng quá khứ đơn met, không dùng have met."
+    },
+    {
+      "type": "choice",
+      "prompt": "Between 1990 and 2000, coal production ___ by half.",
+      "options": [
+        "fell",
+        "has fallen",
+        "falls",
+        "is falling"
+      ],
+      "answer": [
+        "fell"
+      ],
+      "why": "Khoảng 1990–2000 đã kết thúc nên dùng quá khứ đơn. Has fallen kéo tới hiện tại; falls và is falling là thì hiện tại, không hợp số liệu cũ."
+    },
+    {
+      "type": "fill",
+      "prompt": "We ___ (not / hear) from him since last summer.",
+      "answer": [
+        "have not heard",
+        "haven't heard"
+      ],
+      "why": "Since last summer nghĩa là từ đó tới giờ nên dùng hiện tại hoàn thành. Did not hear không đi với since theo nghĩa này."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "He started working here in 2018 and still works here.",
+      "cue": "Bắt đầu bằng He has, dùng động từ work và since",
+      "answer": [
+        "He has worked here since 2018.",
+        "He has been working here since 2018."
+      ],
+      "why": "Việc bắt đầu năm 2018 và còn tiếp diễn nên dùng has worked hoặc has been working, đi với since + mốc bắt đầu."
+    },
+    {
+      "type": "choice",
+      "prompt": "This is the first time I ___ alone.",
+      "options": [
+        "have travelled",
+        "travelled",
+        "travel",
+        "had travelled"
+      ],
+      "answer": [
+        "have travelled"
+      ],
+      "why": "Sau This is the first time dùng hiện tại hoàn thành, vì tính từ trước tới nay. Had travelled chỉ đi với That was the first time."
+    },
+    {
+      "type": "fix",
+      "prompt": "The proportion of smokers declines since the 1980s.",
+      "answer": [
+        "The proportion of smokers has declined since the 1980s.",
+        "The proportion of smokers has been declining since the 1980s."
+      ],
+      "why": "Since the 1980s kéo tới hiện tại nên cần hiện tại hoàn thành. Hiện tại đơn declines không đi với since."
+    },
+    {
+      "type": "fill",
+      "prompt": "When we reached the station, the train ___ (already / leave), so we had to wait an hour.",
+      "answer": [
+        "had already left",
+        "had left already"
+      ],
+      "why": "Tàu đi trước lúc ta tới, tức trước một mốc quá khứ, nên dùng had left. Has left chỉ dùng khi mốc là bây giờ."
+    },
+    {
+      "type": "choice",
+      "prompt": "By 2015, annual sales ___ £3 million, up from £1 million in 2005.",
+      "options": [
+        "had reached",
+        "have reached",
+        "reach"
+      ],
+      "answer": [
+        "had reached"
+      ],
+      "why": "By + năm đã qua: tính tới mốc đó thì việc đã xong, nên dùng quá khứ hoàn thành. Have reached cần mốc hiện tại, reach là hiện tại đơn."
+    },
+    {
+      "type": "fix",
+      "prompt": "She was nervous because she never spoke in public before.",
+      "answer": [
+        "She was nervous because she had never spoken in public before.",
+        "She was nervous because she'd never spoken in public before."
+      ],
+      "why": "Mốc là lúc cô ấy lo lắng, còn việc chưa từng nói là trước mốc đó, nên dùng had never spoken."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "The guests left, and then we cleaned the room.",
+      "cue": "Bắt đầu bằng After the guests had",
+      "answer": [
+        "After the guests had left, we cleaned the room.",
+        "After the guests had left we cleaned the room."
+      ],
+      "why": "Khách rời đi trước nên dùng had left, việc sau dùng quá khứ đơn cleaned. Không dùng had cho cả hai việc."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "In 2008, the unemployment rate ___ to 9%.",
+      "options": [
+        "rose",
+        "has risen",
+        "rises",
+        "is rising"
+      ],
+      "answer": [
+        "rose"
+      ],
+      "why": "In 2008 đã khép lại nên dùng quá khứ đơn. Has risen không đi với một năm đã qua, hai phương án còn lại là thì hiện tại."
+    },
+    {
+      "type": "fill",
+      "prompt": "Online shopping ___ (become) far more popular since 2015.",
+      "answer": [
+        "has become"
+      ],
+      "why": "Since 2015 kéo tới hiện tại nên dùng hiện tại hoàn thành. Became chỉ dùng khi mốc đã khép lại, ví dụ in 2015."
+    }
+  ]
+}

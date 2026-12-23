@@ -1,0 +1,784 @@
+{
+  "sets": [
+    {
+      "id": "s01",
+      "topic": "Người: ai đó giải thích rất dễ hiểu",
+      "part1": [
+        {
+          "topic": "Work",
+          "questions": [
+            "What do you do for a living?",
+            "What part of your working day do you enjoy most?",
+            "Do you prefer working alone or with other people?",
+            "Would you like to do a different kind of job in the future?"
+          ]
+        },
+        {
+          "topic": "Learning new things",
+          "questions": [
+            "What was the last new thing you learnt to do?",
+            "Do you prefer learning from videos or from a person?",
+            "Were you a curious child?",
+            "Is there a skill you wish you had learnt earlier?"
+          ]
+        }
+      ],
+      "part2": {
+        "card": "Describe a person who is good at explaining things.",
+        "points": [
+          "who this person is",
+          "how you know this person",
+          "what kinds of things they explain",
+          "and explain why you think they are so good at it"
+        ],
+        "followUps": [
+          "Do you often ask this person for help?",
+          "Are you good at explaining things yourself?"
+        ],
+        "ideas": [
+          "Kể một đồng nghiệp từng gỡ rối cho anh đúng một việc cụ thể, và tả rõ họ đã giải thích bằng cách nào.",
+          "Kể một thầy cô cũ có thói quen lấy chuyện đời thường làm ví dụ, rồi so với một người giỏi nhưng giảng khó hiểu.",
+          "Kể một đứa trẻ hay một người bạn dạy anh trò chơi hoặc ứng dụng mới, để làm nổi bật rằng giải thích hay không cần nhiều tuổi."
+        ],
+        "phrases": [
+          {
+            "text": "the one I'd turn to",
+            "meaning": "người tôi thường tìm đến khi cần giúp"
+          },
+          {
+            "text": "it clicked",
+            "meaning": "tự nhiên vỡ ra, hiểu ra"
+          },
+          {
+            "text": "let's be honest",
+            "meaning": "nói thật với nhau nhé"
+          },
+          {
+            "text": "for someone else's sake",
+            "meaning": "vì người khác, chứ không vì mình"
+          },
+          {
+            "text": "rub off on someone",
+            "meaning": "(thói quen, tính cách) lây sang ai"
+          }
+        ],
+        "sample": "I'd like to talk about an older colleague of mine called Hanh. We sat at neighbouring desks for about two years, and whenever something made no sense to me, she was the one I'd turn to.\n\nWhat made her so good was that she never started with the rules. She started with a picture. I remember one afternoon I was completely lost in a budget spreadsheet, a dozen tabs all feeding into each other, and I'd been pretending for days that I understood it. She just took a piece of paper and drew a row of water tanks with pipes between them. This tank fills that one, and if this pipe's blocked, everything after it dries up. That was it. Ten minutes, and the whole thing clicked.\n\nThe other thing is, she never asked, \"Do you understand?\", because, let's be honest, everyone says yes to that. She'd say, \"OK, now you explain it to me,\" and that's when you'd find out which bits you hadn't really grasped.\n\nI suppose I admire her because she never made me feel slow. A lot of clever people explain things to show how much they know, whereas she did it purely for the other person's sake. And it's rubbed off on me, actually. These days, when someone new joins the team and looks a bit lost, I push the laptop to one side and reach for a pen."
+      },
+      "part3": {
+        "questions": [
+          "What kinds of jobs require people to explain things clearly?",
+          "Why do some experts find it hard to talk to people outside their field?",
+          "Do you think people understand things better by listening or by doing?",
+          "Is a teacher's personality as important as their knowledge?",
+          "Now that information is so easy to find, will people still need others to explain things to them?"
+        ],
+        "tips": [
+          "Câu 2 nên trả lời bằng nguyên nhân rồi ví dụ: chuyên gia quên mất cảm giác chưa biết gì, chẳng hạn bác sĩ dùng thuật ngữ với bệnh nhân. Sau đó thêm mặt khác, như “Having said that, some scientists are brilliant at it”.",
+          "Câu 5 hỏi về tương lai, nên tách “finding information” khỏi “making sense of it”: nhượng bộ rằng tra cứu đã rất dễ, rồi lập luận rằng người giỏi giải thích nhìn ra được người nghe đang vướng ở đâu."
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "topic": "Nơi chốn: một chỗ yên tĩnh để nghỉ ngơi",
+      "part1": [
+        {
+          "topic": "Your local area",
+          "questions": [
+            "Do you like the area where you live?",
+            "What do people in your area do in the evenings?",
+            "Has your neighbourhood changed much in recent years?",
+            "Is there anything you'd like to improve about it?"
+          ]
+        },
+        {
+          "topic": "Noise",
+          "questions": [
+            "Is it noisy where you live?",
+            "Can you concentrate when there is noise around you?",
+            "Are there any sounds you particularly like?",
+            "What do you do when your neighbours are too loud?"
+          ]
+        }
+      ],
+      "part2": {
+        "card": "Describe a place where you go to relax.",
+        "points": [
+          "where this place is",
+          "how you found out about it",
+          "what you usually do there",
+          "and explain why it helps you to relax"
+        ],
+        "followUps": [
+          "Do you usually go there alone?",
+          "Have you ever recommended it to anyone?"
+        ],
+        "ideas": [
+          "Kể một quán nhỏ trong hẻm, tập trung vào sự đối lập giữa bên trong và con đường ồn ào bên ngoài.",
+          "Kể một công viên hay bờ hồ gần nhà, tả nơi đó theo giờ trong ngày và những người quen mặt ở đó.",
+          "Kể một góc ngay trong nhà như ban công hay căn bếp, và nói vì sao anh không cần đi xa mới nghỉ được."
+        ],
+        "phrases": [
+          {
+            "text": "switch off",
+            "meaning": "tạm quên hết việc để nghỉ"
+          },
+          {
+            "text": "kill time",
+            "meaning": "giết thời gian"
+          },
+          {
+            "text": "lose track of time",
+            "meaning": "mải quá quên cả giờ"
+          },
+          {
+            "text": "I'd rather keep it to myself",
+            "meaning": "tôi thích giữ cho riêng mình hơn"
+          },
+          {
+            "text": "a stone's throw from",
+            "meaning": "ngay sát, cách vài bước chân"
+          }
+        ],
+        "sample": "When I need to switch off, I go to a little café about ten minutes from my flat. You'd never find it by accident, because it's down an alley so narrow that two motorbikes can barely pass.\n\nUpstairs there's a balcony with four or five tables, and it looks straight into the top of an old mango tree. That's my spot. The owner plays music, but quietly, and for some reason nobody ever takes work calls there. There isn't a sign or anything. People just don't.\n\nI found it when I was killing time one day, because I'd turned up far too early to meet a friend. I lost track of time completely and ended up being late. Now I go most Sunday mornings, before it gets too hot. I order an iced coffee, put my phone face down and, well, do very little. Sometimes I read a few pages, sometimes I just watch the woman opposite watering her plants.\n\nI think it's the contrast that does it. It's only a stone's throw from the main road, which is all horns and engines, so stepping onto that balcony feels as if somebody's turned the volume down. I spend most of my week reacting to messages, and it's about the only place where I don't feel I ought to be doing something. I've been tempted to post photos of it, but to be honest, I'd rather keep it to myself."
+      },
+      "part3": {
+        "questions": [
+          "What kinds of places do people in your country go to when they want to relax?",
+          "Why do some people find it difficult to do nothing?",
+          "Do younger and older people have different ideas about relaxation?",
+          "Should city councils spend more money on parks, even when housing is in short supply?",
+          "Some people say that cities are bad for our mental health. To what extent do you agree?"
+        ],
+        "tips": [
+          "Câu 3 cần so sánh hai vế rõ ràng, ví dụ “Older people tend to…, whereas people in their twenties are more likely to…”, rồi kết bằng một điểm chung như cả hai đều muốn gặp bạn bè.",
+          "Câu 4 có sẵn hai mặt đối lập: nhượng bộ trước bằng “Housing obviously has to come first for people who don't have any”, sau đó nói vì sao một công viên nhỏ trong khu đông dân vẫn đáng tiền."
+        ]
+      }
+    },
+    {
+      "id": "s03",
+      "topic": "Đồ vật: món đồ dùng đã lâu",
+      "part1": [
+        {
+          "topic": "Clothes",
+          "questions": [
+            "What do you usually wear to work?",
+            "Do you prefer comfortable clothes or smart ones?",
+            "Have you ever bought something and never worn it?",
+            "Did you care about clothes when you were a teenager?"
+          ]
+        },
+        {
+          "topic": "Tidying up",
+          "questions": [
+            "Are you a tidy person?",
+            "Which room in your home is the hardest to keep tidy?",
+            "Did you have to tidy your room as a child?",
+            "How do you decide what to throw away?"
+          ]
+        }
+      ],
+      "part2": {
+        "card": "Describe something you own that you have kept for a long time.",
+        "points": [
+          "what it is",
+          "how you got it",
+          "what you use it for",
+          "and explain why you have kept it for so long"
+        ],
+        "followUps": [
+          "Would you be upset if you lost it?",
+          "Do you find it easy to throw things away?"
+        ],
+        "ideas": [
+          "Kể một món đồ thường ngày đã cũ sờn, mỗi vết xước gắn với một chuyện nhỏ.",
+          "Kể một món người khác tặng hoặc để lại, giá trị nằm ở người đó chứ không ở món đồ.",
+          "Kể một món đồ dùng rất bền như chiếc xe đạp hay nồi cơm điện, và nói về thói quen sửa thay vì mua mới."
+        ],
+        "phrases": [
+          {
+            "text": "it's seen better days",
+            "meaning": "nó đã cũ, xuống cấp nhiều rồi"
+          },
+          {
+            "text": "hang on to something",
+            "meaning": "giữ lại, không nỡ bỏ"
+          },
+          {
+            "text": "if I'm honest",
+            "meaning": "nếu nói thật lòng"
+          },
+          {
+            "text": "have a story behind it",
+            "meaning": "có câu chuyện đằng sau"
+          },
+          {
+            "text": "I'd be gutted if…",
+            "meaning": "tôi sẽ buồn, tiếc lắm nếu… (thân mật)"
+          }
+        ],
+        "sample": "I'm going to talk about my rucksack, which probably isn't the most glamorous choice. It's a plain grey canvas one, and I've had it for, what, ten years now.\n\nI bought it from a market stall just before my first trip on my own. I haggled over it for ages and felt very pleased with myself, until I saw exactly the same one at the next stall for even less. It was only meant to last that one trip, but it's been everywhere with me since: to work, up mountains, under countless bus seats.\n\nBy now it's definitely seen better days. One strap has been sewn back on twice, there's a paper clip where the zip pull used to be, and there's a coffee stain I've simply given up on. A couple of years ago some friends clubbed together and bought me a smart leather one. It's lovely, and it's still in its box.\n\nSo why do I hang on to the old one? Partly it's practical, because I know every pocket and can find my keys in the dark. But mostly it's sentimental, if I'm honest. Every mark on it has a story behind it, and when I'm packing, I still get a little flicker of that first trip, being nervous and excited at the same time. I'd be gutted if I lost it, even though nobody in their right mind would steal it."
+      },
+      "part3": {
+        "questions": [
+          "What kinds of things do people often keep for many years?",
+          "Why do people throw away things that could still be repaired?",
+          "Are older people more attached to their possessions than younger people?",
+          "Who should be responsible for reducing waste, companies or customers?",
+          "Do you think people would be happier if they owned less?"
+        ],
+        "tips": [
+          "Câu 4 đừng chọn ngay một bên: nói phần của khách hàng trước, rồi chuyển bằng “but customers can only choose from what's on the shelf” để lập luận công ty thiết kế đồ khó sửa phải chịu phần lớn hơn.",
+          "Câu 5 nên giới hạn phạm vi câu trả lời bằng “up to a point”: bớt đồ giúp người đã đủ đầy thấy nhẹ đầu, nhưng với người còn thiếu thốn thì có thêm đồ mới dễ chịu hơn."
+        ]
+      }
+    },
+    {
+      "id": "s04",
+      "topic": "Sự kiện: vui hơn mong đợi",
+      "part1": [
+        {
+          "topic": "Weekends",
+          "questions": [
+            "What do you usually do at the weekend?",
+            "Do you prefer busy weekends or quiet ones?",
+            "What did you do last weekend?",
+            "Do you ever work at the weekend?"
+          ]
+        },
+        {
+          "topic": "Taking photos",
+          "questions": [
+            "Do you take a lot of photos?",
+            "What do you usually take photos of?",
+            "Do you like being in photos yourself?",
+            "Do you ever print your photos?"
+          ]
+        }
+      ],
+      "part2": {
+        "card": "Describe an event you enjoyed more than you had expected.",
+        "points": [
+          "what the event was",
+          "where and when it took place",
+          "what happened there",
+          "and explain why you enjoyed it more than you had expected"
+        ],
+        "followUps": [
+          "Would you go to a similar event again?",
+          "Did your friends or family enjoy it as well?"
+        ],
+        "ideas": [
+          "Kể một lễ hội ở khu phố mà anh chỉ định ghé qua, rồi một sự cố nhỏ làm mọi người gần nhau hơn.",
+          "Kể một buổi hòa nhạc hay triển lãm anh đi vì bạn rủ, về thể loại vốn không thích, và khoảnh khắc làm anh đổi ý.",
+          "Kể một sự kiện của công ty tưởng là chán, nhưng ở đó anh biết thêm một mặt khác của đồng nghiệp."
+        ],
+        "phrases": [
+          {
+            "text": "show my face",
+            "meaning": "ghé qua cho có mặt"
+          },
+          {
+            "text": "slip away",
+            "meaning": "lặng lẽ về trước"
+          },
+          {
+            "text": "turn out to be",
+            "meaning": "hóa ra là"
+          },
+          {
+            "text": "pitch in",
+            "meaning": "xắn tay vào làm cùng"
+          },
+          {
+            "text": "my expectations were low",
+            "meaning": "tôi vốn không trông đợi gì nhiều"
+          }
+        ],
+        "sample": "I'd like to tell you about a Mid-Autumn Festival evening in my neighbourhood a couple of years ago. If you don't know it, it's mainly for children, with lanterns, lion dances and far too many mooncakes.\n\nTo be honest, I only went because a neighbour had asked me to help carry some tables. My plan was to show my face for ten minutes and then slip away. But about half an hour in, there was a power cut, and the whole street went dark. You'd think that would've ruined everything. Instead, the kids held up their lanterns, somebody lit candles, and a man I'd only ever nodded to in the lift turned out to be a brilliant drummer. So the lion dance went ahead without any speakers, just this one drum.\n\nI ended up staying until almost eleven, sitting on a plastic stool and sharing mooncakes with people whose names I'd never bothered to learn.\n\nWhy did I enjoy it so much? Well, my expectations were low, which always helps, but it was more than that. When everything's perfectly organised, you just sit and watch. When something goes slightly wrong, everybody has to pitch in, and suddenly it's your event as well. And it's had a lasting effect, too. I know most of my neighbours by name now, and I can't say that about anywhere else I've lived."
+      },
+      "part3": {
+        "questions": [
+          "What kinds of events bring people in a neighbourhood together?",
+          "Why do some people avoid large social events?",
+          "Have traditional festivals in your country changed compared with the past?",
+          "Is it a problem when festivals become very commercial?",
+          "Do you think online events could ever replace meeting in person?"
+        ],
+        "tips": [
+          "Câu 3 cần đối chiếu hai thời điểm bằng thì rõ ràng: “People used to make their own lanterns; now most of them are bought”, rồi nói điều gì vẫn giữ nguyên, như dịp để cả nhà về với nhau.",
+          "Câu 4 nên nhượng bộ rằng tiền tài trợ giúp lễ hội tồn tại, sau đó đặt ranh giới cụ thể: “It becomes a problem when people remember the adverts better than the meaning”."
+        ]
+      }
+    },
+    {
+      "id": "s05",
+      "topic": "Trải nghiệm: chuyến đi không như kế hoạch",
+      "part1": [
+        {
+          "topic": "Public transport",
+          "questions": [
+            "How do you usually get around your city?",
+            "Do you often use public transport?",
+            "What do you do during long journeys?",
+            "What would make you use buses or trains more often?"
+          ]
+        },
+        {
+          "topic": "Weather",
+          "questions": [
+            "What's the weather usually like where you live?",
+            "Do you prefer hot weather or cool weather?",
+            "Does the weather affect your mood?",
+            "Have you ever had to cancel something because of the weather?"
+          ]
+        }
+      ],
+      "part2": {
+        "card": "Describe a trip that did not go as planned.",
+        "points": [
+          "where you were going",
+          "who you were with",
+          "what went wrong",
+          "and explain how you felt about the trip in the end"
+        ],
+        "followUps": [
+          "Do you usually plan your trips carefully?",
+          "Would you go back to that place?"
+        ],
+        "ideas": [
+          "Kể một lỗi do chính anh gây ra như đặt nhầm ngày, rồi cách cả nhóm xoay xở và cái kết bất ngờ.",
+          "Kể một chuyến gặp thời tiết xấu phải ở yên một chỗ, và những việc nhỏ khiến ngày đó đáng nhớ.",
+          "Kể một chuyến bị trễ xe hay lỡ tàu, tập trung vào người lạ đã giúp anh."
+        ],
+        "phrases": [
+          {
+            "text": "beat the traffic",
+            "meaning": "đi sớm để tránh kẹt xe"
+          },
+          {
+            "text": "I wanted the ground to swallow me up",
+            "meaning": "tôi ngượng đến mức muốn độn thổ"
+          },
+          {
+            "text": "the highlight of the trip",
+            "meaning": "điều đáng nhớ nhất chuyến đi"
+          },
+          {
+            "text": "a blessing in disguise",
+            "meaning": "trong cái rủi có cái may"
+          },
+          {
+            "text": "never let me live it down",
+            "meaning": "cứ trêu mãi chuyện tôi làm hớ"
+          }
+        ],
+        "sample": "This was about three years ago, when two friends and I decided to spend a long weekend by the sea. I was in charge of the booking, which is rather important to the story.\n\nWe set off at five in the morning to beat the traffic and got there around noon, hot and starving, and the woman at reception couldn't find my name. I was just starting to get annoyed when she turned the screen round, very politely, and showed me I'd booked the right days in the wrong month. I wanted the ground to swallow me up. And because it was a holiday weekend, everywhere else was full.\n\nIn the end she took pity on us and rang her aunt, who had a spare room in a fishing village up the coast. It was pretty basic, just a fan and three mattresses on the floor. But the aunt cooked for us, and the next morning her husband took us out on his boat to pull in the nets. We caught almost nothing, I was seasick, and it was still the highlight of the trip.\n\nLooking back, it was a blessing in disguise. If I'd done my job properly, we'd have stayed in a perfectly nice hotel, and I doubt I'd remember a thing about it. My friends have never let me live it down, mind you. Every time we go away, they tell me to double-check the month."
+      },
+      "part3": {
+        "questions": [
+          "What are the most common problems people have when they travel?",
+          "Is it better to plan a trip in detail or to leave some things to chance?",
+          "Do people learn more from trips that go wrong than from trips that go well?",
+          "Has technology made travelling less of an adventure?",
+          "How might the way people travel change over the next twenty or thirty years?"
+        ],
+        "tips": [
+          "Câu 2 đừng chỉ nói sở thích của mình: trả lời theo hoàn cảnh, ví dụ gia đình có con nhỏ cần lịch rõ, còn người đi một mình thì “can afford to be more spontaneous”.",
+          "Câu 5 nên dùng nhiều mức chắc chắn khác nhau, như “is bound to”, “may well”, “I doubt whether”, và mỗi dự đoán kèm một nguyên nhân như giá vé hoặc môi trường."
+        ]
+      }
+    },
+    {
+      "id": "s06",
+      "topic": "Thói quen: một thói quen tốt tự xây được",
+      "part1": [
+        {
+          "topic": "Mornings",
+          "questions": [
+            "What time do you usually get up?",
+            "What's the first thing you do in the morning?",
+            "Do you usually have breakfast at home?",
+            "Would you like to change anything about your mornings?"
+          ]
+        },
+        {
+          "topic": "Sport and exercise",
+          "questions": [
+            "Do you do any exercise at the moment?",
+            "What sports did you play at school?",
+            "Do you prefer exercising alone or with others?",
+            "Do you enjoy watching sport on television?"
+          ]
+        }
+      ],
+      "part2": {
+        "card": "Describe a good habit that you have developed.",
+        "points": [
+          "what the habit is",
+          "when and why you started it",
+          "how you managed to keep it up",
+          "and explain how it has affected your life"
+        ],
+        "followUps": [
+          "Have you ever tried to give up a bad habit?",
+          "Do you think other people should do the same thing?"
+        ],
+        "ideas": [
+          "Kể thói quen vận động nhẹ, nhấn vào mẹo bắt đầu thật nhỏ và lần suýt bỏ cuộc.",
+          "Kể thói quen ghi chép chi tiêu hay việc cần làm, đưa một ví dụ trước và sau khi có thói quen đó.",
+          "Kể thói quen gọi điện cho người thân mỗi tuần, nói về ảnh hưởng lên mối quan hệ chứ không phải lên bản thân."
+        ],
+        "phrases": [
+          {
+            "text": "a wake-up call",
+            "meaning": "lời cảnh tỉnh"
+          },
+          {
+            "text": "set the bar low",
+            "meaning": "đặt mục tiêu thấp cho dễ đạt"
+          },
+          {
+            "text": "before I knew it",
+            "meaning": "chưa kịp nhận ra thì đã"
+          },
+          {
+            "text": "fall off the wagon",
+            "meaning": "bỏ dở thói quen tốt đang giữ"
+          },
+          {
+            "text": "draw a line under something",
+            "meaning": "khép lại, coi như xong một việc"
+          }
+        ],
+        "sample": "The habit I want to talk about is going for a walk straight after dinner. It doesn't sound like much, I know, but it took me a good six months to make it stick.\n\nI used to sit at a desk all day and then, basically, lie on the sofa all evening. One day I was climbing the stairs at work and had to stop halfway to catch my breath, and that was a bit of a wake-up call. I'd tried the gym before, twice actually, and both times I paid for a year and lasted about a fortnight.\n\nSo this time I set the bar ridiculously low. The rule was: put your shoes on and walk to the end of the street. That's all. If I wanted to go home after that, fine. Of course, once you're out, you hardly ever turn back, and before I knew it I was doing forty minutes most nights.\n\nThe hardest part was the rainy season, when I fell off the wagon for nearly three weeks. In the past I'd have given up at that point, but I just went back to walking to the end of the street.\n\nAs for how it's affected me, well, I'm fitter, and I sleep much better. But the real benefit is that it draws a line under the working day. Whatever's been bothering me usually seems a lot smaller by the time I get home."
+      },
+      "part3": {
+        "questions": [
+          "What good habits do parents in your country try to teach their children?",
+          "Why is it so much easier to pick up bad habits than good ones?",
+          "Are apps that track people's habits actually useful?",
+          "Should employers encourage their staff to live more healthily?",
+          "To what extent are our habits shaped by the society we live in rather than by our own choices?"
+        ],
+        "tips": [
+          "Câu 2 nên giải thích bằng quan hệ thời gian: thói quen xấu cho cảm giác dễ chịu ngay, còn “good habits only pay off months later”, rồi lấy một cặp ví dụ như ăn vặt và tập thể dục.",
+          "Câu 4 dễ mở rộng bằng cách tách “encourage” khỏi “force”: ủng hộ việc công ty tạo điều kiện như chỗ để xe đạp, nhưng nhượng bộ rằng theo dõi cân nặng nhân viên là đi quá xa."
+        ]
+      }
+    },
+    {
+      "id": "s07",
+      "topic": "Sách và phim: một tác phẩm làm đổi cách nghĩ",
+      "part1": [
+        {
+          "topic": "Cooking",
+          "questions": [
+            "Do you often cook at home?",
+            "Who taught you to cook?",
+            "Is there a dish you'd like to learn to make?",
+            "Do you prefer eating at home or eating out?"
+          ]
+        },
+        {
+          "topic": "Music",
+          "questions": [
+            "What kind of music do you listen to?",
+            "When do you usually listen to music?",
+            "Have your tastes in music changed since you were younger?",
+            "Have you ever learnt to play an instrument?"
+          ]
+        }
+      ],
+      "part2": {
+        "card": "Describe a film or a book that made you see something differently.",
+        "points": [
+          "what the film or book was",
+          "when you watched or read it",
+          "what it was about",
+          "and explain how it changed the way you think"
+        ],
+        "followUps": [
+          "Would you watch or read it again?",
+          "Do you usually finish films or books that you don't like at first?"
+        ],
+        "ideas": [
+          "Chọn một phim ít kịch tính, nói nó làm anh nhìn khác về sự lặp lại hằng ngày.",
+          "Chọn một cuốn sách kể về người ở hoàn cảnh rất khác, và nói định kiến nào của anh đã bị lung lay.",
+          "Chọn một phim xem hồi nhỏ rồi xem lại khi trưởng thành, so sánh hai lần xem để cho thấy chính anh đã thay đổi."
+        ],
+        "phrases": [
+          {
+            "text": "more or less by chance",
+            "meaning": "gần như tình cờ"
+          },
+          {
+            "text": "it drew me in",
+            "meaning": "nó cuốn tôi vào"
+          },
+          {
+            "text": "strike a chord with someone",
+            "meaning": "chạm đúng tâm trạng, suy nghĩ của ai"
+          },
+          {
+            "text": "it's not everyone's cup of tea",
+            "meaning": "không phải ai cũng thích"
+          },
+          {
+            "text": "it's stayed with me",
+            "meaning": "nó còn đọng lại trong tôi mãi"
+          }
+        ],
+        "sample": "I'd like to talk about a film called Perfect Days, which I watched at home one evening last year, more or less by chance. It's set in Tokyo, and it's about a middle-aged man who cleans public toilets for a living.\n\nAnd that's pretty much the plot. He waters his plants, drives to work, listens to old cassettes, has lunch in the same spot, and the next day he does it all again. For the first twenty minutes I kept waiting for something to happen, and I very nearly switched it off. Then, somehow, it drew me in. You start noticing what he notices: the light coming through the leaves, a stranger on a bench, how carefully he cleans things that nobody will ever thank him for.\n\nWhat it changed was the way I think about routine. I'd always assumed that if every day looks the same, you must be stuck. But this man pays attention, so no two days are quite the same for him. That really struck a chord with me, because I tend to rush through the week as if only the weekend counted.\n\nI won't pretend it changed my life. I still check my phone over breakfast. But once or twice a week I take the long way home, just to look around a bit. It's not everyone's cup of tea, and I know friends who'd be asleep in ten minutes, but it's stayed with me."
+      },
+      "part3": {
+        "questions": [
+          "What kinds of films are popular in your country at the moment?",
+          "Why do some people prefer reading a book to watching the film version?",
+          "Can films help people to understand other cultures?",
+          "Should schools use films as well as books to teach literature?",
+          "Do film-makers have a responsibility to show society as it really is?"
+        ],
+        "tips": [
+          "Câu 3 nên trả lời có, rồi thêm điều kiện: phim cho thấy đời sống hằng ngày thì giúp hiểu, còn phim chỉ dùng khuôn mẫu thì “can actually reinforce stereotypes”; đưa một ví dụ về cách nước ngoài làm phim về Việt Nam.",
+          "Câu 5 rất trừu tượng, nên chia theo loại phim: “With a documentary, yes, absolutely; with a comedy, I'm not so sure”, rồi mới nêu ý kiến chung của anh."
+        ]
+      }
+    },
+    {
+      "id": "s08",
+      "topic": "Quyết định: một lựa chọn mất nhiều thời gian",
+      "part1": [
+        {
+          "topic": "Shopping",
+          "questions": [
+            "Do you enjoy shopping?",
+            "Do you prefer shopping online or in shops?",
+            "Do you usually compare prices before you buy something?",
+            "What was the last thing you bought for someone else?"
+          ]
+        },
+        {
+          "topic": "Managing your time",
+          "questions": [
+            "Are you good at managing your time?",
+            "Do you make lists of things to do?",
+            "Are you usually early, on time or late?",
+            "What would you do with an extra hour every day?"
+          ]
+        }
+      ],
+      "part2": {
+        "card": "Describe an important decision that took you a long time to make.",
+        "points": [
+          "what the decision was",
+          "when you had to make it",
+          "what made it difficult",
+          "and explain whether you feel you made the right choice"
+        ],
+        "followUps": [
+          "Did anyone help you to decide?",
+          "Are small decisions easy for you?"
+        ],
+        "ideas": [
+          "Kể lần từ chối hoặc nhận một công việc, xoay quanh một câu hỏi của người khác làm anh tỉnh ra.",
+          "Kể quyết định học tiếp hay dừng một khóa học, nhấn vào sự giằng co giữa công sức đã bỏ và điều anh thật sự muốn.",
+          "Kể quyết định chuyển chỗ ở, so sánh hai nơi rồi nói điều anh không lường trước sau khi chọn."
+        ],
+        "phrases": [
+          {
+            "text": "out of the blue",
+            "meaning": "bất ngờ, không báo trước"
+          },
+          {
+            "text": "on paper",
+            "meaning": "trên lý thuyết, nhìn qua thì"
+          },
+          {
+            "text": "a no-brainer",
+            "meaning": "lựa chọn quá hiển nhiên"
+          },
+          {
+            "text": "weigh up",
+            "meaning": "cân nhắc"
+          },
+          {
+            "text": "have second thoughts",
+            "meaning": "phân vân lại, bắt đầu nghi ngờ quyết định"
+          }
+        ],
+        "sample": "The decision I'd like to describe was whether to take a job in another city. The offer came out of the blue a few years ago, and on paper it was a no-brainer: better pay, a bigger team, a nicer title.\n\nThey gave me two weeks, and I used every minute of them. First I did what everybody tells you to do and wrote down the pros and cons. The pros filled the page, and yet every time I pictured myself saying yes, my heart sank. I asked a few friends, but half of them said go and the other half said stay.\n\nWhat finally settled it was a question from someone I used to work with. She said, \"If the salary were exactly the same as now, would you still want it?\" And I said no before she'd even finished. I'd been so busy weighing up the money that I'd hardly thought about the work itself, which was something I'd already done and hadn't particularly enjoyed.\n\nSo I turned it down. I'd be lying if I said I never had second thoughts, especially when my rent went up. But yes, I do feel it was the right choice. Something more interesting came up closer to home about a year later, and I learnt how I make up my mind. If a choice looks perfect and I still can't say yes, there's usually something I'm not admitting to myself."
+      },
+      "part3": {
+        "questions": [
+          "What important decisions do young people have to make when they leave school?",
+          "Do people today have too many choices?",
+          "Is it better to follow your head or your heart when you make a big decision?",
+          "How far should parents influence the career decisions of their adult children?",
+          "Would you trust a computer program to make important decisions, for example about who gets a job?"
+        ],
+        "tips": [
+          "Câu 3 là dạng chọn A hay B, đừng dừng ở “both”: nói loại quyết định nào nên theo lý trí (tiền bạc, hợp đồng), loại nào nên theo cảm xúc, rồi chốt anh nghiêng về bên nào.",
+          "Câu 4 có “How far”, nên trả lời bằng mức độ: cha mẹ có thể góp ý vì “they often see risks that we don't”, nhưng người chịu hệ quả là con. Có thể so sánh thế hệ trước với bây giờ ở Việt Nam."
+        ]
+      }
+    },
+    {
+      "id": "s09",
+      "topic": "Công nghệ: thứ lúc đầu khó dùng",
+      "part1": [
+        {
+          "topic": "Sending messages",
+          "questions": [
+            "Do you prefer sending messages or making phone calls?",
+            "How quickly do you usually reply to messages?",
+            "Do you ever send voice messages?",
+            "Have you ever sent a message to the wrong person?"
+          ]
+        },
+        {
+          "topic": "Handwriting",
+          "questions": [
+            "Do you often write things by hand?",
+            "Is your handwriting easy to read?",
+            "How did you learn to write as a child?",
+            "When was the last time you wrote a card or a letter?"
+          ]
+        }
+      ],
+      "part2": {
+        "card": "Describe a piece of technology that you found difficult to use at first.",
+        "points": [
+          "what it is",
+          "when and why you got it",
+          "what problems you had with it",
+          "and explain how you feel about it now"
+        ],
+        "followUps": [
+          "Do you usually read the instructions when you buy something new?",
+          "Do other people ask you for help with technology?"
+        ],
+        "ideas": [
+          "Kể một món đồ gia dụng thông minh gây ra vài tình huống dở khóc dở cười trước khi anh quen với nó.",
+          "Kể một phần mềm bắt buộc dùng ở chỗ làm, nói lúc đầu anh phản đối và điều gì làm anh đổi ý.",
+          "Kể một ứng dụng anh hướng dẫn người lớn tuổi dùng, qua đó chính anh thấy nó khó ở chỗ nào."
+        ],
+        "phrases": [
+          {
+            "text": "get the hang of it",
+            "meaning": "quen tay, nắm được cách dùng"
+          },
+          {
+            "text": "the turning point",
+            "meaning": "bước ngoặt"
+          },
+          {
+            "text": "run like clockwork",
+            "meaning": "chạy trơn tru, đều đặn"
+          },
+          {
+            "text": "I'd be lost without it",
+            "meaning": "thiếu nó thì tôi không biết xoay xở sao"
+          },
+          {
+            "text": "write something off",
+            "meaning": "vội coi là vô dụng, bỏ đi"
+          }
+        ],
+        "sample": "I'm going to talk about my robot vacuum cleaner, which I bought in a sale about two years ago and nearly sent back.\n\nThe idea's simple enough: you press a button on your phone, go to work, and come home to clean floors. The reality was a bit different. On day one it ate a phone charger. On day two it got stuck under the sofa and sent me a message, in the middle of a meeting, saying, \"Please help me.\" And the app was a nightmare. The instructions made no sense at all, so I spent a whole evening drawing a map of my own flat with one finger.\n\nIt took me about a month to get the hang of it. The turning point was realising that I was the one who had to adapt. I had to get my cables off the floor, move a rug, and stop leaving socks lying around. Once I'd done that, it ran like clockwork.\n\nNow I'd be lost without it. It saves me a couple of hours a week, but what I really appreciate is that it forces me to keep the place tidy, which nobody else has ever managed. And it's made me a bit more patient with new technology in general. We expect these things to fit into our lives on day one, and when they don't, we write them off. Sometimes you just need to pick up your socks."
+      },
+      "part3": {
+        "questions": [
+          "What kinds of technology do people in your country use most at home?",
+          "Why do some older people find new technology difficult?",
+          "Whose job is it to help people who are left behind by technology?",
+          "Has technology given people more free time, or less?",
+          "Is there a danger that people will lose basic skills because machines do so much for them?"
+        ],
+        "tips": [
+          "Câu 2 nên tránh đổ hết cho tuổi tác: nêu lý do như chữ nhỏ hay sợ bị lừa tiền, rồi nhượng bộ “That said, plenty of people in their seventies are perfectly comfortable with smartphones”.",
+          "Câu 4 mở rộng tốt bằng nghịch lý: máy móc rút ngắn việc nhà, nhưng tin nhắn công việc lấn vào buổi tối. Dùng “In theory…, but in practice…” rồi chốt bên nào nặng hơn."
+        ]
+      }
+    },
+    {
+      "id": "s10",
+      "topic": "Thử thách: việc khó phải làm gấp",
+      "part1": [
+        {
+          "topic": "Sleep",
+          "questions": [
+            "How many hours do you usually sleep?",
+            "Do you ever take a nap during the day?",
+            "What helps you to fall asleep?",
+            "Did you go to bed early when you were a child?"
+          ]
+        },
+        {
+          "topic": "Languages",
+          "questions": [
+            "What languages can you speak?",
+            "Why are you learning English?",
+            "What do you find hardest about learning a language?",
+            "Would you like to learn another language one day?"
+          ]
+        }
+      ],
+      "part2": {
+        "card": "Describe a time when you had to do something difficult at short notice.",
+        "points": [
+          "what you had to do",
+          "why you had so little time",
+          "how you prepared for it",
+          "and explain how you felt afterwards"
+        ],
+        "followUps": [
+          "Would you agree to do it again?",
+          "Do you work well under pressure?"
+        ],
+        "ideas": [
+          "Kể lần đứng ra dẫn một sự kiện thay người khác, có một lỗi nhỏ giữa chừng và cách nó được cứu.",
+          "Kể lần phải thuyết trình thay đồng nghiệp, đi theo thứ tự từng giờ chuẩn bị để người nghe thấy áp lực.",
+          "Kể lần phải nấu ăn hay sửa đồ gấp cho khách ở nhà, giọng nhẹ nhàng, nhấn vào cách anh chia nhỏ việc."
+        ],
+        "phrases": [
+          {
+            "text": "at short notice",
+            "meaning": "gấp, báo sát giờ"
+          },
+          {
+            "text": "step in",
+            "meaning": "đứng ra làm thay"
+          },
+          {
+            "text": "think something through",
+            "meaning": "nghĩ cho kỹ"
+          },
+          {
+            "text": "pull it off",
+            "meaning": "làm được việc khó"
+          },
+          {
+            "text": "nerve-racking",
+            "meaning": "căng thẳng, hồi hộp đến thót tim"
+          }
+        ],
+        "sample": "This happened a few years ago, the evening before a close friend's wedding. She rang me in a panic. The person who was meant to host it had lost his voice, so could I possibly step in at short notice? I'm someone who gets nervous ordering a pizza over the phone, and there were going to be two hundred guests.\n\nI said yes before I'd thought it through. Then I hung up and thought, what have I done?\n\nI had about fourteen hours. I stayed up until one, writing little cards, just who came next and one line about each person. And I practised in front of the bathroom mirror, which felt ridiculous but did help. The best advice came from the groom's uncle the next morning. He told me to pick three friendly faces in different parts of the room and just talk to them.\n\nWhen I started, my hands were shaking so much that I nearly dropped the cards. And about five minutes in, I got the groom's name wrong. Awful silence. Then he shouted, \"Close enough!\", and the whole room burst out laughing. After that, I was fine.\n\nIt was easily the most nerve-racking thing I've ever done, and I wouldn't say I was brilliant. But I pulled it off, and afterwards I felt about ten feet tall. It taught me that an audience is usually on your side, which is worth remembering at work, too."
+      },
+      "part3": {
+        "questions": [
+          "What kinds of jobs involve working under a lot of pressure?",
+          "Why do some people stay calm in difficult situations while others panic?",
+          "Is a certain amount of pressure good for people?",
+          "Do schools prepare young people well enough for the challenges of adult life?",
+          "Do you think people today face greater challenges than their grandparents did?"
+        ],
+        "tips": [
+          "Câu 3 có chữ “a certain amount”, nên trả lời quanh ngưỡng: hạn chót giúp tập trung, nhưng “once it goes on for months, it does more harm than good”; ví dụ mùa thi hoặc cuối quý ở công ty.",
+          "Câu 5 nên so sánh loại khó khăn thay vì hơn kém: ông bà lo thiếu ăn và chiến tranh, người trẻ lo giá nhà và cạnh tranh. Dùng “not so much harder as different” để chốt ý."
+        ]
+      }
+    }
+  ]
+}

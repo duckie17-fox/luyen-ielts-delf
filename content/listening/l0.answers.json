@@ -1,0 +1,175 @@
+{
+  "1": {
+    "accept": [
+      "Penrice"
+    ],
+    "evidence": "It's P, E, N, R, I, C, E.",
+    "why": "Tên được đánh vần từng chữ. Tom hỏi có phải chữ S gần cuối không, Laura nói là C."
+  },
+  "2": {
+    "accept": [
+      "16",
+      "16th",
+      "sixteenth",
+      "16 May",
+      "16th May",
+      "May 16",
+      "May 16th"
+    ],
+    "evidence": "so the first class will be on the sixteenth",
+    "why": "Ngày 9 là lịch cũ, đã dời vì giáo viên đi vắng. Ngày 10 là hôm Laura đi nghỉ về."
+  },
+  "3": {
+    "accept": [
+      "8.45",
+      "8:45",
+      "20.45",
+      "20:45",
+      "8.45 pm",
+      "8:45 pm",
+      "8.45pm",
+      "8:45pm",
+      "8.45 p.m.",
+      "8:45 p.m.",
+      "eight forty-five",
+      "eight forty five",
+      "quarter to nine",
+      "a quarter to nine",
+      "quarter to 9",
+      "a quarter to 9"
+    ],
+    "evidence": "so now we stop at eight forty-five",
+    "why": "“finishes” là “stop”. “nine o'clock” là giờ tan trước đây; 6.15 là giờ mở cửa và 6.30 là giờ bắt đầu dạy."
+  },
+  "4": {
+    "accept": [
+      "10",
+      "ten",
+      "10 people",
+      "ten people",
+      "10 students",
+      "ten students"
+    ],
+    "evidence": "we never take more than ten people",
+    "why": "“maximum” là “never take more than”. 12 là số bàn xoay, 20 là số người ở lớp vẽ trước kia."
+  },
+  "5": {
+    "accept": [
+      "135",
+      "£135",
+      "135 pounds",
+      "135.00",
+      "a hundred and thirty-five",
+      "a hundred and thirty five",
+      "one hundred and thirty-five",
+      "one hundred and thirty five"
+    ],
+    "evidence": "it comes down to a hundred and thirty-five",
+    "why": "“if paid this month” là “if you pay before the end of this month”. 160 là giá đầy đủ."
+  },
+  "6": {
+    "accept": [
+      "tools"
+    ],
+    "evidence": "The only thing we ask people to buy for themselves is a basic set of tools",
+    "why": "“buy their own” là “buy for themselves”. Đất sét và men màu đã nằm trong học phí. Cần số nhiều “tools” vì Tom nói cả bộ."
+  },
+  "7": {
+    "accept": [
+      "towel"
+    ],
+    "evidence": "Do bring a towel, though.",
+    "why": "Tạp dề (“apron”) thì studio có sẵn cả tủ, thứ phải mang là khăn."
+  },
+  "8": {
+    "accept": [
+      "bakery"
+    ],
+    "evidence": "Look for the bakery, go down the little path beside it, and we're right at the back.",
+    "why": "“behind” là “right at the back”. “next to the library” là chỗ cũ, tới mùa hè năm ngoái."
+  },
+  "9": {
+    "accept": [
+      "wrist"
+    ],
+    "evidence": "my wrist still aches from time to time",
+    "why": "“sometimes has pain” là “aches from time to time”. Vai (“shoulder”) đau hồi ngã xe nhưng nay đã khỏi hẳn."
+  },
+  "10": {
+    "accept": [
+      "dentist"
+    ],
+    "evidence": "It was my dentist, of all people.",
+    "why": "Tờ rơi (“leaflet”) đến sau khi Laura đã quyết định. Đồng nghiệp (“colleague”) là người Laura đang rủ, không phải người giới thiệu."
+  },
+  "11": {
+    "accept": [
+      "C"
+    ],
+    "evidence": "Miss a scan, and you might wait three months for another.",
+    "why": "“more serious results” ứng với “what's at stake”: lỡ chuyến bay chỉ mất vé, lỡ buổi chụp phải chờ ba tháng. A bị Maya bác vì nửa danh sách đọc là về bệnh viện; B sai vì cuối cùng sân bay cũng đồng ý."
+  },
+  "12": {
+    "accept": [
+      "B"
+    ],
+    "evidence": "hardly anyone held the building responsible",
+    "why": "“blamed the hospital” là “held the building responsible”; Maya nói “Same here”. A là điều họ đã đoán trước, C là điều Doctor Ellis đã báo trước."
+  },
+  "13": {
+    "accept": [
+      "A"
+    ],
+    "evidence": "we only went on weekday mornings, when there are volunteers at the entrance pointing everyone the right way",
+    "why": "“extra help” là tình nguyện viên chỉ đường, có mặt vào sáng ngày thường. B bị bác vì 40 người là đủ; C chỉ xảy ra với 2 trong 40 người."
+  },
+  "14": {
+    "accept": [
+      "B"
+    ],
+    "evidence": "People follow them quite happily until they get to the lifts, where the red, green and blue all go off in different directions.",
+    "why": "“routes separate” là “go off in different directions”. A là lời người quản lý, trái với ghi chép của hai bạn. C sai vì khách quên màu nào là của mình, không phải nhìn nhầm màu."
+  },
+  "15": {
+    "accept": [
+      "C"
+    ],
+    "evidence": "All she says is that extra signs can't rescue a really confusing layout",
+    "why": "“All she says is …” cho thấy bài báo khẳng định ít hơn điều người ta hay trích. A bị gạt đi vì hành lang không thay đổi mấy; B sai vì Maya vẫn muốn giữ bài báo."
+  },
+  "16": {
+    "accept": [
+      "A"
+    ],
+    "evidence": "What if we hand out the hospital's own map and give people thirty seconds to find the X-ray department?",
+    "why": "“something to do” là tìm khoa X-quang trên bản đồ trong 30 giây. B bị loại vì thấy rõ mặt người trong phim mà chưa xin phép; C bị loại vì sẽ làm người nghe chán."
+  },
+  "17": {
+    "accept": [
+      "C"
+    ],
+    "evidence": "So the people who struggle most would get nothing from it.",
+    "why": "“those with the greatest need” là “the people who struggle most”. A sai vì Maya nói app rẻ và dễ cập nhật."
+  },
+  "18": {
+    "accept": [
+      "B"
+    ],
+    "evidence": "She said her colleagues would fight it all the way.",
+    "why": "“opposed by staff” là các bác sĩ đồng nghiệp sẽ “fight it all the way”. Bệnh nhân thì thích, nên E không đúng."
+  },
+  "19": {
+    "accept": [
+      "D"
+    ],
+    "evidence": "The number of people arriving late for appointments hardly moved.",
+    "why": "“elsewhere” là một bệnh viện khác đã làm cả năm mà số người đến muộn hầu như không đổi. “safe bet” chỉ là điều Daniel đoán lúc đầu."
+  },
+  "20": {
+    "accept": [
+      "F"
+    ],
+    "evidence": "Then let's suggest one corridor, for a couple of months.",
+    "why": "“on a small scale first” là làm thử một hành lang trong hai tháng rồi mới tính tiếp. Maya thích ý tưởng nhưng ngại đề xuất cho cả tòa nhà vì ít bằng chứng."
+  }
+}

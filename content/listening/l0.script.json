@@ -1,0 +1,326 @@
+{
+  "parts": [
+    {
+      "voices": {
+        "Laura": "bf_isabella",
+        "Tom": "bm_lewis"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part one. You will hear a woman called Laura telephoning a pottery studio to ask about a course for beginners. First, you have some time to look at questions one to five."
+        },
+        {
+          "pause": 20
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions one to five."
+        },
+        {
+          "who": "Tom",
+          "text": "Good morning, Hillside Pottery. Tom speaking."
+        },
+        {
+          "who": "Laura",
+          "text": "Oh, hello. I'm hoping to join one of your courses for beginners. Is there still room?"
+        },
+        {
+          "who": "Tom",
+          "text": "There is, on the evening one. I'll take your details while we talk. What's your name?"
+        },
+        {
+          "who": "Laura",
+          "text": "It's Laura Penrice."
+        },
+        {
+          "who": "Tom",
+          "text": "Is that with an S near the end?"
+        },
+        {
+          "who": "Laura",
+          "text": "No, a C. It's P, E, N, R, I, C, E."
+        },
+        {
+          "who": "Tom",
+          "text": "Lovely. Now, the next course was supposed to begin on the ninth of May, but our teacher's away that week, so the first class will be on the sixteenth."
+        },
+        {
+          "who": "Laura",
+          "text": "That suits me better, actually. I only get back from holiday on the tenth. And what time is it?"
+        },
+        {
+          "who": "Tom",
+          "text": "We open the doors at quarter past six, so people can get set up, and the teaching starts at half past."
+        },
+        {
+          "who": "Laura",
+          "text": "And how late does it go on? I'd have a bus to catch."
+        },
+        {
+          "who": "Tom",
+          "text": "Well, it used to be nine o'clock, but everyone was rushing to clear up, so now we stop at eight forty-five."
+        },
+        {
+          "who": "Laura",
+          "text": "Perfect. Is it a big group? I once went to a painting class with about twenty people, and I hardly spoke to the teacher."
+        },
+        {
+          "who": "Tom",
+          "text": "No danger of that. We've got twelve wheels, but we never take more than ten people, in case one breaks down."
+        },
+        {
+          "who": "Laura",
+          "text": "Good. And what does it cost?"
+        },
+        {
+          "who": "Tom",
+          "text": "The full price is a hundred and sixty pounds. But if you pay before the end of this month, it comes down to a hundred and thirty-five."
+        },
+        {
+          "who": "Laura",
+          "text": "Oh, I'll do that, then. I can pay today."
+        },
+        {
+          "who": "narrator",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions six to ten."
+        },
+        {
+          "pause": 20
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen and answer questions six to ten."
+        },
+        {
+          "who": "Laura",
+          "text": "So does that price cover everything? Clay must be quite expensive."
+        },
+        {
+          "who": "Tom",
+          "text": "The clay's included, and so are the glazes, the colours you put on at the end. The only thing we ask people to buy for themselves is a basic set of tools."
+        },
+        {
+          "who": "Laura",
+          "text": "Fine. And should I bring an apron?"
+        },
+        {
+          "who": "Tom",
+          "text": "No need, we've got a whole cupboard full of those. Do bring a towel, though. You'd be amazed how wet it gets."
+        },
+        {
+          "who": "Laura",
+          "text": "I'll remember that. Now, I think I know where you are. You're next to the library, aren't you?"
+        },
+        {
+          "who": "Tom",
+          "text": "We were, until last summer. We're still on Mill Road, but further along, and people tend to walk straight past. Look for the bakery, go down the little path beside it, and we're right at the back."
+        },
+        {
+          "who": "Laura",
+          "text": "At least I won't go hungry."
+        },
+        {
+          "who": "Tom",
+          "text": "Exactly! Now, I have to ask everybody this. Is there anything we should know about your health? Some of the lifting can be quite heavy."
+        },
+        {
+          "who": "Laura",
+          "text": "Well, I fell off my bike last year and hurt my shoulder. That's completely better now, but my wrist still aches from time to time, if I use it a lot."
+        },
+        {
+          "who": "Tom",
+          "text": "Thanks for telling me. I'll let the teacher know, and she'll show you how to take the pressure off it."
+        },
+        {
+          "who": "Laura",
+          "text": "That's kind."
+        },
+        {
+          "who": "Tom",
+          "text": "Last question. How did you find out about us? Was it the leaflet? We put hundreds through people's doors."
+        },
+        {
+          "who": "Laura",
+          "text": "I did get one of those, but I'd already made up my mind by then. It was my dentist, of all people. She did your course last year, and she talked about it the whole time I was in the chair."
+        },
+        {
+          "who": "Tom",
+          "text": "Oh, that must be Helen! She still comes in most weekends."
+        },
+        {
+          "who": "Laura",
+          "text": "I've been trying to get a colleague to come with me as well, but no luck so far."
+        },
+        {
+          "who": "Tom",
+          "text": "Well, there's time yet. Right, shall we sort out the payment?"
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part one. You now have some time to check your answers."
+        },
+        {
+          "pause": 20
+        }
+      ]
+    },
+    {
+      "voices": {
+        "Maya": "af_heart",
+        "Daniel": "bm_george"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part two. You will hear two design students, Maya and Daniel, discussing their project on why visitors get lost in a hospital. First, you have some time to look at questions eleven to sixteen."
+        },
+        {
+          "pause": 20
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions eleven to sixteen."
+        },
+        {
+          "who": "Daniel",
+          "text": "Shall we start with the introduction? I've written that we chose a hospital, not the airport, because so little has been published on hospitals."
+        },
+        {
+          "who": "Maya",
+          "text": "But that isn't true, is it? Half our reading list was about hospitals. Wasn't it more that the airport wouldn't let us in?"
+        },
+        {
+          "who": "Daniel",
+          "text": "They did say yes in the end. No, for me it was what's at stake. Miss your flight, and you've lost a ticket. Miss a scan, and you might wait three months for another."
+        },
+        {
+          "who": "Maya",
+          "text": "True, and that is what we told Doctor Ellis. Put that. Now, the interviews. Most of the visitors had got lost at some point, but we'd expected that."
+        },
+        {
+          "who": "Daniel",
+          "text": "What I didn't see coming was that hardly anyone held the building responsible. They kept saying, oh, I've got no sense of direction."
+        },
+        {
+          "who": "Maya",
+          "text": "Same here. I'd left a whole page for angry quotes, and I couldn't fill it. As for people not asking the staff for help, well, Doctor Ellis had warned us about that."
+        },
+        {
+          "who": "Daniel",
+          "text": "Then there's the part where we followed people and watched what they did. We need to admit its weaknesses. Is forty people enough?"
+        },
+        {
+          "who": "Maya",
+          "text": "For this kind of study, yes. What bothers me is that we only went on weekday mornings, when there are volunteers at the entrance pointing everyone the right way."
+        },
+        {
+          "who": "Daniel",
+          "text": "So we saw the place at its best. That's got to be the main point, hasn't it? What about the visitors who noticed your clipboard?"
+        },
+        {
+          "who": "Maya",
+          "text": "Two out of forty. I can live with that. What did you make of the coloured lines on the floor?"
+        },
+        {
+          "who": "Daniel",
+          "text": "Well, the manager told us nobody looks down, and our notes say the opposite. People follow them quite happily until they get to the lifts, where the red, green and blue all go off in different directions."
+        },
+        {
+          "who": "Maya",
+          "text": "And by then they can't remember which one was theirs. Yes, I saw that again and again."
+        },
+        {
+          "who": "Daniel",
+          "text": "Next, the Hartley article. Are we using it? It's always quoted as proof that signs make no difference."
+        },
+        {
+          "who": "Maya",
+          "text": "It's always quoted. I'm not sure it's always read. All she says is that extra signs can't rescue a really confusing layout, and even then, only in the three buildings she looked at."
+        },
+        {
+          "who": "Daniel",
+          "text": "It is over twenty years old, though."
+        },
+        {
+          "who": "Maya",
+          "text": "Corridors haven't changed much. No, I'd keep it, but let's report what she actually wrote."
+        },
+        {
+          "who": "Daniel",
+          "text": "Okay. And how do we open the talk? With the figures?"
+        },
+        {
+          "who": "Maya",
+          "text": "We'd lose everyone in the first minute. I was tempted by your film of the man who walked past the same door three times, but you can see his face, and we never got his permission."
+        },
+        {
+          "who": "Daniel",
+          "text": "Pity. What if we hand out the hospital's own map and give people thirty seconds to find the X-ray department?"
+        },
+        {
+          "who": "Maya",
+          "text": "Oh, that's good. Then they'll feel the problem for themselves. Let's do that."
+        },
+        {
+          "who": "narrator",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions seventeen to twenty."
+        },
+        {
+          "pause": 20
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen and answer questions seventeen to twenty."
+        },
+        {
+          "who": "Daniel",
+          "text": "So, that leaves the four proposals. First, everybody's favourite, the phone app."
+        },
+        {
+          "who": "Maya",
+          "text": "I was keen on that until I thought about who actually goes to a hospital. It'd be cheap enough, and easy to update, but plenty of patients are over eighty and don't own a smartphone."
+        },
+        {
+          "who": "Daniel",
+          "text": "So the people who struggle most would get nothing from it. Right, we'll say that. Second, giving the departments plain names. Kidney Clinic, say, instead of Nephrology."
+        },
+        {
+          "who": "Maya",
+          "text": "Patients would love it. But remember that consultant we met? She said her colleagues would fight it all the way. They're rather attached to those titles."
+        },
+        {
+          "who": "Daniel",
+          "text": "I still think it's worth recommending, but we can't pretend that won't happen. Third, having the volunteers there in the evenings too. That one must be a safe bet."
+        },
+        {
+          "who": "Maya",
+          "text": "I thought so, until I found a report from a hospital that had done it for a year. The number of people arriving late for appointments hardly moved."
+        },
+        {
+          "who": "Daniel",
+          "text": "Really? I'd have put money on that working. Then finally, something memorable at every junction, like a huge painting. Turn left at the whale."
+        },
+        {
+          "who": "Maya",
+          "text": "I love that idea. But can we really recommend it for the entire building, when there's so little evidence?"
+        },
+        {
+          "who": "Daniel",
+          "text": "Then let's suggest one corridor, for a couple of months. If people do find their way more easily, the hospital can think about buying more whales."
+        },
+        {
+          "who": "Maya",
+          "text": "Perfect. I'll write that up tonight."
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part two. You now have some time to check your answers."
+        },
+        {
+          "pause": 20
+        }
+      ]
+    }
+  ]
+}

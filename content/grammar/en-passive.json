@@ -1,0 +1,268 @@
+{
+  "id": "en-passive",
+  "lang": "en",
+  "level": "B2",
+  "title": "Câu bị động",
+  "summary": "Học xong anh biết khi nào nên dùng bị động trong văn học thuật và tránh được lỗi như was risen, was happened.",
+  "rules": [
+    {
+      "title": "Dùng khi người làm không quan trọng",
+      "body": "Dạng be + V3 đưa đối tượng chịu tác động lên đầu câu. Dùng khi không biết ai làm, ai làm không đáng nói, hoặc khi tả quy trình trong Task 1. Chỉ thêm by... khi người làm là thông tin cần thiết.",
+      "examples": [
+        {
+          "text": "The mixture is heated to 90 degrees.",
+          "meaning": "Hỗn hợp được đun nóng đến 90 độ."
+        },
+        {
+          "text": "Three schools were closed last year.",
+          "meaning": "Ba trường học đã bị đóng cửa năm ngoái."
+        }
+      ]
+    },
+    {
+      "title": "Sau should, must, can: be + V3",
+      "body": "Động từ khuyết thiếu không đổi, chỉ thêm be + V3. Mẫu này rất hợp với phần đề xuất giải pháp trong Task 2.",
+      "examples": [
+        {
+          "text": "More money should be spent on preventive care.",
+          "meaning": "Nên chi nhiều tiền hơn cho y tế dự phòng."
+        },
+        {
+          "text": "These goals can be achieved within a decade.",
+          "meaning": "Những mục tiêu này có thể đạt được trong vòng một thập kỷ."
+        }
+      ]
+    },
+    {
+      "title": "It is believed that: nêu ý kiến chung",
+      "body": "It is believed / argued / said / estimated that + mệnh đề giúp nêu quan điểm phổ biến mà không cần viết people think. Dùng một, hai lần trong bài là đủ.",
+      "examples": [
+        {
+          "text": "It is often argued that homework harms family life.",
+          "meaning": "Người ta thường lập luận rằng bài tập về nhà làm hại cuộc sống gia đình."
+        },
+        {
+          "text": "It is estimated that one in five adults lives alone.",
+          "meaning": "Ước tính cứ năm người lớn thì có một người sống một mình."
+        }
+      ]
+    },
+    {
+      "title": "Những động từ không có bị động",
+      "body": "Rise, fall, happen, occur, consist of, belong to, exist, appear, remain không có tân ngữ nên luôn ở dạng chủ động. Nếu không hỏi được “làm gì ai, làm gì cái gì” thì động từ đó không có bị động.",
+      "examples": [
+        {
+          "text": "Unemployment rose in the north.",
+          "meaning": "Thất nghiệp tăng ở miền bắc."
+        },
+        {
+          "text": "Most accidents occur at home.",
+          "meaning": "Hầu hết tai nạn xảy ra ở nhà."
+        }
+      ]
+    },
+    {
+      "title": "Khi nào nên giữ chủ động",
+      "body": "Nếu người làm là điều anh đang bàn, câu chủ động ngắn và rõ hơn. Đừng đổi mọi câu sang bị động cho có vẻ học thuật.",
+      "examples": [
+        {
+          "text": "Parents play the main role in raising children.",
+          "meaning": "Cha mẹ giữ vai trò chính trong việc nuôi dạy con cái."
+        },
+        {
+          "text": "The government cut fuel taxes in March.",
+          "meaning": "Chính phủ giảm thuế nhiên liệu hồi tháng Ba."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The price was risen in 2010.",
+      "right": "The price rose in 2010.",
+      "why": "Rise không có tân ngữ nên không có bị động. “Giá bị tăng” trong tiếng Việt làm ta thêm was."
+    },
+    {
+      "wrong": "The accident was happened at night.",
+      "right": "The accident happened at night.",
+      "why": "Happen tự nó đã là “xảy ra”, không ai “xảy ra” cái gì cả."
+    },
+    {
+      "wrong": "Water is consisted of hydrogen and oxygen.",
+      "right": "Water consists of hydrogen and oxygen.",
+      "why": "“Được cấu tạo từ” nghe như bị động, nhưng consist of luôn ở chủ động. Muốn dùng bị động thì viết is composed of hoặc is made up of."
+    },
+    {
+      "wrong": "I was stolen my phone.",
+      "right": "My phone was stolen.",
+      "why": "Tiếng Việt nói “tôi bị trộm điện thoại”. Trong tiếng Anh, thứ bị lấy cắp là điện thoại nên nó phải làm chủ ngữ."
+    },
+    {
+      "wrong": "This problem should solved soon.",
+      "right": "This problem should be solved soon.",
+      "why": "Tiếng Việt “nên được giải quyết” có chữ được, sang tiếng Anh phải có be."
+    },
+    {
+      "wrong": "I born in Hue.",
+      "right": "I was born in Hue.",
+      "why": "Tiếng Việt nói “tôi sinh ở Huế” không có dấu hiệu bị động. Tiếng Anh luôn là be born."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Around half of the country's electricity ___ from wind.",
+      "options": [
+        "is generated",
+        "generates",
+        "is generating",
+        "generated"
+      ],
+      "answer": [
+        "is generated"
+      ],
+      "why": "Điện được tạo ra nên cần be + V3. Generates và is generating là chủ động, thiếu tân ngữ; generated đứng một mình thiếu is."
+    },
+    {
+      "type": "fill",
+      "prompt": "The bridge ___ (build) in 1932 and is still in use.",
+      "answer": [
+        "was built"
+      ],
+      "why": "Cây cầu được xây, vào năm đã qua, nên dùng was + V3. Built không có was thì câu thành cầu tự xây."
+    },
+    {
+      "type": "choice",
+      "prompt": "Something strange ___ last night.",
+      "options": [
+        "happened",
+        "was happened",
+        "has been happened",
+        "were happened"
+      ],
+      "answer": [
+        "happened"
+      ],
+      "why": "Happen không có bị động nên không bao giờ có be + happened."
+    },
+    {
+      "type": "fix",
+      "prompt": "My wallet stolen on the bus yesterday.",
+      "answer": [
+        "My wallet was stolen on the bus yesterday.",
+        "My wallet got stolen on the bus yesterday.",
+        "Someone stole my wallet on the bus yesterday.",
+        "Somebody stole my wallet on the bus yesterday.",
+        "I had my wallet stolen on the bus yesterday."
+      ],
+      "why": "Ví bị lấy cắp nên cần was + stolen. Stolen đứng một mình chưa phải động từ chính của câu."
+    },
+    {
+      "type": "choice",
+      "prompt": "Plastic bags should ___ in supermarkets.",
+      "options": [
+        "be banned",
+        "banned",
+        "ban",
+        "be ban"
+      ],
+      "answer": [
+        "be banned"
+      ],
+      "why": "Sau should, bị động là be + V3. Banned thiếu be, ban là chủ động nên thiếu tân ngữ, be ban sai dạng V3."
+    },
+    {
+      "type": "fill",
+      "prompt": "The stolen painting has not ___ (find) yet.",
+      "answer": [
+        "been found"
+      ],
+      "why": "Bức tranh được tìm thấy, và đã có has not, nên cần been + V3. Has not found nghĩa là bức tranh tự đi tìm."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "The council will build a new library next year.",
+      "cue": "Bắt đầu bằng A new library, không nhắc the council",
+      "answer": [
+        "A new library will be built next year.",
+        "A new library is going to be built next year."
+      ],
+      "why": "Sau will, bị động là be + V3: will be built. Người đọc quan tâm thư viện hơn nên bỏ được by the council."
+    },
+    {
+      "type": "fill",
+      "prompt": "This course ___ (consist, hiện tại đơn) of four modules.",
+      "answer": [
+        "consists"
+      ],
+      "why": "Consist of không có bị động, nên không viết is consisted of dù tiếng Việt nói “được chia thành”."
+    },
+    {
+      "type": "fix",
+      "prompt": "The new airport is being build near the coast.",
+      "answer": [
+        "The new airport is being built near the coast."
+      ],
+      "why": "Bị động tiếp diễn là is being + V3. V3 của build là built."
+    },
+    {
+      "type": "choice",
+      "prompt": "It ___ that early humans left Africa about 60,000 years ago.",
+      "options": [
+        "is believed",
+        "believes",
+        "believed",
+        "is believing"
+      ],
+      "answer": [
+        "is believed"
+      ],
+      "why": "It is believed that nghĩa là người ta tin rằng. It ở đây là chủ ngữ giả, không thể tự tin điều gì, nên các dạng chủ động đều sai."
+    },
+    {
+      "type": "fix",
+      "prompt": "The birth rate was fallen sharply in the 1990s.",
+      "answer": [
+        "The birth rate fell sharply in the 1990s.",
+        "The birth rate had fallen sharply in the 1990s.",
+        "The birth rate was falling sharply in the 1990s."
+      ],
+      "why": "Fall không có bị động nên không có was fallen; dùng quá khứ đơn fell. Was falling ở dạng chủ động cũng đúng. Tỷ lệ tự giảm, không ai làm giảm nó trong câu này."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Experts think that the virus spreads through water.",
+      "cue": "Bắt đầu bằng It is thought",
+      "answer": [
+        "It is thought that the virus spreads through water.",
+        "It is thought by experts that the virus spreads through water.",
+        "It is thought the virus spreads through water."
+      ],
+      "why": "It is thought that + mệnh đề giúp nêu ý kiến mà không cần chủ ngữ experts. Phần sau that giữ nguyên."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "The number of road accidents ___ last year.",
+      "options": [
+        "fell",
+        "was fallen",
+        "was fell",
+        "has been fallen"
+      ],
+      "answer": [
+        "fell"
+      ],
+      "why": "Fall không có bị động nên không đi với was hay been. Last year cần quá khứ đơn: fell."
+    },
+    {
+      "type": "fill",
+      "prompt": "Many old buildings in the centre ___ (destroy, quá khứ đơn) during the war.",
+      "answer": [
+        "were destroyed"
+      ],
+      "why": "Các tòa nhà bị phá hủy nên cần were + V3. Destroyed không có were thì thành các tòa nhà đi phá thứ khác."
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "id": "a2-nghe",
+  "title": "Bài ngắn A2: Nghe",
+  "parts": [
+    {
+      "title": "Demander son chemin",
+      "topic": "Hỏi đường",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 1,
+              "text": "Pourquoi le passant conseille-t-il le tramway ?",
+              "options": [
+                { "key": "A", "text": "Parce que le musée est assez loin." },
+                { "key": "B", "text": "Parce que le pont est fermé." },
+                { "key": "C", "text": "Parce que le billet est gratuit." }
+              ]
+            },
+            {
+              "n": 2,
+              "text": "Quelle ligne Léa doit-elle prendre ?",
+              "options": [
+                { "key": "A", "text": "La ligne 2." },
+                { "key": "B", "text": "La ligne 3." },
+                { "key": "C", "text": "La ligne 4." }
+              ]
+            },
+            {
+              "n": 3,
+              "text": "Où se trouve l'arrêt de tramway ?",
+              "options": [
+                { "key": "A", "text": "Devant la pharmacie." },
+                { "key": "B", "text": "En face de la bibliothèque." },
+                { "key": "C", "text": "À côté du pont." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complétez avec un mot ou un nombre.",
+          "limit": 1,
+          "title": "Le trajet de Léa",
+          "lines": ["Léa descend place du {4}.", "Le billet coûte {5} euro."]
+        }
+      ]
+    },
+    {
+      "title": "Prendre rendez-vous chez le médecin",
+      "topic": "Hẹn bác sĩ",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 6,
+              "text": "Pourquoi Monsieur Morel téléphone-t-il ?",
+              "options": [
+                { "key": "A", "text": "Il veut changer l'heure d'un rendez-vous." },
+                { "key": "B", "text": "Il a mal au dos." },
+                { "key": "C", "text": "Il a perdu sa carte Vitale." }
+              ]
+            },
+            {
+              "n": 7,
+              "text": "Quand est le rendez-vous ?",
+              "options": [
+                { "key": "A", "text": "Mardi à 9 h." },
+                { "key": "B", "text": "Jeudi à 9 h." },
+                { "key": "C", "text": "Jeudi à 16 h 15." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Vrai ou faux ? Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 8,
+              "text": "Monsieur Morel est déjà venu dans ce cabinet.",
+              "options": [{"key": "A", "text": "Vrai"}, {"key": "B", "text": "Faux"}]
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 9,
+              "text": "Pourquoi doit-il arriver en avance ?",
+              "options": [
+                { "key": "A", "text": "Pour payer la consultation." },
+                { "key": "B", "text": "Pour choisir un médecin." },
+                { "key": "C", "text": "Pour compléter un document." }
+              ]
+            },
+            {
+              "n": 10,
+              "text": "Où se trouve le cabinet ?",
+              "options": [
+                { "key": "A", "text": "Au-dessus d'une boulangerie." },
+                { "key": "B", "text": "Au douzième étage." },
+                { "key": "C", "text": "À côté d'une pharmacie." }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "La météo du samedi",
+      "topic": "Dự báo thời tiết",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "match",
+          "instruction": "Quel temps fait-il samedi ? Associez chaque région au temps annoncé. Il y a une réponse en trop.",
+          "options": [
+            { "key": "A", "text": "De la pluie" },
+            { "key": "B", "text": "Du brouillard" },
+            { "key": "C", "text": "Des orages" },
+            { "key": "D", "text": "De la neige" },
+            { "key": "E", "text": "Du vent" }
+          ],
+          "items": [
+            { "n": 11, "text": "Le nord" },
+            { "n": 12, "text": "L'ouest" },
+            { "n": 13, "text": "Le sud" },
+            { "n": 14, "text": "L'est" }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 15,
+              "text": "Quel temps va-t-il faire dimanche ?",
+              "options": [
+                { "key": "A", "text": "Il va faire beau partout." },
+                { "key": "B", "text": "Il va pleuvoir dans l'ouest." },
+                { "key": "C", "text": "Il va faire très froid." }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Une passion : la poterie",
+      "topic": "Sở thích",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 16,
+              "text": "Quel est le métier d'Inès ?",
+              "options": [
+                { "key": "A", "text": "Danseuse." },
+                { "key": "B", "text": "Infirmière." },
+                { "key": "C", "text": "Professeure de poterie." }
+              ]
+            },
+            {
+              "n": 17,
+              "text": "Pourquoi Inès a-t-elle arrêté la danse ?",
+              "options": [
+                { "key": "A", "text": "Elle n'avait plus le temps." },
+                { "key": "B", "text": "Elle préférait la poterie." },
+                { "key": "C", "text": "Elle a eu un problème de santé." }
+              ]
+            },
+            {
+              "n": 18,
+              "text": "Qui a fait découvrir la poterie à Inès ?",
+              "options": [
+                { "key": "A", "text": "Sa voisine." },
+                { "key": "B", "text": "Sa sœur." },
+                { "key": "C", "text": "Ses amis." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Vrai ou faux ? Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 19,
+              "text": "Inès donne ses objets à ses amis.",
+              "options": [{"key": "A", "text": "Vrai"}, {"key": "B", "text": "Faux"}]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complétez avec un mot ou un nombre.",
+          "limit": 1,
+          "title": "Le projet d'Inès",
+          "lines": ["L'été prochain, Inès va faire un stage au {20}."]
+        }
+      ]
+    },
+    {
+      "title": "Un message de Thomas",
+      "topic": "Tin nhắn công việc",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 21,
+              "text": "Pourquoi l'heure de la réunion change-t-elle ?",
+              "options": [
+                { "key": "A", "text": "Parce que Julie est malade." },
+                { "key": "B", "text": "Parce que la salle n'est pas libre." },
+                { "key": "C", "text": "Parce que le directeur arrive plus tard." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complétez avec deux mots maximum.",
+          "limit": 2,
+          "title": "La réunion",
+          "lines": ["Demain, la réunion commence à {22}."]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 23,
+              "text": "Qu'est-ce que Camille doit préparer ?",
+              "options": [
+                { "key": "A", "text": "Un dossier." },
+                { "key": "B", "text": "L'ordinateur." },
+                { "key": "C", "text": "Les cafés." }
+              ]
+            },
+            {
+              "n": 24,
+              "text": "Où Camille doit-elle aller vendredi ?",
+              "options": [
+                { "key": "A", "text": "Chez Julie." },
+                { "key": "B", "text": "À la gare." },
+                { "key": "C", "text": "Chez le client espagnol." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complétez avec un mot ou un nombre.",
+          "limit": 1,
+          "title": "Le numéro de Thomas",
+          "lines": ["06 22 41 {25} 37"]
+        }
+      ]
+    },
+    {
+      "title": "On part où cet été ?",
+      "topic": "Bàn kỳ nghỉ",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 26,
+              "text": "Pourquoi Sarah ne veut-elle pas retourner à la mer ?",
+              "options": [
+                { "key": "A", "text": "Il a fait mauvais." },
+                { "key": "B", "text": "L'hôtel était trop cher." },
+                { "key": "C", "text": "Il y avait trop de gens." }
+              ]
+            },
+            {
+              "n": 27,
+              "text": "Où vont-ils dormir ?",
+              "options": [
+                { "key": "A", "text": "Dans une maison." },
+                { "key": "B", "text": "Dans un camping." },
+                { "key": "C", "text": "Dans un train." }
+              ]
+            },
+            {
+              "n": 28,
+              "text": "Combien chaque personne va-t-elle payer pour le logement ?",
+              "options": [{"key": "A", "text": "300 €."}, {"key": "B", "text": "150 €."}, {"key": "C", "text": "50 €."}]
+            },
+            {
+              "n": 29,
+              "text": "Quand vont-ils partir ?",
+              "options": [
+                { "key": "A", "text": "Début juillet." },
+                { "key": "B", "text": "Le 20 juillet." },
+                { "key": "C", "text": "Le 22 juillet." }
+              ]
+            },
+            {
+              "n": 30,
+              "text": "Qu'est-ce que Hugo va faire ce soir ?",
+              "options": [
+                { "key": "A", "text": "Appeler la propriétaire." },
+                { "key": "B", "text": "Acheter les billets de train." },
+                { "key": "C", "text": "Louer des vélos." }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

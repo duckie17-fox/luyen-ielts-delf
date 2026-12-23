@@ -1,0 +1,153 @@
+{
+  "id": "a1-doc",
+  "title": "Bài ngắn A1: Đọc",
+  "parts": [
+    {
+      "title": "Le message de Thomas",
+      "topic": "Tin nhắn của bạn",
+      "paragraphs": [
+        { "text": "Salut Linh !" },
+        { "text": "Ça va ? Ton train arrive vendredi à 18 h 10. Moi, je travaille jusqu'à 19 heures, mais ma sœur Julie vient te chercher à la gare. Elle est grande et elle a une petite voiture rouge." },
+        { "text": "Samedi matin, on va au marché, et à midi, on fait la cuisine ensemble. L'après-midi, on visite la ville à pied. N'oublie pas ton manteau : il fait froid à Lille !" },
+        { "text": "Dimanche, on déjeune chez mes parents. Ils ont un grand jardin et deux chiens. Ma mère sait que tu ne manges pas de viande. Elle prépare du poisson avec des légumes." },
+        { "text": "À vendredi !" },
+        { "text": "Thomas" }
+      ],
+      "groups": [
+        {
+          "kind": "gap",
+          "instruction": "Lisez et complétez. Copiez UN mot du texte.",
+          "limit": 1,
+          "title": "Le voyage de Linh",
+          "lines": ["Linh arrive en train, {1} à 18 h 10."]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 2,
+              "text": "Qui va chercher Linh à la gare ?",
+              "options": [{ "key": "A", "text": "Thomas" }, { "key": "B", "text": "la mère de Thomas" }, { "key": "C", "text": "la sœur de Thomas" }]
+            },
+            {
+              "n": 3,
+              "text": "Où vont Linh et Thomas samedi matin ?",
+              "options": [{ "key": "A", "text": "au marché" }, { "key": "B", "text": "à la gare" }, { "key": "C", "text": "chez les parents de Thomas" }]
+            },
+            { "n": 4, "text": "Linh doit prendre un vêtement chaud.", "options": [{ "key": "A", "text": "Vrai" }, { "key": "B", "text": "Faux" }] },
+            {
+              "n": 5,
+              "text": "Qu'est-ce que Linh ne mange pas ?",
+              "options": [{ "key": "A", "text": "la viande" }, { "key": "B", "text": "le poisson" }, { "key": "C", "text": "les légumes" }]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Une publicité pour des cours",
+      "topic": "Quảng cáo lớp học",
+      "paragraphs": [
+        { "text": "LA MAISON DES LANGUES. Cours de français pour adultes. Il n'y a pas de cours pour les enfants." },
+        { "text": "Cours du matin : lundi et mercredi, de 9 h à 11 h. Niveau : débutant." },
+        { "text": "Cours du soir : mardi et jeudi, de 18 h 30 à 20 h 30. Niveau : débutant." },
+        { "text": "Cours du samedi : de 10 h à 12 h. Attention, ce cours n'est pas pour les débutants." },
+        { "text": "Prix : 90 euros par mois. Prix pour les étudiants : 60 euros par mois. Le livre coûte 25 euros. Le premier cours est gratuit !" },
+        { "text": "Inscription : venez au bureau avec une photo et votre passeport. Pas d'inscription par téléphone ou par e-mail. Notre adresse : 12, rue des Fleurs, à Nantes." }
+      ],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 6,
+              "text": "Pour qui sont ces cours ?",
+              "options": [{ "key": "A", "text": "pour les enfants" }, { "key": "B", "text": "pour les adultes" }, { "key": "C", "text": "pour les professeurs" }]
+            },
+            {
+              "n": 7,
+              "text": "Nam ne parle pas français. Il travaille du lundi au vendredi, de 8 h à 17 h. Quel cours est bien pour lui ?",
+              "options": [{ "key": "A", "text": "le cours du matin" }, { "key": "B", "text": "le cours du soir" }, { "key": "C", "text": "le cours du samedi" }]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Lisez et complétez. Copiez UN nombre du texte.",
+          "limit": 1,
+          "title": "Le prix",
+          "lines": ["Lan est étudiante. Elle paie {8} euros par mois."]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            { "n": 9, "text": "Le premier cours coûte 25 euros.", "options": [{ "key": "A", "text": "Vrai" }, { "key": "B", "text": "Faux" }] },
+            {
+              "n": 10,
+              "text": "Qu'est-ce qu'il faut faire pour s'inscrire ?",
+              "options": [{ "key": "A", "text": "aller au bureau" }, { "key": "B", "text": "téléphoner" }, { "key": "C", "text": "écrire un e-mail" }]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Une invitation",
+      "topic": "Email mời sinh nhật",
+      "paragraphs": [
+        { "text": "De : Claire. Objet : Mon anniversaire" },
+        { "text": "Chers amis," },
+        { "text": "Le 14 juin, j'ai trente ans ! Je fais une fête chez moi le samedi 16 juin, à 19 heures, et vous êtes tous invités." },
+        { "text": "Attention, j'ai un nouvel appartement. J'habite maintenant au 8, rue du Parc, au deuxième étage. C'est près de la gare." },
+        { "text": "Je prépare le repas et mon frère Lucas fait le gâteau. Vous pouvez apporter des boissons. Pas de cadeau, s'il vous plaît ! Après le repas, on danse : mon amie Nadia choisit la musique." },
+        { "text": "Vous venez ? Répondez-moi par e-mail avant le 10 juin. Ne téléphonez pas, je travaille beaucoup en ce moment." },
+        { "text": "À bientôt," },
+        { "text": "Claire" }
+      ],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 11,
+              "text": "Quand est la fête ?",
+              "options": [{ "key": "A", "text": "le 10 juin" }, { "key": "B", "text": "le 14 juin" }, { "key": "C", "text": "le 16 juin" }]
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Lisez et complétez. Copiez UN mot du texte.",
+          "limit": 1,
+          "title": "L'adresse de Claire",
+          "lines": ["Claire habite au 8, rue du {12}."]
+        },
+        {
+          "kind": "choice",
+          "instruction": "Choisissez la bonne réponse.",
+          "items": [
+            {
+              "n": 13,
+              "text": "Qui fait le gâteau ?",
+              "options": [{ "key": "A", "text": "Claire" }, { "key": "B", "text": "Lucas" }, { "key": "C", "text": "Nadia" }]
+            },
+            {
+              "n": 14,
+              "text": "Qu'est-ce que les amis de Claire peuvent apporter ?",
+              "options": [{ "key": "A", "text": "des boissons" }, { "key": "B", "text": "un gâteau" }, { "key": "C", "text": "un cadeau" }]
+            },
+            {
+              "n": 15,
+              "text": "Comment est-ce qu'il faut répondre à Claire ?",
+              "options": [{ "key": "A", "text": "par téléphone" }, { "key": "B", "text": "par e-mail" }, { "key": "C", "text": "par carte postale" }]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

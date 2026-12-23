@@ -1,0 +1,252 @@
+{
+  "id": "en-parallel",
+  "lang": "en",
+  "level": "B2",
+  "title": "Cấu trúc song song",
+  "summary": "Học xong anh viết được danh sách và câu so sánh có các phần cùng dạng, đọc gọn và không bị trừ điểm ngữ pháp.",
+  "rules": [
+    {
+      "title": "Các phần trong danh sách phải cùng dạng",
+      "body": "Khi nối bằng and, or hay dấu phẩy, các phần phải cùng loại: cùng danh từ, cùng tính từ, cùng V-ing hoặc cùng to V. Với to V, viết to một lần ở đầu hoặc lặp lại ở tất cả. Mẹo kiểm: thử đọc phần mở đầu với từng phần một.",
+      "examples": [
+        {
+          "text": "The city needs cleaner air, safer roads and better schools.",
+          "meaning": "Thành phố cần không khí sạch hơn, đường an toàn hơn và trường học tốt hơn."
+        },
+        {
+          "text": "Volunteers help to clean beaches, plant trees and collect rubbish.",
+          "meaning": "Tình nguyện viên giúp dọn bãi biển, trồng cây và nhặt rác."
+        }
+      ]
+    },
+    {
+      "title": "Both... and, either... or, not only... but also",
+      "body": "Hai phần đứng ngay sau hai nửa của cặp từ phải cùng loại. Nếu sau both là danh từ thì sau and cũng là danh từ; sau not only là động từ chia thì sau but also cũng vậy. Dùng khi muốn nhấn mạnh cả hai ý.",
+      "examples": [
+        {
+          "text": "The changes will affect both teachers and parents.",
+          "meaning": "Các thay đổi sẽ ảnh hưởng tới cả giáo viên lẫn phụ huynh."
+        },
+        {
+          "text": "Cycling not only keeps people fit but also reduces traffic.",
+          "meaning": "Đạp xe không chỉ giữ dáng mà còn giảm xe cộ."
+        }
+      ]
+    },
+    {
+      "title": "Rather than, would rather... than, instead of",
+      "body": "Rather than nối hai thứ cùng loại: danh từ với danh từ, động từ với động từ. Would rather V than V dùng động từ nguyên mẫu cả hai bên. Instead of là giới từ nên luôn đi với danh từ hoặc V-ing. Dùng khi nêu lựa chọn này thay cho lựa chọn kia.",
+      "examples": [
+        {
+          "text": "Schools should reward effort rather than talent.",
+          "meaning": "Trường học nên khen nỗ lực hơn là năng khiếu."
+        },
+        {
+          "text": "Many people would rather rent than buy.",
+          "meaning": "Nhiều người thà thuê còn hơn mua."
+        }
+      ]
+    },
+    {
+      "title": "So sánh với than và as",
+      "body": "Hai bên than hoặc as phải cùng dạng: V-ing so với V-ing, to V so với to V. Nếu chủ ngữ là V-ing thì sau than cũng là V-ing.",
+      "examples": [
+        {
+          "text": "Preventing disease is cheaper than treating it.",
+          "meaning": "Phòng bệnh rẻ hơn chữa bệnh."
+        },
+        {
+          "text": "Learning by doing is as useful as learning from books.",
+          "meaning": "Học qua thực hành có ích ngang với học từ sách."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Reading helps children relax, learn new words and improving their memory.",
+      "right": "Reading helps children relax, learn new words and improve their memory.",
+      "why": "Động từ tiếng Việt không đổi dạng nên dễ quên kiểm. Ba việc đều theo sau help children nên cùng ở dạng nguyên mẫu."
+    },
+    {
+      "wrong": "Tourism not only creates jobs but also improving local roads.",
+      "right": "Tourism not only creates jobs but also improves local roads.",
+      "why": "Sau not only là động từ chia creates thì sau but also cũng phải là động từ chia."
+    },
+    {
+      "wrong": "The scheme is cheap, effective and has flexibility.",
+      "right": "The scheme is cheap, effective and flexible.",
+      "why": "Is đang nối với các tính từ. Phần thứ ba nhảy sang một động từ khác nên danh sách bị gãy."
+    },
+    {
+      "wrong": "Renting a flat is cheaper than to buy one.",
+      "right": "Renting a flat is cheaper than buying one.",
+      "why": "Bên trái than là V-ing nên bên phải cũng phải là V-ing."
+    },
+    {
+      "wrong": "The course is both interesting and it is useful.",
+      "right": "The course is both interesting and useful.",
+      "why": "Sau both là tính từ interesting thì sau and cũng phải là tính từ. Thêm it is là mở ra một câu mới."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "My hobbies are swimming, painting and ___ the guitar.",
+      "options": [
+        "play",
+        "to play",
+        "played",
+        "playing"
+      ],
+      "answer": [
+        "playing"
+      ],
+      "why": "Hai phần trước là V-ing nên phần thứ ba cũng là V-ing. Play, to play và played đều phá danh sách."
+    },
+    {
+      "type": "choice",
+      "prompt": "The new library is bright, quiet and ___.",
+      "options": [
+        "spacious",
+        "space",
+        "spaciously",
+        "has a lot of space"
+      ],
+      "answer": [
+        "spacious"
+      ],
+      "why": "Sau is là danh sách tính từ nên cần spacious. Space là danh từ, spaciously là trạng từ, has a lot of space mở ra một động từ mới."
+    },
+    {
+      "type": "fill",
+      "prompt": "The course teaches students to plan their time, take notes and ___ (write) clear essays.",
+      "answer": [
+        "write"
+      ],
+      "why": "To chỉ viết một lần trước plan, nên take và write đều ở dạng nguyên mẫu. Writing làm danh sách lệch dạng."
+    },
+    {
+      "type": "fix",
+      "prompt": "Exercise makes people stronger, happier and more health.",
+      "answer": [
+        "Exercise makes people stronger, happier and healthier.",
+        "Exercise makes people stronger, happier and more healthy.",
+        "Exercise makes people stronger, happier, and healthier."
+      ],
+      "why": "Danh sách đang gồm các tính từ so sánh hơn nên phần cuối cũng phải là tính từ. Health là danh từ."
+    },
+    {
+      "type": "fill",
+      "prompt": "Cooking at home is healthier than ___ (eat) fast food every day.",
+      "answer": [
+        "eating"
+      ],
+      "why": "Bên trái than là cooking nên bên phải cũng dùng V-ing. To eat không cùng dạng."
+    },
+    {
+      "type": "choice",
+      "prompt": "The policy will not only cut pollution but also ___ money.",
+      "options": [
+        "saves",
+        "saving",
+        "save",
+        "to save"
+      ],
+      "answer": [
+        "save"
+      ],
+      "why": "Not only đứng sau will và trước cut, nên sau but also cũng là động từ nguyên mẫu. Saves, saving và to save không cùng dạng với cut."
+    },
+    {
+      "type": "fix",
+      "prompt": "The job requires patience, creativity and being confident.",
+      "answer": [
+        "The job requires patience, creativity and confidence.",
+        "The job requires being patient, creative and confident.",
+        "The job requires patience, creativity and self-confidence.",
+        "The job requires patience, creativity, and confidence.",
+        "The job requires you to be patient, creative and confident."
+      ],
+      "why": "Hai phần đầu là danh từ nên phần thứ ba cũng phải là danh từ: confidence."
+    },
+    {
+      "type": "fill",
+      "prompt": "She would rather walk to work than ___ (sit) in traffic for an hour.",
+      "answer": [
+        "sit"
+      ],
+      "why": "Would rather V than V: cả hai bên đều là động từ nguyên mẫu. Sitting và to sit không cùng dạng với walk."
+    },
+    {
+      "type": "choice",
+      "prompt": "Some graduates start their own business rather than ___ for a large company.",
+      "options": [
+        "works",
+        "work",
+        "worked",
+        "to working"
+      ],
+      "answer": [
+        "work"
+      ],
+      "why": "Rather than nối hai động từ cùng dạng, start và work. Works và worked là dạng chia khác với start; to working không phải là một dạng động từ đúng."
+    },
+    {
+      "type": "fix",
+      "prompt": "Teachers should both encourage students and giving them honest feedback.",
+      "answer": [
+        "Teachers should both encourage students and give them honest feedback.",
+        "Teachers should both be encouraging students and giving them honest feedback.",
+        "Teachers should encourage students and give them honest feedback."
+      ],
+      "why": "Sau both là encourage, động từ nguyên mẫu theo should, nên sau and cũng là give."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "The app saves time. It also reduces paper waste.",
+      "cue": "Nối thành một câu bằng not only... but also, bắt đầu: The app not only",
+      "answer": [
+        "The app not only saves time but also reduces paper waste.",
+        "The app not only saves time but it also reduces paper waste.",
+        "The app not only saves time, but also reduces paper waste.",
+        "The app not only saves time, but it also reduces paper waste."
+      ],
+      "why": "Sau not only là động từ chia saves nên sau but also cũng là động từ chia reduces."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "It is easier to protect a forest than to replace it.",
+      "cue": "Dùng V-ing ở cả hai vế, bắt đầu: Protecting a forest",
+      "answer": [
+        "Protecting a forest is easier than replacing it.",
+        "Protecting a forest is easier than replacing one."
+      ],
+      "why": "Vế đầu đổi sang V-ing thì vế sau than cũng phải đổi: replacing. Giữ to replace là lệch dạng."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Living abroad helps young people become independent, learn a language and ___ new friends.",
+      "options": [
+        "making",
+        "makes",
+        "made",
+        "make"
+      ],
+      "answer": [
+        "make"
+      ],
+      "why": "Become, learn và make cùng theo sau help young people nên đều ở dạng nguyên mẫu. Making, makes và made làm danh sách lệch dạng."
+    },
+    {
+      "type": "fill",
+      "prompt": "Working in a team means listening to others and ___ (share) responsibility.",
+      "answer": [
+        "sharing"
+      ],
+      "why": "Mean ở đây đi với V-ing, và listening đã đặt khuôn cho danh sách nên phần sau là sharing."
+    }
+  ]
+}

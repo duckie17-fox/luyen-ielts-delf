@@ -1,0 +1,264 @@
+{
+  "id": "fr-reflexive",
+  "lang": "fr",
+  "level": "A2",
+  "title": "Động từ phản thân: se lever, se coucher",
+  "summary": "Kể được một ngày của mình, nói không và ra lệnh với động từ có se.",
+  "rules": [
+    {
+      "title": "Khi nào dùng",
+      "body": "Dùng khi người làm cũng là người nhận hành động, nhất là việc hằng ngày: se lever, se laver, s'habiller, se coucher. Tiếng Việt chỉ nói \"dậy, tắm, đi ngủ\" nên anh dễ quên đại từ.",
+      "examples": [
+        {
+          "text": "Je me douche le matin.",
+          "meaning": "Tôi tắm buổi sáng."
+        },
+        {
+          "text": "Elle lave la voiture, puis elle se lave.",
+          "meaning": "Cô ấy rửa xe, rồi cô ấy tắm rửa."
+        }
+      ]
+    },
+    {
+      "title": "Đại từ đổi theo chủ ngữ",
+      "body": "je me, tu te, il/elle/on se, nous nous, vous vous, ils/elles se. Trước nguyên âm hoặc h câm, me, te, se thành m', t', s'.",
+      "examples": [
+        {
+          "text": "Tu te lèves tôt.",
+          "meaning": "Em dậy sớm."
+        },
+        {
+          "text": "Nous nous reposons.",
+          "meaning": "Chúng tôi nghỉ ngơi."
+        },
+        {
+          "text": "Ils s'habillent vite.",
+          "meaning": "Họ mặc đồ nhanh."
+        }
+      ]
+    },
+    {
+      "title": "Phủ định",
+      "body": "ne đứng trước đại từ, pas đứng sau động từ: chủ ngữ + ne + đại từ + động từ + pas.",
+      "examples": [
+        {
+          "text": "Je ne me lève pas tôt.",
+          "meaning": "Tôi không dậy sớm."
+        },
+        {
+          "text": "Il ne se rase jamais.",
+          "meaning": "Anh ấy không bao giờ cạo râu."
+        }
+      ]
+    },
+    {
+      "title": "Mệnh lệnh",
+      "body": "Câu khẳng định đặt đại từ ra sau, có gạch nối, và te đổi thành toi. Câu phủ định thì đại từ trở về trước động từ và vẫn là te.",
+      "examples": [
+        {
+          "text": "Lève-toi !",
+          "meaning": "Dậy đi!"
+        },
+        {
+          "text": "Dépêchez-vous !",
+          "meaning": "Nhanh lên các bạn!"
+        },
+        {
+          "text": "Ne te lève pas !",
+          "meaning": "Đừng dậy!"
+        }
+      ]
+    },
+    {
+      "title": "Với động từ nguyên thể",
+      "body": "Sau aller, vouloir, pouvoir, devoir, đại từ đứng trước nguyên thể và vẫn đổi theo chủ ngữ; chỉ ngôi thứ ba mới giữ se.",
+      "examples": [
+        {
+          "text": "Je vais me coucher.",
+          "meaning": "Tôi sắp đi ngủ."
+        },
+        {
+          "text": "Nous voulons nous reposer.",
+          "meaning": "Chúng tôi muốn nghỉ."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Je lève à six heures.",
+      "right": "Je me lève à six heures.",
+      "why": "Tiếng Việt chỉ nói \"tôi dậy\", tiếng Pháp phải có me."
+    },
+    {
+      "wrong": "Nous se levons.",
+      "right": "Nous nous levons.",
+      "why": "Đại từ phải đổi theo chủ ngữ; se chỉ dùng cho ngôi thứ ba."
+    },
+    {
+      "wrong": "Je me ne couche pas tard.",
+      "right": "Je ne me couche pas tard.",
+      "why": "ne đứng trước đại từ phản thân."
+    },
+    {
+      "wrong": "Lève-te !",
+      "right": "Lève-toi !",
+      "why": "Trong mệnh lệnh khẳng định, te đổi thành toi."
+    },
+    {
+      "wrong": "Je vais se coucher.",
+      "right": "Je vais me coucher.",
+      "why": "Trước nguyên thể, đại từ vẫn theo chủ ngữ je."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "prompt": "Le matin, je ___ à sept heures.",
+      "options": [
+        "me lève",
+        "se lève",
+        "lève"
+      ],
+      "answer": [
+        "me lève"
+      ],
+      "why": "se lever là động từ phản thân; với je đại từ là me."
+    },
+    {
+      "type": "choice",
+      "prompt": "À quelle heure est-ce que vous ___ ?",
+      "options": [
+        "vous couchez",
+        "se couchez",
+        "couchez"
+      ],
+      "answer": [
+        "vous couchez"
+      ],
+      "why": "Với chủ ngữ vous, đại từ phản thân cũng là vous."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ma fille ___ (s'appeler, présent) Camille.",
+      "answer": [
+        "s'appelle"
+      ],
+      "why": "Ngôi elle dùng se, thành s' trước nguyên âm; appeler viết hai chữ l trước e câm."
+    },
+    {
+      "type": "fill",
+      "prompt": "Mes parents ___ (se réveiller, présent) à six heures.",
+      "answer": [
+        "se réveillent"
+      ],
+      "why": "Ngôi ba số nhiều dùng se và đuôi -ent."
+    },
+    {
+      "type": "choice",
+      "prompt": "En vacances, mon frère ___ le matin.",
+      "options": [
+        "ne se rase pas",
+        "se ne rase pas",
+        "ne rase se pas"
+      ],
+      "answer": [
+        "ne se rase pas"
+      ],
+      "why": "Thứ tự phủ định: ne + đại từ + động từ + pas."
+    },
+    {
+      "type": "fill",
+      "prompt": "Nous ___ (se promener, présent) dans le parc chaque soir.",
+      "answer": [
+        "nous promenons"
+      ],
+      "why": "Với chủ ngữ nous, đại từ cũng là nous nên có hai chữ nous liền nhau."
+    },
+    {
+      "type": "choice",
+      "prompt": "Il est tard, les enfants. ___ !",
+      "options": [
+        "Couchez-vous",
+        "Vous couchez-vous",
+        "Couchez-toi"
+      ],
+      "answer": [
+        "Couchez-vous"
+      ],
+      "why": "Mệnh lệnh khẳng định đặt đại từ sau động từ; nói với nhiều người nên dùng vous."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ce soir, je vais ___ (se coucher) tôt.",
+      "answer": [
+        "me coucher"
+      ],
+      "why": "Đại từ đứng trước nguyên thể và đổi theo chủ ngữ je thành me."
+    },
+    {
+      "type": "choice",
+      "prompt": "Tu as de la fièvre (sốt). Reste au lit, ___ !",
+      "options": [
+        "ne te lève pas",
+        "ne lève-toi pas",
+        "ne lève pas toi"
+      ],
+      "answer": [
+        "ne te lève pas"
+      ],
+      "why": "Mệnh lệnh phủ định đặt đại từ trước động từ và giữ te."
+    },
+    {
+      "type": "fix",
+      "prompt": "Nous se reposons après le déjeuner.",
+      "answer": [
+        "Nous nous reposons après le déjeuner.",
+        "On se repose après le déjeuner."
+      ],
+      "why": "Chủ ngữ nous thì đại từ phản thân là nous; se chỉ dùng cho ngôi thứ ba."
+    },
+    {
+      "type": "fix",
+      "prompt": "Je me ne lève pas avant neuf heures.",
+      "answer": [
+        "Je ne me lève pas avant neuf heures."
+      ],
+      "why": "ne phải đứng trước đại từ phản thân."
+    },
+    {
+      "type": "rewrite",
+      "prompt": "Tu te dépêches.",
+      "cue": "Chuyển thành mệnh lệnh khẳng định",
+      "answer": [
+        "Dépêche-toi.",
+        "Dépêche-toi !",
+        "Dépêche-toi!"
+      ],
+      "why": "Bỏ chủ ngữ tu, động từ đuôi -er bỏ -s, te chuyển ra sau thành toi có gạch nối."
+    }
+  ],
+  "placement": [
+    {
+      "type": "choice",
+      "prompt": "Je suis fatigué, alors je ___ un peu.",
+      "options": [
+        "me repose",
+        "se repose",
+        "repose"
+      ],
+      "answer": [
+        "me repose"
+      ],
+      "why": "se reposer là động từ phản thân; với je đại từ là me."
+    },
+    {
+      "type": "fill",
+      "prompt": "Tu ___ (se laver, présent) les mains avant de manger.",
+      "answer": [
+        "te laves"
+      ],
+      "why": "Với tu, đại từ là te và động từ có đuôi -es."
+    }
+  ]
+}
