@@ -1,0 +1,211 @@
+{
+  "id": "r2",
+  "title": "Đề Reading 2",
+  "parts": [
+    {
+      "title": "The Post Beneath the Pavement",
+      "topic": "Lịch sử truyền thông",
+      "paragraphs": [
+        { "text": "In 1900 a Parisian who wished to invite a friend to dinner that same evening had no need of a telephone, which few people possessed in any case. The invitation was written on a small card and handed in at a post office, where a clerk placed it in a small metal container that was driven by air through a tube beneath the streets. At the office nearest to the friend's address the card was taken out, and a messenger carried it to the door. The whole journey was often completed within a couple of hours." },
+        { "text": "The idea of moving messages by air had begun as an answer to a very local problem. By the middle of the nineteenth century the electric telegraph could carry news between distant cities almost at once, but at either end of the line somebody still had to walk. For the brokers of the London Stock Exchange, to whom a few minutes could mean a fortune, this was exasperating. In 1853 the engineer Josiah Latimer Clark therefore laid a tube of roughly two hundred metres between the Exchange and the central telegraph station nearby. A steam engine pumped the air out of the pipe, and the vacuum drew the carriers along it. The arrangement worked in only one direction, and the empty containers had to be taken back by hand. A few years later a colleague, Cromwell Varley, introduced compressed air, which made it possible to push carriers as well as pull them." },
+        { "text": "Paris opened its first line in 1866, an experimental connection about one kilometre long between the stock exchange and a large hotel. Like its London predecessor it was meant only to speed up telegrams, and it was not until 1879 that members of the public were allowed to send messages of their own by this means. Most of the tubes were laid in the city's sewers, so that there was little need to dig up roads and workmen could reach the pipes easily when repairs were required. The cards themselves, which were pale blue, became so familiar that Parisians knew them simply as 'little blues'. By the 1930s more than four hundred kilometres of tube connected some 130 offices." },
+        { "text": "Carriers did sometimes stick. The usual remedy was to reverse the pressure and draw the container back to the office from which it had come. If that failed, the staff had a more dramatic method at their disposal: one of them fired a pistol into the tube and timed the echo, from which the distance to the obstruction could be calculated." },
+        { "text": "In the United States the technology was put to a different use. Philadelphia opened the country's first postal line in 1893, and New York followed four years later. American tubes were far wider than those of Paris, about twenty centimetres across, because they were intended not for single urgent messages but for ordinary letters in bulk, and one canister could hold as many as six hundred of them. Among the objects that officials sent through the pipes to celebrate the opening of the New York service were a large artificial peach and a live cat. At its height the system handled around 95,000 letters a day. The tubes, however, belonged to private companies. In 1918 the government decided that the rent was too high and that motor vehicles could do the same work, and the service was closed down. New York's tubes were brought back into operation in 1922, but the last of them fell silent in 1953." },
+        { "text": "European networks lasted longer. The one in Paris survived the arrival of the telephone, but spending on its upkeep was cut after the Second World War, and it was finally shut in March 1984, when the postal ministry was promoting a public fax service in its place. The network in Prague, which had been opened to the public in 1889 and in time extended to about fifty-five kilometres, outlived even that. Banks, newspapers and government departments were still using it at the beginning of this century. The flood that struck the city in August 2002 left five of its eleven underground engine rooms under water, and the system has carried no post since." },
+        { "text": "It would be easy to conclude that pneumatic tubes belong in a museum. In fact many people have been served by one without knowing it. Their most important home today is the hospital. At Stanford in California, staff were reported in 2010 to be using the tubes some seven thousand times a day, sending blood from the wards to the laboratories in containers that travel at up to twenty-nine kilometres an hour. The reason is not nostalgia. The fax machine and the email have done to the tube what the tube once did to the errand boy, but a sample of blood cannot be attached to an email. Wherever a small object is wanted urgently in another part of a large building, the nineteenth century's solution remains remarkably hard to beat." }
+      ],
+      "groups": [
+        {
+          "kind": "gap",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "limit": 1,
+          "title": "The rise and fall of pneumatic post",
+          "lines": [
+            "**London, 1853**",
+            "A tube joined the Stock Exchange to a telegraph station.",
+            "The carriers were moved along it by means of a {1}.",
+            "**Paris**",
+            "The pipes were easy to repair because most of them ran through the {2}.",
+            "Staff could work out where a carrier was stuck by timing the {3} of a gunshot.",
+            "**New York**",
+            "A live {4} was among the things sent through the tubes when the service began.",
+            "The service was stopped in 1918, partly because the {5} was considered excessive.",
+            "**Prague**",
+            "The network ceased to operate as a result of a {6}.",
+            "**Hospitals today**",
+            "Tubes are used, for example, to send blood from the wards to the {7}."
+          ]
+        },
+        {
+          "kind": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage?",
+          "items": [
+            { "n": 8, "text": "In Paris, people had to go to a post office to collect the pneumatic messages sent to them." },
+            { "n": 9, "text": "When it was first built, the London tube could not carry containers in both directions." },
+            { "n": 10, "text": "The first pneumatic line in Paris was built so that the public could send private messages." },
+            { "n": 11, "text": "In Paris, sending a pneumatic card cost less than sending a telegram." },
+            { "n": 12, "text": "The American tubes were designed to transport large quantities of everyday mail." },
+            { "n": 13, "text": "The carriers used at Stanford travel faster than those once used in Paris." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dust Across the Ocean",
+      "topic": "Khoa học Trái Đất",
+      "paragraphs": [
+        { "label": "A", "text": "In January 1832 HMS Beagle, with the young Charles Darwin on board, reached the island of Santiago in the Cape Verde archipelago, off the coast of West Africa. The air was hazy, and during the three weeks of the ship's stay an extremely fine, reddish-brown dust fell almost without a pause. Darwin gathered a small packet of it, which he later sent with other samples to Christian Ehrenberg, a German naturalist and an authority on microscopic life. Ehrenberg found that the dust was full of the remains of tiny organisms, many of them species that live in fresh water. He was, however, familiar with the forms typical of Africa, and since none of these appeared in the samples, he hesitated to say that the dust had come from there. Darwin was less cautious. In a paper of 1846 he argued from the direction of the winds that its origin was almost certainly African." },
+        { "label": "B", "text": "More than a century passed before the subject received sustained attention, and when it did, the reason was partly an accident. In 1965 the British physicist David Parkin hung panels of nylon mesh in the wind on the Caribbean island of Barbados. He was looking for cosmic dust, the minute particles that reach the Earth from space. Barbados appeared ideal, since the wind there has crossed some 4,500 kilometres of open water, and very little material from the land was expected to interfere with the results. What the mesh gathered was mostly ordinary mineral soil, and the only plausible source of it lay on the far side of the Atlantic." },
+        { "label": "C", "text": "Sampling on Barbados was continued for decades by Joseph Prospero of the University of Miami, and the amount of dust proved to vary enormously from year to year. When the Sahel, the dry belt along the southern edge of the Sahara, was gripped by drought in the 1970s and 1980s, quantities rose steeply, and Prospero drew the natural conclusion: the less rain fell in Africa, the more dust crossed the ocean. For the years up to 1998 the agreement between the two was striking. As the record lengthened, though, the pattern began to dissolve. Rain returned to the Sahel, yet the dust did not decline accordingly, and in 2012 Prospero himself reported that the earlier match had been produced largely by a few unusual periods." },
+        { "label": "D", "text": "Why should any of this matter to a forest? The Amazon looks like the most fertile place on the planet, but its soils are for the most part poor, and the bulk of its nutrients are locked up in the vegetation. Leaves that fall are quickly broken down and their contents absorbed again. Yet heavy rain washes some of the phosphorus, an element without which nothing can grow, into rivers, and it is lost. In 2015 a group led by Hongbin Yu, working with NASA, used seven years of measurements from a satellite that fires pulses from a laser into the atmosphere to estimate how much dust settles on the Amazon basin. The average was some 28 million tonnes a year. Less than a thousandth of this is phosphorus, but even that comes to about 22,000 tonnes, which is close to the quantity thought to disappear through rain and flooding." },
+        { "label": "E", "text": "Exactly where was this dust coming from? In 2006 Ilan Koren and his co-authors had already pointed to one remarkably small area, the Bodélé Depression in Chad. It occupies about 0.2 per cent of the Sahara, yet they calculated that it supplied roughly half of the dust reaching the Amazon. Two mountain ranges squeeze the wind into a narrow corridor, and it accelerates across the bed of a lake that vanished long ago. In 2014 a team led by Karen Hudson-Edwards examined what that wind was picking up. Some of the phosphorus, they found, was in grains worn away from rock, and much of it was attached to iron, but part of it came from the bones and scales of fish. Phosphorus in this form dissolves relatively easily, so that it becomes available to roots sooner. The bed of the lake, however, is a store that nothing is refilling, and nobody can say how many years are left before it is exhausted." },
+        { "label": "F", "text": "The notion of a dead lake feeding a living forest proved irresistible. It may also be wrong. In 2020 a study that combined satellite observations with calculations of the paths followed by the wind concluded that most of the dust raised in the Bodélé never gets far. It settles, or is washed out of the air by rain, close to its source. The dust that does complete the crossing was found to come mainly from El Djouf, a desert on the borders of Mauritania and Mali, whose routes over the ocean are less often interrupted by the seasonal rains. Nor is dust the only candidate. A year earlier Anne Barkley and her colleagues had analysed air samples collected in French Guiana, on the edge of the Amazon, and reported that smoke from fires in Africa was also delivering phosphorus, perhaps as much as half of the total arriving by air from that continent." },
+        { "label": "G", "text": "What remains, then, of the original story? Its outline has survived every revision. Material from Africa crosses the Atlantic in enormous quantities, and the forest on the other side is probably the better for it. The details have been rewritten several times in twenty years, and the matter is not of interest to specialists alone. As the climate changes, rainfall, winds and the frequency of fires will change with it, though not in the same way in every part of Africa. Unless researchers can agree on which of these regions is feeding the Amazon, and by what means, any forecast of the forest's future will rest on uncertain ground." }
+      ],
+      "groups": [
+        {
+          "kind": "match",
+          "instruction": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? You may use any letter more than once.",
+          "options": [
+            { "key": "A", "text": "Paragraph A" },
+            { "key": "B", "text": "Paragraph B" },
+            { "key": "C", "text": "Paragraph C" },
+            { "key": "D", "text": "Paragraph D" },
+            { "key": "E", "text": "Paragraph E" },
+            { "key": "F", "text": "Paragraph F" },
+            { "key": "G", "text": "Paragraph G" }
+          ],
+          "items": [
+            { "n": 14, "text": "a relationship that became less convincing as more data were collected" },
+            { "n": 15, "text": "a warning that a natural supply is limited" },
+            { "n": 16, "text": "an explanation of why a site was expected to provide uncontaminated samples" },
+            { "n": 17, "text": "a reason why an unresolved question has practical consequences" },
+            { "n": 18, "text": "a description of how the shape of the land makes the wind stronger" },
+            { "n": 19, "text": "a comparison between the amount of a substance gained and the amount lost" }
+          ]
+        },
+        {
+          "kind": "match",
+          "instruction": "Look at the following statements (Questions 20–23) and the list of researchers below. Match each statement with the correct researcher, A–F. There are more researchers than statements, so you will not need them all.",
+          "options": [
+            { "key": "A", "text": "Christian Ehrenberg" },
+            { "key": "B", "text": "David Parkin" },
+            { "key": "C", "text": "Joseph Prospero" },
+            { "key": "D", "text": "Hongbin Yu" },
+            { "key": "E", "text": "Karen Hudson-Edwards" },
+            { "key": "F", "text": "Anne Barkley" }
+          ],
+          "items": [
+            { "n": 20, "text": "This researcher drew attention to a source of phosphorus other than desert dust." },
+            { "n": 21, "text": "This researcher was unwilling to name a place of origin because of what was missing from some samples." },
+            { "n": 22, "text": "This researcher found that part of a nutrient carried by the wind came from the remains of animals." },
+            { "n": 23, "text": "This researcher collected something other than what the equipment had been set up to catch." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "limit": 1,
+          "title": "Nutrients in the Amazon",
+          "lines": [
+            "Although the forest appears to be extremely fertile, most of its nutrients are held in the {24} and not in the soil. When leaves fall, they decompose and what they contain is used again. Some phosphorus, however, is washed into {25} and lost to the forest. Observations from a satellite equipped with a {26} suggest that dust from Africa may bring in enough phosphorus to make up for this loss."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "In Defence of the Copy",
+      "topic": "Bảo tồn kiến trúc",
+      "paragraphs": [
+        { "text": "Few accusations in architecture are as damaging as that of fakery. When a building destroyed by war or fire is put up again in its former shape, critics dismiss the result as a stage set, and even its admirers are inclined to sound apologetic. Behind this reaction lies an assumption so familiar that it is seldom examined: that the value of an old building resides in its original material, and that once the material has gone, nothing is left to recover but an image. The assumption is not foolish. It is, however, a good deal more parochial than those who hold it suppose, and it has led us to put the wrong question to rebuilt places." },
+        { "text": "Its most eloquent champion was John Ruskin, who declared in 1849 that restoration was 'a Lie from beginning to end', and as impossible as raising the dead. His quarrel was less with the rebuilding of ruins than with the treatment of ancient buildings that were still standing, whose worn surfaces were being cut back and replaced with crisp modern carving. Those surfaces held the touch of the workman and the passage of the centuries, neither of which could be commissioned a second time, and on this ground he is difficult to answer. Where his followers have gone astray is in taking an argument against damaging what survives and wielding it against the replacement of what does not." },
+        { "text": "Ruskin's great antagonist, the French architect Eugène Viollet-le-Duc, held that to restore a building was to bring it to a state of completeness which might never have existed at any given moment. His own practice followed suit. The spire that he raised over Notre-Dame in Paris in 1859 made no serious attempt to reproduce its medieval predecessor, and contemporaries complained loudly. When it collapsed in the fire of 2019, a modern successor was briefly discussed, but it was Viollet-le-Duc's design that the authorities resolved to reinstate. What had once been condemned as a falsification had become, through little more than long acquaintance, the very thing to which fidelity was owed. Authenticity, it would appear, is not only something that buildings lose." },
+        { "text": "The sternest test of the purist position is Warsaw, whose historic centre was systematically destroyed by German forces in 1944. The architects who recreated it drew on surveys, photographs and the views painted in the eighteenth century by Bernardo Bellotto. Bellotto was not above improving on what he saw, and on at least one palace front the builders appear to have reproduced sculpture that had existed nowhere but in his imagination. In 1980 UNESCO nevertheless added the historic centre to its World Heritage List, not under any illusion that it was honouring a medieval city, but in recognition of the reconstruction itself. That seems to me exactly right. An attempt had been made to erase a capital, and its inhabitants declined to let the erasure stand. As evidence of the eighteenth century the streets may be questionable; as evidence of that refusal they are beyond reproach." },
+        { "text": "Beyond Europe the assumption has less purchase. The great shrine at Ise in Japan is rebuilt in fresh timber every twenty years, most recently in 2013. The tradition is less seamless than popular accounts imply, for civil war suspended it for more than a century. What is handed down is not wood but a form, a ritual and the competence of carpenters. In 1994 an international meeting at Nara concluded that authenticity could not be judged by fixed criteria, only within the culture to which a site belongs. Commentators are apt to turn this into a contrast between a West devoted to substance and an East devoted to form, a formula that flatters both parties and describes neither. European masons have been renewing the decayed stones of cathedrals for centuries, while conservators of Japan's ancient temples go to great lengths to keep every timber that can be saved." },
+        { "text": "None of this amounts to a licence to build whatever we please. The Venice Charter of 1964 laid down that restoration must stop at the point where conjecture begins, and as a safeguard the rule is sound. It does not follow that guesswork must never take the form of stone, only that it must be declared. The Frauenkirche in Dresden, a ruin for almost half a century and reconsecrated in 2005, offers a model. Blackened blocks recovered from the rubble were set among pale new ones, so that the walls themselves show which parts endured and which were supplied. What deserves to be called a fake is the reconstruction that keeps quiet." },
+        { "text": "There is a more troubling objection, and those who share my sympathies have been too quick to brush it aside. Modern surveying can record a monument to within a few millimetres, and it is tempting to infer that whatever has been measured can always be made again. If loss is reversible, why pay for the tedious business of preventing it? William Morris, a founder of the Society for the Protection of Ancient Buildings, urged owners in 1877 to 'stave off decay by daily care', but gutters and roof tiles have never drawn benefactors as a grand reopening does. The danger is not that copies will deceive us but that the prospect of them will make us negligent." },
+        { "text": "We would do better, then, to stop asking whether a rebuilt place is real, as though the answer could be obtained by analysing its mortar. More is learned by asking who wanted it back, how much they knew, and whether they have been frank about the rest. Ruskin was right that the dead cannot be raised. It does not follow that this is what the people of Warsaw imagined they were doing." }
+      ],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "n": 27,
+              "text": "What does the writer say in the first paragraph about the belief that a building's value lies in its original material?",
+              "options": [
+                { "key": "A", "text": "It is too foolish to deserve discussion." },
+                { "key": "B", "text": "It is mainly held by people who admire rebuilt places." },
+                { "key": "C", "text": "It has been questioned more and more often in recent years." },
+                { "key": "D", "text": "It reflects a narrower outlook than its supporters realise." }
+              ]
+            },
+            {
+              "n": 28,
+              "text": "What is the writer's main criticism of those who have followed Ruskin?",
+              "options": [
+                { "key": "A", "text": "They have exaggerated the harm done to ancient buildings." },
+                { "key": "B", "text": "They have applied his reasoning to a situation for which it was not intended." },
+                { "key": "C", "text": "They have paid too little attention to the skill of medieval workmen." },
+                { "key": "D", "text": "They have failed to notice weaknesses in his case against recutting old walls." }
+              ]
+            },
+            {
+              "n": 29,
+              "text": "The writer discusses the spire of Notre-Dame in order to show that",
+              "options": [
+                { "key": "A", "text": "a modern design would have been the more honest choice in 2019." },
+                { "key": "B", "text": "Viollet-le-Duc's views on restoration have been unfairly reported." },
+                { "key": "C", "text": "something first attacked as untrue to the past may later come to be seen as genuine." },
+                { "key": "D", "text": "architects should respect the medieval appearance of a building." }
+              ]
+            },
+            {
+              "n": 30,
+              "text": "What does the writer say about the contrast drawn between East and West?",
+              "options": [
+                { "key": "A", "text": "It is not borne out by what conservators and masons actually do." },
+                { "key": "B", "text": "It was the main conclusion of the meeting held at Nara." },
+                { "key": "C", "text": "It gives an unfairly negative picture of European practice." },
+                { "key": "D", "text": "It is confirmed by the history of the shrine at Ise." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "multi",
+          "instruction": "Choose TWO letters, A–E. Which TWO of the following points does the writer make about the reconstruction of Warsaw?",
+          "numbers": [31, 32],
+          "options": [
+            { "key": "A", "text": "Paintings were the only evidence available to the architects." },
+            { "key": "B", "text": "It probably includes decoration that no earlier building had possessed." },
+            { "key": "C", "text": "UNESCO believed that much of the medieval city had survived." },
+            { "key": "D", "text": "Its significance lies in what it reveals about the people who carried it out." },
+            { "key": "E", "text": "It should have been completed in a more modern style." }
+          ]
+        },
+        {
+          "kind": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer?",
+          "items": [
+            { "n": 33, "text": "The shrine at Ise has been rebuilt at regular intervals without any significant break." },
+            { "n": 34, "text": "It can be acceptable to build something based partly on guesswork." },
+            { "n": 35, "text": "Using old stones as well as new ones made the Frauenkirche more expensive to rebuild." },
+            { "n": 36, "text": "Supporters of reconstruction have not taken one of the arguments against it seriously enough." },
+            { "n": 37, "text": "Accurate digital records have already led some owners to neglect historic buildings." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "limit": 1,
+          "title": "Care and candour",
+          "lines": [
+            "Because monuments can now be measured so precisely, people may start to think of their loss as {38}. The writer fears that this will make them {39}, especially since everyday maintenance has always been less attractive to those who give money than the ceremony that follows a major project. Finally, the writer argues that testing the {40} between a building's stones cannot tell us whether it is real. What matters is the motives, the knowledge and the honesty of those who rebuilt it."
+          ]
+        }
+      ]
+    }
+  ]
+}

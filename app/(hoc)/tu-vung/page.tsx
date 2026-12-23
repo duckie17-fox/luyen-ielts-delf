@@ -1,0 +1,82 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { requireSession } from "@/lib/auth";
+import { formatDate, todayInVietnam } from "@/lib/dates";
+import { LANGS } from "@/lib/resources";
+import type { Lang } from "@/lib/vocab/cards";
+import { DECKS, planSession, type Progress } from "@/lib/vocab/deck";
+import { Session } from "./session";
+import { WordList } from "./word-list";
+
+export const metadata: Metadata = { title: "Từ vựng" };
+
+export default async function VocabPage({ searchParams }: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}) {
+  const { supabase } = await requireSession();
+  const query = await searchParams;
+  const lang: Lang = query.tieng === "fr" ? "fr" : "en";
+  const topics = DECKS[lang];
+  const topic = topics.find((t) => t.id === query["chu-de"]);
+  const round = Math.max(0, Math.min(99, Math.trunc(Number(query.them) || 0)));
+  const today = todayInVietnam();
+
+  const { data, error } = await supabase.from("vocab_cards").select("card_id, box, due_on, created_at")
+    .like("card_id", `${lang}-%`).overrideTypes<Progress[], { merge: false }>();
+  if (error) throw new Error(`VocabPage: ${error.message}`);
+  const progress = new Map(data.map((row) => [row.card_id, row]));
+  const { cards, due } = planSession(topics, progress, today, lang, { topic, extra: round > 0 });
+  const upcoming = data.map((row) => row.due_on).filter((day) => day > today).sort()[0];
+  const total = topics.reduce((sum, t) => sum + t.cards.length, 0);
+
+  const href = (topicId?: string, more = 0) =>
+    `/tu-vung?tieng=${lang}${topicId ? `&chu-de=${topicId}` : ""}${more ? `&them=${more}` : ""}`;
+  const moreHref = href(topic?.id, round + 1);
+  const left = (topic ? [topic] : topics).some((t) => t.cards.some((card) => !progress.has(card.id)));
+
+  return (
+    <>
+      <h1>Từ vựng</h1>
+      <div className="filters">
+        <nav aria-label="Ngôn ngữ">
+          {Object.entries(LANGS).map(([key, name]) => (
+            <Link key={key} href={`/tu-vung?tieng=${key}`} aria-current={key === lang ? "true" : undefined}>{name}</Link>
+          ))}
+        </nav>
+      </div>
+      <div className="columns">
+        <section className="section">
+          <h2>Hôm nay{topic && `, thẻ mới từ ${topic.title}`}</h2>
+          <Session key={`${lang}-${topic?.id}-${round}`} cards={cards} lang={lang} moreHref={moreHref} empty={
+            <>
+              <p>Đã xong thẻ của hôm nay.{upcoming && ` Lượt ôn tiếp theo: ${formatDate(upcoming)}.`}</p>
+              {left ? <p><Link href={moreHref}>Học thêm một đợt thẻ mới</Link></p>
+                : <p>{topic ? "Chủ đề này không còn thẻ mới." : "Đã học hết thẻ có sẵn."}</p>}
+            </>
+          } />
+          {due > 40 && <p className="muted">Có {due} thẻ tới hạn, mỗi lượt ôn 40 thẻ lâu nhất.</p>}
+        </section>
+        <section className="section">
+          <h2>Chủ đề, đã học {data.length}/{total}</h2>
+          <ul className="rows">
+            {topics.map((t) => (
+              <li key={t.id}>
+                <Link href={href(t.id)} aria-current={t === topic ? "true" : undefined}>{t.title}</Link>
+                <span className="muted">{t.cards.filter((card) => progress.has(card.id)).length}/{t.cards.length}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      </div>
+      {topic && (
+        <section className="section">
+          <h2>Thẻ trong {topic.title}</h2>
+          <WordList lang={lang} cards={topic.cards.map(({ id, term, meaning }) => {
+            const row = progress.get(id);
+            return { id, term, meaning, status: !row ? "chưa học" : row.box >= 4 ? "đã thuộc" : `ôn ${formatDate(row.due_on)}` };
+          })} />
+        </section>
+      )}
+    </>
+  );
+}

@@ -21,7 +21,7 @@ export default async function TodayPage() {
   const today = todayInVietnam();
   const monday = mondayOf(today);
 
-  const [settings, week, recent, due] = await Promise.all([
+  const [settings, week, recent, due, cards] = await Promise.all([
     supabase.from("settings").select("exam_date, hours_per_week").maybeSingle(),
     supabase.from("study_log").select("minutes").gte("studied_on", monday).lte("studied_on", today),
     supabase
@@ -36,8 +36,9 @@ export default async function TodayPage() {
       .select("id", { count: "exact", head: true })
       .lte("due_on", today)
       .not("category", "in", `(${NOT_REVIEWED.join(",")})`),
+    supabase.from("vocab_cards").select("card_id", { count: "exact", head: true }).lte("due_on", today),
   ]);
-  const error = settings.error ?? week.error ?? recent.error ?? due.error;
+  const error = settings.error ?? week.error ?? recent.error ?? due.error ?? cards.error;
   if (error) throw new Error(`TodayPage: ${error.message}`);
 
   const goal = Number(settings.data?.hours_per_week ?? 8.5) * 60;
@@ -46,13 +47,11 @@ export default async function TodayPage() {
   return (
     <>
       <h1>{examLine(settings.data?.exam_date ?? null, today)}</h1>
-      <p className="notice">
-        {due.count ? (
-          <Link href="/so-loi">Ôn {due.count} lỗi tới hạn hôm nay</Link>
-        ) : (
-          <Link href="/viet">Viết một bài IELTS Writing</Link>
-        )}
-      </p>
+      <div className="notice">
+        {due.count ? <Link href="/so-loi">Ôn {due.count} lỗi tới hạn hôm nay</Link> : null}
+        <Link href="/tu-vung">{cards.count ? `Ôn ${cards.count} thẻ từ vựng tới hạn` : "Học thẻ từ vựng mới"}</Link>
+        {!due.count && <Link href="/viet">Viết một bài IELTS Writing</Link>}
+      </div>
       <div className="columns">
         <section className="section">
           <h2>Tuần này, từ {formatDate(monday)}</h2>

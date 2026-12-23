@@ -8,6 +8,7 @@ const LINKS = [
   { href: "/doc", label: "Đọc" },
   { href: "/viet", label: "Viết" },
   { href: "/so-loi", label: "Sổ lỗi" },
+  { href: "/tu-vung", label: "Từ vựng" },
   { href: "/bai-hoc", label: "Bài học" },
   { href: "/thu-vien", label: "Thư viện" },
   { href: "/cai-dat", label: "Cài đặt" },

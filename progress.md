@@ -25,3 +25,8 @@
 - Thư viện 41 nguồn. 5 nguồn chưa thấy đúng trang gốc (en-31, fr-43 đến fr-46) bị ẩn.
 - Kiểm: 38 test; luồng trình duyệt trên Supabase cục bộ, chạy lại cả phần đăng nhập và Viết.
 - Chưa kiểm: giọng đọc thật (máy này không có giọng, test dùng giọng giả), từng link trong Thư viện, độ khó của đề so với đề thật.
+
+## 23/12/2026 (tiếp): Thẻ từ vựng và đề đọc 2, làm song song bằng nhiều agent
+- Thẻ từ vựng: 200 cụm IELTS (10 chủ đề), 150 từ Pháp A1 (10 chủ đề). Gõ lại cụm trong câu, 8 thẻ mới tiếng Anh và 5 thẻ mới tiếng Pháp mỗi ngày, ôn sau 1/3/7/21/60 ngày. Chấp nhận cách nói khác cũng đúng (`also`).
+- Đề Reading 2: 40 câu, bài 3 khó hơn đề 1. Người kiểm giải mù khớp 40/40; đã sửa một dữ kiện sai (phốt pho ở Bodélé) và hai câu điền có đáp án thứ hai.
+- Người kiểm khác người soạn cho cả ba bộ nội dung. Tiếng Pháp và cụm tiếng Anh chưa có người bản ngữ hay từ điển kiểm chéo; dữ kiện đề 2 kiểm qua kết quả tìm kiếm, không mở được trang gốc.

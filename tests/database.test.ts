@@ -76,6 +76,7 @@ test("người khác không đọc, xóa hay ghi hộ được", async () => {
   await saveFeedback(await submit());
   await as(ME, "insert into public.quiz_attempts (test_id, answers) values ('r1', '{\"1\": \"TRUE\"}')");
   await as(ME, "insert into public.marks (item_id, done) values ('en-01', true)");
+  await as(ME, "insert into public.vocab_cards (card_id, box, due_on) values ('en-education-01', 1, '2027-01-01')");
   for (const table of Object.keys(EXPORT_TABLES)) {
     expect(await as(OTHER, `select * from public.${table}`)).toEqual([]);
     expect(await as(ME, `select * from public.${table}`)).toHaveLength(1);
@@ -85,6 +86,8 @@ test("người khác không đọc, xóa hay ghi hộ được", async () => {
   await as(OTHER, "update public.errors set box = 5");
   await as(OTHER, "delete from public.quiz_attempts");
   await as(OTHER, "update public.marks set done = false");
+  await as(OTHER, "update public.vocab_cards set box = 5");
+  expect(await as(ME, "select 1 from public.vocab_cards where box = 1")).toHaveLength(1);
   expect(await as(ME, "select 1 from public.quiz_attempts")).toHaveLength(1);
   expect(await as(ME, "select 1 from public.marks where done")).toHaveLength(1);
   expect(await as(ME, "select 1 from public.writing_attempts")).toHaveLength(1);

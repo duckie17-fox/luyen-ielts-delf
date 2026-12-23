@@ -32,6 +32,6 @@ export function sentenceAt(text: string, start: number, end: number): string {
 
 export const sameAnswer = (a: string, b: string) => {
   const normal = (value: string) =>
-    plain(value).toLowerCase().replace(/\s+/g, " ").trim().replace(/[.!?]+$/, "");
+    plain(value.normalize("NFC")).toLowerCase().replaceAll("œ", "oe").replace(/\s+/g, " ").trim().replace(/[.!?]+$/, "");
   return normal(a) === normal(b);
 };

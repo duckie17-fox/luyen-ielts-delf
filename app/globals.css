@@ -222,3 +222,10 @@ path.s1:hover, path.s2:hover, path.s3:hover { opacity: 0.8; }
   .topbar nav { order: 3; flex: 1 0 100%; flex-wrap: nowrap; overflow-x: auto; }
   .topbar nav a { white-space: nowrap; }
 }
+
+.vocab-full { display: grid; gap: 0.5rem; padding: 1rem 1.25rem; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+.vocab-full .say { padding-left: 0; }
+.blank { font-weight: 600; color: var(--ink); border-bottom: 2px solid var(--ink); padding: 0 0.25rem; white-space: nowrap; }
+.accents { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.accents button { min-width: 2.25rem; min-height: 2.25rem; border: 1px solid var(--field-line); border-radius: 4px; background: var(--surface); color: var(--text); cursor: pointer; }
+.rows a[aria-current] { font-weight: 600; }

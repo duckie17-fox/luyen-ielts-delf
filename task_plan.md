@@ -4,7 +4,7 @@
 Một website riêng, đăng nhập một người dùng, luyện đủ 4 kỹ năng IELTS Academic (đích 7.5, không kỹ năng nào dưới 7.0, thi lần 1 vào 3–4/2027) và nền tiếng Pháp A1, có tài liệu đủ dùng 13 tuần, lưu tiến độ online, chi dưới 10 USD/tháng.
 
 ## Next Step
-Khi người dùng rảnh: làm mục "Đưa web lên mạng" trong README (Supabase, Vercel, khóa Claude), rồi chấm thử một bài thật và hiệu chuẩn. Trong lúc chờ, việc không cần khóa: đề đọc 2, thẻ từ vựng.
+Khi người dùng rảnh: làm mục "Đưa web lên mạng" trong README (Supabase, Vercel, khóa Claude), rồi chấm thử một bài thật và hiệu chuẩn. Trong lúc chờ, việc không cần khóa: bài ngắn A1, thêm bài giảng IELTS, hai đề nghe (nội dung và lời thoại; giọng đọc cần Gemini).
 
 ## Current Phase
 Phase 1 và 2: code xong phần không cần khóa API, chờ triển khai và khóa Claude
@@ -107,7 +107,8 @@ Chặn chi: cảnh báo ở 7 USD, khóa tính năng AI ở 9 USD (vẫn làm b�
 - [x] Trình làm bài chung cho các dạng: điền từ, trắc nghiệm, chọn hai, nối, chọn tiêu đề, T/F/NG, Y/N/NG
 - [ ] Dạng sơ đồ, bảng, bản đồ (cần cho Listening)
 - [x] Đề đọc 1 đủ 40 câu, quy đổi band, giải thích và dẫn chứng từng câu
-- [ ] Đề đọc 2, hai đề nghe
+- [x] Đề đọc 2 đủ 40 câu
+- [ ] Hai đề nghe
 - [ ] Test đầu vào 4 kỹ năng (Speaking bổ sung khi xong Phase 4)
 - **Xong khi:** làm trọn một đề ở chế độ thi, chấm đúng 100% trên bộ đáp án mẫu
 - **Status:** in_progress
@@ -125,7 +126,8 @@ Chặn chi: cảnh báo ở 7 USD, khóa tính năng AI ở 9 USD (vẫn làm b�
 - [x] Thư viện 41 nguồn, lọc, đánh dấu đã học, ghi chú
 - [ ] Mở thử từng link trong Thư viện
 - [ ] Gia sư hỏi đáp (cần khóa Claude)
-- [ ] Thẻ từ vựng; thêm bài giảng và bài ngắn A1 cho đủ số lượng
+- [x] Thẻ từ vựng: 200 cụm IELTS, 150 từ Pháp A1, gõ lại trong câu, ôn cách quãng
+- [ ] Thêm bài giảng (12) và bài ngắn A1 cho đủ số lượng
 - [ ] Màn Hôm nay, Tiến bộ, nút "Tạo bài mới"
 - **Xong khi:** đủ số lượng cột "Bản đầu"; mỗi việc trong Hôm nay mở đúng bài
 - **Status:** in_progress

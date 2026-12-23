@@ -1,0 +1,1535 @@
+{
+  "topics": [
+    {
+      "id": "education",
+      "title": "Giáo dục",
+      "cards": [
+        {
+          "id": "en-education-01",
+          "term": "gain knowledge of",
+          "meaning": "có được kiến thức về",
+          "example": "Internships allow students to [gain knowledge of] an industry before they graduate.",
+          "note": "Knowledge không đếm được, không thêm -s. Không nói learn knowledge; dùng gain hoặc acquire."
+        },
+        {
+          "id": "en-education-02",
+          "term": "play a key role in",
+          "meaning": "đóng vai trò then chốt trong",
+          "example": "Parents [play a key role in] shaping their children's attitudes to learning.",
+          "note": "Sau in là danh từ hoặc V-ing, không dùng to + động từ. Cũng nói play an important role in."
+        },
+        {
+          "id": "en-education-03",
+          "term": "have access to",
+          "meaning": "được tiếp cận, có điều kiện sử dụng",
+          "example": "Children in remote villages should [have access to] the same resources as urban pupils.",
+          "note": "Danh từ access đi với to. Động từ access thì không có giới từ: access the internet."
+        },
+        {
+          "id": "en-education-04",
+          "term": "academic performance",
+          "meaning": "kết quả học tập",
+          "example": "Regular sleep has a positive effect on pupils' [academic performance].",
+          "note": "Performance ở nghĩa này không thêm -s. Kết quả của một kỳ thi cụ thể thì nói exam results."
+        },
+        {
+          "id": "en-education-05",
+          "term": "equip students with",
+          "meaning": "trang bị cho học sinh (kỹ năng, kiến thức)",
+          "example": "Schools should [equip students with] the skills they need to manage their own money.",
+          "note": "Mẫu câu: equip + người + with + thứ được trang bị. Đừng bỏ with."
+        },
+        {
+          "id": "en-education-06",
+          "term": "critical thinking skills",
+          "meaning": "kỹ năng tư duy phản biện",
+          "example": "Debating in class helps teenagers develop [critical thinking skills] and question what they read.",
+          "note": "Critical ở đây là biết phân tích, đánh giá, không phải chỉ trích. Hay đi với develop, improve."
+        },
+        {
+          "id": "en-education-07",
+          "term": "put pressure on",
+          "meaning": "gây áp lực lên",
+          "example": "Frequent exams [put pressure on] students who already struggle to keep up.",
+          "also": [
+            "place pressure on"
+          ],
+          "note": "Giới từ là on, không phải to hay for. Đang chịu áp lực là be under pressure."
+        },
+        {
+          "id": "en-education-08",
+          "term": "meet the needs of",
+          "meaning": "đáp ứng nhu cầu của",
+          "example": "Large classes make it difficult for teachers to [meet the needs of] every child.",
+          "note": "Needs dùng số nhiều trong cụm này. Yêu cầu, tiêu chuẩn cũng đi với meet: meet the requirements."
+        },
+        {
+          "id": "en-education-09",
+          "term": "hands-on experience",
+          "meaning": "kinh nghiệm thực hành trực tiếp",
+          "example": "Laboratory work gives science students [hands-on experience] that textbooks cannot provide.",
+          "note": "Experience nghĩa kinh nghiệm không đếm được; experiences là những trải nghiệm."
+        },
+        {
+          "id": "en-education-10",
+          "term": "tuition fees",
+          "meaning": "học phí",
+          "example": "High [tuition fees] discourage students from poorer families from applying to university.",
+          "note": "Tiếng Anh Anh thường dùng số nhiều fees; tiếng Anh Mỹ hay nói gọn là tuition."
+        },
+        {
+          "id": "en-education-11",
+          "term": "pursue higher education",
+          "meaning": "theo học bậc đại học",
+          "example": "Many young people move to large cities to [pursue higher education] after leaving school.",
+          "note": "Không có mạo từ trước higher education. Đừng nhầm với high school là trường trung học."
+        },
+        {
+          "id": "en-education-12",
+          "term": "drop out of",
+          "meaning": "bỏ học giữa chừng",
+          "example": "Some teenagers [drop out of] school because their families need extra income.",
+          "note": "Phải có of trước school, university. Chỉ trốn một buổi học thì nói skip a class."
+        },
+        {
+          "id": "en-education-13",
+          "term": "teaching methods",
+          "meaning": "phương pháp giảng dạy",
+          "example": "Interactive [teaching methods] keep pupils more engaged than long lectures.",
+          "note": "Hay đi với adopt, use và các tính từ traditional, modern, effective."
+        },
+        {
+          "id": "en-education-14",
+          "term": "broaden one's horizons",
+          "meaning": "mở rộng tầm hiểu biết của mình",
+          "example": "Studying abroad allows young people to [broaden their horizons] and make friends from other backgrounds.",
+          "note": "Horizons luôn ở số nhiều trong cụm này. Đổi tính từ sở hữu theo chủ ngữ: broaden my horizons."
+        },
+        {
+          "id": "en-education-15",
+          "term": "a sense of responsibility",
+          "meaning": "tinh thần trách nhiệm",
+          "example": "Looking after a class garden gives young children [a sense of responsibility].",
+          "note": "Trách nhiệm về một việc: responsibility for something, không dùng about."
+        },
+        {
+          "id": "en-education-16",
+          "term": "extracurricular activities",
+          "meaning": "hoạt động ngoại khóa",
+          "example": "Taking part in [extracurricular activities] such as drama helps shy pupils gain confidence.",
+          "also": [
+            "extra-curricular activities"
+          ],
+          "note": "Viết extracurricular hoặc extra-curricular, không tách thành hai từ. Động từ hay đi cùng là take part in."
+        },
+        {
+          "id": "en-education-17",
+          "term": "compulsory subject",
+          "meaning": "môn học bắt buộc",
+          "example": "Physical education should remain a [compulsory subject] throughout secondary school.",
+          "note": "Trái nghĩa là optional subject. Bắt buộc với ai thì dùng for: compulsory for all pupils."
+        },
+        {
+          "id": "en-education-18",
+          "term": "fall behind",
+          "meaning": "bị tụt lại so với (bạn học)",
+          "example": "Pupils who miss several weeks of school often [fall behind] their classmates.",
+          "note": "Người đứng ngay sau behind, không thêm of hay than. Chậm bài vở: fall behind with schoolwork."
+        },
+        {
+          "id": "en-education-19",
+          "term": "rote learning",
+          "meaning": "việc học vẹt",
+          "example": "An education system based on [rote learning] leaves little room for creativity or discussion.",
+          "note": "Không đếm được và mang ý chê. Học thuộc lòng nói trung tính là learn something by heart."
+        },
+        {
+          "id": "en-education-20",
+          "term": "lifelong learning",
+          "meaning": "việc học tập suốt đời",
+          "example": "Because jobs change so quickly, governments should encourage [lifelong learning] among adults of all ages.",
+          "note": "Lifelong viết liền và đứng trước danh từ. Không có mạo từ khi nói chung."
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Môi trường",
+      "cards": [
+        {
+          "id": "en-environment-01",
+          "term": "have a harmful effect on",
+          "meaning": "có tác động có hại đến",
+          "example": "Plastic waste [has a harmful effect on] marine life and coastal communities.",
+          "note": "Danh từ effect đi với on, không phải to. Động từ là affect và không có giới từ."
+        },
+        {
+          "id": "en-environment-02",
+          "term": "protect the environment",
+          "meaning": "bảo vệ môi trường",
+          "example": "Individuals can [protect the environment] by wasting less food and buying fewer new clothes.",
+          "note": "Nói về môi trường tự nhiên thì phải có the; bỏ the là lỗi rất hay gặp."
+        },
+        {
+          "id": "en-environment-03",
+          "term": "tackle climate change",
+          "meaning": "giải quyết vấn đề biến đổi khí hậu",
+          "example": "No single country can [tackle climate change] without cooperation from its neighbours.",
+          "note": "Climate change không có the. Sau tackle không có giới từ: tackle poverty, tackle a problem."
+        },
+        {
+          "id": "en-environment-04",
+          "term": "reduce carbon emissions",
+          "meaning": "giảm lượng khí thải carbon",
+          "example": "Switching to public transport is a simple way for commuters to [reduce carbon emissions].",
+          "note": "Emissions thường ở số nhiều. Mức giảm đi với by: reduce emissions by 10%."
+        },
+        {
+          "id": "en-environment-05",
+          "term": "renewable energy sources",
+          "meaning": "các nguồn năng lượng tái tạo",
+          "example": "Governments should invest in [renewable energy sources] such as wind and solar power.",
+          "note": "Energy ở đây không thêm -s; phần đếm được là sources."
+        },
+        {
+          "id": "en-environment-06",
+          "term": "raise awareness of",
+          "meaning": "nâng cao nhận thức về",
+          "example": "Documentaries can [raise awareness of] the damage caused by fast fashion.",
+          "note": "Dùng raise vì có tân ngữ; rise không có tân ngữ. Awareness không đếm được."
+        },
+        {
+          "id": "en-environment-07",
+          "term": "rely heavily on",
+          "meaning": "phụ thuộc nhiều vào",
+          "example": "Many economies still [rely heavily on] coal and oil to generate electricity.",
+          "note": "Heavily đứng giữa rely và on. Dạng tính từ là be heavily reliant on."
+        },
+        {
+          "id": "en-environment-08",
+          "term": "natural resources",
+          "meaning": "tài nguyên thiên nhiên",
+          "example": "Rapid population growth threatens [natural resources] such as clean water and fertile land.",
+          "note": "Dùng số nhiều resources. Hay đi với exploit, conserve, use up."
+        },
+        {
+          "id": "en-environment-09",
+          "term": "take urgent action",
+          "meaning": "hành động khẩn cấp",
+          "example": "Politicians must [take urgent action] before more species disappear.",
+          "note": "Dùng take, không dùng do hay make. Action trong cụm này không có an và không thêm -s."
+        },
+        {
+          "id": "en-environment-10",
+          "term": "fossil fuels",
+          "meaning": "nhiên liệu hóa thạch",
+          "example": "Burning [fossil fuels] releases gases that trap heat in the atmosphere.",
+          "note": "Thường ở số nhiều vì gồm than, dầu, khí. Loại bỏ dần là phase out fossil fuels."
+        },
+        {
+          "id": "en-environment-11",
+          "term": "high levels of air pollution",
+          "meaning": "mức ô nhiễm không khí cao",
+          "example": "People living near busy roads are exposed to [high levels of air pollution].",
+          "note": "Pollution không đếm được, không viết pollutions. Muốn nói mức độ thì dùng level(s) of."
+        },
+        {
+          "id": "en-environment-12",
+          "term": "dispose of waste",
+          "meaning": "xử lý, vứt bỏ rác thải",
+          "example": "Factories that [dispose of waste] illegally should face much heavier fines.",
+          "note": "Dispose với nghĩa vứt bỏ luôn cần of. Dạng danh từ: waste disposal."
+        },
+        {
+          "id": "en-environment-13",
+          "term": "endangered species",
+          "meaning": "loài có nguy cơ tuyệt chủng",
+          "example": "Well-run zoos can protect [endangered species] from hunting and habitat loss.",
+          "note": "Species viết giống nhau ở số ít và số nhiều: a species, many species."
+        },
+        {
+          "id": "en-environment-14",
+          "term": "environmentally friendly",
+          "meaning": "thân thiện với môi trường",
+          "example": "Shoppers are often willing to choose [environmentally friendly] packaging if the price is similar.",
+          "note": "Dùng trạng từ environmentally để bổ nghĩa cho friendly. Sau đuôi -ly không cần gạch nối."
+        },
+        {
+          "id": "en-environment-15",
+          "term": "sustainable development",
+          "meaning": "sự phát triển bền vững",
+          "example": "Creating jobs without destroying forests is a good example of [sustainable development].",
+          "note": "Không đếm được ở nghĩa này nên không có a. Danh từ của sustainable là sustainability."
+        },
+        {
+          "id": "en-environment-16",
+          "term": "single-use plastics",
+          "meaning": "đồ nhựa dùng một lần",
+          "example": "Several supermarkets have stopped giving away [single-use plastics] such as bags and straws.",
+          "note": "Single-use có gạch nối. Khi đứng trước danh từ khác, plastic không có -s: single-use plastic bags."
+        },
+        {
+          "id": "en-environment-17",
+          "term": "at an alarming rate",
+          "meaning": "với tốc độ đáng báo động",
+          "example": "Glaciers are melting [at an alarming rate], which threatens low-lying islands.",
+          "note": "Giới từ là at, không phải with. Cùng mẫu: at a steady rate, at a faster rate."
+        },
+        {
+          "id": "en-environment-18",
+          "term": "loss of biodiversity",
+          "meaning": "sự suy giảm đa dạng sinh học",
+          "example": "Clearing rainforests for farmland leads to a serious [loss of biodiversity].",
+          "note": "Loss là danh từ; đừng viết nhầm thành lost hay lose."
+        },
+        {
+          "id": "en-environment-19",
+          "term": "extreme weather events",
+          "meaning": "hiện tượng thời tiết cực đoan",
+          "example": "Coastal towns need better defences against [extreme weather events] like floods and storms.",
+          "note": "Weather không đếm được nên không nói a weather; phần đếm được là events."
+        },
+        {
+          "id": "en-environment-20",
+          "term": "carbon footprint",
+          "meaning": "dấu chân carbon, lượng khí thải do ai đó gây ra",
+          "example": "Taking the train instead of flying is an easy way to reduce your [carbon footprint].",
+          "note": "Trước cụm này thường có sở hữu: my, our, a company's. Động từ hay đi cùng là reduce."
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "title": "Công nghệ",
+      "cards": [
+        {
+          "id": "en-technology-01",
+          "term": "have a significant impact on",
+          "meaning": "có tác động đáng kể đến",
+          "example": "Smartphones [have a significant impact on] the way families spend time together.",
+          "note": "Danh từ impact đi với on, không phải to. Significant hợp văn viết hơn big."
+        },
+        {
+          "id": "en-technology-02",
+          "term": "make use of",
+          "meaning": "tận dụng, sử dụng",
+          "example": "Teachers should [make use of] online videos to explain difficult ideas.",
+          "note": "Đừng bỏ of. Có thể thêm tính từ trước use: make good use of, make full use of."
+        },
+        {
+          "id": "en-technology-03",
+          "term": "advances in",
+          "meaning": "những tiến bộ trong",
+          "example": "Recent [advances in] medical technology mean that patients recover more quickly from surgery.",
+          "also": [
+            "advancements in"
+          ],
+          "note": "Giới từ là in. Đừng viết nhầm thành advantages (lợi thế, ưu điểm)."
+        },
+        {
+          "id": "en-technology-04",
+          "term": "the widespread use of",
+          "meaning": "việc sử dụng rộng rãi",
+          "example": "Economists disagree about whether [the widespread use of] robots will destroy jobs.",
+          "note": "Use ở đây là danh từ, âm cuối đọc là /s/; động từ use đọc là /z/."
+        },
+        {
+          "id": "en-technology-05",
+          "term": "keep up with",
+          "meaning": "theo kịp",
+          "example": "Older employees may find it difficult to [keep up with] rapid changes in software.",
+          "note": "Khác catch up with: đuổi kịp sau khi đã bị tụt lại."
+        },
+        {
+          "id": "en-technology-06",
+          "term": "save time and effort",
+          "meaning": "tiết kiệm thời gian và công sức",
+          "example": "Online banking helps customers [save time and effort] because they rarely need to visit a branch.",
+          "also": [
+            "save time and energy"
+          ],
+          "note": "Tiết kiệm thời gian cho việc gì: save time on something. Bằng cách nào: save time by doing something."
+        },
+        {
+          "id": "en-technology-07",
+          "term": "replace human workers",
+          "meaning": "thay thế lao động con người",
+          "example": "Some people fear that robots will [replace human workers] in factories and warehouses.",
+          "note": "Máy thay người: machines replace people. Chủ động đổi A lấy B: replace A with B."
+        },
+        {
+          "id": "en-technology-08",
+          "term": "personal data",
+          "meaning": "dữ liệu cá nhân",
+          "example": "Companies should ask for permission before collecting customers' [personal data].",
+          "note": "Viết personal, đừng nhầm với personnel (nhân sự). Hay đi với collect, store, share."
+        },
+        {
+          "id": "en-technology-09",
+          "term": "face-to-face communication",
+          "meaning": "giao tiếp trực tiếp, gặp mặt",
+          "example": "Video calls are convenient, but they cannot fully replace [face-to-face communication].",
+          "note": "Có gạch nối khi đứng trước danh từ. Làm trạng từ thì không: talk face to face."
+        },
+        {
+          "id": "en-technology-10",
+          "term": "be addicted to",
+          "meaning": "nghiện",
+          "example": "Some teenagers [are addicted to] video games and neglect their schoolwork.",
+          "note": "To là giới từ nên theo sau là danh từ hoặc V-ing: addicted to checking their phones."
+        },
+        {
+          "id": "en-technology-11",
+          "term": "excessive screen time",
+          "meaning": "thời gian dùng màn hình quá mức",
+          "example": "Many parents worry that [excessive screen time] harms their children's sleep and eyesight.",
+          "note": "Screen time không đếm được. Excessive nghĩa là quá mức, mang ý chê, không chỉ là nhiều."
+        },
+        {
+          "id": "en-technology-12",
+          "term": "carry out routine tasks",
+          "meaning": "thực hiện các công việc thường lệ, theo quy trình sẵn",
+          "example": "Machines can [carry out routine tasks] faster and more accurately than people.",
+          "note": "Carry out trang trọng hơn do; cũng dùng với research, a survey, repairs. Việc lặp đi lặp lại là repetitive tasks."
+        },
+        {
+          "id": "en-technology-13",
+          "term": "an invasion of privacy",
+          "meaning": "sự xâm phạm đời tư",
+          "example": "Reading a teenager's messages without permission is clearly [an invasion of privacy].",
+          "note": "Privacy không đếm được. Dạng động từ: invade someone's privacy."
+        },
+        {
+          "id": "en-technology-14",
+          "term": "be vulnerable to",
+          "meaning": "dễ bị (tấn công, tổn hại)",
+          "example": "Small firms with weak passwords [are vulnerable to] online attacks.",
+          "note": "Sau to là danh từ. Vulnerable people là những người yếu thế, dễ bị tổn thương."
+        },
+        {
+          "id": "en-technology-15",
+          "term": "digital literacy",
+          "meaning": "năng lực sử dụng công nghệ số",
+          "example": "Schools should teach [digital literacy] so that children can judge online information.",
+          "note": "Literacy không đếm được. Literacy đứng một mình là khả năng đọc viết."
+        },
+        {
+          "id": "en-technology-16",
+          "term": "the digital divide",
+          "meaning": "khoảng cách tiếp cận công nghệ số",
+          "example": "Free internet access in libraries can narrow [the digital divide] between rich and poor families.",
+          "note": "Thường đi với the. Động từ hay dùng: narrow, bridge, widen."
+        },
+        {
+          "id": "en-technology-17",
+          "term": "become obsolete",
+          "meaning": "trở nên lỗi thời vì đã có thứ khác thay thế",
+          "example": "Fax machines [became obsolete] in most offices once email was widely available.",
+          "note": "Mạnh hơn outdated: obsolete là đã có thứ khác thay, outdated chỉ là đã cũ."
+        },
+        {
+          "id": "en-technology-18",
+          "term": "cutting-edge technology",
+          "meaning": "công nghệ tiên tiến nhất",
+          "example": "The new hospital uses [cutting-edge technology] to detect cancer at an early stage.",
+          "note": "Có gạch nối khi đứng trước danh từ. Dạng danh từ: at the cutting edge of medicine."
+        },
+        {
+          "id": "en-technology-19",
+          "term": "user-friendly interface",
+          "meaning": "giao diện dễ sử dụng",
+          "example": "Elderly customers need apps with a [user-friendly interface] and large text.",
+          "note": "User-friendly có gạch nối. Mạo từ là a, không phải an, vì user bắt đầu bằng âm /j/."
+        },
+        {
+          "id": "en-technology-20",
+          "term": "at the touch of a button",
+          "meaning": "chỉ bằng một nút bấm",
+          "example": "People can now order almost anything [at the touch of a button].",
+          "note": "Cụm cố định, giữ nguyên at, the và a. Hợp với Speaking hơn Writing."
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Sức khỏe",
+      "cards": [
+        {
+          "id": "en-health-01",
+          "term": "reduce the risk of",
+          "meaning": "giảm nguy cơ (mắc, bị)",
+          "example": "Giving up smoking can greatly [reduce the risk of] heart disease.",
+          "note": "Sau of là danh từ hoặc V-ing, không dùng to + động từ: the risk of having a stroke."
+        },
+        {
+          "id": "en-health-02",
+          "term": "lead a healthy lifestyle",
+          "meaning": "có lối sống lành mạnh",
+          "example": "Parents who [lead a healthy lifestyle] usually set a good example for their children.",
+          "also": [
+            "lead a healthy life"
+          ],
+          "note": "Lifestyle đếm được nên cần a. Có thể thay lead bằng have."
+        },
+        {
+          "id": "en-health-03",
+          "term": "suffer from",
+          "meaning": "bị, mắc (bệnh, chứng đau)",
+          "example": "Office workers who sit all day often [suffer from] back pain.",
+          "note": "Bệnh kéo dài thì có from; sự cố xảy ra một lần thì không: suffer a heart attack."
+        },
+        {
+          "id": "en-health-04",
+          "term": "regular exercise",
+          "meaning": "việc tập thể dục đều đặn",
+          "example": "Getting [regular exercise] helps older people stay independent for longer.",
+          "note": "Exercise nghĩa vận động nói chung không đếm được; exercises là các bài tập cụ thể."
+        },
+        {
+          "id": "en-health-05",
+          "term": "a balanced diet",
+          "meaning": "chế độ ăn cân bằng",
+          "example": "Children who eat [a balanced diet] tend to concentrate better in class.",
+          "note": "Diet ở đây là cách ăn uống thường ngày. Đang ăn kiêng mới là be on a diet."
+        },
+        {
+          "id": "en-health-06",
+          "term": "mental health problems",
+          "meaning": "các vấn đề về sức khỏe tâm thần",
+          "example": "Loneliness can lead to [mental health problems], especially among elderly people living alone.",
+          "note": "Trong bài viết nên giữ từ health; nói mental problems dễ nghe thiếu tế nhị."
+        },
+        {
+          "id": "en-health-07",
+          "term": "cope with",
+          "meaning": "đối phó, chịu đựng được",
+          "example": "Talking to friends helps many students [cope with] exam stress.",
+          "note": "Không nói cope up with. Cope nhấn vào việc xoay xở được với điều khó khăn."
+        },
+        {
+          "id": "en-health-08",
+          "term": "pose a threat to",
+          "meaning": "đe dọa, gây nguy hại cho",
+          "example": "Contaminated water [poses a threat to] public health in flooded areas.",
+          "note": "Danh từ threat đi với to. Cùng mẫu: pose a risk to. Trang trọng hơn be dangerous for."
+        },
+        {
+          "id": "en-health-09",
+          "term": "healthcare system",
+          "meaning": "hệ thống y tế",
+          "example": "An ageing population places a heavy burden on the public [healthcare system].",
+          "also": [
+            "health system",
+            "health care system"
+          ],
+          "note": "Healthcare không đếm được. Dịch vụ y tế nói chung: healthcare hoặc healthcare services."
+        },
+        {
+          "id": "en-health-10",
+          "term": "life expectancy",
+          "meaning": "tuổi thọ trung bình",
+          "example": "Clean water and better hospitals have raised [life expectancy] in many developing countries.",
+          "note": "Không dịch thành average age, vì đó là tuổi trung bình của một nhóm người."
+        },
+        {
+          "id": "en-health-11",
+          "term": "physical and mental well-being",
+          "meaning": "sức khỏe thể chất và tinh thần",
+          "example": "Having green spaces near home improves residents' [physical and mental well-being].",
+          "also": [
+            "physical and mental wellbeing"
+          ],
+          "note": "Well-being không đếm được, cũng viết liền là wellbeing. Rộng hơn health vì gồm cả cảm giác hài lòng với cuộc sống."
+        },
+        {
+          "id": "en-health-12",
+          "term": "relieve stress",
+          "meaning": "giải tỏa căng thẳng",
+          "example": "After a long day at work, gardening helps me to [relieve stress].",
+          "also": [
+            "reduce stress"
+          ],
+          "note": "Người bị căng thẳng là stressed; việc gây căng thẳng là stressful."
+        },
+        {
+          "id": "en-health-13",
+          "term": "sedentary lifestyle",
+          "meaning": "lối sống ít vận động",
+          "example": "Long hours at a desk often result in a [sedentary lifestyle].",
+          "note": "Sedentary chỉ việc ngồi nhiều, ít vận động; không có ý chê lười như lazy."
+        },
+        {
+          "id": "en-health-14",
+          "term": "childhood obesity",
+          "meaning": "bệnh béo phì ở trẻ em",
+          "example": "Banning adverts for fast food could help to reduce [childhood obesity].",
+          "note": "Obesity không đếm được. Tính từ là obese, nặng hơn overweight."
+        },
+        {
+          "id": "en-health-15",
+          "term": "processed food",
+          "meaning": "thực phẩm chế biến sẵn",
+          "example": "Many busy families rely on [processed food] because it is cheap and quick to prepare.",
+          "note": "Food nói chung không đếm được; foods chỉ dùng khi nói đến các loại khác nhau."
+        },
+        {
+          "id": "en-health-16",
+          "term": "get enough sleep",
+          "meaning": "ngủ đủ giấc",
+          "example": "Teenagers who fail to [get enough sleep] find it hard to concentrate in morning lessons.",
+          "note": "Sleep ở đây là danh từ. Một đêm ngon giấc là a good night's sleep."
+        },
+        {
+          "id": "en-health-17",
+          "term": "receive medical treatment",
+          "meaning": "được điều trị y tế",
+          "example": "Patients in remote areas often travel for hours to [receive medical treatment].",
+          "note": "Treatment nói chung không đếm được. Điều trị bệnh gì thì dùng for: treatment for diabetes."
+        },
+        {
+          "id": "en-health-18",
+          "term": "preventive measures",
+          "meaning": "biện pháp phòng ngừa",
+          "example": "Spending on [preventive measures] such as vaccination is cheaper than treating diseases later.",
+          "also": [
+            "preventative measures"
+          ],
+          "note": "Động từ đi với measures là take: take measures to do something. Cũng viết preventative."
+        },
+        {
+          "id": "en-health-19",
+          "term": "chronic diseases",
+          "meaning": "các bệnh mãn tính",
+          "example": "Diabetes and other [chronic diseases] often require treatment over many years.",
+          "note": "Chronic là kéo dài, không có nghĩa là nặng. Cấp tính là acute."
+        },
+        {
+          "id": "en-health-20",
+          "term": "take up a sport",
+          "meaning": "bắt đầu chơi một môn thể thao",
+          "example": "Adults who want to lose weight should [take up a sport] they really enjoy.",
+          "note": "Take up là bắt đầu một sở thích hoặc thói quen mới; bỏ đi là give up."
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Công việc",
+      "cards": [
+        {
+          "id": "en-work-01",
+          "term": "work-life balance",
+          "meaning": "sự cân bằng giữa công việc và cuộc sống",
+          "example": "Flexible hours allow parents to achieve a better [work-life balance].",
+          "note": "Hay đi với achieve, maintain, improve. Có tính từ thì vẫn cần a: a good work-life balance."
+        },
+        {
+          "id": "en-work-02",
+          "term": "be responsible for",
+          "meaning": "chịu trách nhiệm, phụ trách",
+          "example": "As team leader, I [am responsible for] training new members of staff.",
+          "note": "Giới từ là for, theo sau là danh từ hoặc V-ing. Danh từ là responsibility."
+        },
+        {
+          "id": "en-work-03",
+          "term": "job opportunities",
+          "meaning": "cơ hội việc làm",
+          "example": "Young people leave the countryside because there are few [job opportunities] there.",
+          "note": "Đừng nhầm opportunity (cơ hội) với possibility (khả năng xảy ra)."
+        },
+        {
+          "id": "en-work-04",
+          "term": "job satisfaction",
+          "meaning": "sự hài lòng với công việc",
+          "example": "For many employees, [job satisfaction] matters more than a high salary.",
+          "note": "Không đếm được. Tính từ satisfied đi với with: be satisfied with my job."
+        },
+        {
+          "id": "en-work-05",
+          "term": "earn a living",
+          "meaning": "kiếm sống",
+          "example": "In rural areas, many people still [earn a living] from farming or fishing.",
+          "note": "Phải có a. Cũng nói make a living. Bằng cách nào: by + V-ing."
+        },
+        {
+          "id": "en-work-06",
+          "term": "gain work experience",
+          "meaning": "tích lũy kinh nghiệm làm việc",
+          "example": "Students can [gain work experience] by doing part-time jobs during the holidays.",
+          "also": [
+            "get work experience"
+          ],
+          "note": "Work experience không đếm được. Dùng gain hoặc get, không nói learn experience."
+        },
+        {
+          "id": "en-work-07",
+          "term": "meet deadlines",
+          "meaning": "hoàn thành đúng hạn",
+          "example": "Freelancers who fail to [meet deadlines] soon lose the trust of their clients.",
+          "note": "Dùng meet, không dùng finish. Trễ hạn là miss a deadline."
+        },
+        {
+          "id": "en-work-08",
+          "term": "heavy workload",
+          "meaning": "khối lượng công việc nặng",
+          "example": "Some nurses leave the profession because of their [heavy workload].",
+          "note": "Workload đếm được: a heavy workload. Nói heavy, không nói hard workload."
+        },
+        {
+          "id": "en-work-09",
+          "term": "career prospects",
+          "meaning": "triển vọng nghề nghiệp",
+          "example": "A good command of English can improve your [career prospects].",
+          "note": "Prospects ở nghĩa này dùng số nhiều. Đừng nhầm với perspective (góc nhìn)."
+        },
+        {
+          "id": "en-work-10",
+          "term": "long working hours",
+          "meaning": "giờ làm việc kéo dài",
+          "example": "Parents with [long working hours] have little time to help with homework.",
+          "note": "Hours ở số nhiều. Dạng động từ là work long hours, không có giới từ."
+        },
+        {
+          "id": "en-work-11",
+          "term": "work from home",
+          "meaning": "làm việc tại nhà",
+          "example": "Employees who [work from home] save both commuting time and money.",
+          "note": "Không có mạo từ trước home. Làm việc từ xa nói chung là work remotely."
+        },
+        {
+          "id": "en-work-12",
+          "term": "job security",
+          "meaning": "sự bảo đảm việc làm, khó bị mất việc",
+          "example": "Freelancers enjoy more freedom but have less [job security] than permanent staff.",
+          "note": "Không đếm được. Đừng nhầm với safety at work là an toàn lao động."
+        },
+        {
+          "id": "en-work-13",
+          "term": "boost productivity",
+          "meaning": "tăng năng suất",
+          "example": "Short breaks during the day can [boost productivity] and reduce mistakes.",
+          "note": "Productivity là năng suất; đừng nhầm với production là việc sản xuất hoặc sản lượng."
+        },
+        {
+          "id": "en-work-14",
+          "term": "the unemployment rate",
+          "meaning": "tỉ lệ thất nghiệp",
+          "example": "Closing the factory would raise [the unemployment rate] in the whole region.",
+          "note": "Rate đi với high, low, không đi với many hay much. Người thất nghiệp: unemployed people."
+        },
+        {
+          "id": "en-work-15",
+          "term": "take on new responsibilities",
+          "meaning": "đảm nhận thêm trách nhiệm mới",
+          "example": "Staff who want promotion should be ready to [take on new responsibilities].",
+          "note": "Take on là nhận thêm việc; take over là tiếp quản từ người khác."
+        },
+        {
+          "id": "en-work-16",
+          "term": "a competitive salary",
+          "meaning": "mức lương cạnh tranh",
+          "example": "To attract skilled engineers, firms must offer [a competitive salary] and good training.",
+          "note": "Salary thường tính theo năm, trả hằng tháng; wage thường tính theo giờ hoặc tuần."
+        },
+        {
+          "id": "en-work-17",
+          "term": "be promoted to",
+          "meaning": "được thăng chức lên",
+          "example": "After three years with the company, my sister [was promoted to] sales manager.",
+          "note": "Người được thăng chức làm chủ ngữ thì dùng bị động. Không nói she promoted to manager."
+        },
+        {
+          "id": "en-work-18",
+          "term": "have a good relationship with",
+          "meaning": "có quan hệ tốt với",
+          "example": "Employees who [have a good relationship with] their manager are less likely to resign.",
+          "note": "Relationship với một người thì dùng with; giữa hai bên thì dùng between."
+        },
+        {
+          "id": "en-work-19",
+          "term": "retirement age",
+          "meaning": "tuổi nghỉ hưu",
+          "example": "Raising the [retirement age] would help governments to pay for pensions.",
+          "note": "Nói ai nghỉ hưu ở tuổi nào thì dùng at: retire at 60, retire at the age of 60."
+        },
+        {
+          "id": "en-work-20",
+          "term": "high staff turnover",
+          "meaning": "tình trạng nhân viên nghỉ việc nhiều",
+          "example": "Low pay and long shifts often result in [high staff turnover].",
+          "note": "Trong tiếng Anh Anh, turnover còn có nghĩa là doanh thu, nên giữ từ staff cho rõ."
+        }
+      ]
+    },
+    {
+      "id": "cities",
+      "title": "Đô thị và giao thông",
+      "cards": [
+        {
+          "id": "en-cities-01",
+          "term": "public transport",
+          "meaning": "phương tiện giao thông công cộng",
+          "example": "If [public transport] were cheaper, fewer people would drive to work.",
+          "note": "Không đếm được, không có the khi nói chung. Tiếng Anh Mỹ dùng public transportation."
+        },
+        {
+          "id": "en-cities-02",
+          "term": "traffic congestion",
+          "meaning": "tình trạng tắc nghẽn giao thông",
+          "example": "Building more cycle lanes could ease [traffic congestion] in city centres.",
+          "note": "Congestion không đếm được; muốn đếm thì nói traffic jams. Hay đi với ease, reduce."
+        },
+        {
+          "id": "en-cities-03",
+          "term": "quality of life",
+          "meaning": "chất lượng cuộc sống",
+          "example": "Less noise and cleaner air would improve residents' [quality of life].",
+          "note": "Có sở hữu đứng trước thì bỏ the. Standard of living thì nghiêng về mức sống vật chất."
+        },
+        {
+          "id": "en-cities-04",
+          "term": "the cost of living",
+          "meaning": "chi phí sinh hoạt",
+          "example": "Many graduates leave the capital because [the cost of living] there is too high.",
+          "note": "Cost đi với high, low, không nói the cost is expensive."
+        },
+        {
+          "id": "en-cities-05",
+          "term": "affordable housing",
+          "meaning": "nhà ở giá phải chăng",
+          "example": "Cities need more [affordable housing] for young families and low-paid workers.",
+          "also": [
+            "affordable homes"
+          ],
+          "note": "Housing không đếm được nên không nói a housing hay housings."
+        },
+        {
+          "id": "en-cities-06",
+          "term": "put a strain on",
+          "meaning": "gây quá tải cho",
+          "example": "Rapid population growth can [put a strain on] schools, hospitals and water supplies.",
+          "also": [
+            "place a strain on",
+            "put strain on"
+          ],
+          "note": "Thường có a trước strain, còn put pressure on thì không có a. Cả hai đều đi với on."
+        },
+        {
+          "id": "en-cities-07",
+          "term": "improve infrastructure",
+          "meaning": "cải thiện cơ sở hạ tầng",
+          "example": "The government should [improve infrastructure] such as roads, bridges and power lines.",
+          "note": "Infrastructure thường không đếm được, không thêm -s."
+        },
+        {
+          "id": "en-cities-08",
+          "term": "commute to work",
+          "meaning": "đi lại hằng ngày đến chỗ làm",
+          "example": "People who [commute to work] by car often arrive tired and stressed.",
+          "note": "Commute là đi lại đều đặn, không dùng cho chuyến đi một lần. Không có the trước work."
+        },
+        {
+          "id": "en-cities-09",
+          "term": "green spaces",
+          "meaning": "không gian xanh",
+          "example": "Local councils should protect [green spaces] instead of building car parks on them.",
+          "note": "Space đếm được khi chỉ những khu cụ thể như công viên; nói khoảng trống chung thì không."
+        },
+        {
+          "id": "en-cities-10",
+          "term": "during rush hour",
+          "meaning": "vào giờ cao điểm",
+          "example": "Trains are so crowded [during rush hour] that passengers can hardly move.",
+          "note": "Không cần the. Cách nói khác là at peak times, không nói at high hours."
+        },
+        {
+          "id": "en-cities-11",
+          "term": "densely populated areas",
+          "meaning": "khu vực đông dân cư",
+          "example": "Diseases spread quickly in [densely populated areas] with poor sanitation.",
+          "note": "Populated (có dân ở) khác popular (được ưa thích). Trái nghĩa: sparsely populated."
+        },
+        {
+          "id": "en-cities-12",
+          "term": "rapid urbanisation",
+          "meaning": "quá trình đô thị hóa nhanh",
+          "example": "Because of [rapid urbanisation], many cities lack schools and clean water.",
+          "also": [
+            "rapid urbanization"
+          ],
+          "note": "Viết -isation hay -ization đều đúng trong tiếng Anh Anh, nhưng phải thống nhất cả bài."
+        },
+        {
+          "id": "en-cities-13",
+          "term": "road safety",
+          "meaning": "an toàn giao thông",
+          "example": "Teaching [road safety] in primary schools could prevent many accidents.",
+          "note": "Người Việt hay dịch thành traffic safety; tiếng Anh Anh thường nói road safety."
+        },
+        {
+          "id": "en-cities-14",
+          "term": "within walking distance of",
+          "meaning": "đủ gần để đi bộ đến",
+          "example": "I live [within walking distance of] my office, so I rarely use my motorbike.",
+          "note": "Có thể đứng cuối câu, khi đó bỏ of: The shops are within walking distance."
+        },
+        {
+          "id": "en-cities-15",
+          "term": "residential area",
+          "meaning": "khu dân cư",
+          "example": "Heavy lorries should not be allowed to drive through a [residential area] at night.",
+          "note": "Residential là tính từ; resident là người dân; residence là nơi ở."
+        },
+        {
+          "id": "en-cities-16",
+          "term": "parking spaces",
+          "meaning": "chỗ đỗ xe",
+          "example": "There are never enough [parking spaces] near the market, so drivers block the pavement.",
+          "note": "Parking không đếm được, không nói a parking. Bãi đỗ xe trong tiếng Anh Anh là car park."
+        },
+        {
+          "id": "en-cities-17",
+          "term": "high-rise buildings",
+          "meaning": "nhà cao tầng",
+          "example": "Replacing old houses with [high-rise buildings] can make room for more residents.",
+          "also": [
+            "high-rise blocks"
+          ],
+          "note": "High-rise có gạch nối. Nói tall buildings, tránh high buildings."
+        },
+        {
+          "id": "en-cities-18",
+          "term": "car-free zones",
+          "meaning": "khu vực cấm ô tô",
+          "example": "Turning old city centres into [car-free zones] makes them safer for pedestrians.",
+          "note": "Đuôi -free nghĩa là không có: smoke-free, sugar-free; khác với free là miễn phí."
+        },
+        {
+          "id": "en-cities-19",
+          "term": "a congestion charge",
+          "meaning": "phí lái xe vào khu vực hay tắc đường",
+          "example": "Introducing [a congestion charge] would discourage drivers from entering the city centre.",
+          "note": "Charge là khoản phí, đếm được. Hay đi với introduce, pay."
+        },
+        {
+          "id": "en-cities-20",
+          "term": "urban sprawl",
+          "meaning": "sự mở rộng đô thị thiếu kiểm soát",
+          "example": "Strict planning laws protect farmland from [urban sprawl] on the edges of cities.",
+          "note": "Không đếm được và mang ý chê. Cách nói trung tính là urban expansion."
+        }
+      ]
+    },
+    {
+      "id": "crime",
+      "title": "Tội phạm và luật pháp",
+      "cards": [
+        {
+          "id": "en-crime-01",
+          "term": "commit a crime",
+          "meaning": "phạm tội",
+          "example": "Young people who [commit a crime] often need education rather than prison.",
+          "note": "Dùng commit, không nói do a crime hay make a crime."
+        },
+        {
+          "id": "en-crime-02",
+          "term": "break the law",
+          "meaning": "vi phạm pháp luật",
+          "example": "Drivers who [break the law] by speeding should pay higher fines.",
+          "note": "Phải có the. Tuân thủ pháp luật là obey the law; trái luật là against the law."
+        },
+        {
+          "id": "en-crime-03",
+          "term": "crime rate",
+          "meaning": "tỉ lệ tội phạm",
+          "example": "Better street lighting could help to bring down the [crime rate] in this district.",
+          "note": "Tỉ lệ tự giảm thì nói the crime rate falls; reduce cần tân ngữ: reduce the crime rate."
+        },
+        {
+          "id": "en-crime-04",
+          "term": "root causes of",
+          "meaning": "nguyên nhân gốc rễ của",
+          "example": "Governments should address the [root causes of] crime, such as poverty and poor education.",
+          "note": "Cause đi với of, còn reason đi với for: the cause of crime, the reason for crime."
+        },
+        {
+          "id": "en-crime-05",
+          "term": "act as a deterrent",
+          "meaning": "có tác dụng răn đe",
+          "example": "Some people believe that long prison sentences [act as a deterrent] to potential criminals.",
+          "note": "Dạng động từ: deter someone from doing something. Hai chữ r trong deterrent."
+        },
+        {
+          "id": "en-crime-06",
+          "term": "impose harsher punishments",
+          "meaning": "áp dụng hình phạt nặng hơn",
+          "example": "Courts should [impose harsher punishments] on people who drive while drunk.",
+          "also": [
+            "impose harsher penalties"
+          ],
+          "note": "Người chịu phạt đi với on: impose a fine on someone. Có thể thay harsher bằng more severe."
+        },
+        {
+          "id": "en-crime-07",
+          "term": "introduce stricter laws",
+          "meaning": "ban hành luật chặt chẽ hơn",
+          "example": "Many people want the government to [introduce stricter laws] on gun ownership.",
+          "note": "Luật về vấn đề gì: laws on something. Luật cấm điều gì: laws against something."
+        },
+        {
+          "id": "en-crime-08",
+          "term": "turn to crime",
+          "meaning": "sa vào con đường phạm tội",
+          "example": "Young people without jobs or family support may [turn to crime].",
+          "note": "Crime không có a hay the trong cụm này. Cùng mẫu: turn to drugs, turn to alcohol."
+        },
+        {
+          "id": "en-crime-09",
+          "term": "serve a prison sentence",
+          "meaning": "thụ án tù",
+          "example": "After [serving a prison sentence], many offenders struggle to find a job.",
+          "note": "Dùng serve cho người đi tù. Tòa tuyên án thì nói sentence someone to prison."
+        },
+        {
+          "id": "en-crime-10",
+          "term": "crime prevention",
+          "meaning": "việc phòng ngừa tội phạm",
+          "example": "Spending on [crime prevention] is often wiser than building more prisons.",
+          "note": "Dạng động từ có from: prevent people from committing crimes."
+        },
+        {
+          "id": "en-crime-11",
+          "term": "community service",
+          "meaning": "lao động công ích thay án tù",
+          "example": "For minor offences, [community service] can be more useful than a short prison term.",
+          "note": "Không đếm được. Ở ngữ cảnh khác, cụm này có thể chỉ việc tình nguyện giúp cộng đồng."
+        },
+        {
+          "id": "en-crime-12",
+          "term": "law-abiding citizens",
+          "meaning": "công dân tuân thủ pháp luật",
+          "example": "Security cameras may make [law-abiding citizens] feel safer on the streets.",
+          "note": "Có gạch nối. Dạng động từ là abide by the law, phải có by."
+        },
+        {
+          "id": "en-crime-13",
+          "term": "young offenders",
+          "meaning": "người trẻ phạm tội",
+          "example": "Training in practical skills can give [young offenders] a second chance.",
+          "note": "Offender trang trọng và ít nặng nề hơn criminal, hợp với Writing."
+        },
+        {
+          "id": "en-crime-14",
+          "term": "be found guilty of",
+          "meaning": "bị tuyên là có tội",
+          "example": "The manager [was found guilty of] stealing money from the company.",
+          "note": "Sau of là tên tội hoặc V-ing. Mới bị cáo buộc thì nói be accused of."
+        },
+        {
+          "id": "en-crime-15",
+          "term": "be sentenced to",
+          "meaning": "bị tuyên án (tù, tử hình)",
+          "example": "The man [was sentenced to] five years in prison for robbery.",
+          "note": "Sau to là hình phạt, sau for là tội danh."
+        },
+        {
+          "id": "en-crime-16",
+          "term": "reintegrate into society",
+          "meaning": "tái hòa nhập xã hội",
+          "example": "Former prisoners need jobs and housing in order to [reintegrate into society].",
+          "note": "Society không có the khi nói về xã hội nói chung. Giới từ là into."
+        },
+        {
+          "id": "en-crime-17",
+          "term": "enforce the law",
+          "meaning": "thực thi pháp luật",
+          "example": "The police cannot [enforce the law] effectively without public support.",
+          "note": "The police đi với động từ số nhiều: the police are. Danh từ là law enforcement."
+        },
+        {
+          "id": "en-crime-18",
+          "term": "petty crime",
+          "meaning": "tội vặt, tội nhẹ",
+          "example": "Tourists are often victims of [petty crime], such as pickpocketing.",
+          "note": "Petty là nhỏ, ít nghiêm trọng; đừng viết nhầm thành pretty. Trái nghĩa: serious crime."
+        },
+        {
+          "id": "en-crime-19",
+          "term": "capital punishment",
+          "meaning": "án tử hình",
+          "example": "Opponents of [capital punishment] argue that innocent people may be executed.",
+          "note": "Không có mạo từ. Cụm đồng nghĩa the death penalty thì phải có the."
+        },
+        {
+          "id": "en-crime-20",
+          "term": "drug trafficking",
+          "meaning": "nạn buôn bán ma túy",
+          "example": "International cooperation is essential in the fight against [drug trafficking].",
+          "note": "Động từ traffic thêm k khi chia: trafficked, trafficking. Người buôn là drug trafficker."
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "title": "Truyền thông",
+      "cards": [
+        {
+          "id": "en-media-01",
+          "term": "social media platforms",
+          "meaning": "các nền tảng mạng xã hội",
+          "example": "Teenagers spend hours each day on [social media platforms] such as Instagram.",
+          "note": "Giới từ là on, không phải in: on social media. Không có the khi nói chung."
+        },
+        {
+          "id": "en-media-02",
+          "term": "have a strong influence on",
+          "meaning": "có ảnh hưởng mạnh đến",
+          "example": "Advertisements [have a strong influence on] what young people choose to buy.",
+          "note": "Danh từ influence đi với on; động từ influence không có giới từ: influence children."
+        },
+        {
+          "id": "en-media-03",
+          "term": "the mass media",
+          "meaning": "truyền thông đại chúng",
+          "example": "Politicians often use [the mass media] to reach voters before an election.",
+          "note": "Có the và không viết medias. Media vốn là số nhiều của medium."
+        },
+        {
+          "id": "en-media-04",
+          "term": "spread false information",
+          "meaning": "lan truyền thông tin sai lệch",
+          "example": "Some websites [spread false information] simply to attract more visitors.",
+          "note": "Information không đếm được. Quá khứ của spread vẫn là spread."
+        },
+        {
+          "id": "en-media-05",
+          "term": "a wide range of",
+          "meaning": "nhiều loại đa dạng",
+          "example": "Streaming services offer [a wide range of] films from around the world.",
+          "note": "Danh từ đếm được sau of phải ở số nhiều. Cũng nói a wide variety of."
+        },
+        {
+          "id": "en-media-06",
+          "term": "keep up to date with",
+          "meaning": "cập nhật thường xuyên (tin tức)",
+          "example": "I listen to podcasts on the bus to [keep up to date with] the news.",
+          "note": "Có thể thay keep bằng stay. Đứng trước danh từ thì có gạch nối: up-to-date information."
+        },
+        {
+          "id": "en-media-07",
+          "term": "a reliable source of",
+          "meaning": "một nguồn đáng tin cậy về",
+          "example": "National newspapers are generally regarded as [a reliable source of] information.",
+          "note": "Reliable là đáng tin; đừng nhầm với reliant là phụ thuộc."
+        },
+        {
+          "id": "en-media-08",
+          "term": "shape public opinion",
+          "meaning": "định hình dư luận",
+          "example": "Newspapers still have the power to [shape public opinion] on important political issues.",
+          "note": "Public opinion không có the và không thêm -s. Dư luận về việc gì: public opinion on."
+        },
+        {
+          "id": "en-media-09",
+          "term": "be exposed to",
+          "meaning": "tiếp xúc với, chịu tác động của",
+          "example": "Young children [are exposed to] too much advertising on television.",
+          "note": "To là giới từ, theo sau là danh từ. Dùng cho cả điều có hại lẫn có lợi: exposed to English."
+        },
+        {
+          "id": "en-media-10",
+          "term": "advertising campaign",
+          "meaning": "chiến dịch quảng cáo",
+          "example": "The company launched an [advertising campaign] aimed at young professionals.",
+          "note": "Advertising là hoạt động quảng cáo, không đếm được; một mẩu quảng cáo là an advertisement."
+        },
+        {
+          "id": "en-media-11",
+          "term": "target audience",
+          "meaning": "đối tượng khán giả nhắm đến",
+          "example": "Toy advertisements are effective because their [target audience] is easily influenced.",
+          "note": "Audience là cả nhóm người. Một người xem thì nói a viewer hoặc a member of the audience."
+        },
+        {
+          "id": "en-media-12",
+          "term": "news coverage",
+          "meaning": "việc đưa tin trên báo đài",
+          "example": "Local elections receive far less [news coverage] than major sporting events.",
+          "note": "Coverage không đếm được. News có -s nhưng đi với động từ số ít: the news is."
+        },
+        {
+          "id": "en-media-13",
+          "term": "freedom of speech",
+          "meaning": "quyền tự do ngôn luận",
+          "example": "Strict censorship limits citizens' [freedom of speech] and prevents open debate.",
+          "note": "Không có the khi nói chung. Tự do báo chí thì lại có the: freedom of the press."
+        },
+        {
+          "id": "en-media-14",
+          "term": "attract attention",
+          "meaning": "thu hút sự chú ý",
+          "example": "Newspapers use shocking headlines to [attract attention] and sell more copies.",
+          "note": "Attention không đếm được. Của ai thì thêm sở hữu: attract readers' attention."
+        },
+        {
+          "id": "en-media-15",
+          "term": "fall victim to",
+          "meaning": "trở thành nạn nhân của",
+          "example": "Internet users who share their bank details may [fall victim to] online scams.",
+          "note": "Không có a trước victim. Cách nói thông thường thì có a và dùng of: be a victim of."
+        },
+        {
+          "id": "en-media-16",
+          "term": "printed newspapers",
+          "meaning": "báo giấy",
+          "example": "Sales of [printed newspapers] have fallen as more readers get their news online.",
+          "also": [
+            "print newspapers"
+          ],
+          "note": "Báo chí nói chung là the press, luôn có the ở nghĩa này."
+        },
+        {
+          "id": "en-media-17",
+          "term": "glorify violence",
+          "meaning": "tô hồng, ca ngợi bạo lực",
+          "example": "Films that [glorify violence] may encourage teenagers to copy dangerous behaviour.",
+          "note": "Khác show hoặc depict violence, vốn chỉ là thể hiện, không hàm ý ca ngợi."
+        },
+        {
+          "id": "en-media-18",
+          "term": "sensational headlines",
+          "meaning": "tít báo giật gân",
+          "example": "Tabloid newspapers often rely on [sensational headlines] to sell copies.",
+          "note": "Nói về báo chí thì sensational mang ý chê; trong khẩu ngữ, từ này còn có nghĩa là tuyệt vời."
+        },
+        {
+          "id": "en-media-19",
+          "term": "go viral",
+          "meaning": "lan truyền chóng mặt trên mạng",
+          "example": "A short video can [go viral] within hours and make an ordinary person famous.",
+          "note": "Hợp với Speaking. Quá khứ là went viral. Trong Writing có thể nói spread rapidly online."
+        },
+        {
+          "id": "en-media-20",
+          "term": "breaking news",
+          "meaning": "tin nóng vừa xảy ra",
+          "example": "Television channels often interrupt their programmes to report [breaking news].",
+          "note": "News không đếm được nên không nói a breaking news; hãy nói a breaking news story."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Văn hóa và toàn cầu hóa",
+      "cards": [
+        {
+          "id": "en-culture-01",
+          "term": "cultural heritage",
+          "meaning": "di sản văn hóa",
+          "example": "Old temples are part of a nation's [cultural heritage] and deserve protection.",
+          "note": "Heritage không đếm được. Hay đi với preserve, protect."
+        },
+        {
+          "id": "en-culture-02",
+          "term": "cultural diversity",
+          "meaning": "sự đa dạng văn hóa",
+          "example": "Large cities such as London are famous for their [cultural diversity].",
+          "note": "Dạng tính từ: a culturally diverse city, dùng trạng từ culturally."
+        },
+        {
+          "id": "en-culture-03",
+          "term": "preserve traditional customs",
+          "meaning": "gìn giữ phong tục truyền thống",
+          "example": "Local festivals help communities to [preserve traditional customs] in a modern world.",
+          "note": "Preserve khác reserve (đặt trước). Custom là phong tục chung; thói quen cá nhân là habit."
+        },
+        {
+          "id": "en-culture-04",
+          "term": "cultural identity",
+          "meaning": "bản sắc văn hóa",
+          "example": "Some people worry that global brands weaken a country's [cultural identity].",
+          "note": "Hay đi với maintain, lose. Bản sắc dân tộc của một nước là national identity."
+        },
+        {
+          "id": "en-culture-05",
+          "term": "the gap between",
+          "meaning": "khoảng cách giữa",
+          "example": "Globalisation has widened [the gap between] rich and poor in some countries.",
+          "note": "Hay đi với widen, narrow, close. Nối hai vế bằng and: between A and B, không dùng with."
+        },
+        {
+          "id": "en-culture-06",
+          "term": "adapt to a new culture",
+          "meaning": "thích nghi với một nền văn hóa mới",
+          "example": "International students may need several months to [adapt to a new culture].",
+          "also": [
+            "adjust to a new culture"
+          ],
+          "note": "Đừng nhầm adapt (thích nghi) với adopt (tiếp nhận, nhận nuôi)."
+        },
+        {
+          "id": "en-culture-07",
+          "term": "language barrier",
+          "meaning": "rào cản ngôn ngữ",
+          "example": "Because of the [language barrier], many immigrants find it hard to make local friends.",
+          "note": "Hay đi với overcome. Rào cản đối với điều gì: a barrier to communication."
+        },
+        {
+          "id": "en-culture-08",
+          "term": "respect cultural differences",
+          "meaning": "tôn trọng sự khác biệt văn hóa",
+          "example": "Working in an international team teaches people to [respect cultural differences].",
+          "note": "Động từ respect không có giới từ. Dạng danh từ mới có for: have respect for others."
+        },
+        {
+          "id": "en-culture-09",
+          "term": "multinational companies",
+          "meaning": "các công ty đa quốc gia",
+          "example": "When [multinational companies] open factories abroad, local people may gain jobs and training.",
+          "note": "Multinational viết liền. Bản thân từ này cũng làm danh từ được: a large multinational."
+        },
+        {
+          "id": "en-culture-10",
+          "term": "local businesses",
+          "meaning": "các doanh nghiệp địa phương",
+          "example": "When a global coffee chain arrives, [local businesses] may lose their customers.",
+          "note": "Business nghĩa công ty thì đếm được; nghĩa việc kinh doanh thì không: do business."
+        },
+        {
+          "id": "en-culture-11",
+          "term": "mass tourism",
+          "meaning": "du lịch đại trà",
+          "example": "Although [mass tourism] creates jobs, it can damage historic sites.",
+          "note": "Tourism không đếm được và không có the khi nói chung. Khách du lịch mới là tourists."
+        },
+        {
+          "id": "en-culture-12",
+          "term": "a sense of belonging",
+          "meaning": "cảm giác thuộc về một cộng đồng",
+          "example": "Celebrating festivals together gives immigrants [a sense of belonging].",
+          "note": "Belonging ở đây không có -s; belongings là đồ đạc cá nhân."
+        },
+        {
+          "id": "en-culture-13",
+          "term": "culture shock",
+          "meaning": "cú sốc văn hóa",
+          "example": "Many exchange students experience [culture shock] during their first weeks abroad.",
+          "note": "Nói culture shock, tránh cultural shock. Hay đi với experience, suffer from."
+        },
+        {
+          "id": "en-culture-14",
+          "term": "take pride in",
+          "meaning": "tự hào về",
+          "example": "People in my hometown [take pride in] their traditional pottery.",
+          "note": "Danh từ pride đi với in, còn tính từ proud đi với of: be proud of."
+        },
+        {
+          "id": "en-culture-15",
+          "term": "a common language",
+          "meaning": "một ngôn ngữ chung",
+          "example": "Using English as [a common language] makes international business much easier.",
+          "note": "Common ở đây là dùng chung, không phải phổ biến. Có thứ gì chung: have something in common."
+        },
+        {
+          "id": "en-culture-16",
+          "term": "die out",
+          "meaning": "mai một, biến mất hẳn",
+          "example": "Without young speakers, many regional languages will [die out] within decades.",
+          "note": "Không dùng bị động. Hay nói về ngôn ngữ, phong tục, loài vật, không nói về một cá nhân."
+        },
+        {
+          "id": "en-culture-17",
+          "term": "ethnic minorities",
+          "meaning": "các dân tộc thiểu số",
+          "example": "Television programmes in local languages help [ethnic minorities] to keep their traditions alive.",
+          "note": "Số ít là an ethnic minority, chỉ cả nhóm. Một người: a member of an ethnic minority."
+        },
+        {
+          "id": "en-culture-18",
+          "term": "be passed down through generations",
+          "meaning": "được truyền lại qua nhiều thế hệ",
+          "example": "These folk songs [were passed down through generations] before anyone wrote them down.",
+          "note": "Viết passed, không viết past. Cách nói khác: from one generation to the next."
+        },
+        {
+          "id": "en-culture-19",
+          "term": "cultural exchange",
+          "meaning": "giao lưu văn hóa",
+          "example": "Studying abroad encourages [cultural exchange] between young people from different countries.",
+          "note": "Giữa các bên thì dùng between. Đếm được khi nói về một chương trình cụ thể."
+        },
+        {
+          "id": "en-culture-20",
+          "term": "free trade",
+          "meaning": "thương mại tự do",
+          "example": "Supporters of [free trade] argue that it lowers prices for consumers.",
+          "note": "Không đếm được. Free ở đây là không có rào cản như thuế quan, không phải miễn phí."
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Mô tả số liệu",
+      "cards": [
+        {
+          "id": "en-data-01",
+          "term": "the number of",
+          "meaning": "số lượng (thứ đếm được)",
+          "example": "Between 2000 and 2010, [the number of] foreign students more than doubled.",
+          "note": "Động từ chia số ít: the number of cars is. A number of (một số) thì động từ số nhiều."
+        },
+        {
+          "id": "en-data-02",
+          "term": "a significant increase in",
+          "meaning": "mức tăng đáng kể về",
+          "example": "The chart shows [a significant increase in] car ownership between 1990 and 2010.",
+          "also": [
+            "a substantial increase in"
+          ],
+          "note": "In đi với thứ tăng, of đi với mức tăng: an increase of 10% in sales."
+        },
+        {
+          "id": "en-data-03",
+          "term": "rise sharply",
+          "meaning": "tăng mạnh, tăng nhanh",
+          "example": "Coffee exports [rose sharply] in 2005 before falling the following year.",
+          "also": [
+            "rose steeply"
+          ],
+          "note": "Bất quy tắc: rise, rose, risen. Không có tân ngữ và không dùng bị động."
+        },
+        {
+          "id": "en-data-04",
+          "term": "fall steadily",
+          "meaning": "giảm đều",
+          "example": "The number of smokers [fell steadily] from 1980 onwards, with no sudden changes.",
+          "note": "Fall, fell, fallen; đừng nhầm với feel, felt. Giảm từ từ thì dùng gradually."
+        },
+        {
+          "id": "en-data-05",
+          "term": "account for",
+          "meaning": "chiếm (tỉ lệ)",
+          "example": "In 2010, nuclear power [accounted for] a quarter of the country's electricity.",
+          "note": "Phần được nói tới làm chủ ngữ, tỉ lệ đứng sau for: coal accounts for 80%. Không dùng bị động ở nghĩa này."
+        },
+        {
+          "id": "en-data-06",
+          "term": "the proportion of",
+          "meaning": "tỉ lệ (phần trong tổng số)",
+          "example": "There was a gradual fall in [the proportion of] households without a computer.",
+          "also": [
+            "the percentage of"
+          ],
+          "note": "Dùng cho phần trong tổng thể, không dùng cho số lượng. Viết 20 per cent, không viết 20 percentage."
+        },
+        {
+          "id": "en-data-07",
+          "term": "remain stable",
+          "meaning": "giữ ở mức ổn định",
+          "example": "While gas prices doubled, the price of coal [remained stable] throughout the period.",
+          "also": [
+            "remained steady"
+          ],
+          "note": "Sau remain là tính từ, không dùng trạng từ stably. Cũng nói remain unchanged."
+        },
+        {
+          "id": "en-data-08",
+          "term": "increase by",
+          "meaning": "tăng thêm (một mức)",
+          "example": "From 2005 to 2010, average rents [increased by] 15 per cent, from £600 to £690.",
+          "note": "By đi với mức chênh lệch, to đi với con số cuối cùng: increase to £690."
+        },
+        {
+          "id": "en-data-09",
+          "term": "reach a peak of",
+          "meaning": "đạt đỉnh ở mức",
+          "example": "Visitor numbers [reached a peak of] 2 million in July before declining.",
+          "note": "Có of trước con số. Khi peak là động từ thì dùng at: numbers peaked at 2 million."
+        },
+        {
+          "id": "en-data-10",
+          "term": "compared with",
+          "meaning": "so với",
+          "example": "Rents were high in London [compared with] other British cities.",
+          "note": "Sau tính từ so sánh hơn thì dùng than: higher than. Cũng nói compared to."
+        },
+        {
+          "id": "en-data-11",
+          "term": "the amount of",
+          "meaning": "lượng (thứ không đếm được)",
+          "example": "In 2000, [the amount of] water used by farms was far higher than that used by homes.",
+          "note": "Đi với danh từ không đếm được như water, money, waste. Thứ đếm được dùng the number of."
+        },
+        {
+          "id": "en-data-12",
+          "term": "twice as high as",
+          "meaning": "cao gấp đôi so với",
+          "example": "In 2015, the figure for men was [twice as high as] that for women.",
+          "note": "Gấp ba trở lên: three times as high as. Đừng quên as thứ hai."
+        },
+        {
+          "id": "en-data-13",
+          "term": "the majority of",
+          "meaning": "đa số, phần lớn",
+          "example": "In 1970, [the majority of] workers were employed in factories rather than offices.",
+          "note": "Nghĩa là hơn một nửa, đừng dùng cho 45%. Động từ chia theo danh từ đứng sau of."
+        },
+        {
+          "id": "en-data-14",
+          "term": "in contrast to",
+          "meaning": "trái ngược với",
+          "example": "Rail travel grew quickly, [in contrast to] bus use, which hardly changed.",
+          "note": "Theo sau là danh từ. Muốn nối hai mệnh đề thì dùng whereas hoặc while."
+        },
+        {
+          "id": "en-data-15",
+          "term": "by far the highest",
+          "meaning": "cao nhất, bỏ xa phần còn lại",
+          "example": "At 60 per cent, the figure for cars was [by far the highest] of all transport types.",
+          "note": "Nhấn mạnh so sánh nhất dùng by far; nhấn mạnh so sánh hơn dùng much hoặc far: much higher."
+        },
+        {
+          "id": "en-data-16",
+          "term": "level off",
+          "meaning": "chững lại, đi ngang sau khi tăng hoặc giảm",
+          "example": "After years of rapid growth, the number of internet users began to [level off].",
+          "note": "Nếu số liệu đi ngang từ đầu thì dùng remain stable. Tiếng Anh Anh viết levelled với hai chữ l."
+        },
+        {
+          "id": "en-data-17",
+          "term": "fluctuate between",
+          "meaning": "dao động trong khoảng",
+          "example": "Average monthly temperatures [fluctuated between] 20 and 25 degrees during the period.",
+          "note": "Nối hai con số bằng and, không dùng to. Quanh một mức thì nói fluctuate around."
+        },
+        {
+          "id": "en-data-18",
+          "term": "be projected to",
+          "meaning": "được dự báo sẽ",
+          "example": "The elderly population [is projected to] reach 10 million by 2050.",
+          "also": [
+            "is predicted to"
+          ],
+          "note": "Dùng cho số liệu tương lai, theo sau là động từ nguyên thể. Cùng mẫu: be expected to."
+        },
+        {
+          "id": "en-data-19",
+          "term": "follow a similar pattern",
+          "meaning": "diễn biến theo chiều hướng tương tự",
+          "example": "Exports to France and Germany [followed a similar pattern], rising until 2008 and then dropping.",
+          "note": "Similar đi với to, còn different đi với from. Pattern đếm được nên cần a."
+        },
+        {
+          "id": "en-data-20",
+          "term": "a downward trend",
+          "meaning": "xu hướng đi xuống",
+          "example": "Sales of DVDs showed [a downward trend] after streaming services appeared.",
+          "also": [
+            "a declining trend"
+          ],
+          "note": "Downward đứng trước danh từ thì không có -s. Trái nghĩa: an upward trend."
+        }
+      ]
+    }
+  ]
+}

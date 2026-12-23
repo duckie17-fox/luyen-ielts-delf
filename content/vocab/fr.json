@@ -1,0 +1,1267 @@
+{
+  "topics": [
+    {
+      "id": "greetings",
+      "title": "Chào hỏi và giới thiệu",
+      "cards": [
+        {
+          "id": "fr-greetings-01",
+          "term": "bonjour",
+          "meaning": "xin chào (ban ngày)",
+          "example": "[Bonjour] madame, vous allez bien ?",
+          "translation": "Chào chị, chị có khỏe không?",
+          "note": "Dùng từ sáng tới chiều, buổi tối chào bonsoir. Chữ r cuối có đọc."
+        },
+        {
+          "id": "fr-greetings-02",
+          "term": "merci",
+          "meaning": "cảm ơn",
+          "example": "[Merci] beaucoup pour votre aide.",
+          "translation": "Cảm ơn anh rất nhiều vì đã giúp đỡ.",
+          "note": "Người kia thường đáp de rien hoặc je vous en prie (không có gì)."
+        },
+        {
+          "id": "fr-greetings-03",
+          "term": "s'il vous plaît",
+          "meaning": "làm ơn, xin vui lòng",
+          "example": "Un café, [s'il vous plaît].",
+          "translation": "Làm ơn cho tôi một cà phê.",
+          "note": "Với người gọi là tu thì nói s'il te plaît. Chữ i có dấu mũ, t cuối câm."
+        },
+        {
+          "id": "fr-greetings-04",
+          "term": "excusez-moi",
+          "meaning": "xin lỗi, cho tôi hỏi",
+          "example": "[Excusez-moi] monsieur, où est la gare ?",
+          "translation": "Xin lỗi ông, nhà ga ở đâu ạ?",
+          "note": "Dạng vous, dùng để gọi người lạ hoặc xin lỗi nhẹ. Dạng tu: excuse-moi."
+        },
+        {
+          "id": "fr-greetings-05",
+          "term": "au revoir",
+          "meaning": "tạm biệt",
+          "example": "[Au revoir] et bonne journée !",
+          "translation": "Tạm biệt, chúc một ngày tốt lành!",
+          "note": "Dùng được với mọi người. Hẹn sớm gặp lại thì nói à bientôt."
+        },
+        {
+          "id": "fr-greetings-06",
+          "term": "être",
+          "meaning": "là, ở",
+          "example": "Je [suis] étudiant à Hanoï.",
+          "translation": "Tôi là sinh viên ở Hà Nội.",
+          "note": "je suis, tu es, il est, nous sommes, vous êtes, ils sont. Nghề nghiệp sau être thường không có mạo từ."
+        },
+        {
+          "id": "fr-greetings-07",
+          "term": "s'appeler",
+          "meaning": "tên là",
+          "example": "Bonjour, je [m'appelle] Minh.",
+          "translation": "Xin chào, tôi tên là Minh.",
+          "note": "Hai chữ l: je m'appelle, tu t'appelles, il s'appelle. Một chữ l: vous vous appelez."
+        },
+        {
+          "id": "fr-greetings-08",
+          "term": "ça va",
+          "meaning": "khỏe, ổn",
+          "example": "Salut Marie, [ça va] ?",
+          "translation": "Chào Marie, khỏe không?",
+          "note": "Vừa để hỏi vừa để đáp, thân mật; hỏi lịch sự: Vous allez bien ? Chữ ç đọc như s."
+        },
+        {
+          "id": "fr-greetings-09",
+          "term": "parler",
+          "meaning": "nói",
+          "example": "Vous [parlez] français ?",
+          "translation": "Anh có nói tiếng Pháp không?",
+          "note": "je parle, tu parles, il parle, ils parlent đọc giống hệt nhau. nous parlons, vous parlez."
+        },
+        {
+          "id": "fr-greetings-10",
+          "term": "le nom",
+          "meaning": "họ, tên",
+          "example": "Écrivez [le nom] et le prénom de l'enfant.",
+          "translation": "Hãy viết họ và tên của đứa trẻ.",
+          "note": "Giống đực; trên phiếu thông tin, nom là họ, prénom là tên. Chữ -om là âm mũi."
+        },
+        {
+          "id": "fr-greetings-11",
+          "term": "vietnamien",
+          "meaning": "người Việt Nam, thuộc Việt Nam",
+          "example": "Je m'appelle Nam et je suis [vietnamien].",
+          "translation": "Tôi tên là Nam và tôi là người Việt Nam.",
+          "note": "Giống cái: vietnamienne. Là tính từ sau être nên viết thường, không viết hoa."
+        },
+        {
+          "id": "fr-greetings-12",
+          "term": "bonsoir",
+          "meaning": "chào buổi tối",
+          "example": "[Bonsoir], une table pour deux, s'il vous plaît.",
+          "translation": "Chào buổi tối, cho tôi một bàn hai người.",
+          "note": "Dùng từ chiều tối, cả khi gặp và khi chia tay. Bonne nuit chỉ nói trước khi đi ngủ."
+        },
+        {
+          "id": "fr-greetings-13",
+          "term": "salut",
+          "meaning": "chào (thân mật)",
+          "example": "[Salut] Paul, tu viens avec nous ?",
+          "translation": "Chào Paul, bạn đi với bọn mình không?",
+          "note": "Chỉ dùng với bạn bè, người thân; cả khi gặp và khi chia tay. Chữ t cuối câm."
+        },
+        {
+          "id": "fr-greetings-14",
+          "term": "enchanté",
+          "meaning": "rất vui được gặp",
+          "example": "[Enchanté], moi, c'est Paul.",
+          "translation": "Rất vui được gặp bạn, mình là Paul.",
+          "note": "Nói khi gặp lần đầu. Nữ viết enchantée, đọc giống hệt."
+        },
+        {
+          "id": "fr-greetings-15",
+          "term": "désolé",
+          "meaning": "xin lỗi, rất tiếc",
+          "example": "Je suis [désolé], je ne comprends pas.",
+          "translation": "Tôi xin lỗi, tôi không hiểu.",
+          "note": "Nữ viết désolée, đọc giống hệt. Khi nói có thể chỉ cần: Désolé !"
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "title": "Gia đình và con người",
+      "cards": [
+        {
+          "id": "fr-people-01",
+          "term": "avoir",
+          "meaning": "có",
+          "example": "Vous [avez] des enfants ?",
+          "translation": "Anh chị có con không?",
+          "note": "j'ai, tu as, il a, nous avons, vous avez, ils ont. Nói tuổi cũng dùng avoir: j'ai trente ans."
+        },
+        {
+          "id": "fr-people-02",
+          "term": "une famille",
+          "meaning": "gia đình",
+          "example": "Nous sommes [une famille] de cinq personnes.",
+          "translation": "Nhà chúng tôi có năm người.",
+          "note": "Giống cái. Đuôi -ille đọc giống trong fille, không có âm l."
+        },
+        {
+          "id": "fr-people-03",
+          "term": "la mère",
+          "meaning": "mẹ (cách nói thường, không thân mật)",
+          "example": "C'est [la mère] de Paul.",
+          "translation": "Đây là mẹ của Paul.",
+          "note": "Giống cái, có dấu è. Mẹ tôi là ma mère, gọi thân mật là maman."
+        },
+        {
+          "id": "fr-people-04",
+          "term": "le père",
+          "meaning": "bố (cách nói thường, không thân mật)",
+          "example": "Je connais [le père] de Julie.",
+          "translation": "Tôi quen bố của Julie.",
+          "note": "Giống đực, có dấu è. Bố tôi là mon père, gọi thân mật là papa."
+        },
+        {
+          "id": "fr-people-05",
+          "term": "un enfant",
+          "meaning": "đứa trẻ, con",
+          "example": "C'est [un enfant] très gentil.",
+          "translation": "Đó là một đứa trẻ rất ngoan.",
+          "note": "Nối âm: chữ n của un đọc sang enfant, chữ t cuối câm. Bé gái: une enfant."
+        },
+        {
+          "id": "fr-people-06",
+          "term": "un frère",
+          "meaning": "anh trai, em trai",
+          "example": "J'ai [un frère] et deux cousins.",
+          "translation": "Tôi có một anh trai và hai anh em họ.",
+          "note": "Giống đực. Tiếng Pháp không tách anh và em; muốn rõ thì nói grand frère, petit frère."
+        },
+        {
+          "id": "fr-people-07",
+          "term": "une sœur",
+          "meaning": "chị gái, em gái",
+          "example": "Elle a [une sœur] à Paris.",
+          "translation": "Cô ấy có một chị gái ở Paris.",
+          "note": "Giống cái, chữ r cuối có đọc. Chữ œ là o và e viết liền."
+        },
+        {
+          "id": "fr-people-08",
+          "term": "un ami",
+          "meaning": "bạn, người bạn",
+          "example": "Paul est [un ami] de mon frère.",
+          "translation": "Paul là bạn của anh trai tôi.",
+          "note": "Nữ: une amie, đọc giống ami. Có nối âm: un ami, des amis."
+        },
+        {
+          "id": "fr-people-09",
+          "term": "un homme",
+          "meaning": "người đàn ông",
+          "example": "Il y a [un homme] devant la porte.",
+          "translation": "Có một người đàn ông trước cửa.",
+          "note": "Chữ h câm nên có nối âm giữa un và homme. Số nhiều: des hommes."
+        },
+        {
+          "id": "fr-people-10",
+          "term": "une femme",
+          "meaning": "người phụ nữ",
+          "example": "C'est [une femme] très sympa.",
+          "translation": "Đó là một phụ nữ rất dễ mến.",
+          "note": "Chữ e đầu đọc như a. Cũng có nghĩa là vợ: ma femme."
+        },
+        {
+          "id": "fr-people-11",
+          "term": "le mari",
+          "meaning": "chồng",
+          "example": "C'est [le mari] de ma sœur.",
+          "translation": "Đây là chồng của chị tôi.",
+          "note": "Giống đực. Chồng tôi: mon mari; vợ tôi: ma femme."
+        },
+        {
+          "id": "fr-people-12",
+          "term": "les parents",
+          "meaning": "bố mẹ",
+          "example": "Nous dînons chez [les parents] de Julie.",
+          "translation": "Chúng tôi ăn tối ở nhà bố mẹ Julie.",
+          "note": "Dùng ở số nhiều khi nói cả bố và mẹ. Chữ t và s cuối đều câm."
+        },
+        {
+          "id": "fr-people-13",
+          "term": "un garçon",
+          "meaning": "con trai, cậu bé",
+          "example": "Ils ont [un garçon] de dix ans.",
+          "translation": "Họ có một cậu con trai mười tuổi.",
+          "note": "Giống đực. Chữ ç đọc như s, quên dấu là sai âm."
+        },
+        {
+          "id": "fr-people-14",
+          "term": "une fille",
+          "meaning": "con gái, cô bé",
+          "example": "C'est [une fille] de ma classe.",
+          "translation": "Đó là một bạn nữ lớp mình.",
+          "note": "Giống cái, đuôi -ille ở đây không có âm l. Ma fille là con gái tôi."
+        },
+        {
+          "id": "fr-people-15",
+          "term": "grand",
+          "meaning": "cao, to, lớn",
+          "example": "Mon frère est [grand] et brun.",
+          "translation": "Anh trai tôi cao và có tóc sẫm màu.",
+          "note": "Giống cái: grande. Chữ d câm ở grand, có đọc ở grande."
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": "Số, ngày và giờ",
+      "cards": [
+        {
+          "id": "fr-time-01",
+          "term": "aujourd'hui",
+          "meaning": "hôm nay",
+          "example": "Le musée est fermé [aujourd'hui].",
+          "translation": "Hôm nay bảo tàng đóng cửa.",
+          "note": "Viết liền một từ, có dấu nháy ở giữa."
+        },
+        {
+          "id": "fr-time-02",
+          "term": "une heure",
+          "meaning": "một giờ, một tiếng",
+          "example": "Le train part dans [une heure].",
+          "translation": "Một tiếng nữa tàu chạy.",
+          "note": "Giống cái, h câm; từ hai trở lên thêm -s: deux heures. Hỏi giờ: Quelle heure est-il ?"
+        },
+        {
+          "id": "fr-time-03",
+          "term": "demain",
+          "meaning": "ngày mai",
+          "example": "Le magasin ouvre [demain] à neuf heures.",
+          "translation": "Ngày mai cửa hàng mở lúc chín giờ.",
+          "note": "Đuôi -ain là âm mũi, như trong pain. Hẹn mai gặp: À demain !"
+        },
+        {
+          "id": "fr-time-04",
+          "term": "maintenant",
+          "meaning": "bây giờ",
+          "example": "Je dois partir [maintenant].",
+          "translation": "Bây giờ tôi phải đi.",
+          "note": "Đuôi -ant là âm mũi, chữ t cuối câm."
+        },
+        {
+          "id": "fr-time-05",
+          "term": "un jour",
+          "meaning": "một ngày",
+          "example": "Lundi est [un jour] de la semaine.",
+          "translation": "Thứ Hai là một ngày trong tuần.",
+          "note": "Giống đực, chữ r cuối có đọc. Hằng ngày: tous les jours."
+        },
+        {
+          "id": "fr-time-06",
+          "term": "une semaine",
+          "meaning": "một tuần",
+          "example": "Il y a sept jours dans [une semaine].",
+          "translation": "Một tuần có bảy ngày.",
+          "note": "Giống cái. Tuần này: cette semaine; cuối tuần: le week-end."
+        },
+        {
+          "id": "fr-time-07",
+          "term": "lundi",
+          "meaning": "thứ Hai",
+          "example": "La réunion est [lundi] à dix heures.",
+          "translation": "Cuộc họp vào thứ Hai lúc mười giờ.",
+          "note": "Tên thứ viết thường. lundi là thứ Hai này, le lundi là thứ Hai hằng tuần."
+        },
+        {
+          "id": "fr-time-08",
+          "term": "un mois",
+          "meaning": "một tháng",
+          "example": "Je pars en France dans [un mois].",
+          "translation": "Một tháng nữa tôi đi Pháp.",
+          "note": "Giống đực, chữ s câm. Số ít đã có -s nên số nhiều không đổi: deux mois."
+        },
+        {
+          "id": "fr-time-09",
+          "term": "un an",
+          "meaning": "một năm, một tuổi",
+          "example": "Le bébé a [un an].",
+          "translation": "Em bé một tuổi.",
+          "note": "Nối âm: chữ n của un đọc sang an. Nói tuổi luôn có an: elle a vingt ans."
+        },
+        {
+          "id": "fr-time-10",
+          "term": "le matin",
+          "meaning": "buổi sáng",
+          "example": "Je bois du café [le matin].",
+          "translation": "Buổi sáng tôi uống cà phê.",
+          "note": "Giống đực. le matin đã có nghĩa là vào buổi sáng, không cần thêm giới từ."
+        },
+        {
+          "id": "fr-time-11",
+          "term": "l'après-midi",
+          "meaning": "buổi chiều",
+          "example": "Le bébé dort [l'après-midi].",
+          "translation": "Buổi chiều em bé ngủ.",
+          "note": "Có dấu nối và dấu è. Dùng được cả giống đực lẫn giống cái."
+        },
+        {
+          "id": "fr-time-12",
+          "term": "le soir",
+          "meaning": "buổi tối",
+          "example": "Nous dînons ensemble [le soir].",
+          "translation": "Buổi tối chúng tôi ăn cơm cùng nhau.",
+          "note": "Giống đực. le soir là các buổi tối nói chung, ce soir là tối nay."
+        },
+        {
+          "id": "fr-time-13",
+          "term": "soixante-dix",
+          "meaning": "bảy mươi",
+          "example": "Mon grand-père a [soixante-dix] ans.",
+          "translation": "Ông tôi bảy mươi tuổi.",
+          "note": "Ghép từ 60 và 10. Tiếp theo: 71 là soixante et onze, 72 là soixante-douze."
+        },
+        {
+          "id": "fr-time-14",
+          "term": "quatre-vingts",
+          "meaning": "tám mươi",
+          "example": "Cette veste coûte [quatre-vingts] euros.",
+          "translation": "Chiếc áo khoác này giá tám mươi euro.",
+          "note": "Ghép từ 4 và 20. Có -s ở số 80, mất -s khi thêm số sau: quatre-vingt-deux."
+        },
+        {
+          "id": "fr-time-15",
+          "term": "premier",
+          "meaning": "đầu tiên, mồng một",
+          "example": "La fête est le [premier] mai.",
+          "translation": "Lễ hội diễn ra ngày mồng một tháng Năm.",
+          "note": "Chỉ ngày 1 dùng premier, ngày khác dùng số thường: le deux mai. Giống cái: première."
+        }
+      ]
+    },
+    {
+      "id": "daily",
+      "title": "Hoạt động hằng ngày",
+      "cards": [
+        {
+          "id": "fr-daily-01",
+          "term": "aller",
+          "meaning": "đi",
+          "example": "Je [vais] au travail en bus.",
+          "translation": "Tôi đi làm bằng xe buýt.",
+          "note": "je vais, tu vas, il va, nous allons, vous allez, ils vont. Đuôi -er nhưng chia riêng."
+        },
+        {
+          "id": "fr-daily-02",
+          "term": "faire",
+          "meaning": "làm",
+          "example": "Elle [fait] du sport le samedi.",
+          "translation": "Thứ Bảy cô ấy tập thể thao.",
+          "note": "je fais, tu fais, il fait, nous faisons, vous faites, ils font."
+        },
+        {
+          "id": "fr-daily-03",
+          "term": "aimer",
+          "meaning": "thích, yêu",
+          "example": "Nous [aimons] la musique française.",
+          "translation": "Chúng tôi thích nhạc Pháp.",
+          "note": "j'aime, tu aimes, vous aimez. Sau aimer dùng le, la, les: j'aime le café."
+        },
+        {
+          "id": "fr-daily-04",
+          "term": "se lever",
+          "meaning": "thức dậy, đứng dậy",
+          "example": "Je [me lève] à six heures.",
+          "translation": "Tôi dậy lúc sáu giờ.",
+          "note": "tu te lèves, il se lève có dấu è; nous nous levons, vous vous levez không có dấu."
+        },
+        {
+          "id": "fr-daily-05",
+          "term": "prendre",
+          "meaning": "lấy, dùng, đi (xe)",
+          "example": "Elle [prend] une douche le matin.",
+          "translation": "Buổi sáng cô ấy tắm vòi sen.",
+          "note": "je prends, il prend, nous prenons, vous prenez, ils prennent. Hay gặp: prendre le bus, prendre un café."
+        },
+        {
+          "id": "fr-daily-06",
+          "term": "regarder",
+          "meaning": "xem, nhìn",
+          "example": "Les enfants [regardent] la télé.",
+          "translation": "Bọn trẻ xem tivi.",
+          "note": "je regarde, nous regardons, vous regardez. Đuôi -ent của động từ không đọc."
+        },
+        {
+          "id": "fr-daily-07",
+          "term": "écouter",
+          "meaning": "nghe",
+          "example": "Vous [écoutez] la radio en voiture ?",
+          "translation": "Anh có nghe radio trong xe không?",
+          "note": "j'écoute, il écoute, nous écoutons. Nối thẳng với danh từ, không thêm à: écouter la radio."
+        },
+        {
+          "id": "fr-daily-08",
+          "term": "lire",
+          "meaning": "đọc",
+          "example": "Elle [lit] un livre dans le train.",
+          "translation": "Cô ấy đọc sách trên tàu.",
+          "note": "je lis, tu lis, il lit, nous lisons, vous lisez, ils lisent. Phụ âm cuối của lis và lit đều câm."
+        },
+        {
+          "id": "fr-daily-09",
+          "term": "dormir",
+          "meaning": "ngủ",
+          "example": "Le chat [dort] sur une chaise.",
+          "translation": "Con mèo ngủ trên ghế.",
+          "note": "je dors, tu dors, il dort, nous dormons, vous dormez, ils dorment."
+        },
+        {
+          "id": "fr-daily-10",
+          "term": "se coucher",
+          "meaning": "đi ngủ",
+          "example": "Ils [se couchent] tard le week-end.",
+          "translation": "Cuối tuần họ đi ngủ muộn.",
+          "note": "je me couche, tu te couches, il se couche, nous nous couchons. Trái nghĩa: se lever."
+        },
+        {
+          "id": "fr-daily-11",
+          "term": "sortir",
+          "meaning": "ra ngoài, đi chơi",
+          "example": "Je [sors] avec des amis ce soir.",
+          "translation": "Tối nay tôi đi chơi với bạn.",
+          "note": "je sors, tu sors, il sort, nous sortons, vous sortez, ils sortent."
+        },
+        {
+          "id": "fr-daily-12",
+          "term": "rentrer",
+          "meaning": "về nhà (sau khi đi làm, đi học)",
+          "example": "Je [rentre] à la maison à dix-huit heures.",
+          "translation": "Tôi về nhà lúc mười tám giờ.",
+          "note": "je rentre, nous rentrons, vous rentrez. Dễ nhầm với entrer (đi vào)."
+        },
+        {
+          "id": "fr-daily-13",
+          "term": "jouer",
+          "meaning": "chơi",
+          "example": "Ils [jouent] au football dans le parc.",
+          "translation": "Họ chơi bóng đá trong công viên.",
+          "note": "Môn thể thao dùng jouer à: jouer au tennis. Nhạc cụ dùng jouer de: jouer du piano."
+        },
+        {
+          "id": "fr-daily-14",
+          "term": "se laver",
+          "meaning": "rửa, tắm rửa",
+          "example": "Il [se lave] les mains avant le repas.",
+          "translation": "Anh ấy rửa tay trước bữa ăn.",
+          "note": "je me lave, tu te laves, vous vous lavez. Rửa tay là se laver les mains, không dùng ses mains."
+        },
+        {
+          "id": "fr-daily-15",
+          "term": "téléphoner",
+          "meaning": "gọi điện",
+          "example": "Elle [téléphone] à sa mère le dimanche.",
+          "translation": "Chủ nhật cô ấy gọi điện cho mẹ.",
+          "note": "Luôn có à trước người nhận: téléphoner à Paul. Chữ ph đọc như f."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Ăn uống",
+      "cards": [
+        {
+          "id": "fr-food-01",
+          "term": "manger",
+          "meaning": "ăn",
+          "example": "Nous [mangeons] au restaurant ce soir.",
+          "translation": "Tối nay chúng tôi ăn nhà hàng.",
+          "note": "je mange, vous mangez. Với nous giữ chữ e: nous mangeons."
+        },
+        {
+          "id": "fr-food-02",
+          "term": "boire",
+          "meaning": "uống",
+          "example": "Vous [buvez] du thé ou du café ?",
+          "translation": "Anh uống trà hay cà phê?",
+          "note": "je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent."
+        },
+        {
+          "id": "fr-food-03",
+          "term": "de l'eau",
+          "meaning": "nước",
+          "example": "Je bois [de l'eau] pendant le repas.",
+          "translation": "Tôi uống nước trong bữa ăn.",
+          "note": "Giống cái: l'eau est froide. Ba chữ eau đọc thành một âm, gần như ô."
+        },
+        {
+          "id": "fr-food-04",
+          "term": "du pain",
+          "meaning": "bánh mì",
+          "example": "Il achète [du pain] à la boulangerie.",
+          "translation": "Anh ấy mua bánh mì ở tiệm bánh.",
+          "note": "Giống đực; du chỉ một lượng không đếm. Một ổ bánh dài: une baguette."
+        },
+        {
+          "id": "fr-food-05",
+          "term": "un café",
+          "meaning": "cà phê, quán cà phê",
+          "example": "Je prends [un café] après le repas.",
+          "translation": "Tôi uống một cà phê sau bữa ăn.",
+          "note": "Giống đực, có dấu é. Gọi một tách: un café. Uống cà phê, không nói rõ lượng: du café. Thích cà phê: j'aime le café."
+        },
+        {
+          "id": "fr-food-06",
+          "term": "avoir faim",
+          "meaning": "đói",
+          "example": "Les enfants [ont faim] après l'école.",
+          "translation": "Bọn trẻ đói sau giờ học.",
+          "note": "Dùng avoir, không dùng être: j'ai faim. Khát là avoir soif."
+        },
+        {
+          "id": "fr-food-07",
+          "term": "du riz",
+          "meaning": "cơm, gạo",
+          "example": "Au Vietnam, on mange [du riz].",
+          "translation": "Ở Việt Nam, người ta ăn cơm.",
+          "note": "Giống đực. Chữ z cuối câm."
+        },
+        {
+          "id": "fr-food-08",
+          "term": "de la viande",
+          "meaning": "thịt",
+          "example": "Vous mangez [de la viande] tous les jours ?",
+          "translation": "Ngày nào anh cũng ăn thịt à?",
+          "note": "Giống cái. Sau phủ định đổi thành de: je ne mange pas de viande."
+        },
+        {
+          "id": "fr-food-09",
+          "term": "du poisson",
+          "meaning": "cá",
+          "example": "Je mange [du poisson] le vendredi.",
+          "translation": "Thứ Sáu tôi ăn cá.",
+          "note": "Giống đực, hai chữ s đọc là s. Viết một s thành poison là thuốc độc."
+        },
+        {
+          "id": "fr-food-10",
+          "term": "des légumes",
+          "meaning": "rau củ",
+          "example": "Il mange [des légumes] à chaque repas.",
+          "translation": "Bữa nào anh ấy cũng ăn rau.",
+          "note": "Số ít: un légume, giống đực dù kết thúc bằng -e."
+        },
+        {
+          "id": "fr-food-11",
+          "term": "des fruits",
+          "meaning": "trái cây",
+          "example": "Elle mange [des fruits] après le dîner.",
+          "translation": "Cô ấy ăn trái cây sau bữa tối.",
+          "note": "Số ít: un fruit, giống đực. Chữ t và s cuối đều câm."
+        },
+        {
+          "id": "fr-food-12",
+          "term": "le déjeuner",
+          "meaning": "bữa trưa",
+          "example": "Nous prenons [le déjeuner] à midi.",
+          "translation": "Chúng tôi ăn trưa lúc mười hai giờ.",
+          "note": "Giống đực. Bữa sáng là le petit déjeuner, bữa tối là le dîner."
+        },
+        {
+          "id": "fr-food-13",
+          "term": "un restaurant",
+          "meaning": "nhà hàng",
+          "example": "Il y a [un restaurant] italien ici.",
+          "translation": "Ở đây có một nhà hàng Ý.",
+          "note": "Giống đực, chữ t cuối câm. Đi ăn nhà hàng: aller au restaurant."
+        },
+        {
+          "id": "fr-food-14",
+          "term": "l'addition",
+          "meaning": "hóa đơn (nhà hàng)",
+          "example": "Je voudrais [l'addition], s'il vous plaît.",
+          "translation": "Làm ơn cho tôi thanh toán.",
+          "note": "Giống cái: une addition, viết hai chữ d. Dùng ở quán ăn, quán cà phê."
+        },
+        {
+          "id": "fr-food-15",
+          "term": "du fromage",
+          "meaning": "phô mai",
+          "example": "Vous voulez [du fromage] avec le pain ?",
+          "translation": "Anh có muốn phô mai ăn với bánh mì không?",
+          "note": "Giống đực, như phần lớn danh từ dài đuôi -age: un village, un voyage."
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": "Nhà ở",
+      "cards": [
+        {
+          "id": "fr-home-01",
+          "term": "une maison",
+          "meaning": "ngôi nhà",
+          "example": "J'habite dans [une maison] avec un jardin.",
+          "translation": "Tôi sống trong một ngôi nhà có vườn.",
+          "note": "Giống cái, chữ s ở giữa đọc z. Ở nhà: à la maison."
+        },
+        {
+          "id": "fr-home-02",
+          "term": "habiter",
+          "meaning": "ở, sống",
+          "example": "Nous [habitons] à Hanoï depuis trois ans.",
+          "translation": "Chúng tôi sống ở Hà Nội được ba năm rồi.",
+          "note": "j'habite, tu habites, il habite, vous habitez. Chữ h câm nên je rút thành j'."
+        },
+        {
+          "id": "fr-home-03",
+          "term": "un appartement",
+          "meaning": "căn hộ",
+          "example": "Il cherche [un appartement] au centre-ville.",
+          "translation": "Anh ấy tìm một căn hộ ở trung tâm.",
+          "note": "Giống đực, viết hai chữ p. Có nối âm giữa un và appartement."
+        },
+        {
+          "id": "fr-home-04",
+          "term": "une chambre",
+          "meaning": "phòng ngủ",
+          "example": "L'appartement a [une chambre] et un salon.",
+          "translation": "Căn hộ có một phòng ngủ và một phòng khách.",
+          "note": "Giống cái, chỉ phòng ngủ hoặc phòng khách sạn. Phòng nói chung là une pièce."
+        },
+        {
+          "id": "fr-home-05",
+          "term": "les toilettes",
+          "meaning": "nhà vệ sinh",
+          "example": "Où sont [les toilettes], s'il vous plaît ?",
+          "translation": "Xin hỏi nhà vệ sinh ở đâu ạ?",
+          "note": "Giống cái, ở Pháp dùng số nhiều với nghĩa này nên hỏi Où sont, không phải Où est."
+        },
+        {
+          "id": "fr-home-06",
+          "term": "la cuisine",
+          "meaning": "nhà bếp, việc nấu ăn",
+          "example": "Mon père prépare le dîner dans [la cuisine].",
+          "translation": "Bố tôi nấu bữa tối trong bếp.",
+          "note": "Giống cái, chữ s ở giữa đọc z. Nấu ăn: faire la cuisine."
+        },
+        {
+          "id": "fr-home-07",
+          "term": "le salon",
+          "meaning": "phòng khách",
+          "example": "Les enfants jouent dans [le salon].",
+          "translation": "Bọn trẻ chơi trong phòng khách.",
+          "note": "Giống đực. Đuôi -on là âm mũi."
+        },
+        {
+          "id": "fr-home-08",
+          "term": "la porte",
+          "meaning": "cửa ra vào",
+          "example": "Fermez [la porte], s'il vous plaît.",
+          "translation": "Làm ơn đóng cửa lại.",
+          "note": "Giống cái. Có -e ở cuối nên chữ t được đọc."
+        },
+        {
+          "id": "fr-home-09",
+          "term": "la fenêtre",
+          "meaning": "cửa sổ",
+          "example": "Elle ouvre [la fenêtre] le matin.",
+          "translation": "Buổi sáng cô ấy mở cửa sổ.",
+          "note": "Giống cái. Chữ e thứ hai có dấu mũ, chữ e đầu thì không."
+        },
+        {
+          "id": "fr-home-10",
+          "term": "la clé",
+          "meaning": "chìa khóa",
+          "example": "Je cherche [la clé] de la voiture.",
+          "translation": "Tôi đang tìm chìa khóa xe.",
+          "also": [
+            "la clef"
+          ],
+          "note": "Giống cái. Đôi khi viết là clef, vẫn đọc như clé."
+        },
+        {
+          "id": "fr-home-11",
+          "term": "le lit",
+          "meaning": "cái giường",
+          "example": "Le chat dort sur [le lit].",
+          "translation": "Con mèo ngủ trên giường.",
+          "note": "Giống đực, chữ t cuối câm. Viết giống il lit (anh ấy đọc)."
+        },
+        {
+          "id": "fr-home-12",
+          "term": "la table",
+          "meaning": "cái bàn",
+          "example": "Le livre est sur [la table].",
+          "translation": "Quyển sách ở trên bàn.",
+          "note": "Giống cái. Mời vào ăn thì nói: À table !"
+        },
+        {
+          "id": "fr-home-13",
+          "term": "une chaise",
+          "meaning": "cái ghế",
+          "example": "Il y a [une chaise] derrière la porte.",
+          "translation": "Có một cái ghế sau cánh cửa.",
+          "note": "Giống cái. Chữ s ở giữa đọc z, chữ e cuối câm."
+        },
+        {
+          "id": "fr-home-14",
+          "term": "un jardin",
+          "meaning": "khu vườn",
+          "example": "Derrière la maison, il y a [un jardin].",
+          "translation": "Sau nhà có một khu vườn.",
+          "note": "Giống đực, đuôi -in là âm mũi. Số nhiều: des jardins."
+        },
+        {
+          "id": "fr-home-15",
+          "term": "un voisin",
+          "meaning": "hàng xóm",
+          "example": "J'ai [un voisin] très gentil.",
+          "translation": "Tôi có một người hàng xóm rất tốt bụng.",
+          "note": "Nữ: une voisine. Đuôi -in là âm mũi, còn -ine thì đọc rõ n."
+        }
+      ]
+    },
+    {
+      "id": "city",
+      "title": "Thành phố và đi lại",
+      "cards": [
+        {
+          "id": "fr-city-01",
+          "term": "où",
+          "meaning": "ở đâu",
+          "example": "Tu vas [où] ce soir ?",
+          "translation": "Tối nay bạn đi đâu?",
+          "note": "où có dấu là ở đâu, ou không dấu là hoặc. Hai từ đọc giống hệt."
+        },
+        {
+          "id": "fr-city-02",
+          "term": "une ville",
+          "meaning": "thành phố",
+          "example": "Nice est [une ville] au bord de la mer.",
+          "translation": "Nice là một thành phố bên bờ biển.",
+          "note": "Giống cái. Ở từ này -ille có đọc âm l, khác với famille và fille."
+        },
+        {
+          "id": "fr-city-03",
+          "term": "une rue",
+          "meaning": "đường phố",
+          "example": "Il habite dans [une rue] calme.",
+          "translation": "Anh ấy sống ở một con phố yên tĩnh.",
+          "note": "Giống cái. Chữ u đọc gần như uy, không như u tiếng Việt (thành roue, bánh xe). Ở ngoài phố: dans la rue."
+        },
+        {
+          "id": "fr-city-04",
+          "term": "la gare",
+          "meaning": "nhà ga (tàu hỏa)",
+          "example": "Le taxi arrive devant [la gare].",
+          "translation": "Taxi đến trước nhà ga.",
+          "note": "Giống cái. Thường chỉ ga tàu hỏa; trạm métro là une station."
+        },
+        {
+          "id": "fr-city-05",
+          "term": "le train",
+          "meaning": "tàu hỏa",
+          "example": "Je prends [le train] pour Lyon.",
+          "translation": "Tôi đi tàu tới Lyon.",
+          "note": "Giống đực, dùng với prendre. Đi bằng tàu: en train."
+        },
+        {
+          "id": "fr-city-06",
+          "term": "le bus",
+          "meaning": "xe buýt",
+          "example": "Elle attend [le bus] devant l'école.",
+          "translation": "Cô ấy đợi xe buýt trước trường.",
+          "note": "Giống đực, chữ s cuối có đọc. Đi bằng xe buýt: en bus."
+        },
+        {
+          "id": "fr-city-07",
+          "term": "une voiture",
+          "meaning": "xe ô tô",
+          "example": "Mon père achète [une voiture] rouge.",
+          "translation": "Bố tôi mua một chiếc ô tô đỏ.",
+          "note": "Giống cái. Đi bằng ô tô: en voiture."
+        },
+        {
+          "id": "fr-city-08",
+          "term": "un billet",
+          "meaning": "vé (tàu, máy bay)",
+          "example": "Je voudrais [un billet] pour Paris.",
+          "translation": "Tôi muốn mua một vé đi Paris.",
+          "note": "Giống đực, chữ t cuối câm. Vé xe buýt, métro thường gọi là un ticket."
+        },
+        {
+          "id": "fr-city-09",
+          "term": "à droite",
+          "meaning": "bên phải",
+          "example": "Tournez [à droite] après le pont.",
+          "translation": "Qua cầu thì rẽ phải.",
+          "note": "Chữ t ở droite có đọc. Dễ nhầm với tout droit (đi thẳng), chữ t cuối câm."
+        },
+        {
+          "id": "fr-city-10",
+          "term": "à gauche",
+          "meaning": "bên trái",
+          "example": "La banque est [à gauche] de l'hôtel.",
+          "translation": "Ngân hàng ở bên trái khách sạn.",
+          "note": "Hai chữ au đọc gần như ô. Bên trái của cái gì: à gauche de."
+        },
+        {
+          "id": "fr-city-11",
+          "term": "près de",
+          "meaning": "gần",
+          "example": "Nous habitons [près de] la mer.",
+          "translation": "Chúng tôi sống gần biển.",
+          "note": "de đi với le thành du: près du parc. Trái nghĩa: loin de."
+        },
+        {
+          "id": "fr-city-12",
+          "term": "à pied",
+          "meaning": "đi bộ",
+          "example": "Je vais à l'école [à pied].",
+          "translation": "Tôi đi bộ tới trường.",
+          "note": "Dùng à, không dùng en như en bus, en voiture. Chữ d cuối câm."
+        },
+        {
+          "id": "fr-city-13",
+          "term": "venir",
+          "meaning": "đến, đến từ",
+          "example": "Elle [vient] de Hanoï.",
+          "translation": "Cô ấy đến từ Hà Nội.",
+          "note": "je viens, tu viens, il vient, nous venons, vous venez, ils viennent."
+        },
+        {
+          "id": "fr-city-14",
+          "term": "un hôtel",
+          "meaning": "khách sạn",
+          "example": "Ils cherchent [un hôtel] près de la gare.",
+          "translation": "Họ tìm một khách sạn gần nhà ga.",
+          "note": "Giống đực, có dấu ô. Chữ h câm nên viết l'hôtel, và có nối âm trong un hôtel."
+        },
+        {
+          "id": "fr-city-15",
+          "term": "un hôpital",
+          "meaning": "bệnh viện",
+          "example": "Elle travaille dans [un hôpital].",
+          "translation": "Cô ấy làm việc trong một bệnh viện.",
+          "note": "Giống đực, h câm. Số nhiều bất quy tắc: des hôpitaux."
+        }
+      ]
+    },
+    {
+      "id": "shopping",
+      "title": "Mua sắm",
+      "cards": [
+        {
+          "id": "fr-shopping-01",
+          "term": "je voudrais",
+          "meaning": "tôi muốn (lịch sự)",
+          "example": "Bonjour, [je voudrais] un kilo de pommes.",
+          "translation": "Chào chị, cho tôi một ký táo.",
+          "note": "Lịch sự hơn je veux, nên dùng khi mua hàng, gọi món. Đây là một dạng của động từ vouloir."
+        },
+        {
+          "id": "fr-shopping-02",
+          "term": "combien",
+          "meaning": "bao nhiêu",
+          "example": "C'est [combien], s'il vous plaît ?",
+          "translation": "Bao nhiêu tiền ạ?",
+          "note": "Có danh từ theo sau thì thêm de: combien de personnes. Đuôi -ien là âm mũi."
+        },
+        {
+          "id": "fr-shopping-03",
+          "term": "acheter",
+          "meaning": "mua",
+          "example": "Elle [achète] des tomates au marché.",
+          "translation": "Cô ấy mua cà chua ở chợ.",
+          "note": "j'achète, tu achètes, ils achètent có dấu è; nous achetons, vous achetez không có dấu."
+        },
+        {
+          "id": "fr-shopping-04",
+          "term": "coûter",
+          "meaning": "có giá",
+          "example": "Ce sac [coûte] trente euros.",
+          "translation": "Cái túi này giá ba mươi euro.",
+          "note": "Chữ û có dấu mũ. Số nhiều: ils coûtent, đọc giống coûte."
+        },
+        {
+          "id": "fr-shopping-05",
+          "term": "cher",
+          "meaning": "đắt",
+          "example": "Ce manteau est trop [cher].",
+          "translation": "Chiếc áo măng tô này đắt quá.",
+          "note": "Giống cái: chère, đọc giống hệt cher. Chữ r cuối có đọc."
+        },
+        {
+          "id": "fr-shopping-06",
+          "term": "le prix",
+          "meaning": "giá tiền",
+          "example": "Quel est [le prix] de cette robe ?",
+          "translation": "Chiếc váy này giá bao nhiêu?",
+          "note": "Giống đực, chữ x câm. Số ít và số nhiều viết giống nhau: les prix."
+        },
+        {
+          "id": "fr-shopping-07",
+          "term": "payer",
+          "meaning": "trả tiền",
+          "example": "Vous [payez] par carte ou en espèces ?",
+          "translation": "Anh trả bằng thẻ hay tiền mặt?",
+          "note": "je paie (cũng viết je paye), nous payons, vous payez."
+        },
+        {
+          "id": "fr-shopping-08",
+          "term": "un magasin",
+          "meaning": "cửa hàng",
+          "example": "Il y a [un magasin] près de la gare.",
+          "translation": "Có một cửa hàng gần nhà ga.",
+          "note": "Giống đực, chữ s ở giữa đọc z. Dễ nhầm với un magazine (tạp chí)."
+        },
+        {
+          "id": "fr-shopping-09",
+          "term": "un marché",
+          "meaning": "chợ",
+          "example": "Il y a [un marché] sur la place.",
+          "translation": "Có một khu chợ trên quảng trường.",
+          "note": "Giống đực. Đi chợ: aller au marché; bon marché nghĩa là rẻ."
+        },
+        {
+          "id": "fr-shopping-10",
+          "term": "de l'argent",
+          "meaning": "tiền",
+          "example": "J'ai [de l'argent] dans mon sac.",
+          "translation": "Tôi có tiền trong túi.",
+          "note": "Giống đực, chữ t cuối câm. Đây là tiền nói chung, còn tiền mặt là des espèces."
+        },
+        {
+          "id": "fr-shopping-11",
+          "term": "petit",
+          "meaning": "nhỏ, bé",
+          "example": "Ce pull est trop [petit] pour moi.",
+          "translation": "Chiếc áo len này nhỏ quá so với tôi.",
+          "note": "Giống cái: petite. Chữ t cuối câm ở petit, có đọc ở petite."
+        },
+        {
+          "id": "fr-shopping-12",
+          "term": "des vêtements",
+          "meaning": "quần áo",
+          "example": "Je cherche [des vêtements] pour mon fils.",
+          "translation": "Tôi tìm quần áo cho con trai tôi.",
+          "note": "Số ít: un vêtement, giống đực. Chữ e đầu tiên có dấu mũ."
+        },
+        {
+          "id": "fr-shopping-13",
+          "term": "des chaussures",
+          "meaning": "giày",
+          "example": "Elle porte [des chaussures] noires.",
+          "translation": "Cô ấy đi giày đen.",
+          "note": "Số ít: une chaussure, giống cái. Vì thế tính từ là noires."
+        },
+        {
+          "id": "fr-shopping-14",
+          "term": "un pantalon",
+          "meaning": "quần dài",
+          "example": "Il achète [un pantalon] noir.",
+          "translation": "Anh ấy mua một chiếc quần đen.",
+          "note": "Giống đực. Một chiếc quần là số ít, không giống trousers của tiếng Anh."
+        },
+        {
+          "id": "fr-shopping-15",
+          "term": "une chemise",
+          "meaning": "áo sơ mi",
+          "example": "Paul porte [une chemise] blanche.",
+          "translation": "Paul mặc áo sơ mi trắng.",
+          "note": "Giống cái, nên nói blanche, không phải blanc. Chữ s ở giữa đọc z."
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Công việc và học tập",
+      "cards": [
+        {
+          "id": "fr-work-01",
+          "term": "travailler",
+          "meaning": "làm việc",
+          "example": "Elle [travaille] dans un bureau.",
+          "translation": "Cô ấy làm việc trong văn phòng.",
+          "note": "je travaille, nous travaillons, vous travaillez. Hai chữ l ở đây không đọc thành âm l."
+        },
+        {
+          "id": "fr-work-02",
+          "term": "un travail",
+          "meaning": "công việc",
+          "example": "Il cherche [un travail] à Paris.",
+          "translation": "Anh ấy tìm việc ở Paris.",
+          "note": "Giống đực, viết một chữ l; động từ travailler có hai. Tôi đi làm: je vais au travail."
+        },
+        {
+          "id": "fr-work-03",
+          "term": "apprendre",
+          "meaning": "học",
+          "example": "Vous [apprenez] le français depuis un mois ?",
+          "translation": "Anh học tiếng Pháp được một tháng rồi à?",
+          "note": "Chia như prendre: j'apprends, il apprend, nous apprenons, ils apprennent."
+        },
+        {
+          "id": "fr-work-04",
+          "term": "comprendre",
+          "meaning": "hiểu",
+          "example": "Je ne [comprends] pas la question.",
+          "translation": "Tôi không hiểu câu hỏi.",
+          "note": "Chia như prendre: il comprend, vous comprenez, ils comprennent. Chữ d và s cuối câm."
+        },
+        {
+          "id": "fr-work-05",
+          "term": "l'école",
+          "meaning": "trường học",
+          "example": "Le lundi, les enfants vont à [l'école].",
+          "translation": "Thứ Hai bọn trẻ đi học.",
+          "note": "Giống cái: une école. Mạo từ l' che mất giống nên nhớ kèm une."
+        },
+        {
+          "id": "fr-work-06",
+          "term": "un cours",
+          "meaning": "buổi học, tiết học",
+          "example": "J'ai [un cours] de français ce soir.",
+          "translation": "Tối nay tôi có buổi học tiếng Pháp.",
+          "note": "Giống đực, số ít đã có -s câm nên số nhiều không đổi. Khác với une course (cuộc đua)."
+        },
+        {
+          "id": "fr-work-07",
+          "term": "un professeur",
+          "meaning": "giáo viên",
+          "example": "Nous avons [un professeur] très gentil.",
+          "translation": "Chúng tôi có một thầy giáo rất tốt bụng.",
+          "note": "Nữ nay thường viết une professeure. Nói thân mật: un prof, une prof."
+        },
+        {
+          "id": "fr-work-08",
+          "term": "un étudiant",
+          "meaning": "sinh viên",
+          "example": "Paul est [un étudiant] de mon université.",
+          "translation": "Paul là một sinh viên trường tôi.",
+          "note": "Nữ: une étudiante, có đọc chữ t. Học sinh phổ thông là un élève."
+        },
+        {
+          "id": "fr-work-09",
+          "term": "un bureau",
+          "meaning": "văn phòng, bàn làm việc",
+          "example": "J'ai [un bureau] près de la fenêtre.",
+          "translation": "Tôi có bàn làm việc gần cửa sổ.",
+          "note": "Giống đực. Số nhiều thêm -x: des bureaux, đọc giống số ít."
+        },
+        {
+          "id": "fr-work-10",
+          "term": "le livre",
+          "meaning": "quyển sách",
+          "example": "Ouvrez [le livre] à la page dix.",
+          "translation": "Hãy mở sách trang mười.",
+          "note": "Giống đực. Giống cái la livre lại là đồng bảng Anh hoặc nửa ký."
+        },
+        {
+          "id": "fr-work-11",
+          "term": "écrire",
+          "meaning": "viết",
+          "example": "Il [écrit] un message à Marie.",
+          "translation": "Anh ấy viết tin nhắn cho Marie.",
+          "note": "j'écris, tu écris, nous écrivons, vous écrivez, ils écrivent. Viết cho ai: écrire à."
+        },
+        {
+          "id": "fr-work-12",
+          "term": "un ordinateur",
+          "meaning": "máy tính",
+          "example": "J'ai [un ordinateur] et un téléphone.",
+          "translation": "Tôi có một máy tính và một điện thoại.",
+          "note": "Giống đực, có nối âm trong un ordinateur. Máy tính xách tay: un ordinateur portable."
+        },
+        {
+          "id": "fr-work-13",
+          "term": "un collègue",
+          "meaning": "đồng nghiệp",
+          "example": "Je déjeune avec [un collègue] français à midi.",
+          "translation": "Tôi ăn trưa với một đồng nghiệp người Pháp lúc mười hai giờ.",
+          "note": "Nữ: une collègue, viết và đọc như nhau. Hai chữ l, có dấu è."
+        },
+        {
+          "id": "fr-work-14",
+          "term": "une réunion",
+          "meaning": "cuộc họp",
+          "example": "J'ai [une réunion] à quatorze heures.",
+          "translation": "Tôi có cuộc họp lúc mười bốn giờ.",
+          "note": "Giống cái, như phần lớn danh từ đuôi -ion. Ngoại lệ: un avion (máy bay)."
+        },
+        {
+          "id": "fr-work-15",
+          "term": "le médecin",
+          "meaning": "bác sĩ",
+          "example": "Je vais chez [le médecin] ce matin.",
+          "translation": "Sáng nay tôi đi khám bác sĩ.",
+          "note": "Đi khám dùng chez, không dùng à. Nói nghề thì bỏ mạo từ: elle est médecin."
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Thời tiết và cảm giác",
+      "cards": [
+        {
+          "id": "fr-weather-01",
+          "term": "il fait beau",
+          "meaning": "trời đẹp",
+          "example": "Aujourd'hui, [il fait beau] à Paris.",
+          "translation": "Hôm nay Paris trời đẹp.",
+          "note": "Thời tiết dùng il fait, không dùng il est. Trái nghĩa: il fait mauvais."
+        },
+        {
+          "id": "fr-weather-02",
+          "term": "il fait chaud",
+          "meaning": "trời nóng",
+          "example": "En juillet, [il fait chaud] à Hanoï.",
+          "translation": "Tháng Bảy Hà Nội nóng.",
+          "note": "Trời nóng dùng faire, người thấy nóng dùng avoir: j'ai chaud. Chữ d câm."
+        },
+        {
+          "id": "fr-weather-03",
+          "term": "il fait froid",
+          "meaning": "trời lạnh",
+          "example": "Fermez la fenêtre, [il fait froid] !",
+          "translation": "Đóng cửa sổ lại đi, trời lạnh!",
+          "note": "Trời lạnh dùng faire, người thấy lạnh dùng avoir: j'ai froid. Chữ d câm."
+        },
+        {
+          "id": "fr-weather-04",
+          "term": "il pleut",
+          "meaning": "trời mưa",
+          "example": "Prends un parapluie, [il pleut].",
+          "translation": "Cầm ô đi, trời đang mưa.",
+          "note": "Nguyên thể là pleuvoir, chỉ dùng với il; chữ t cuối câm. Danh từ: la pluie."
+        },
+        {
+          "id": "fr-weather-05",
+          "term": "le soleil",
+          "meaning": "mặt trời, nắng",
+          "example": "J'aime [le soleil] et la plage.",
+          "translation": "Tôi thích nắng và bãi biển.",
+          "note": "Giống đực, đuôi -eil không có âm l. Trời nắng: il y a du soleil."
+        },
+        {
+          "id": "fr-weather-06",
+          "term": "fatigué",
+          "meaning": "mệt",
+          "example": "Il est [fatigué] après le travail.",
+          "translation": "Anh ấy mệt sau giờ làm.",
+          "note": "Nữ viết fatiguée, đọc giống hệt. Chữ u sau g không đọc."
+        },
+        {
+          "id": "fr-weather-07",
+          "term": "malade",
+          "meaning": "ốm",
+          "example": "Julie est [malade] et reste au lit.",
+          "translation": "Julie bị ốm và nằm nghỉ.",
+          "note": "Giống đực và giống cái viết như nhau. Số nhiều: malades."
+        },
+        {
+          "id": "fr-weather-08",
+          "term": "content",
+          "meaning": "vui, hài lòng",
+          "example": "Paul est [content] de son nouveau travail.",
+          "translation": "Paul hài lòng với công việc mới.",
+          "note": "Giống cái: contente, có đọc chữ t. Hài lòng về điều gì: content de."
+        },
+        {
+          "id": "fr-weather-09",
+          "term": "avoir mal",
+          "meaning": "đau",
+          "example": "Vous [avez mal] à la tête ?",
+          "translation": "Chị bị đau đầu à?",
+          "note": "Cần à trước chỗ đau: j'ai mal à la tête, au ventre, aux pieds."
+        },
+        {
+          "id": "fr-weather-10",
+          "term": "du vent",
+          "meaning": "gió",
+          "example": "Il y a [du vent] ce matin.",
+          "translation": "Sáng nay có gió.",
+          "note": "Giống đực, chữ t câm. Âm mũi khác với vin (rượu vang)."
+        },
+        {
+          "id": "fr-weather-11",
+          "term": "il neige",
+          "meaning": "tuyết rơi",
+          "example": "En janvier, [il neige] à la montagne.",
+          "translation": "Tháng Một trên núi có tuyết rơi.",
+          "note": "Nguyên thể là neiger, chỉ dùng với il. Danh từ: la neige."
+        },
+        {
+          "id": "fr-weather-12",
+          "term": "l'été",
+          "meaning": "mùa hè",
+          "example": "Je préfère [l'été] au printemps.",
+          "translation": "Tôi thích mùa hè hơn mùa xuân.",
+          "note": "Giống đực, cả hai chữ é đều có dấu. Vào mùa hè: en été."
+        },
+        {
+          "id": "fr-weather-13",
+          "term": "l'hiver",
+          "meaning": "mùa đông",
+          "example": "À Hanoï, [l'hiver] est court.",
+          "translation": "Ở Hà Nội mùa đông ngắn.",
+          "note": "Giống đực, h câm, chữ r cuối có đọc. Vào mùa đông: en hiver."
+        },
+        {
+          "id": "fr-weather-14",
+          "term": "triste",
+          "meaning": "buồn",
+          "example": "Pourquoi est-ce que tu es [triste] ?",
+          "translation": "Sao bạn buồn thế?",
+          "note": "Giống đực và giống cái viết như nhau. Trái nghĩa: content."
+        },
+        {
+          "id": "fr-weather-15",
+          "term": "avoir peur",
+          "meaning": "sợ",
+          "example": "Les enfants [ont peur] du noir.",
+          "translation": "Trẻ con sợ bóng tối.",
+          "note": "Dùng avoir, không dùng être: j'ai peur. Sợ cái gì: avoir peur de."
+        }
+      ]
+    }
+  ]
+}

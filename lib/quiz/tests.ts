@@ -1,7 +1,8 @@
 import r1 from "@/content/reading/r1.json";
+import r2 from "@/content/reading/r2.json";
 import type { Test } from "./types";
 
-export const READING_TESTS = [r1] as unknown as Test[];
+export const READING_TESTS = [r1, r2] as unknown as Test[];
 export const findTest = (id: string) => READING_TESTS.find((test) => test.id === id);
 
 export const FULL_MINUTES = 60;
