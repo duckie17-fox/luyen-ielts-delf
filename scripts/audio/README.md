@@ -26,4 +26,6 @@ Câu ngắn (thẻ từ, bài học, ví dụ ngữ pháp, câu giám khảo h�
 python scripts/audio/say.py models
 ```
 
+Bộ phiên âm hay coi vài từ Pháp (“dos”, “week-end”) là tiếng Anh. Script dừng và báo từ đó; thêm cách đọc vào `FRENCH` trong `voices.py` rồi chạy lại.
+
 Giấy phép: Kokoro theo Apache 2.0. Giọng `fr_pierre` và `fr_jessica` lấy từ [dữ liệu UPMC](https://github.com/marytts/upmc-pierre-data), CC BY-SA 4.0.

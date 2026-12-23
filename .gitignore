@@ -12,3 +12,4 @@ next-env.d.ts
 
 # Tạo giọng đọc
 *.wav
+__pycache__/

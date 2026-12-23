@@ -11,6 +11,11 @@ from kokoro_onnx import Kokoro
 RATE = 24000
 UPMC = {"fr_jessica": 0, "fr_pierre": 1}
 LANG = {"b": "en-gb", "a": "en-us", "f": "fr-fr"}
+# espeak đọc các từ này theo tiếng Anh, dạng "(en)dˈɒs(fr)". Thay bằng cách đọc tiếng Pháp.
+FRENCH = {
+    "dˈɒs": "dˈo", "bɹˈʌnz": "bʁˈœ̃", "dɪdˈɪθ": "dedˈit", "fˈʊtbɔːl": "futbˈol", "kˈampɪŋ": "kɑ̃pˈiŋ", "mˈaθs": "mˈat",
+    "pˈɑːkɪŋ": "paʁkˈiŋ", "pˈʊl": "pˈyl", "wˈiːkˈɛnd": "wikˈɛnd",
+}
 
 
 class Voices:
@@ -22,9 +27,17 @@ class Voices:
         self.kokoro = Kokoro.from_session(session, str(root / "voices.bin"))
         self.root, self.options, self.upmc = root, options, None
 
+    def phonemes(self, text: str, lang: str) -> str:
+        found = self.kokoro.tokenizer.phonemize(text, lang)
+        if lang == "fr-fr":
+            found = re.sub(r"\(en\)([^()]+)\(fr\)", lambda m: FRENCH.get(m[1].strip(), m[0]), found)
+        if "(" in found:
+            raise ValueError(f"Bộ phiên âm đổi sang tiếng khác, thêm từ này vào FRENCH: {text} -> {found}")
+        return found
+
     def speak(self, text: str, voice: str, speed: float = 1.0) -> np.ndarray:
         if voice not in UPMC:
-            audio, rate = self.kokoro.create(text, voice=voice, lang=LANG[voice[0]], speed=speed)
+            audio, rate = self.kokoro.create(self.phonemes(text, LANG[voice[0]]), voice=voice, speed=speed, is_phonemes=True)
             assert rate == RATE
             return trim(audio)
         return trim(self.french(text, UPMC[voice], speed))
@@ -36,7 +49,7 @@ class Voices:
             self.upmc = onnxruntime.InferenceSession(
                 str(folder / "fr_FR-upmc-medium.onnx"), self.options, providers=["CPUExecutionProvider"])
         table = self.config["phoneme_id_map"]
-        phonemes = unicodedata.normalize("NFD", self.kokoro.tokenizer.phonemize(text, "fr-fr"))
+        phonemes = unicodedata.normalize("NFD", self.phonemes(text, "fr-fr"))
         missing = {c for c in phonemes if c not in table}
         if missing:
             print("bỏ qua âm", missing, "trong:", text)

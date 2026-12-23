@@ -301,4 +301,5 @@ Duyệt plan này để bắt đầu Phase 1. Duyệt nghĩa là đồng ý luô
 |-------|------------|
 | `supabase migration new` treo vì chờ dữ liệu từ stdin | Thêm `</dev/null` khi chạy trong script |
 | Thẻ meter chỉ đầy nửa chiều cao, sửa CSS lần đầu không ăn | Thay bằng component `Bar` |
+| Giọng Pháp đọc “dos” thành âm vô nghĩa | Bộ phiên âm chuyển sang tiếng Anh; thêm bảng `FRENCH` trong `scripts/audio/voices.py`, gặp từ mới thì dừng |
 | Không mở được 40 link tài liệu từ máy này (mạng chặn) | Kiểm bằng công cụ web khác ở Phase 5; link chưa kiểm thì không đưa vào |
