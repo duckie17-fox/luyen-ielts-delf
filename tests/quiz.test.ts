@@ -2,7 +2,7 @@ import { existsSync } from "node:fs";
 import { expect, test } from "vitest";
 import { clipOf } from "@/app/(hoc)/_quiz/transcript";
 import { droppedItem, scoreAttempt } from "@/lib/quiz/attempts";
-import { cleanAnswers, countCorrect, delfPoints, estimateBand, markEvidence, markParts, normalize } from "@/lib/quiz/grade";
+import { cleanAnswers, correctFor, countCorrect, delfPoints, estimateBand, markEvidence, markParts, normalize } from "@/lib/quiz/grade";
 import { answerKey, audioOf, scriptOf } from "@/lib/quiz/keys";
 import { answerText, questionText } from "@/lib/quiz/review";
 import { attemptTitle, findQuiz, QUIZZES } from "@/lib/quiz/tests";
@@ -92,4 +92,13 @@ test("kết quả ghi rõ nội dung lựa chọn", () => {
   const choice = R1.parts[2].groups[0];
   expect(answerText(choice, 27, "B")).toBe("B: gives students a misleading sense of progress.");
   expect(questionText(R1.parts[1].groups[1], 23)).toMatch(/^As \(22\) .* into the _____ and/);
+});
+
+test("số câu cần đúng khớp với bảng quy đổi band", () => {
+  expect([correctFor("doc", 7.5, 40), correctFor("nghe", 7.5, 40), correctFor("doc", 7.5, 13), correctFor("nghe", 7.5, 10)]).toEqual([33, 32, 11, 8]);
+  for (const section of ["doc", "nghe"] as const) for (const total of [20, 39, 40]) for (const band of [6, 6.5, 7, 7.5, 8]) {
+    const need = correctFor(section, band, total);
+    expect(estimateBand(section, need, total)).toBeGreaterThanOrEqual(band);
+    expect(estimateBand(section, need - 1, total)).toBeLessThan(band);
+  }
 });

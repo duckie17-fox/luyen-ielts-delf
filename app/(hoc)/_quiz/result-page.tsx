@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 import { requireSession } from "@/lib/auth";
 import { dayInVietnam, formatBand } from "@/lib/dates";
 import { ATTEMPT, droppedItem, readDropped, scoreAttempt, type AttemptRow } from "@/lib/quiz/attempts";
-import { markEvidence } from "@/lib/quiz/grade";
+import { TARGET } from "@/lib/progress";
+import { correctFor, markEvidence } from "@/lib/quiz/grade";
 import { answerKey, audioOf, scriptOf } from "@/lib/quiz/keys";
 import { answerText, questionText, rangeOf } from "@/lib/quiz/review";
 import { Head } from "../head";
@@ -39,6 +40,7 @@ export async function ResultPage({ section, params }: { section: Quiz["section"]
   const byNumber = new Map(marks.map((mark) => [mark.n, mark]));
   const missed = marks.filter((mark) => !mark.correct);
   const removed = parts.flatMap(partNumbers).length - marks.length;
+  const need = test.section === "delf" ? null : correctFor(test.section, TARGET, marks.length);
   const audio = test.audio ? { script: scriptOf(test.id), timing: audioOf(test.id) } : null;
 
   return (
@@ -50,6 +52,7 @@ export async function ResultPage({ section, params }: { section: Quiz["section"]
           {band !== null ? "Band ước lượng, mốc quy đổi thật thay đổi theo từng đề."
             : points !== null ? "Điểm ước lượng. Cả kỳ thi cần 50/100 và không phần nào dưới 5."
             : test.section === "delf" ? "Chỉ quy ra điểm khi làm cả đề." : "Chỉ quy ra band khi làm cả đề."}
+          {need !== null && (correct >= need ? ` Đã đạt nhịp ${formatBand(TARGET)} (${need} câu).` : ` Đích ${formatBand(TARGET)} cần đúng ${need} câu, còn thiếu ${need - correct}.`)}
           {removed > 0 && ` Đã bỏ ${removed} câu khỏi điểm.`}
         </>}
       >

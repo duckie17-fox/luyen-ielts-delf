@@ -17,11 +17,13 @@ export type RunnerProps = {
   /** Có khi là đề nghe, mỗi phần một file. */
   tracks?: Track[];
   practice: boolean;
+  /** Số câu cần đúng để đạt đích. exact: đủ câu để quy ra band, không thì chỉ là nhịp nên giữ. */
+  goal?: { band: string; correct: number; exact: boolean };
 };
 
 const CHECK_MINUTES = 2; // thi máy có 2 phút soát sau khi hết băng
 
-export function Runner({ title, testId, part, parts, limit, lang, partName, tracks, practice }: RunnerProps) {
+export function Runner({ title, testId, part, parts, limit, lang, partName, tracks, practice, goal }: RunnerProps) {
   const router = useRouter();
   const home = `/${usePathname().split("/")[1]}`;
   const exam = tracks !== undefined && !practice;
@@ -62,6 +64,7 @@ export function Runner({ title, testId, part, parts, limit, lang, partName, trac
           <div><dt>câu</dt><dd>{all.length}</dd></div>
           <div><dt>{tracks ? "phút, khoảng" : "phút"}</dt><dd>{limit}</dd></div>
           {parts.length > 1 && <div><dt>{partName.toLowerCase()}</dt><dd>{parts.length}</dd></div>}
+          {goal && <div className="goal"><dt>{goal.exact ? `câu đúng để đạt ${goal.band}` : `câu nên đúng, theo nhịp ${goal.band}`}</dt><dd>{goal.correct}</dd></div>}
         </dl>
         <ul>
           <li>
@@ -118,7 +121,7 @@ export function Runner({ title, testId, part, parts, limit, lang, partName, trac
             {running ? "Tạm dừng" : "Chạy giờ"}
           </button>
         )}
-        <span className="muted">Còn {blank} câu trống</span>
+        <span className="muted">{goal && `Đích ${goal.band}: đúng ${goal.correct}/${all.length}. `}Còn {blank} câu trống</span>
         <button className="button" disabled={pending || state.url !== undefined}>{pending ? "Đang nộp…" : "Nộp bài"}</button>
       </div>
       {!tracks && (

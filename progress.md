@@ -70,3 +70,8 @@
 - Nghe chép: `lib/dictation.ts`, `/nghe/chep`, `/delf/nghe/chep`. Chỉ mở phần đã làm; lượt xong lưu trong `marks` dạng `chep:<đề>:<phần>:<lượt>`.
 - Thư viện: `startWith()` chọn nguồn nên dùng trước. Âm thanh có Cache-Control.
 - Chưa kiểm: câu trả lời thật của Gemini và Claude (mới thử bằng câu trả lời giả lập).
+
+## 26/12/2026: hiện rõ band
+- Người dùng nhìn đề không biết đang làm cho band nào. Trang Nghe, Đọc, màn hình làm bài và trang kết quả giờ ghi số câu cần đúng để đạt 7,5; trang kỹ năng có bảng quy đổi và nhắc làm test đầu vào khi chưa có band.
+- Mức dễ, vừa, khó chỉ so giữa các phần trong cùng đề, chưa so với đề thật.
+- Đã kiểm: 161 test, luồng Đọc, Nghe, DELF, Hôm nay, không tràn ở 360 và 1366px.

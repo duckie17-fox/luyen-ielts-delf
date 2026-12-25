@@ -53,6 +53,17 @@ export function estimateBand(section: "doc" | "nghe", correct: number, total: nu
   return BANDS[section].find(([least]) => scaled >= least)?.[1] ?? 2;
 }
 
+/** Số câu đúng ít nhất để đạt một band. Với phần lẻ thì đây là nhịp cần giữ, vì band chỉ tính trên cả đề. */
+export function correctFor(section: "doc" | "nghe", band: number, total: number): number {
+  const least = BANDS[section].findLast(([, value]) => value >= band)![0];
+  let correct = 0;
+  while (Math.round((correct / total) * 40) < least) correct++;
+  return correct;
+}
+
+/** Mức của từng phần so với các phần khác trong cùng đề. Chưa so với đề thật nên không gắn với band. */
+export const PART_LEVELS = { doc: ["dễ", "vừa", "khó"], nghe: ["dễ", "vừa", "khó", "khó"] } as const;
+
 /** Điểm một phần DELF trên thang 25, làm tròn tới 0,5. Dưới 5 là bị loại dù tổng đủ 50. */
 export const delfPoints = (correct: number, total: number) => (total === 0 ? 0 : Math.round((correct / total) * 50) / 2);
 

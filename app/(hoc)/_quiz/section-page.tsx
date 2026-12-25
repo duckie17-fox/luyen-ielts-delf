@@ -4,6 +4,8 @@ import { dayInVietnam, formatBand } from "@/lib/dates";
 import { currentBand, TARGET } from "@/lib/progress";
 import { readProgress } from "@/lib/progress-data";
 import { partName, quizUrl, quizzesOf, resultUrl } from "@/lib/quiz/tests";
+import { correctFor, PART_LEVELS } from "@/lib/quiz/grade";
+import { partNumbers } from "@/lib/quiz/types";
 import { nextQuiz } from "@/lib/today-data";
 import { BandFigures } from "../band-figures";
 import { Head } from "../head";
@@ -40,6 +42,7 @@ export async function SectionPage({ section }: { section: "doc" | "nghe" }) {
                       {whole ? <>Cả đề: <Link href={resultUrl(test, whole.id)}>{whole.correct}/{whole.marks.length}
                         {whole.band !== null && `, band ${formatBand(whole.band)}`}</Link>, ngày {dayInVietnam(whole.created_at)}</>
                         : `40 câu, ${test.minutes.full} phút`}
+                      {`. Đích ${formatBand(TARGET)}: đúng từ ${correctFor(section, TARGET, 40)}/40 câu`}
                     </p>
                   </div>
                   <Link className={whole ? "button quiet" : "button"} href={quizUrl(test, null)}>{whole ? "Thi lại cả đề" : "Thi cả đề"}</Link>
@@ -52,7 +55,7 @@ export async function SectionPage({ section }: { section: "doc" | "nghe" }) {
                       <li key={part.title}>
                         <div>
                           <Link href={url}>{partName(test)} {i + 1}: <span lang="en">{part.title}</span></Link>
-                          <div className="muted">{part.topic}</div>
+                          <div className="muted">{part.topic}. Mức {PART_LEVELS[section][i]}, nên đúng {correctFor(section, TARGET, partNumbers(part).length)}/{partNumbers(part).length}</div>
                         </div>
                         {last ? <span className="state done">✓ {last.correct}/{last.marks.length}</span>
                           : url === next.href ? <span className="state next">Luyện tiếp</span> : null}
@@ -77,6 +80,21 @@ export async function SectionPage({ section }: { section: "doc" | "nghe" }) {
               <div><Link className="button quiet" href="/nghe/chep">Vào nghe chép</Link></div>
             </section>
           )}
+          <section className="section sheet">
+            <h2>Đúng bao nhiêu thì được band nào</h2>
+            <p>Đề IELTS không chia theo band. Ai cũng làm cùng một dạng đề, số câu đúng quyết định band.</p>
+            <table>
+              <thead><tr><th scope="col">Đúng từ</th><th scope="col">Band</th></tr></thead>
+              <tbody>
+                {[6, 6.5, 7, 7.5, 8].map((value) => (
+                  <tr key={value} className={value === TARGET ? "goal" : undefined}>
+                    <td>{correctFor(section, value, 40)}/40 câu</td><td>{formatBand(value)}{value === TARGET && ", đích của anh"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <p className="muted">Mốc gần đúng, đề thật xê dịch vài câu.</p>
+          </section>
           <KindBars attempts={attempts} title="Dạng câu, yếu nhất ở trên" />
           <AttemptList attempts={attempts.slice(0, 8)} empty="Chưa có lượt nào. Lần đầu nên thi cả đề để biết band hiện tại." />
           <p><Link href={lesson}>Đọc bài giảng về {title}</Link></p>

@@ -210,6 +210,8 @@ details[open] > summary::before { rotate: 45deg; translate: 0 -0.1875rem; }
 .figures dd { font-size: 2rem; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 .head .figures dt { color: var(--muted); }
 .head .figures .goal dd { color: var(--goal); }
+.cover .figures .goal dd, tr.goal td { color: var(--goal); }
+tr.goal td { font-weight: 700; }
 .figures dd.score { font-size: 4rem; line-height: 1; letter-spacing: -0.04em; }
 
 .bar { height: 0.5rem; border-radius: 4px; background: var(--track); overflow: hidden; }
