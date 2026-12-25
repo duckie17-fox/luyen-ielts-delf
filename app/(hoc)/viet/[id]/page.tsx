@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { requireSession } from "@/lib/auth";
 import { hasClaudeKey } from "@/lib/claude";
 import { dayInVietnam, formatBand } from "@/lib/dates";
+import { gradingMessage } from "@/lib/writing/chat";
+import { CHAT_MODEL, readForGrading } from "@/lib/writing/grade";
 import { CRITERIA, CRITERION_KEYS, isGrading, type Feedback } from "@/lib/writing/feedback";
 import type { Figure as FigureData } from "@/lib/writing/prompts";
 import { locate } from "@/lib/writing/text";
@@ -12,6 +14,7 @@ import { Head } from "../../head";
 import { ErrorCard, type ErrorView } from "../../error-card";
 import { Figure } from "../figure";
 import { DeleteButton, TeacherBandForm } from "./forms";
+import { ChatGrader } from "./chat-grader";
 import { Grader } from "./grader";
 
 export const maxDuration = 300; // chấm bài chạy trong server action của trang này
@@ -19,7 +22,7 @@ export const maxDuration = 300; // chấm bài chạy trong server action của 
 type Attempt = {
   id: number; parent_id: number | null; task: number; title: string; prompt: string; figure: FigureData | null;
   essay: string; words: number; minutes: number; grading_started_at: string | null; feedback: Feedback | null;
-  band: number | null; teacher_band: number | null; created_at: string;
+  band: number | null; teacher_band: number | null; model: string | null; created_at: string;
 };
 type Parent = Pick<Attempt, "id" | "band" | "feedback">;
 
@@ -88,7 +91,7 @@ function Result({ attempt, feedback, band, parent }: {
         <section className="section sheet">
           <h2>Nhận xét chung</h2>
           <p>{feedback.summary}</p>
-          <p className="muted">AI chấm, có thể lệch so với giám khảo.</p>
+          <p className="muted">{attempt.model === CHAT_MODEL ? "Chấm qua ứng dụng chat" : "AI chấm"}, band là ước lượng và có thể lệch so với giám khảo.</p>
         </section>
         <section className="section sheet">
           <h2>Ba việc nên sửa trước</h2>
@@ -196,12 +199,17 @@ export default async function AttemptPage({ params, searchParams }: {
   if (!Number.isSafeInteger(id)) notFound();
   const { data: attempt, error } = await supabase
     .from("writing_attempts")
-    .select("id, parent_id, task, title, prompt, figure, essay, words, minutes, grading_started_at, feedback, band, teacher_band, created_at")
+    .select("id, parent_id, task, title, prompt, figure, essay, words, minutes, grading_started_at, feedback, band, teacher_band, model, created_at")
     .eq("id", id)
     .maybeSingle<Attempt>();
   if (error) throw new Error(`AttemptPage: ${error.message}`);
   if (!attempt) notFound();
 
+  let message = "";
+  if (!attempt.feedback) {
+    const { attempt: essay, previous } = await readForGrading(supabase, id);
+    message = gradingMessage(id, essay, previous);
+  }
   let parent: Parent | null = null;
   if (attempt.parent_id !== null && attempt.feedback) {
     const { data } = await supabase
@@ -219,12 +227,20 @@ export default async function AttemptPage({ params, searchParams }: {
         <Result attempt={attempt} feedback={attempt.feedback} band={attempt.band} parent={parent} />
       ) : (
         <>
-          <Grader
-            id={attempt.id}
-            canGrade={hasClaudeKey()}
-            autoStart={(await searchParams).cham === "1"}
-            busy={isGrading(attempt.grading_started_at)}
-          />
+          {hasClaudeKey() ? (
+            <>
+              <Grader id={attempt.id} autoStart={(await searchParams).cham === "1"} busy={isGrading(attempt.grading_started_at)} />
+              <details className="section-details">
+                <summary>Nhờ Gemini hoặc Claude chấm, không tốn tiền API</summary>
+                <ChatGrader id={attempt.id} message={message} />
+              </details>
+            </>
+          ) : (
+            <section className="section stage">
+              <h2>Bài đã lưu, giờ nhờ Gemini hoặc Claude chấm</h2>
+              <ChatGrader id={attempt.id} message={message} />
+            </section>
+          )}
           <section className="section">
             <h2>Bài viết</h2>
             <p className="essay-text" lang="en">{attempt.essay}</p>

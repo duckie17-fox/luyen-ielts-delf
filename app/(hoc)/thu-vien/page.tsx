@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { requireSession } from "@/lib/auth";
 import { readMarks } from "@/lib/marks";
-import { RESOURCES } from "@/lib/resources";
+import { RESOURCES, startWith } from "@/lib/resources";
 import { Head } from "../head";
 import { LangSwitch } from "../lang-switch";
 import { DoneButton, NoteForm } from "../marks";
@@ -25,7 +25,10 @@ export default async function LibraryPage({ searchParams }: {
 
   const inLang = RESOURCES.filter((resource) => resource.lang === lang);
   const skills = Object.keys(SKILL_NAMES).filter((name) => inLang.some((resource) => resource.skill.includes(name)));
-  const shown = inLang.filter((resource) => skill === null || resource.skill.includes(skill));
+  // Đang xem mọi kỹ năng thì không đánh dấu, vì khi đó gần nửa danh sách đều là "dùng trước".
+  const first = skill === null ? undefined : startWith(lang, skill);
+  const shown = inLang.filter((resource) => skill === null || resource.skill.includes(skill))
+    .sort((a, b) => Number(b.id === first) - Number(a.id === first));
   const href = (nextLang: string, nextSkill: string | null) =>
     `/thu-vien?tieng=${nextLang}${nextSkill ? `&ky-nang=${nextSkill}` : ""}`;
 
@@ -51,6 +54,7 @@ export default async function LibraryPage({ searchParams }: {
               <li key={resource.id}>
                 <div>
                   <a href={resource.url} target="_blank" rel="noreferrer">{resource.title}</a>
+                  {resource.id === first && <span className="state next">Nên dùng trước</span>}
                   <p className="muted">
                     {resource.use}. {resource.skill.map((name) => SKILL_NAMES[name]).join(", ")}
                     {`, ${resource.level === "all" ? "mọi trình độ" : resource.level}`}

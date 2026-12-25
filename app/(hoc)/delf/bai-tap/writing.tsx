@@ -1,9 +1,12 @@
 "use client";
 
 import dynamic from "next/dynamic";
+import Link from "next/link";
 import { useState } from "react";
 import type { WritingTask } from "@/lib/delf";
+import { correctionMessage } from "@/lib/writing/correction";
 import { countWords } from "@/lib/writing/text";
+import { ChatLinks, CopyButton } from "../../copy-button";
 import { clock, useDraft } from "../../use-draft";
 import { Checklist } from "./checklist";
 
@@ -46,6 +49,22 @@ function Writing({ level, tasks }: { level: string; tasks: WritingTask[] }) {
           </section>
         );
       })}
+      {done && (
+        <section className="section sheet">
+          <h2>Nhờ Gemini hoặc Claude sửa</h2>
+          <ol className="todo">
+            <li>
+              <p>Chép đề và bài viết, kèm yêu cầu sửa từng lỗi.</p>
+              <div className="toolbar"><CopyButton quiet label="Chép bài và lời nhờ sửa" text={correctionMessage({
+                lang: "fr", exam: `DELF ${level} writing`, tasks: tasks.map((task) => `${task.instruction} (at least ${task.minWords} words)`),
+                texts: tasks.map((_, i) => text(i)),
+              })} /></div>
+            </li>
+            <li>Mở <ChatLinks />, dán vào rồi gửi.</li>
+            <li>Đọc nhận xét, rồi <Link href="/so-loi/them?tieng=fr" target="_blank">dán câu trả lời vào Sổ lỗi</Link> để ôn lại các lỗi.</li>
+          </ol>
+        </section>
+      )}
       {done ? (
         <section className="section sheet">
           <h2>Tự chấm</h2>

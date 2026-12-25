@@ -7,6 +7,9 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: { "/**": ["./content/**/*.md", "./content/**/*.json"] },
   async headers() {
     return [
+      // Tên file câu đọc lấy từ nội dung câu nên không bao giờ đổi; băng của đề có thể được làm lại.
+      { source: "/audio/say/:file*", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
+      { source: "/audio/:file", headers: [{ key: "Cache-Control", value: "public, max-age=604800" }] },
       {
         source: "/:path*",
         headers: [

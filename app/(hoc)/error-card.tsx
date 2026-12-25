@@ -13,16 +13,17 @@ export type ErrorView = {
 export const errorName = (category: string) => findTopic(category)?.title ?? categoryName(category);
 
 /** Phần giải thích, dùng chung cho trang kết quả, sổ lỗi và lúc ôn. */
-export function ErrorExplanation({ detail, category }: Pick<ErrorView, "detail" | "category">) {
-  const topic = topicFor(category);
+export function ErrorExplanation({ detail, category, lang = "en" }: Pick<ErrorView, "detail" | "category" | "lang">) {
+  // Loại lỗi chung chỉ dẫn tới bài ngữ pháp tiếng Anh; lỗi tiếng Pháp chỉ có bài khi category là chủ điểm.
+  const topic = lang === "fr" ? findTopic(category) : topicFor(category);
   return (
     <dl className="explain">
-      <div><dt>Vì sao sai</dt><dd>{detail.why}</dd></div>
+      {detail.why && <div><dt>Vì sao sai</dt><dd>{detail.why}</dd></div>}
       {detail.usage && <div><dt>Cách dùng</dt><dd>{detail.usage}</dd></div>}
-      {detail.examples && (
+      {detail.examples && detail.examples.length > 0 && (
         <div>
           <dt>Ví dụ</dt>
-          <dd lang="en">{detail.examples.map((example) => <p key={example}>{example}</p>)}</dd>
+          <dd lang={lang}>{detail.examples.map((example) => <p key={example}>{example}</p>)}</dd>
         </div>
       )}
       {detail.confusable && <div><dt>Dễ nhầm với</dt><dd>{detail.confusable}</dd></div>}
@@ -31,8 +32,8 @@ export function ErrorExplanation({ detail, category }: Pick<ErrorView, "detail" 
         <div>
           <dt>Tập ngay</dt>
           <dd>
-            <p lang="en">{detail.practice.question}</p>
-            <details><summary>Đáp án</summary><p lang="en">{detail.practice.answer}</p></details>
+            <p lang={lang}>{detail.practice.question}</p>
+            <details><summary>Đáp án</summary><p lang={lang}>{detail.practice.answer}</p></details>
           </dd>
         </div>
       )}
@@ -55,7 +56,7 @@ export function ErrorCard({ error, label, anchor }: { error: ErrorView; label?: 
       {/* id nằm trong phần gập để bấm vào chỗ gạch lỗi thì trình duyệt tự mở thẻ. */}
       <div id={anchor} className="card-body">
         <p>Sửa thành <strong lang={error.lang ?? "en"}>{error.fix || "(bỏ đi)"}</strong></p>
-        <ErrorExplanation detail={error.detail} category={error.category} />
+        <ErrorExplanation detail={error.detail} category={error.category} lang={error.lang} />
       </div>
     </details>
   );

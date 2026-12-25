@@ -9,7 +9,7 @@ import { AccentInput } from "../accent-input";
 import { ErrorExplanation, errorName, type ErrorView } from "../error-card";
 import { ExerciseForm } from "../exercise-form";
 import { Steps } from "../steps";
-import { rateError } from "./actions";
+import { rateError, stopReviewing } from "./actions";
 
 export type DueError = ErrorView & { id: number; box: number; sentence: string; lang: string; exercise: Exercise | null };
 
@@ -67,12 +67,17 @@ export function Review({ due }: { due: DueError[] }) {
             <p className={result === "wrong" ? "answer off error" : "answer"}>
               <span>{result === "right" ? "Đúng: " : "Đáp án: "}<strong lang={card.lang}>{(exercise ? exercise.answer[0] : card.fix) || "(bỏ đi)"}</strong></span>
             </p>
-            <ErrorExplanation detail={exercise ? { why: exercise.why } : card.detail} category={card.category} />
+            <ErrorExplanation detail={exercise ? { why: exercise.why } : card.detail} category={card.category} lang={card.lang} />
             <div className="toolbar">
               <button className="button" onClick={next}>{index + 1 < queue.length ? "Câu tiếp" : "Kết thúc"}</button>
               {result === "wrong" && (
                 <button className="link-button" onClick={() => rate(true)}>Câu của anh cũng đúng</button>
               )}
+              <button className="link-button" onClick={async () => {
+                const saved = await stopReviewing(card.id).catch(() => ({ error: "Mất kết nối, chưa bỏ được." }));
+                if (saved.error) setError(saved.error);
+                else next();
+              }}>Thôi ôn lỗi này</button>
             </div>
           </>
         )}

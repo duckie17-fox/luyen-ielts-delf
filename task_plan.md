@@ -296,6 +296,19 @@ Duyệt plan này để bắt đầu Phase 1. Duyệt nghĩa là đồng ý luô
 | Giọng đọc bài nghe dùng Kokoro, tạo sẵn thành mp3 | Không cần khóa, không tốn phí mỗi lượt; đã thử chạy được 23/12/2026 |
 | Gia sư dùng Sonnet 5.6, chấm bài dùng Opus 5.6 | Giữ tổng dưới 10 USD |
 
+## Cải tiến sau khi lên mạng (25/12/2026)
+
+Rà theo góc nhìn học hằng ngày. Điều kiện chung: không thêm chi phí, không cần khóa, không cần chạy SQL.
+
+| # | Thiếu gì | Làm gì | Xong khi |
+|---|---|---|---|
+| C1 ✓ | Bài Viết không có ai chấm vì chưa có khóa Claude | Chép đề, bài và luật chấm sang Gemini hoặc Claude; dán câu trả lời về, web dựng band, thẻ lỗi, so với lần trước, đưa lỗi vào Sổ lỗi | Dán câu trả lời ra kết quả như chấm bằng API; dán nhầm bài thì báo |
+| C2 ✓ | Bài Nói và bài Viết tiếng Pháp chỉ tự chấm; lỗi thầy cô chỉ ra không có chỗ ghi | Tải bản ghi thành một file, chép lời nhờ sửa, dán lỗi hoặc tự gõ lỗi vào Sổ lỗi | Lỗi thêm tay quay lại ôn đúng lịch, cả hai tiếng |
+| C3 ✓ | Làm xong đề nghe là hết bài để luyện tai | Nghe chép chính tả từng câu từ băng đã có, chỉ mở phần đã làm | Chỉ rõ từ nghe sai, thiếu; nhớ lượt đã xong |
+| C4 ✓ | Thư viện 41 nguồn không biết bắt đầu từ đâu; âm thanh tải lại mỗi lần | Đánh dấu nguồn nên dùng trước; cho trình duyệt giữ file âm thanh | Mỗi kỹ năng có một nguồn dùng trước |
+
+Để sau, vì cần chạy thêm một file SQL: lưu từ mới gặp khi đọc thành thẻ từ của riêng mình.
+
 ## Errors Encountered
 | Error | Resolution |
 |-------|------------|

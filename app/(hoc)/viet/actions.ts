@@ -4,7 +4,8 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { requireSession } from "@/lib/auth";
 import { todayInVietnam } from "@/lib/dates";
-import { gradeAttempt, type GradeResult } from "@/lib/writing/grade";
+import { MAX_REPLY } from "@/lib/writing/chat";
+import { gradeAttempt, gradeFromChat, type GradeResult } from "@/lib/writing/grade";
 import {
   CUSTOM_PROMPT, findPrompt, MAX_ESSAY, MAX_PROMPT, MIN_TO_GRADE, type Figure, type Task,
 } from "@/lib/writing/prompts";
@@ -77,6 +78,16 @@ export async function submitEssay(input: Submission): Promise<{ id?: number; err
 export async function grade(id: number): Promise<GradeResult> {
   const { supabase } = await requireSession();
   const result = await gradeAttempt(supabase, Number(id));
+  if (result.status === "graded") revalidatePath("/", "layout");
+  return result;
+}
+
+export async function saveChatGrade(id: number, reply: string): Promise<GradeResult> {
+  const { supabase } = await requireSession();
+  if (!Number.isSafeInteger(id) || typeof reply !== "string" || !reply.trim())
+    return { status: "failed", error: "Dán câu trả lời vào ô trước đã." };
+  if (reply.length > MAX_REPLY) return { status: "failed", error: "Đoạn dán quá dài. Chỉ dán câu trả lời cuối cùng." };
+  const result = await gradeFromChat(supabase, id, reply);
   if (result.status === "graded") revalidatePath("/", "layout");
   return result;
 }

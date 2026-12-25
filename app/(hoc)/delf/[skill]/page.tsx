@@ -132,6 +132,13 @@ export default async function FrenchSkillPage({ params }: { params: Promise<{ sk
         </div>
         {quiz && (
           <aside className="stack">
+            {skill === "nghe" && (
+              <section className="section sheet">
+                <h2>Nghe chép chính tả</h2>
+                <p>Làm xong phần nào thì chép lại từng câu của phần đó. Rất hợp để quen nối âm và chữ câm.</p>
+                <div><Link className="button quiet" href="/delf/nghe/chep">Vào nghe chép</Link></div>
+              </section>
+            )}
             <KindBars attempts={attempts} title="Dạng câu, yếu nhất ở trên" />
             <AttemptList attempts={attempts.slice(0, 8)} empty="Chưa có lượt nào. Bắt đầu từ bài ngắn A1 đầu tiên." />
           </aside>

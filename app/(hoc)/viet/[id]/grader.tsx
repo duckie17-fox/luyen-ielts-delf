@@ -4,9 +4,7 @@ import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState, useTransition } from "react";
 import { grade } from "../actions";
 
-export function Grader({ id, canGrade, autoStart, busy }: {
-  id: number; canGrade: boolean; autoStart: boolean; busy: boolean;
-}) {
+export function Grader({ id, autoStart, busy }: { id: number; autoStart: boolean; busy: boolean }) {
   const router = useRouter();
   const [pending, startTransition] = useTransition();
   const [error, setError] = useState("");
@@ -28,10 +26,10 @@ export function Grader({ id, canGrade, autoStart, busy }: {
   }, [id, router]);
 
   useEffect(() => {
-    if (!autoStart || !canGrade || busy || started.current) return;
+    if (!autoStart || busy || started.current) return;
     started.current = true;
     start();
-  }, [autoStart, canGrade, busy, start]);
+  }, [autoStart, busy, start]);
 
   // Bài đang được chấm ở tab khác hoặc trước khi tải lại trang.
   const waiting = busy && !pending;
@@ -41,13 +39,6 @@ export function Grader({ id, canGrade, autoStart, busy }: {
     return () => clearInterval(timer);
   }, [waiting, router]);
 
-  if (!canGrade) {
-    return (
-      <p className="notice" role="status">
-        Bài đã lưu. Web đang tắt phần chấm bằng AI, khi nào bật thì mở lại bài này để chấm.
-      </p>
-    );
-  }
   return (
     <div className="notice">
       <p role="status" className={error ? "error" : undefined}>

@@ -66,7 +66,7 @@ function SelfCheck({ set, parts, minutes, onAgain }: { set: string; parts: numbe
   return (
     <section className="section stage">
       <h2>Tự chấm</h2>
-      <p>Nghe lại bản ghi bên dưới trước, rồi chọn mức gần nhất. Web chưa chấm được phần Nói bằng AI.</p>
+      <p>Nghe lại bản ghi bên dưới trước, rồi chọn mức gần nhất. Muốn có người nghe hộ thì mở bản ghi, bấm “Nhờ Gemini nghe và sửa”.</p>
       <form className="form" onSubmit={async (event) => {
         event.preventDefault();
         setSaving(true);

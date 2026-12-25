@@ -63,3 +63,10 @@
 - Tiếng Pháp có bốn trang kỹ năng riêng trên nav, dùng lại nội dung A1 và A2 đã có.
 - Thêm gói `lucide-react` cho icon.
 - Người dùng yêu cầu màu dễ nhìn hơn, không xanh lá: đổi sang nền sáng, nhấn xanh mực, đích màu cam; màu thứ ba của biểu đồ đề Viết đổi từ xanh ngọc sang hồng tím, đã kiểm cho người mù màu.
+
+## 25/12/2026: cải tiến sau khi lên mạng (C1 tới C4)
+- Viết: `lib/writing/chat.ts` gói đề, bài, luật chấm thành một tin nhắn; đọc JSON trong câu trả lời dán về, qua cùng `checkFeedback` như khi chấm bằng API. Cột `model` ghi `chat`. Không gọi API, không thêm cột.
+- Nói và DELF: `lib/writing/correction.ts` (lời nhờ sửa), `lib/wav.ts` (ghép bản ghi thành WAV, chia dưới 10 phút). `/so-loi/them` nhận lỗi dán về hoặc gõ tay. "Thôi ôn lỗi này" đặt ngày ôn 2999-01-01.
+- Nghe chép: `lib/dictation.ts`, `/nghe/chep`, `/delf/nghe/chep`. Chỉ mở phần đã làm; lượt xong lưu trong `marks` dạng `chep:<đề>:<phần>:<lượt>`.
+- Thư viện: `startWith()` chọn nguồn nên dùng trước. Âm thanh có Cache-Control.
+- Chưa kiểm: câu trả lời thật của Gemini và Claude (mới thử bằng câu trả lời giả lập).

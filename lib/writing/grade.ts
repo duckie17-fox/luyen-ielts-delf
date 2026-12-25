@@ -2,10 +2,49 @@ import "server-only";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { BudgetExceededError } from "@/lib/budget";
 import { askClaude, ClaudeError, hasClaudeKey } from "@/lib/claude";
+import { readGrading, ReplyError } from "./chat";
 import { checkFeedback, feedbackSchema } from "./feedback";
 import { RUBRIC_VERSION, SYSTEM, userPrompt, type EssayToGrade, type PreviousError } from "./prompt";
 
 export type GradeResult = { status: "graded" | "busy" } | { status: "failed"; error: string };
+
+/** Bài cần chấm, kèm lỗi của lần viết trước nếu là bài viết lại. */
+export async function readForGrading(db: SupabaseClient, id: number): Promise<{ attempt: EssayToGrade; previous: PreviousError[] }> {
+  const attempt = await db
+    .from("writing_attempts")
+    .select("task, prompt, figure, essay, words, parent_id")
+    .eq("id", id)
+    .single<EssayToGrade & { parent_id: number | null }>();
+  if (attempt.error) throw new Error(`readForGrading: ${attempt.error.message}`);
+  if (attempt.data.parent_id === null) return { attempt: attempt.data, previous: [] };
+  const { data, error } = await db
+    .from("errors").select("quote, fix, category").eq("writing_id", attempt.data.parent_id).order("position");
+  if (error) throw new Error(`readForGrading: ${error.message}`);
+  return { attempt: attempt.data, previous: data };
+}
+
+/** Kết quả lấy từ ứng dụng chat ghi model này, để không lẫn với điểm chấm qua API. */
+export const CHAT_MODEL = "chat";
+
+export async function gradeFromChat(db: SupabaseClient, id: number, reply: string): Promise<GradeResult> {
+  const { attempt, previous } = await readForGrading(db, id);
+  let checked;
+  try {
+    checked = readGrading(reply, id, attempt.essay, previous.length);
+  } catch (cause) {
+    if (cause instanceof ReplyError) return { status: "failed", error: cause.message };
+    throw cause;
+  }
+  const { error } = await db.rpc("save_feedback", {
+    p_id: id, p_feedback: checked.feedback, p_band: checked.band, p_model: CHAT_MODEL,
+    p_rubric_version: RUBRIC_VERSION, p_errors: checked.rows,
+  });
+  if (error) {
+    console.error("gradeFromChat", error.message);
+    return { status: "failed", error: "Chưa lưu được. Tải lại trang xem bài đã có kết quả chưa, rồi thử lại." };
+  }
+  return { status: "graded" };
+}
 
 export async function gradeAttempt(db: SupabaseClient, id: number): Promise<GradeResult> {
   if (!hasClaudeKey()) return { status: "failed", error: "Chưa có khóa Claude API nên chưa chấm được." };
@@ -15,31 +54,17 @@ export async function gradeAttempt(db: SupabaseClient, id: number): Promise<Grad
   if (!claim.data) return { status: "busy" };
 
   try {
-    const attempt = await db
-      .from("writing_attempts")
-      .select("task, prompt, figure, essay, words, parent_id")
-      .eq("id", id)
-      .single<EssayToGrade & { parent_id: number | null }>();
-    if (attempt.error) throw new Error(`gradeAttempt: ${attempt.error.message}`);
-
-    let previous: PreviousError[] = [];
-    if (attempt.data.parent_id !== null) {
-      const { data, error } = await db
-        .from("errors").select("quote, fix, category").eq("writing_id", attempt.data.parent_id).order("position");
-      if (error) throw new Error(`gradeAttempt: ${error.message}`);
-      previous = data;
-    }
-
+    const { attempt, previous } = await readForGrading(db, id);
     const { data, model } = await askClaude(db, {
       task: "writing",
       model: "claude-opus-5-6",
       effort: "medium",
       maxTokens: 24_000, // khoảng gấp đôi một bài sửa đầy đủ, gồm cả phần suy nghĩ
       system: SYSTEM,
-      prompt: userPrompt(attempt.data, previous),
+      prompt: userPrompt(attempt, previous),
       schema: feedbackSchema,
     });
-    const checked = checkFeedback(data, attempt.data.essay, previous.length);
+    const checked = checkFeedback(data, attempt.essay, previous.length);
     if (checked.dropped) console.warn(`Bài ${id}: bỏ ${checked.dropped} thẻ trích sai nguyên văn`);
 
     const save = () =>

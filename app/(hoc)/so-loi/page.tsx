@@ -2,7 +2,7 @@ import Link from "next/link";
 import { requireSession } from "@/lib/auth";
 import { formatDate, todayInVietnam } from "@/lib/dates";
 import { exerciseOf } from "@/lib/grammar/content";
-import { NOT_REVIEWED } from "@/lib/review";
+import { NOT_REVIEWED, STOPPED } from "@/lib/review";
 import { Bar } from "../bar";
 import { Head } from "../head";
 import { ErrorCard, errorName, type ErrorView } from "../error-card";
@@ -24,7 +24,7 @@ export default async function ErrorBookPage({ searchParams }: { searchParams: Pr
       .not("category", "in", notReviewed).order("due_on").order("id").limit(PER_SESSION)
       .overrideTypes<Omit<DueError, "exercise">[], { merge: false }>(),
     supabase.from("errors").select("due_on").gt("due_on", today)
-      .not("category", "in", notReviewed).order("due_on").limit(1),
+      .lt("due_on", STOPPED).not("category", "in", notReviewed).order("due_on").limit(1),
     supabase.from("errors").select("category").order("id", { ascending: false }).limit(1000),
     list.overrideTypes<(ErrorView & { id: number })[], { merge: false }>(),
   ]);
@@ -40,17 +40,20 @@ export default async function ErrorBookPage({ searchParams }: { searchParams: Pr
   if (ranked.length === 0) {
     return (
       <>
-        <Head title="Sổ lỗi" lead="Chưa có lỗi nào. Lỗi trong bài viết đã chấm và câu ngữ pháp làm sai sẽ thành câu ôn ở đây." />
+        <Head title="Sổ lỗi" lead="Chưa có lỗi nào. Lỗi trong bài viết đã chấm, câu ngữ pháp làm sai và lỗi anh tự thêm sẽ thành câu ôn ở đây." />
         <div className="toolbar">
           <Link className="button" href="/ngu-phap">Làm bài ngữ pháp</Link>
           <Link className="button quiet" href="/viet">Chọn đề để viết</Link>
+          <Link className="button quiet" href="/so-loi/them">Thêm lỗi</Link>
         </div>
       </>
     );
   }
   return (
     <>
-      <Head title="Sổ lỗi" lead="Tự sửa trước, rồi mới xem đáp án. Lỗi sửa đúng quay lại sau 1, 3, 7, 21 rồi 60 ngày." />
+      <Head title="Sổ lỗi" lead="Tự sửa trước, rồi mới xem đáp án. Lỗi sửa đúng quay lại sau 1, 3, 7, 21 rồi 60 ngày.">
+        <Link className="button quiet" href="/so-loi/them">Thêm lỗi</Link>
+      </Head>
       <div className={ranked.length > 1 ? "split" : undefined}>
         <section className="section stage">
           {queue.length > 0 ? (

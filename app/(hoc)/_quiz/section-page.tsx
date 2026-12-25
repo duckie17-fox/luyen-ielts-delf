@@ -70,6 +70,13 @@ export async function SectionPage({ section }: { section: "doc" | "nghe" }) {
           </p>
         </div>
         <aside className="stack">
+          {audio && (
+            <section className="section sheet">
+              <h2>Nghe chép chính tả</h2>
+              <p>Làm xong phần nào thì chép lại từng câu của phần đó, để biết tai mình hụt từ nào.</p>
+              <div><Link className="button quiet" href="/nghe/chep">Vào nghe chép</Link></div>
+            </section>
+          )}
           <KindBars attempts={attempts} title="Dạng câu, yếu nhất ở trên" />
           <AttemptList attempts={attempts.slice(0, 8)} empty="Chưa có lượt nào. Lần đầu nên thi cả đề để biết band hiện tại." />
           <p><Link href={lesson}>Đọc bài giảng về {title}</Link></p>
