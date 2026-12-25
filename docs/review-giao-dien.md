@@ -3,8 +3,8 @@
 Người review: agent `ux-reviewer` của người dùng (repo `ba-kit-v3`), xem ảnh chụp và code, hai lượt.
 
 ## Hướng thiết kế
-- Bảng xanh lớp học: thanh bên và đầu trang màu xanh bảng, nội dung nằm trên nền giấy.
-- Vàng phấn chỉ dùng cho đích, việc hôm nay và nút chính trên nền xanh. Đỏ chỉ dùng cho lỗi.
+- Nền sáng: thanh bên trắng, đầu trang xanh dương nhạt. Một màu nhấn xanh mực cho nút, mục đang chọn và tiến độ.
+- Cam chỉ dùng cho đích và việc tới hạn, đỏ chỉ dùng cho lỗi. **Không dùng xanh lá**, theo yêu cầu người dùng (bản đầu là tông xanh bảng, đã bỏ).
 - Be Vietnam Pro cho giao diện, Source Serif 4 cho chữ tiếng Anh và tiếng Pháp.
 - Màu, khoảng cách và thành phần dùng chung nằm trong `app/globals.css`, `head.tsx`, `band-ruler.tsx`, `nav.tsx`.
 

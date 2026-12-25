@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-/** Dải bảng xanh đầu mỗi trang. children là phần bên phải: số liệu chính hoặc bộ chọn. below là hàng trải hết bề ngang. */
+/** Dải đầu mỗi trang. children là phần bên phải: số liệu chính hoặc bộ chọn. below là hàng trải hết bề ngang. */
 export function Head({ title, lead, back, lang, below, children }: {
   title: string; lead?: React.ReactNode; back?: { href: string; label: string }; lang?: string; below?: React.ReactNode; children?: React.ReactNode;
 }) {

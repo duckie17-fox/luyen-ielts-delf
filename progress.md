@@ -62,3 +62,4 @@
 - Thanh bên mới có icon, số thẻ và lỗi tới hạn, giờ học trong tuần, thu gọn được; chế độ thi toàn màn hình; trang Hôm nay dẫn việc.
 - Tiếng Pháp có bốn trang kỹ năng riêng trên nav, dùng lại nội dung A1 và A2 đã có.
 - Thêm gói `lucide-react` cho icon.
+- Người dùng yêu cầu màu dễ nhìn hơn, không xanh lá: đổi sang nền sáng, nhấn xanh mực, đích màu cam; màu thứ ba của biểu đồ đề Viết đổi từ xanh ngọc sang hồng tím, đã kiểm cho người mù màu.
