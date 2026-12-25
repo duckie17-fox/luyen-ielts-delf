@@ -50,3 +50,9 @@
 - **Máy nghe lại:** mọi đáp án trong 7 bộ bài nghe đều nhận ra được. Đủ 2.327 câu đọc sẵn; nghe thử ngẫu nhiên 25 câu tiếng Anh và 95 câu tiếng Pháp, khớp trung bình 94% và 96%, phần lệch chủ yếu do cách viết số. Test 150/150.
 - **Lỗi giọng đọc:** bộ phiên âm đọc “dos”, “week-end”, “football”, “parking” theo tiếng Anh kèm ký hiệu lạ; sửa trong `voices.py`, tạo lại các câu dính lỗi. Vai nữ tiếng Pháp đổi từ `fr_jessica` sang `ff_siwis` vì rõ hơn.
 - **Chưa kiểm:** chưa có người nghe thử giọng, chưa có người bản ngữ đọc nội dung, link Thư viện chưa mở được từ máy này, Claude thật chưa chấm bài nào.
+
+## 25/12/2026: đưa web lên mạng
+
+- Database trên Supabase đủ 10 bảng, web chạy trên Render gói Free, người dùng đăng nhập được.
+- Tạm thời chưa dùng khóa Claude: Viết và Nói chưa có AI chấm, bài vẫn lưu để chấm sau.
+- **Chưa kiểm trên web thật:** lưu tiến độ, giọng đọc, link Thư viện.

@@ -92,7 +92,7 @@ Chặn chi: cảnh báo ở 7 USD, khóa tính năng AI ở 9 USD (vẫn làm b�
 - [ ] Người dùng: tạo tài khoản GitHub, Vercel, Supabase, Claude Console (cần thẻ), khóa Gemini API ở Google AI Studio (chỉ cần thẻ khi tới Phase 4)
 - [x] Khung Next.js, đăng nhập một email, database + RLS, khung giao diện sáng/tối
 - [x] Bộ đếm chi phí và khóa ngân sách; tác vụ chạy mỗi ngày để Supabase không bị tạm dừng; xuất dữ liệu
-- [ ] Triển khai lên link thật (chờ tài khoản Supabase và Vercel; hướng dẫn trong README)
+- [x] Triển khai lên link thật (25/12/2026): Render gói Free và Supabase; người dùng đã đăng nhập được. Không dùng Vercel vì số điện thoại bị chặn và gói Hobby hạn chế repo riêng tư
 - **Xong khi:** đăng nhập được trên link thật, email khác bị từ chối, dữ liệu còn sau khi tải lại, vượt trần thì AI bị khóa
 - **Status:** in_progress
 

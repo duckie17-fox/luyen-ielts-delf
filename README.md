@@ -14,7 +14,18 @@ Làm một lần. Tên nút trên Supabase và Vercel có thể khác chút so v
 4. **SQL Editor:** mở từng file trong `supabase/migrations/` theo thứ tự tên, dán vào và bấm Run. Mỗi file chỉ chạy một lần; lần sau cập nhật web thì chỉ chạy file mới.
 5. **Project Settings > API Keys:** chép **Project URL** và **Publishable key**. Web không cần secret key, đừng đưa khóa đó cho ai.
 
-### 2. Vercel (chạy web)
+### 2. Render (chạy web, đang dùng)
+
+1. [Render](https://dashboard.render.com) > **New > Web Service**, chọn repo này, nhánh `main`, gói Free.
+2. Build Command: `npm ci --include=dev && npm run build`. Start Command: `npm start`.
+3. Thêm 3 biến môi trường: `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY`, `ALLOWED_EMAIL`. Tên không có `NEXT_PUBLIC_` ở đầu.
+
+Gói Free ngủ sau 15 phút không dùng, mở lại mất khoảng một phút. Không có lịch giữ kết nối như trên Vercel, nên cần vào web ít nhất mỗi tuần một lần để Supabase miễn phí không tạm dừng.
+
+### 2b. Vercel (thay cho Render, chưa dùng)
+
+Gói Hobby chỉ deploy repo riêng tư khi người tạo commit là chủ tài khoản, nên commit do Claude tạo có thể bị chặn.
+
 
 1. Gộp nhánh này vào `main` trên GitHub.
 2. **Add New > Project**, chọn repo `luyen-ielts-delf`, gói Hobby.
@@ -26,7 +37,7 @@ Chưa có khóa thì web vẫn chạy: viết, lưu bài, ghi giờ học, xem �
 
 1. Vào [Claude Console](https://platform.claude.com), thêm thẻ và nạp số dư nhỏ. Gói Claude hay Gemini đang dùng để chat không dùng thay được.
 2. Đặt giới hạn chi mỗi tháng là 10 USD ở Console, làm lớp chặn thứ hai ngoài trần 9 USD của web.
-3. Tạo API key, dán vào biến `ANTHROPIC_API_KEY` trên Vercel (Settings > Environment Variables), rồi Redeploy. Đừng dán khóa vào chat hay vào repo.
+3. Tạo API key, dán vào biến `ANTHROPIC_API_KEY` trên Render (Environment), rồi chọn Save, rebuild, and deploy. Đừng dán khóa vào chat hay vào repo.
 
 Claude Opus 5.6 yêu cầu Anthropic giữ nội dung gửi lên 30 ngày. Khi model này từ chối một bài, lời gọi tự chuyển sang model Claude khác và tính theo giá của model đó.
 
