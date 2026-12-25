@@ -14,7 +14,7 @@ import { PROMPTS } from "./writing/prompts";
 type Next = TodayInput["next"][Main];
 
 /** Phần chưa làm đứng đầu; làm hết rồi thì quay lại phần lâu nhất. */
-function nextQuiz(section: "nghe" | "doc", attempts: Attempt[]): Next {
+export function nextQuiz(section: "nghe" | "doc", attempts: Attempt[]): Next {
   const tests = quizzesOf(section, "full");
   const audio = section === "nghe";
   const age = (match: (attempt: Attempt) => boolean) => attempts.findIndex(match); // attempts mới nhất đứng đầu

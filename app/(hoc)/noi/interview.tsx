@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { saveRecording, type Clip } from "@/lib/recordings";
 import type { Turn } from "@/lib/speaking";
 import { mmss } from "../clip-player";
+import { Steps } from "../steps";
 import { useRecorder } from "../use-recorder";
 import { useSpeech, type SpeechLang } from "../use-speech";
 
@@ -22,6 +23,7 @@ export function Interview({ set, lang, plans, card, onDone }: {
   const [step, setStep] = useState<Step>("ready");
   const [index, setIndex] = useState(0);
   const [seconds, setSeconds] = useState(0);
+  const [record, setRecord] = useState(true);
   const [notes, setNotes] = useState("");
   const [shown, setShown] = useState(false);
   const [error, setError] = useState("");
@@ -49,9 +51,9 @@ export function Interview({ set, lang, plans, card, onDone }: {
     mic.start();
     setStep("answering");
   }
-  async function begin(which: number, record: boolean) {
+  async function begin(which: number, recording: boolean) {
     setPlan(which);
-    if (record && !(await mic.openMic())) return;
+    if (recording && !(await mic.openMic())) return;
     clips.current = [];
     startedAt.current = now();
     void ask(0, plans[which].turns);
@@ -109,12 +111,15 @@ export function Interview({ set, lang, plans, card, onDone }: {
             <li key={label}>
               <div>{label}<div className="muted">{hint}</div></div>
               <div className="toolbar">
-                <button className="button" onClick={() => void begin(i, true)}>Bắt đầu</button>
-                <button className="link-button" onClick={() => void begin(i, false)}>Không ghi âm</button>
+                <button className={i === 0 ? "button" : "button quiet"} onClick={() => void begin(i, record)}>Bắt đầu</button>
               </div>
             </li>
           ))}
         </ul>
+        <label className="choice fit">
+          <input type="checkbox" checked={record} onChange={(event) => setRecord(event.target.checked)} />
+          <span>Ghi âm để nghe lại<span className="muted">. Bản ghi chỉ nằm trong trình duyệt này.</span></span>
+        </label>
         {(mic.problem || error) && <p className="error" role="alert">{mic.problem || error}</p>}
       </div>
     );
@@ -124,7 +129,7 @@ export function Interview({ set, lang, plans, card, onDone }: {
   const late = step === "answering" && !turn.hard && seconds > turn.talk * 1.6;
   return (
     <div className="section interview">
-      <p className="muted">Câu {index + 1}/{turns.length}</p>
+      <Steps at={index} of={turns.length} />
       {cardTurn && step !== "asking" ? (
         <div className="cue-card" lang={lang}>
           <p><strong>{card.title}</strong></p>

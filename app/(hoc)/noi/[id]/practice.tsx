@@ -20,7 +20,7 @@ export function Practice({ set }: { set: SpeakingSet }) {
   return (
     <>
       {done ? <SelfCheck set={set.id} {...done} onAgain={() => setDone(null)} /> : (
-        <section className="section narrow">
+        <section className="section stage">
           <h2>Luyện với giám khảo</h2>
           <Interview set={set.id} lang="en" card={{ title: part2.card, points: part2.points }}
             plans={PLANS.map(({ parts, ...plan }) => ({ ...plan, turns: turnsOf(set, parts) }))}
@@ -30,7 +30,7 @@ export function Practice({ set }: { set: SpeakingSet }) {
             }} />
         </section>
       )}
-      <section className="section narrow">
+      <section className="section sheet">
         <h2>Bản ghi của anh</h2>
         <Recordings set={set.id} version={version} />
       </section>
@@ -64,7 +64,7 @@ function SelfCheck({ set, parts, minutes, onAgain }: { set: string; parts: numbe
   const [state, setState] = useState<{ error?: string; saved?: string }>({});
   const [saving, setSaving] = useState(false);
   return (
-    <section className="section narrow">
+    <section className="section stage">
       <h2>Tự chấm</h2>
       <p>Nghe lại bản ghi bên dưới trước, rồi chọn mức gần nhất. Web chưa chấm được phần Nói bằng AI.</p>
       <form className="form" onSubmit={async (event) => {

@@ -14,6 +14,7 @@ import { DECKS, levelOf } from "@/lib/vocab/deck";
 import { AttemptList } from "../_quiz/attempt-list";
 import { KindBars } from "../_quiz/kind-bars";
 import { Bar } from "../bar";
+import { Head } from "../head";
 
 export const metadata: Metadata = { title: "Tiếng Pháp" };
 
@@ -54,16 +55,17 @@ export default async function FrenchPage({ searchParams }: { searchParams: Promi
 
   return (
     <>
-      <h1>Tiếng Pháp, đích DELF B2</h1>
-      <nav className="levels" aria-label="Cấp độ">
-        {LEVELS.map((name) => (
-          <Link key={name} href={`/delf?cap=${name}`} aria-current={name === level ? "true" : undefined}>
-            <strong>{name}</strong>
-            <span className="muted">{isReady(name) ? `${all[name].percent}%` : "soạn sau"}</span>
-          </Link>
-        ))}
-      </nav>
-      <p>{LEVEL_INFO[level].can} <span className="muted">{LEVEL_INFO[level].when}.</span></p>
+      <Head title="Tiếng Pháp tới DELF B2" lead={`${LEVEL_INFO[level].can} ${LEVEL_INFO[level].when}.`} below={
+        <nav className="levels" aria-label="Cấp độ">
+          {LEVELS.map((name) => (
+            <Link key={name} href={`/delf?cap=${name}`} aria-current={name === level ? "true" : undefined} className={name === "B2" ? "goal" : undefined}>
+              <strong>{name}</strong>
+              {isReady(name) ? <><Bar value={all[name].percent} max={100} label={`Đã học ${name}`} /><span>đã học {all[name].percent}%</span></>
+                : <span>{name === "B2" ? "đích" : "sau A2"}</span>}
+            </Link>
+          ))}
+        </nav>
+      } />
       {!isReady(level) ? (
         <div className="notice">
           <p>Nội dung {level} chưa có trên web, sẽ soạn khi anh gần xong A2. Trong lúc đó Thư viện có các nguồn tiếng Pháp chia theo cấp.</p>
@@ -73,7 +75,7 @@ export default async function FrenchPage({ searchParams }: { searchParams: Promi
         <Ready level={level} {...all[level]} next={next} scores={examScores(level, attempts, results.data!)} />
       )}
       {official.length > 0 && (
-        <section className="section">
+        <section className="section sheet">
           <h2>Điểm đã nhập</h2>
           <ul className="rows">
             {official.map((row) => (
@@ -87,7 +89,7 @@ export default async function FrenchPage({ searchParams }: { searchParams: Promi
       )}
       {isReady(level) && (
         <div className="columns">
-          <KindBars attempts={attempts.filter((a) => a.test.level === level)} title="Tỉ lệ đúng theo dạng câu" />
+          <KindBars attempts={attempts.filter((a) => a.test.level === level)} title="Dạng câu, yếu nhất ở trên" />
           <AttemptList attempts={attempts.filter((a) => a.test.level === level)} empty="Chưa có lượt nào ở cấp này." />
         </div>
       )}
@@ -102,30 +104,49 @@ function Ready({ level, steps, bars, next, scores }: {
   const id = level.toLowerCase();
   const co = findQuiz(`${id}-co`)!, ce = findQuiz(`${id}-ce`)!;
   const result = verdict(scores);
+  const words = bars.at(-1)!;
   const exam = [quizUrl(co, null), quizUrl(ce, null), `/delf/bai-tap?cap=${level}&phan=viet`, `/delf/bai-tap?cap=${level}&phan=noi`];
   return (
     <>
-      <div className="notice"><Link href={next.href}>Học tiếp: {next.title.replace("Tiếng Pháp: ", "")}</Link></div>
-      <div className="columns">
-        <section className="section">
-          <h2>Đã đi được bao xa</h2>
-          <dl className="bars wide">
-            {bars.map(({ name, done, total }) => (
-              <div key={name}><dt>{name}</dt><dd><Bar value={done} max={total} label={name} /><span>{done}/{total}</span></dd></div>
-            ))}
-          </dl>
-          <p><Link href="/tu-vung?tieng=fr">Học thẻ từ hôm nay</Link></p>
-        </section>
-        <section className="section">
-          <h2>Đề DELF {level} đủ bốn phần</h2>
+      <section className="section sheet next">
+        <div className="sheet-head">
+          <div>
+            <p className="muted">Học tiếp, khoảng {next.minutes} phút</p>
+            <h2>{next.title.replace("Tiếng Pháp: ", "")}</h2>
+          </div>
+          <Link className="button" href={next.href}>Vào học</Link>
+        </div>
+      </section>
+      {(Object.keys(GROUPS) as (keyof typeof GROUPS)[]).filter((key) => steps[key].length > 0).map((key) => {
+        const left = steps[key].filter((step) => !step.done);
+        return (
+          <section className="section sheet" key={key}>
+            <div className="sheet-head">
+              <h2>{GROUPS[key]}</h2>
+              <span className={left.length === 0 ? "state done" : "state"}>{steps[key].length - left.length}/{steps[key].length} bài</span>
+            </div>
+            <ul className="rows two">
+              {steps[key].map((step) => (
+                <li key={step.href}>
+                  <Link href={step.href}>{step.title}</Link>
+                  <span className={step.done ? "state done" : step.href === next.href ? "state next" : "state"}>{step.done ? "✓ xong" : `${step.minutes} phút`}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        );
+      })}
+      <div className="split">
+        <section className="section sheet">
+          <h2>Đề DELF {level}</h2>
           <ul className="rows">
             {scores.map(({ part, points }, i) => (
               <li key={part}>
                 <div>
                   <Link href={exam[i]}>{part}</Link>
-                  <div className="muted">{i < 2 ? `${countOf(i === 0 ? co : ce)} câu, web chấm` : "có bài mẫu, tự chấm"}</div>
+                  <div className="muted">{i < 2 ? `${countOf(i === 0 ? co : ce)} câu, chấm ngay` : "tự chấm theo bài mẫu"}</div>
                 </div>
-                <strong className="amount">{points === null ? "chưa làm" : `${formatBand(points)}/25`}</strong>
+                {points !== null && <strong className="amount">{formatBand(points)}/25</strong>}
               </li>
             ))}
           </ul>
@@ -134,19 +155,11 @@ function Ready({ level, steps, bars, next, scores }: {
             Đỗ khi được từ 50/100 và không phần nào dưới 5.
           </p>
         </section>
-        {(Object.keys(GROUPS) as (keyof typeof GROUPS)[]).filter((key) => steps[key].length > 0).map((key) => (
-          <section className="section" key={key}>
-            <h2>{GROUPS[key]}</h2>
-            <ul className="rows">
-              {steps[key].map((step) => (
-                <li key={step.href}>
-                  <Link href={step.href}>{step.title}</Link>
-                  <span className="muted">{step.done ? "✓ xong" : `${step.minutes} phút`}</span>
-                </li>
-              ))}
-            </ul>
-          </section>
-        ))}
+        <section className="section sheet">
+          <div className="sheet-head"><h2>Thẻ từ {level}</h2><span className="state">{words.done}/{words.total}</span></div>
+          <Bar value={words.done} max={words.total} label="Thẻ từ đã học" />
+          <p><Link href="/tu-vung?tieng=fr">Học thẻ từ hôm nay</Link></p>
+        </section>
       </div>
     </>
   );

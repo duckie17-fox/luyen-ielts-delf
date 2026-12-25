@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { requireSession } from "@/lib/auth";
 import { formatDate, todayInVietnam } from "@/lib/dates";
-import { LANGS } from "@/lib/resources";
 import type { Lang } from "@/lib/vocab/cards";
 import { DECKS, levelOf, planSession, type Progress } from "@/lib/vocab/deck";
+import { Head } from "../head";
+import { LangSwitch } from "../lang-switch";
 import { Session } from "./session";
 import { WordList } from "./word-list";
 
@@ -36,40 +37,36 @@ export default async function VocabPage({ searchParams }: {
 
   return (
     <>
-      <h1>Từ vựng</h1>
-      <div className="filters">
-        <nav aria-label="Ngôn ngữ">
-          {Object.entries(LANGS).map(([key, name]) => (
-            <Link key={key} href={`/tu-vung?tieng=${key}`} aria-current={key === lang ? "true" : undefined}>{name}</Link>
-          ))}
-        </nav>
-      </div>
-      <div className="columns">
-        <section className="section">
-          <h2>Hôm nay{topic && `, thẻ mới từ ${topic.title}`}</h2>
+      <Head title="Từ vựng" lead={`Đã học ${data.length}/${total} thẻ. Thẻ nhớ đúng quay lại sau 1, 3, 7, 21 rồi 60 ngày.`}>
+        <LangSwitch lang={lang} href="/tu-vung" />
+      </Head>
+      <div className="split">
+        <section className="section stage">
+          {topic && <h2>Thẻ mới từ {topic.title}</h2>}
           <Session key={`${lang}-${topic?.id}-${round}`} cards={cards} lang={lang} moreHref={moreHref} empty={
             <>
-              <p>Đã xong thẻ của hôm nay.{upcoming && ` Lượt ôn tiếp theo: ${formatDate(upcoming)}.`}</p>
-              {left ? <p><Link href={moreHref}>Học thêm một đợt thẻ mới</Link></p>
+              <p className="big">Đã xong thẻ của hôm nay</p>
+              {upcoming && <p>Lượt ôn tiếp theo: {formatDate(upcoming)}.</p>}
+              {left ? <p><Link className="button quiet" href={moreHref}>Học thêm một đợt thẻ mới</Link></p>
                 : <p>{topic ? "Chủ đề này không còn thẻ mới." : "Đã học hết thẻ có sẵn."}</p>}
             </>
           } />
           {due > 40 && <p className="muted">Có {due} thẻ tới hạn, mỗi lượt ôn 40 thẻ lâu nhất.</p>}
         </section>
-        <section className="section">
-          <h2>Chủ đề, đã học {data.length}/{total}</h2>
+        <aside className="section sheet">
+          <h2>Chủ đề</h2>
           <ul className="rows">
             {topics.map((t) => (
               <li key={t.id}>
                 <Link href={href(t.id)} aria-current={t === topic ? "true" : undefined}>{lang === "fr" && `${levelOf(t)}: `}{t.title}</Link>
-                <span className="muted">{t.cards.filter((card) => progress.has(card.id)).length}/{t.cards.length}</span>
+                <Learnt done={t.cards.filter((card) => progress.has(card.id)).length} of={t.cards.length} />
               </li>
             ))}
           </ul>
-        </section>
+        </aside>
       </div>
       {topic && (
-        <section className="section">
+        <section className="section sheet">
           <h2>Thẻ trong {topic.title}</h2>
           <WordList lang={lang} cards={topic.cards.map(({ id, term, meaning }) => {
             const row = progress.get(id);
@@ -80,3 +77,6 @@ export default async function VocabPage({ searchParams }: {
     </>
   );
 }
+
+const Learnt = ({ done, of }: { done: number; of: number }) =>
+  <span className={done === of ? "state done" : "state"}>{done === of && "✓ "}{done}/{of}</span>;

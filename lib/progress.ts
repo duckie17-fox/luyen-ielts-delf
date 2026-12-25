@@ -4,6 +4,9 @@ export const IELTS_SKILLS = { listening: "Nghe", reading: "Đọc", writing: "Vi
 export type IeltsSkill = keyof typeof IELTS_SKILLS;
 export const IELTS_KEYS = Object.keys(IELTS_SKILLS) as IeltsSkill[];
 
+/** Đích từng kỹ năng khi thi IELTS. */
+export const TARGET = 7.5;
+
 export const SOURCES = { web: "web ước lượng", self: "tự chấm", mock: "đề thử bên ngoài", official: "thi thật" } as const;
 export type Source = keyof typeof SOURCES;
 export type Point = { skill: IeltsSkill; date: string; band: number; source: Source; note: string };

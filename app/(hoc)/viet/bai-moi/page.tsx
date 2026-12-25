@@ -3,6 +3,8 @@ import { requireSession } from "@/lib/auth";
 import { hasClaudeKey } from "@/lib/claude";
 import type { Feedback } from "@/lib/writing/feedback";
 import { CUSTOM_PROMPT, findPrompt, MIN_WORDS, TIME_LIMIT, type Figure as FigureData, type Task } from "@/lib/writing/prompts";
+import { splitTitle } from "@/lib/titles";
+import { Head } from "../../head";
 import { Figure } from "../figure";
 import { EditorLoader } from "./editor-loader";
 import { Tips } from "./tips";
@@ -39,12 +41,13 @@ export default async function NewEssayPage({ searchParams }: { searchParams: Que
 
   return (
     <>
-      <h1>{parent?.title ?? found?.title ?? "Đề tự nhập"}</h1>
+      <Head title={parent || found ? splitTitle((parent ?? found)!.title)[1] : "Đề tự nhập"} back={{ href: "/viet", label: "IELTS Viết" }}
+        lead={custom ? undefined : `Task ${task}, ít nhất ${MIN_WORDS[task]} từ, ${TIME_LIMIT[task]} phút`} />
       <div className="workspace">
         <section className="section">
           {!custom && (
             <>
-              <h2>Task {task}: ít nhất {MIN_WORDS[task]} từ, {TIME_LIMIT[task]} phút</h2>
+              <h2>Đề bài</h2>
               <p className="prompt" lang="en">{text}</p>
               {figure && <Figure data={figure} />}
             </>

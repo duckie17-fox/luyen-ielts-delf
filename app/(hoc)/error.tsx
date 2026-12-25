@@ -1,11 +1,12 @@
 "use client";
 
+import { Head } from "./head";
+
 export default function ErrorPage({ reset }: { reset: () => void }) {
   return (
-    <section className="section">
-      <h1>Chưa tải được dữ liệu</h1>
-      <p>Dữ liệu đã lưu vẫn còn nguyên. Kiểm tra mạng rồi thử lại.</p>
+    <>
+      <Head title="Chưa tải được dữ liệu" lead="Dữ liệu đã lưu vẫn còn nguyên. Kiểm tra mạng rồi thử lại." />
       <div><button className="button" onClick={reset}>Thử lại</button></div>
-    </section>
+    </>
   );
 }

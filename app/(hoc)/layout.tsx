@@ -1,25 +1,21 @@
-import Link from "next/link";
+import { cookies } from "next/headers";
 import { requireSession } from "@/lib/auth";
-import { signOut } from "./actions";
+import { readWeek } from "@/lib/week";
 import { Nav } from "./nav";
 
+const clock = (minutes: number) => `${Math.floor(minutes / 60)}h${String(Math.round(minutes % 60)).padStart(2, "0")}`;
+
 export default async function StudyLayout({ children }: { children: React.ReactNode }) {
-  await requireSession();
+  const { supabase } = await requireSession();
+  const [{ done, goal, dueErrors, dueCards }, jar] = await Promise.all([readWeek(supabase), cookies()]);
   return (
-    <>
-      <header className="topbar">
-        <div className="topbar-inner">
-          <strong>IELTS và DELF</strong>
-          <Nav />
-          <div className="account">
-            <Link href="/cai-dat">Cài đặt</Link>
-            <form action={signOut}>
-              <button className="link-button">Đăng xuất</button>
-            </form>
-          </div>
-        </div>
-      </header>
-      <main className="page">{children}</main>
-    </>
+    <div className="shell">
+      <a className="skip" href="#noi-dung">Tới nội dung chính</a>
+      <Nav
+        due={{ "/so-loi": dueErrors, "/tu-vung": dueCards }} compact={jar.get("thanh-ben")?.value === "gon"}
+        week={{ done, goal, text: `${clock(done)} / ${clock(goal)}` }}
+      />
+      <main className="page" id="noi-dung">{children}</main>
+    </div>
   );
 }

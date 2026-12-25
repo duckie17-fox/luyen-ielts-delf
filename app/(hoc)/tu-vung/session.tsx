@@ -6,6 +6,7 @@ import { hint, sameButMarks, splitExample, type Lang } from "@/lib/vocab/cards";
 import type { SessionCard } from "@/lib/vocab/deck";
 import { sameAnswer } from "@/lib/writing/text";
 import { AccentInput } from "../accent-input";
+import { Steps } from "../steps";
 import { useSpeech } from "../use-speech";
 import { logVocab, rateCard } from "./actions";
 
@@ -81,9 +82,11 @@ export function Session({ cards, lang, moreHref, empty }: {
     if (cards.length === 0) return empty;
     return (
       <div className="section">
-        <p className="big">
-          {[cards.length - fresh > 0 && `${cards.length - fresh} thẻ ôn`, fresh > 0 && `${fresh} thẻ mới`].filter(Boolean).join(", ")}
-        </p>
+        <dl className="figures session-size">
+          {cards.length - fresh > 0 && <div><dt>thẻ ôn</dt><dd>{cards.length - fresh}</dd></div>}
+          {fresh > 0 && <div><dt>thẻ mới</dt><dd>{fresh}</dd></div>}
+        </dl>
+        <p className="muted">Gõ lại cụm từ còn thiếu trong câu. Khoảng {Math.max(2, Math.round(cards.length * 0.6))} phút.</p>
         <div><button className="button" onClick={() => { tick(); open(card); }}>Bắt đầu</button></div>
       </div>
     );
@@ -107,7 +110,7 @@ export function Session({ cards, lang, moreHref, empty }: {
   );
   return (
     <div className="section vocab">
-      <p className="muted">Thẻ {index + 1}/{queue.length}{card.again ? " · gõ lại thẻ vừa sai" : card.fresh ? " · thẻ mới" : ""}</p>
+      <Steps name="Thẻ" at={index} of={queue.length} note={card.again ? "gõ lại thẻ vừa sai" : card.fresh ? "thẻ mới" : undefined} />
       {step === "learn" && (
         <>
           {full}
@@ -127,7 +130,7 @@ export function Session({ cards, lang, moreHref, empty }: {
       )}
       {(step === "right" || step === "wrong") && (
         <>
-          <div role="status">
+          <div role="status" className={step === "wrong" ? "answer off" : "answer"}>
             <p className={step === "wrong" ? "error" : undefined}>
               {usedOther ? `“${answer.trim()}” cũng đúng. Cụm của thẻ này: `
                 : step === "right" ? "Đúng: "

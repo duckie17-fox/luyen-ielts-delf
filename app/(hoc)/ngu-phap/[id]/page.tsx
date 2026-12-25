@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { requireSession } from "@/lib/auth";
 import { readTopic } from "@/lib/grammar/content";
 import { findTopic, langOf, topicsOf } from "@/lib/grammar/topics";
+import { Head } from "../../head";
 import { SayArea } from "../../say-area";
 import { Drill } from "../drill";
 
@@ -24,11 +25,9 @@ export default async function TopicPage({ params }: Params) {
 
   return (
     <>
-      <div>
-        <p><Link href={`/ngu-phap?tieng=${lang}`}>Ngữ pháp</Link></p>
-        <h1>{topic.title}</h1>
-        <p className="muted">{topic.summary}</p>
-      </div>
+      <Head title={topic.title} lead={topic.summary} back={{ href: `/ngu-phap?tieng=${lang}`, label: "Ngữ pháp" }}>
+        <a className="button" href="#bai-tap">Làm {topic.exercises.length} câu bài tập</a>
+      </Head>
       <SayArea>
         <div className="lesson">
           {topic.rules.map((rule) => (
@@ -46,17 +45,18 @@ export default async function TopicPage({ params }: Params) {
             </section>
           ))}
           <h2>Lỗi hay gặp</h2>
-          <ul className="examples">
+          <ul className="examples mistakes">
             {topic.mistakes.map(({ wrong, right, why }) => (
               <li key={wrong}>
-                <span><span className="wrong" lang={lang}>{wrong}</span> → <strong lang={lang}>{right}</strong></span>
+                <span className="wrong" lang={lang}>{wrong}</span>
+                <strong lang={lang}>{right}</strong>
                 <span className="muted">{why}</span>
               </li>
             ))}
           </ul>
         </div>
       </SayArea>
-      <section className="section narrow">
+      <section className="section stage narrow" id="bai-tap">
         <h2>Bài tập</h2>
         <Drill key={topic.id} topicId={topic.id} lang={lang} exercises={topic.exercises} />
       </section>

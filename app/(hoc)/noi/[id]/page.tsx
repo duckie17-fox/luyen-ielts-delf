@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { requireSession } from "@/lib/auth";
 import { findSet } from "@/lib/speaking";
+import { splitTitle } from "@/lib/titles";
+import { Head } from "../../head";
 import { Practice } from "./practice";
 
 type Params = { params: Promise<{ id: string }> };
@@ -17,10 +18,7 @@ export default async function SpeakingSetPage({ params }: Params) {
   if (!set) notFound();
   return (
     <>
-      <div>
-        <p><Link href="/noi">Nói</Link></p>
-        <h1>{set.topic}</h1>
-      </div>
+      <Head title={splitTitle(set.topic)[1]} back={{ href: "/noi", label: "IELTS Nói" }} lead={<span lang="en">{set.part2.card}</span>} />
       <Practice key={set.id} set={set} />
     </>
   );

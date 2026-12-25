@@ -47,8 +47,7 @@ export function ErrorCard({ error, label, anchor }: { error: ErrorView; label?: 
     <details className="card">
       <summary>
         {label && <b>{label}</b>}{" "}
-        {error.source && error.sentence !== error.quote && <span lang={error.lang}>{error.sentence}: </span>}
-        <span className="wrong" lang={error.lang ?? "en"}>{error.quote || "(bỏ trống)"}</span>
+        <Sentence error={error} />
         <span className="muted">
           {errorName(error.category)}{error.source ? ", bài tập ngữ pháp" : `, ${SEVERITIES[error.severity].toLowerCase()}`}
         </span>
@@ -60,4 +59,18 @@ export function ErrorCard({ error, label, anchor }: { error: ErrorView; label?: 
       </div>
     </details>
   );
+}
+
+/** Câu gốc với chỗ sai gạch đỏ. Bài điền từ thì đặt câu trả lời sai vào đúng chỗ trống. */
+function Sentence({ error: { quote, sentence, source, lang = "en" } }: { error: ErrorView }) {
+  const wrong = <span className="wrong">{quote || "(bỏ trống)"}</span>;
+  if (!sentence || sentence === quote) return <span lang={lang}>{wrong}</span>;
+  if (sentence.includes("___")) {
+    const [before, after] = sentence.split("___");
+    return <span lang={lang}>{before}{wrong}{after}</span>;
+  }
+  const at = quote ? sentence.indexOf(quote) : -1;
+  if (at >= 0) return <span lang={lang}>{sentence.slice(0, at)}{wrong}{sentence.slice(at + quote.length)}</span>;
+  return source ? <><span lang={lang}>{sentence}</span> <span className="muted">Đã trả lời:</span> <span lang={lang}>{wrong}</span></>
+    : <span lang={lang}>{wrong}</span>;
 }

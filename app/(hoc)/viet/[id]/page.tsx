@@ -6,7 +6,9 @@ import { dayInVietnam, formatBand } from "@/lib/dates";
 import { CRITERIA, CRITERION_KEYS, isGrading, type Feedback } from "@/lib/writing/feedback";
 import type { Figure as FigureData } from "@/lib/writing/prompts";
 import { locate } from "@/lib/writing/text";
+import { splitTitle } from "@/lib/titles";
 import { Bar } from "../../bar";
+import { Head } from "../../head";
 import { ErrorCard, type ErrorView } from "../../error-card";
 import { Figure } from "../figure";
 import { DeleteButton, TeacherBandForm } from "./forms";
@@ -83,13 +85,12 @@ function Result({ attempt, feedback, band, parent }: {
   return (
     <>
       <div className="columns">
-        <section className="section">
-          <h2>Band ước lượng</h2>
-          <p className="score">{formatBand(band)}</p>
+        <section className="section sheet">
+          <h2>Nhận xét chung</h2>
           <p>{feedback.summary}</p>
           <p className="muted">AI chấm, có thể lệch so với giám khảo.</p>
         </section>
-        <section className="section">
+        <section className="section sheet">
           <h2>Ba việc nên sửa trước</h2>
           <ol className="steps">{feedback.priorities.map((item) => <li key={item}>{item}</li>)}</ol>
           <div><Link className="button" href={`/viet/bai-moi?viet-lai=${attempt.id}`}>Viết lại bài này</Link></div>
@@ -103,7 +104,7 @@ function Result({ attempt, feedback, band, parent }: {
           <h2>Bài viết</h2>
           <MarkedEssay essay={attempt.essay} quotes={errors.map((error) => error.quote)} />
         </section>
-        <section className="section">
+        <section className="section sheet">
           <h2>{errors.length ? `${errors.length} lỗi nên sửa` : "Không thấy lỗi đáng kể"}</h2>
           {errors.length > 0 && <p className="muted">Thử tự sửa trước, rồi mở từng thẻ xem đáp án. Các lỗi này đã vào Sổ lỗi.</p>}
           <div>
@@ -170,7 +171,7 @@ function Result({ attempt, feedback, band, parent }: {
         </details>
       )}
 
-      <section className="section">
+      <section className="section sheet">
         <h2>Bốn tiêu chí</h2>
         <div className="columns">
           {CRITERION_KEYS.map((key) => (
@@ -210,13 +211,10 @@ export default async function AttemptPage({ params, searchParams }: {
 
   return (
     <>
-      <div>
-        <h1>{attempt.title}</h1>
-        <p className="muted">
-          Task {attempt.task} · {dayInVietnam(attempt.created_at)} · {attempt.words} từ
-          {attempt.minutes > 0 && ` · ${attempt.minutes} phút`}
-        </p>
-      </div>
+      <Head title={splitTitle(attempt.title)[1]} back={{ href: "/viet", label: "IELTS Viết" }}
+        lead={`Task ${attempt.task}, ${dayInVietnam(attempt.created_at)}, ${attempt.words} từ${attempt.minutes > 0 ? `, ${attempt.minutes} phút` : ""}`}>
+        {attempt.band !== null && <dl className="figures"><div className="goal"><dt>band ước lượng</dt><dd className="score">{formatBand(attempt.band)}</dd></div></dl>}
+      </Head>
       {attempt.feedback && attempt.band !== null ? (
         <Result attempt={attempt} feedback={attempt.feedback} band={attempt.band} parent={parent} />
       ) : (
@@ -238,7 +236,7 @@ export default async function AttemptPage({ params, searchParams }: {
         <p className="prompt" lang="en">{attempt.prompt}</p>
         {attempt.figure && <Figure data={attempt.figure} />}
       </details>
-      <section className="section">
+      <section className="section sheet">
         <h2>Điểm giáo viên chấm</h2>
         <TeacherBandForm id={attempt.id} band={attempt.teacher_band} />
       </section>

@@ -50,7 +50,7 @@
   "level": "IELTS",
   "title": "Bài viết mẫu có điểm và nhận xét của giám khảo (PDF)",
   "url": "https://cdn.ielts.org/computer-delivered-sample-tests-academic-writing/ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf",
-  "use": "Đọc để hiểu cách chấm; dùng kiểm AI chấm lệch bao nhiêu",
+  "use": "Đọc nhận xét của giám khảo để hiểu cách chấm",
   "cost": "free",
   "check": "seen"
  },
@@ -171,7 +171,7 @@
   "level": "IELTS",
   "title": "British Council: bộ thi thử Academic",
   "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic",
-  "use": "Đề ngoài 2 tuần/lần",
+  "use": "Làm một đề mỗi hai tuần",
   "cost": "free",
   "check": "seen"
  },

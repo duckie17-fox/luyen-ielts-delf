@@ -22,14 +22,14 @@ export function Speaking({ level, tasks }: { level: string; tasks: SpeakingTask[
     <>
       <div className="columns">
         {tasks.map((task) => (
-          <section className="section" key={task.title}>
+          <section className="section sheet" key={task.title}>
             <h2 lang="fr">{task.title}</h2>
             <p className="prompt" lang="fr">{task.instruction}</p>
             <details><summary>Đề nghĩa là gì</summary><p>{task.help}</p></details>
           </section>
         ))}
       </div>
-      <section className="section narrow">
+      <section className="section stage">
         <h2>Luyện với giám khảo</h2>
         <Interview set={set} lang="fr" plans={plans} onDone={(plan, spent, recorded) => {
           minutes.current += spent;
@@ -37,7 +37,7 @@ export function Speaking({ level, tasks }: { level: string; tasks: SpeakingTask[
           if (recorded) setVersion((v) => v + 1);
         }} />
       </section>
-      <section className="section narrow">
+      <section className="section sheet">
         <h2>Bản ghi của anh</h2>
         <Recordings set={set} version={version} />
       </section>
@@ -54,7 +54,7 @@ export function Speaking({ level, tasks }: { level: string; tasks: SpeakingTask[
           <ul>{task.notes.map((note) => <li key={note}>{note}</li>)}</ul>
         </details>
       ))}
-      <section className="section narrow">
+      <section className="section sheet">
         <h2>Tự chấm cả ba phần</h2>
         <Checklist level={level} part="noi" titles={tasks.map((task) => task.title)} lists={tasks.map((task) => task.checklist)} texts={[]} minutes={() => minutes.current} />
       </section>

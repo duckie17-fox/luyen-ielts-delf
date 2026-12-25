@@ -44,7 +44,7 @@ export function Grader({ id, canGrade, autoStart, busy }: {
   if (!canGrade) {
     return (
       <p className="notice" role="status">
-        Bài đã lưu, chưa chấm được vì web chưa có khóa Claude API. Thêm khóa theo hướng dẫn trong README rồi mở lại bài này.
+        Bài đã lưu. Web đang tắt phần chấm bằng AI, khi nào bật thì mở lại bài này để chấm.
       </p>
     );
   }

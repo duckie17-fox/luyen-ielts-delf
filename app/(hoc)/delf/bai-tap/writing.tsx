@@ -25,7 +25,7 @@ function Writing({ level, tasks }: { level: string; tasks: WritingTask[] }) {
       {tasks.map((task, i) => {
         const words = countWords(text(i));
         return (
-          <section className="section" key={task.title}>
+          <section className="section sheet" key={task.title}>
             <h2 lang="fr">{task.title}</h2>
             <p className="prompt" lang="fr">{task.instruction}</p>
             <details><summary>Đề nghĩa là gì</summary><p>{task.help}</p></details>
@@ -47,7 +47,7 @@ function Writing({ level, tasks }: { level: string; tasks: WritingTask[] }) {
         );
       })}
       {done ? (
-        <section className="section narrow">
+        <section className="section sheet">
           <h2>Tự chấm</h2>
           <Checklist level={level} part="viet" titles={tasks.map((task) => task.title)} lists={tasks.map((task) => task.checklist)}
             texts={tasks.map((_, i) => text(i))} minutes={() => draft.usedMs / 60_000} onSaved={clear} />

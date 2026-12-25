@@ -18,7 +18,7 @@ export function ScoreChart({ title, points, target }: { title: string; points: P
   const ticks = Array.from({ length: 9 - low + 1 }, (_, i) => low + i).filter((t) => (9 - t) % 2 === 0 || low >= 6);
 
   return (
-    <figure className="score-chart s1">
+    <figure className="score-chart own">
       <h3>{title}</h3>
       {points.length === 0 ? <p className="muted">Chưa có điểm.</p> : (
         <>

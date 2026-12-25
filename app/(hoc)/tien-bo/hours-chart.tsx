@@ -15,7 +15,7 @@ export function HoursChart({ weeks, goal }: { weeks: { monday: string; minutes: 
   const band = (W - LEFT - RIGHT) / weeks.length;
   const shown = weeks[active];
   return (
-    <figure className="s1">
+    <figure className="hours own">
       <p className="readout"><strong>{formatMinutes(shown.minutes)}</strong> <span className="muted">tuần từ {formatDate(shown.monday)}</span></p>
       <div className="scroll">
         <svg viewBox={`0 0 ${W} ${H}`} role="group" aria-label="Giờ học từng tuần" onPointerLeave={() => setActive(weeks.length - 1)}>
@@ -31,7 +31,7 @@ export function HoursChart({ weeks, goal }: { weeks: { monday: string; minutes: 
               <g key={week.monday} tabIndex={0} role="img" onPointerEnter={() => setActive(i)} onFocus={() => setActive(i)}
                 aria-label={`Tuần từ ${formatDate(week.monday)}: ${formatMinutes(week.minutes)}`}>
                 <rect x={LEFT + band * i} y={TOP} width={band} height={H - TOP} fill="transparent" />
-                {h > 0 && <path className="s1" d={`M${left},${y(0)}v${-(h - r)}q0,${-r} ${r},${-r}h${24 - 2 * r}q${r},0 ${r},${r}v${h - r}z`} />}
+                {h > 0 && <path className="own" d={`M${left},${y(0)}v${-(h - r)}q0,${-r} ${r},${-r}h${24 - 2 * r}q${r},0 ${r},${r}v${h - r}z`} />}
                 <text x={LEFT + band * (i + 0.5)} y={H - 8} textAnchor="middle">{formatDate(week.monday).slice(0, 5)}</text>
               </g>
             );

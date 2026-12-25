@@ -18,11 +18,11 @@ export function clipOf({ lines, pieces }: Part, evidence: string | null) {
   return null;
 }
 
-export function Transcript({ part, numbers, answers, lang, heading }: {
-  part: Part; numbers: number[]; answers: AnswerKey; lang: string; heading: React.ReactNode;
+export function Transcript({ part, numbers, answers, right, lang, heading }: {
+  part: Part; numbers: number[]; answers: AnswerKey; right: Set<number>; lang: string; heading: React.ReactNode;
 }) {
   return (
-    <article className="passage">
+    <article className="passage" tabIndex={0} aria-label="Lời thoại">
       {heading}
         {part.lines.map((line, index) => {
           if (!("text" in line) || line.who === "narrator") return null;
@@ -34,7 +34,7 @@ export function Transcript({ part, numbers, answers, lang, heading }: {
               <p lang={lang}>
                 <b>{line.who}: </b>
                 {markEvidence(line.text, numbers, answers).map((piece, i) => piece.numbers.length === 0 ? piece.text : (
-                  <mark key={i}>
+                  <mark key={i} className={piece.numbers.every((n) => right.has(n)) ? "ok" : undefined}>
                     {piece.first.map((n) => <a key={n} id={`dan-chung-${n}`} href={`#cau-${n}`} aria-label={`Câu ${n}`}>{n}</a>)}
                     {piece.text}
                   </mark>

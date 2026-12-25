@@ -10,8 +10,8 @@ export function KindBars({ attempts, title }: { attempts: Attempt[]; title: stri
   const kinds = accuracyByKind(attempts.slice(0, RECENT).flatMap((attempt) => attempt.marks));
   if (kinds.length === 0) return null;
   return (
-    <section className="section">
-      <h2>{title}, {Math.min(RECENT, attempts.length)} lượt gần nhất</h2>
+    <section className="section sheet">
+      <h2>{title}</h2>
       <dl className="bars">
         {kinds.map(({ kind, correct, total }) => (
           <div key={kind}>
@@ -23,6 +23,7 @@ export function KindBars({ attempts, title }: { attempts: Attempt[]; title: stri
           </div>
         ))}
       </dl>
+      <p className="muted">Tính trên {Math.min(RECENT, attempts.length)} lượt gần nhất.</p>
     </section>
   );
 }

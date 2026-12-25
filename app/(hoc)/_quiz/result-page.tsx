@@ -6,17 +6,20 @@ import { ATTEMPT, droppedItem, readDropped, scoreAttempt, type AttemptRow } from
 import { markEvidence } from "@/lib/quiz/grade";
 import { answerKey, audioOf, scriptOf } from "@/lib/quiz/keys";
 import { answerText, questionText, rangeOf } from "@/lib/quiz/review";
+import { Head } from "../head";
 import { attemptTitle, partName, pickParts, quizUrl, type Quiz } from "@/lib/quiz/tests";
 import { KIND_NAMES, numbersOf, partNumbers } from "@/lib/quiz/types";
 import { DeleteQuiz } from "./delete-quiz";
 import { DropButton } from "./drop-button";
 import { MapFigure } from "./figure";
+import { MissedOnly } from "./missed-only";
+import { SECTION_NAMES } from "./names";
 import { ListenArea } from "./listen-area";
 import { PassageHeading } from "./passage";
 import { clipOf, Transcript } from "./transcript";
 
 function Frame({ src, children }: { src: string | null; children: React.ReactNode }) {
-  const columns = <section className="workspace">{children}</section>;
+  const columns = <section className="workspace review">{children}</section>;
   return src ? <ListenArea src={src}>{columns}</ListenArea> : columns;
 }
 
@@ -40,35 +43,41 @@ export async function ResultPage({ section, params }: { section: Quiz["section"]
 
   return (
     <>
-      <div>
-        <h1>{attemptTitle(test, attempt.part)}</h1>
-        <p className="muted">{dayInVietnam(attempt.created_at)} · {attempt.minutes} phút</p>
-      </div>
-      <div className="columns">
-        <section className="section">
-          <h2>Số câu đúng</h2>
-          <p className="score">{correct}/{marks.length}</p>
-          <p className="muted">
-            {band !== null ? `Band ước lượng ${formatBand(band)}. Mốc quy đổi thật thay đổi theo từng đề.`
-              : points !== null ? `Khoảng ${formatBand(points)}/25 điểm phần này. Cả kỳ thi cần 50/100 và không phần nào dưới 5.`
-              : test.section === "delf" ? "Chỉ quy ra điểm khi làm cả đề." : "Chỉ quy ra band khi làm cả đề."}
-            {removed > 0 && ` Đã bỏ ${removed} câu khỏi điểm.`}
-          </p>
-        </section>
-        <section className="section">
-          <h2>{missed.length > 0 ? "Câu cần xem lại" : "Đúng hết"}</h2>
-          {missed.length > 0 && (
-            <>
-              <p className="number-links">{missed.map(({ n }) => <a key={n} href={`#cau-${n}`}>{n}</a>)}</p>
-              <p className="muted">
-                {audio ? "Nghe lại chỗ được tô và thử trả lời lại, rồi mới mở đáp án."
-                  : "Đọc lại chỗ được tô trong bài và thử trả lời lại, rồi mới mở đáp án."}
-              </p>
-            </>
-          )}
+      <Head
+        title={attemptTitle(test, attempt.part)} back={{ href: test.level ? `/${section}?cap=${test.level}` : `/${section}`, label: SECTION_NAMES[section] }}
+        lead={<>
+          {dayInVietnam(attempt.created_at)}, {attempt.minutes} phút.{" "}
+          {band !== null ? "Band ước lượng, mốc quy đổi thật thay đổi theo từng đề."
+            : points !== null ? "Điểm ước lượng. Cả kỳ thi cần 50/100 và không phần nào dưới 5."
+            : test.section === "delf" ? "Chỉ quy ra điểm khi làm cả đề." : "Chỉ quy ra band khi làm cả đề."}
+          {removed > 0 && ` Đã bỏ ${removed} câu khỏi điểm.`}
+        </>}
+      >
+        <dl className="figures">
+          <div><dt>câu đúng</dt><dd className="score">{correct}/{marks.length}</dd></div>
+          {band !== null && <div className="goal"><dt>band</dt><dd className="score">{formatBand(band)}</dd></div>}
+          {points !== null && <div className="goal"><dt>điểm trên 25</dt><dd className="score">{formatBand(points)}</dd></div>}
+        </dl>
+      </Head>
+
+      <section className="section">
+        <div className="sheet-head">
+          <h2>{missed.length > 0 ? `${missed.length} câu cần xem lại` : "Đúng hết"}</h2>
           <Link className="button quiet" href={quizUrl(test, attempt.part, test.audio)}>{audio ? "Nghe lại, có tua" : "Làm lại"}</Link>
-        </section>
-      </div>
+        </div>
+        <p className="answer-strip number-links">
+          {marks.map(({ n, correct: ok }) => <a key={n} href={`#cau-${n}`} className={ok ? undefined : "miss"} aria-label={`Câu ${n}, ${ok ? "đúng" : "sai"}`}>{n}</a>)}
+        </p>
+        {missed.length > 0 && (
+          <>
+            <p className="muted">
+              {audio ? "Nghe lại chỗ được tô và thử trả lời lại, rồi mới mở đáp án."
+                : "Đọc lại chỗ được tô trong bài và thử trả lời lại, rồi mới mở đáp án."}
+            </p>
+            <MissedOnly right={correct} />
+          </>
+        )}
+      </section>
 
       {parts.map((part, i) => {
         const index = attempt.part === null ? i : attempt.part - 1;
@@ -78,15 +87,15 @@ export async function ResultPage({ section, params }: { section: Quiz["section"]
         return (
           <Frame key={part.title} src={sound ? src : null}>
             {sound ? (
-              <Transcript part={sound} numbers={partNumbers(part)} answers={key} lang={lang} heading={heading} />
+              <Transcript part={sound} numbers={partNumbers(part)} answers={key} right={new Set(marks.filter((mark) => mark.correct).map((mark) => mark.n))} lang={lang} heading={heading} />
             ) : (
-              <article className="passage">
+              <article className="passage" tabIndex={0} aria-label={`Bài đọc ${part.title}`}>
                 {heading}
                 {part.paragraphs.map(({ label, text }) => (
                   <p key={text} lang={lang}>
                     {label && <b>{label} </b>}
                     {markEvidence(text, partNumbers(part), key).map((piece, j) => piece.numbers.length === 0 ? piece.text : (
-                      <mark key={j}>
+                      <mark key={j} className={piece.numbers.every((n) => byNumber.get(n)?.correct) ? "ok" : undefined}>
                         {piece.first.map((n) => <a key={n} id={`dan-chung-${n}`} href={`#cau-${n}`} aria-label={`Câu ${n}`}>{n}</a>)}
                         {piece.text}
                       </mark>
@@ -104,7 +113,7 @@ export async function ResultPage({ section, params }: { section: Quiz["section"]
                     const mark = byNumber.get(n);
                     const clip = sound && clipOf(sound, key[n].evidence);
                     return (
-                      <details className="card" key={n} id={`cau-${n}`}>
+                      <details className={mark?.correct ? "card ok" : "card"} key={n} id={`cau-${n}`}>
                         <summary>
                           <b>{n}.</b> <span lang={lang}>{questionText(group, n)}</span>
                           {mark ? (

@@ -8,6 +8,7 @@ import { locate, sameAnswer } from "@/lib/writing/text";
 import { AccentInput } from "../accent-input";
 import { ErrorExplanation, errorName, type ErrorView } from "../error-card";
 import { ExerciseForm } from "../exercise-form";
+import { Steps } from "../steps";
 import { rateError } from "./actions";
 
 export type DueError = ErrorView & { id: number; box: number; sentence: string; lang: string; exercise: Exercise | null };
@@ -41,7 +42,7 @@ export function Review({ due }: { due: DueError[] }) {
   const place = locate(card.sentence, card.quote);
   return (
     <div className="section">
-      <p className="muted">Câu {index + 1}/{queue.length} · {errorName(card.category)}</p>
+      <Steps at={index} of={queue.length} note={errorName(card.category)} />
       {exercise ? (
         <ExerciseForm key={card.id} exercise={exercise} lang={card.lang} locked={result !== null}
           onAnswer={(given) => void rate(isRight(exercise, given))} />
@@ -63,8 +64,8 @@ export function Review({ due }: { due: DueError[] }) {
       <div role="status" className="section">
         {result !== null && (
           <>
-            <p className={result === "wrong" ? "error" : undefined}>
-              {result === "right" ? "Đúng: " : "Đáp án: "}<strong lang={card.lang}>{(exercise ? exercise.answer[0] : card.fix) || "(bỏ đi)"}</strong>
+            <p className={result === "wrong" ? "answer off error" : "answer"}>
+              <span>{result === "right" ? "Đúng: " : "Đáp án: "}<strong lang={card.lang}>{(exercise ? exercise.answer[0] : card.fix) || "(bỏ đi)"}</strong></span>
             </p>
             <ErrorExplanation detail={exercise ? { why: exercise.why } : card.detail} category={card.category} />
             <div className="toolbar">

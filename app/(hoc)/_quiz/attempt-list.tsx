@@ -5,7 +5,7 @@ import { attemptTitle, resultUrl } from "@/lib/quiz/tests";
 
 export function AttemptList({ attempts, empty }: { attempts: Attempt[]; empty: string }) {
   return (
-    <section className="section">
+    <section className="section sheet">
       <h2>Bài đã làm</h2>
       {attempts.length === 0 ? <p className="muted">{empty}</p> : (
         <ul className="rows">
@@ -17,7 +17,7 @@ export function AttemptList({ attempts, empty }: { attempts: Attempt[]; empty: s
               </div>
               <strong className="amount">
                 {attempt.correct}/{attempt.marks.length}
-                {attempt.band !== null && ` · band ${formatBand(attempt.band)}`}
+                {attempt.band !== null && <> <span className="muted">band {formatBand(attempt.band)}</span></>}
                 {attempt.points !== null && ` · ${formatBand(attempt.points)}/25`}
               </strong>
             </li>

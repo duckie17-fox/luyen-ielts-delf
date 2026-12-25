@@ -5,6 +5,7 @@ import { requireSession } from "@/lib/auth";
 import { LESSONS, lessonItem } from "@/lib/lesson-list";
 import { findLesson, lessonHtml } from "@/lib/lessons";
 import { readMarks } from "@/lib/marks";
+import { Head } from "../../head";
 import { DoneButton } from "../../marks";
 import { SayArea } from "../../say-area";
 
@@ -25,10 +26,8 @@ export default async function LessonPage({ params }: Params) {
 
   return (
     <>
-      <div>
-        <p>{lesson.lang === "fr" ? <Link href="/delf">Tiếng Pháp</Link> : <Link href="/bai-hoc">Bài giảng IELTS</Link>}</p>
-        <h1>{lesson.title}</h1>
-      </div>
+      <Head title={lesson.title} lead={`Khoảng ${lesson.minutes} phút`}
+        back={lesson.lang === "fr" ? { href: "/delf", label: "Lộ trình DELF" } : { href: "/bai-hoc", label: "Bài giảng IELTS" }} />
       <SayArea html={html} />
       <div className="toolbar">
         <DoneButton item={item} title={lesson.title} done={marks.get(item)?.done ?? false} />

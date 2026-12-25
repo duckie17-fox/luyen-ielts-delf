@@ -3,6 +3,7 @@ import { requireSession } from "@/lib/auth";
 import { getBudgetStatus } from "@/lib/budget";
 import { dayInVietnam } from "@/lib/dates";
 import { Bar } from "../bar";
+import { Head } from "../head";
 import { SettingsForm } from "./settings-form";
 
 export const metadata: Metadata = { title: "Cài đặt" };
@@ -20,9 +21,9 @@ export default async function SettingsPage() {
 
   return (
     <>
-      <h1>Cài đặt</h1>
+      <Head title="Cài đặt" lead={`Đang đăng nhập bằng ${email}`} />
       <div className="columns">
-        <section className="section">
+        <section className="section sheet">
           <h2>Mục tiêu học</h2>
           <SettingsForm
             examDate={settings.data?.exam_date ?? ""}
@@ -30,7 +31,7 @@ export default async function SettingsPage() {
             hours={Number(settings.data?.hours_per_week ?? 8.5)}
           />
         </section>
-        <section className="section">
+        <section className="section sheet">
           <h2>Chi phí AI tháng này</h2>
           <p className="big">{usd(budget.spent)} / {usd(budget.cap)}</p>
           <Bar
@@ -45,7 +46,7 @@ export default async function SettingsPage() {
                 : `Web tự khóa phần AI khi tới ${usd(budget.cap)}.`}
           </p>
         </section>
-        <section className="section">
+        <section className="section sheet">
           <h2>Dữ liệu của anh</h2>
           <p className="muted">Một file JSON có toàn bộ bài viết, sổ lỗi, kết quả luyện tập, giờ học, cài đặt và chi phí. Ghi âm phần Nói không có trong đó vì chỉ nằm trên máy của anh. Nên tải mỗi tuần một lần.
             {settings.data?.exported_at ? ` Lần gần nhất: ${dayInVietnam(settings.data.exported_at)}.` : " Anh chưa tải lần nào."}
@@ -55,7 +56,6 @@ export default async function SettingsPage() {
           </div>
         </section>
       </div>
-      <p className="muted">Đang đăng nhập bằng {email}</p>
     </>
   );
 }

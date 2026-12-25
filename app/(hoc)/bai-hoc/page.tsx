@@ -3,6 +3,7 @@ import Link from "next/link";
 import { requireSession } from "@/lib/auth";
 import { LESSONS, lessonItem } from "@/lib/lesson-list";
 import { readMarks } from "@/lib/marks";
+import { Head } from "../head";
 
 export const metadata: Metadata = { title: "Bài giảng IELTS" };
 
@@ -19,19 +20,16 @@ export default async function LessonsPage() {
   const done = lessons.filter((lesson) => marks.get(lessonItem(lesson.slug))?.done).length;
   return (
     <>
-      <div>
-        <h1>Bài giảng IELTS</h1>
-        <p className="muted">Đã học {done}/{lessons.length} bài. Bài tiếng Pháp nằm ở mục <Link href="/delf">Tiếng Pháp</Link>.</p>
-      </div>
+      <Head title="Bài giảng IELTS" lead={<>Đã học {done}/{lessons.length} bài. Bài tiếng Pháp nằm ở <Link href="/delf">Lộ trình DELF</Link>.</>} />
       <div className="columns">
         {GROUPS.map(({ title, slugs }) => (
-          <section className="section" key={title}>
+          <section className="section sheet" key={title}>
             <h2>{title}</h2>
             <ul className="rows">
               {lessons.filter((lesson) => slugs.test(lesson.slug)).map((lesson) => (
                 <li key={lesson.slug}>
                   <Link href={`/bai-hoc/${lesson.slug}`}>{lesson.title}</Link>
-                  <span className="muted">{marks.get(lessonItem(lesson.slug))?.done ? "✓ đã học" : `${lesson.minutes} phút`}</span>
+                  <span className={marks.get(lessonItem(lesson.slug))?.done ? "state done" : "state"}>{marks.get(lessonItem(lesson.slug))?.done ? "✓ đã học" : `${lesson.minutes} phút`}</span>
                 </li>
               ))}
             </ul>

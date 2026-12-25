@@ -1,6 +1,7 @@
 "use client";
 
-import { useRouter } from "next/navigation";
+import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
 import { useActionState, useState } from "react";
 import { flushSync } from "react-dom";
 import { numbersOf, partNumbers, type Answers, type Part } from "@/lib/quiz/types";
@@ -11,6 +12,7 @@ import { ExamPlayer, PracticePlayer, type Track } from "./player";
 import { Questions } from "./questions";
 
 export type RunnerProps = {
+  title: string;
   testId: string; part: number | null; parts: Part[]; limit: number; lang: "en" | "fr"; partName: string;
   /** Có khi là đề nghe, mỗi phần một file. */
   tracks?: Track[];
@@ -19,8 +21,9 @@ export type RunnerProps = {
 
 const CHECK_MINUTES = 2; // thi máy có 2 phút soát sau khi hết băng
 
-export function Runner({ testId, part, parts, limit, lang, partName, tracks, practice }: RunnerProps) {
+export function Runner({ title, testId, part, parts, limit, lang, partName, tracks, practice }: RunnerProps) {
   const router = useRouter();
+  const home = `/${usePathname().split("/")[1]}`;
   const exam = tracks !== undefined && !practice;
   const { draft, change, saved, running, setRunning, clear } = useDraft<{
     usedMs: number; answers: Answers; track: number; at: number; endedMs: number | null;
@@ -32,6 +35,7 @@ export function Runner({ testId, part, parts, limit, lang, partName, tracks, pra
   // Trình duyệt chỉ cho phát tiếng sau một lần bấm, nên đề nghe luôn hỏi lại trước khi nghe tiếp.
   const [started, setStarted] = useState(resuming && !tracks);
   const [open, setOpen] = useState(draft.track);
+  const [view, setView] = useState<"passage" | "questions">("passage"); // chỉ có tác dụng trên màn hình hẹp
 
   const numbers = parts.map(partNumbers);
   const all = numbers.flat();
@@ -53,15 +57,21 @@ export function Runner({ testId, part, parts, limit, lang, partName, tracks, pra
 
   if (!started) {
     return (
-      <div className="notice">
-        <p>
-          {all.length} câu, {tracks ? "khoảng " : ""}{limit} phút.{" "}
-          {exam ? "Băng phát một lần, không dừng và không tua được, giống thi thật. Đeo tai nghe và thử âm lượng trước."
-            : tracks ? "Nghe lại, tua và đổi tốc độ thoải mái."
-            : "Đồng hồ chạy khi anh bấm bắt đầu."}{" "}
-          Câu trả lời tự lưu trong trình duyệt này.
-        </p>
-        <p>Câu nào cũng nên có đáp án, vì trả lời sai không bị trừ điểm.</p>
+      <div className="cover">
+        <dl className="figures">
+          <div><dt>câu</dt><dd>{all.length}</dd></div>
+          <div><dt>{tracks ? "phút, khoảng" : "phút"}</dt><dd>{limit}</dd></div>
+          {parts.length > 1 && <div><dt>{partName.toLowerCase()}</dt><dd>{parts.length}</dd></div>}
+        </dl>
+        <ul>
+          <li>
+            {exam ? "Băng phát một lần, không dừng và không tua được, giống thi thật. Đeo tai nghe và thử âm lượng trước."
+              : tracks ? "Nghe lại, tua và đổi tốc độ thoải mái."
+              : "Đồng hồ chạy khi anh bấm bắt đầu."}
+          </li>
+          <li>Câu nào cũng nên có đáp án, vì trả lời sai không bị trừ điểm.</li>
+          <li>Câu trả lời tự lưu trong trình duyệt này. Rời ra rồi mở lại vẫn làm tiếp được.</li>
+        </ul>
         <button className="button" onClick={() => { setStarted(true); setRunning(true); }}>
           {resuming ? "Làm tiếp từ chỗ dở" : "Bắt đầu làm bài"}
         </button>
@@ -70,7 +80,10 @@ export function Runner({ testId, part, parts, limit, lang, partName, tracks, pra
   }
 
   const go = (index: number, n?: number) => {
-    flushSync(() => setOpen(index));
+    flushSync(() => {
+      setOpen(index);
+      if (n !== undefined) setView("questions");
+    });
     const target = n === undefined ? null : document.getElementById(`cau-${n}`);
     target?.focus({ preventScroll: true });
     target?.scrollIntoView({ block: "center" });
@@ -83,6 +96,8 @@ export function Runner({ testId, part, parts, limit, lang, partName, tracks, pra
   return (
     <form action={submit} className="exam">
       <div className="exam-bar">
+        <Link className="quit" href={home}>← Rời bài</Link>
+        <span className="exam-title">{title}</span>
         {(!tracks || draft.endedMs !== null) && (
           <span className={left.late ? "amount error" : "amount"} role="timer">{left.text}</span>
         )}
@@ -106,13 +121,19 @@ export function Runner({ testId, part, parts, limit, lang, partName, tracks, pra
         <span className="muted">Còn {blank} câu trống</span>
         <button className="button" disabled={pending || state.url !== undefined}>{pending ? "Đang nộp…" : "Nộp bài"}</button>
       </div>
+      {!tracks && (
+        <div className="exam-tabs" role="group" aria-label="Đang xem">
+          <button type="button" aria-pressed={view === "passage"} onClick={() => setView("passage")}>Bài đọc</button>
+          <button type="button" aria-pressed={view === "questions"} onClick={() => setView("questions")}>Câu hỏi</button>
+        </div>
+      )}
       {(state.error || !saved) && (
         <p role="alert" className="error">
           {state.error ?? "Trình duyệt không lưu được bài làm. Đừng đóng trang này trước khi nộp."}
         </p>
       )}
       {parts.map((item, i) => (
-        <div className={tracks ? "exam-panes solo" : "exam-panes"} key={item.title} hidden={i !== open}>
+        <div className={tracks ? "exam-panes solo" : "exam-panes"} data-view={tracks ? undefined : view} key={item.title} hidden={i !== open}>
           {!tracks && (
             <article className="pane passage" tabIndex={0} aria-label={`Bài đọc ${item.title}`}>
               <PassageHeading part={item} label={label(i)} lang={lang} />

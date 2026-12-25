@@ -3,12 +3,17 @@ import Link from "next/link";
 import { requireSession } from "@/lib/auth";
 import { nextTopic, topicStatus, type ResultRow, type TopicStatus } from "@/lib/grammar/progress";
 import { PLACEMENTS, type Lang } from "@/lib/grammar/topics";
-import { LANGS } from "@/lib/resources";
+import { Head } from "../head";
+import { LangSwitch } from "../lang-switch";
 
 export const metadata: Metadata = { title: "Ngữ pháp" };
 
-const label = ({ state, best, total }: TopicStatus) =>
-  best !== null ? `${state === "passed" ? "✓ " : ""}${best}/${total}` : { weak: "nên học", known: "đã nắm", new: "chưa làm", passed: "" }[state];
+/** Chưa làm thì để trống, đỡ lặp một dòng chữ mười mấy lần. */
+function State({ topic: { state, best, total } }: { topic: TopicStatus }) {
+  if (best !== null) return <span className={state === "passed" ? "state done" : "state next"}>{state === "passed" && "✓ "}{best}/{total}</span>;
+  if (state === "weak") return <span className="state next">nên học</span>;
+  return state === "known" ? <span className="state">đã nắm</span> : null;
+}
 
 export default async function GrammarPage({ searchParams }: { searchParams: Promise<{ tieng?: string }> }) {
   const { supabase } = await requireSession();
@@ -19,41 +24,46 @@ export default async function GrammarPage({ searchParams }: { searchParams: Prom
   if (error) throw new Error(`GrammarPage: ${error.message}`);
   const status = topicStatus(data, lang);
   const next = nextTopic(status, lang);
+  const passed = [...status.values()].filter(({ state }) => state === "passed").length;
 
   return (
     <>
-      <h1>Ngữ pháp</h1>
-      <div className="filters">
-        <nav aria-label="Ngôn ngữ">
-          {Object.entries(LANGS).map(([key, name]) => (
-            <Link key={key} href={`/ngu-phap?tieng=${key}`} aria-current={key === lang ? "true" : undefined}>{name}</Link>
-          ))}
-        </nav>
-      </div>
-      {next && <div className="notice"><Link href={`/ngu-phap/${next.id}`}>Học tiếp: {next.title}</Link></div>}
-      <div className="columns">
+      <Head title="Ngữ pháp" lead={`Đã đạt ${passed}/${status.size} chủ điểm. Câu làm sai tự vào Sổ lỗi và quay lại theo lịch ôn.`}>
+        <LangSwitch lang={lang} href="/ngu-phap" />
+      </Head>
+      {next && (
+        <section className="section sheet next">
+          <div className="sheet-head">
+            <div>
+              <p className="muted">{status.get(next.id)!.best !== null ? `Lần trước ${status.get(next.id)!.best}/${status.get(next.id)!.total} câu, cần 9 câu để đạt` : "Học tiếp, khoảng 15 phút"}</p>
+              <h2>{next.title}</h2>
+            </div>
+            <Link className="button" href={`/ngu-phap/${next.id}`}>Vào học</Link>
+          </div>
+        </section>
+      )}
         {PLACEMENTS.filter(({ id }) => id.startsWith(lang)).map((placement) => {
           const taken = data.find((row) => row.kind === "placement" && row.item_id === placement.id);
           return (
-            <section className="section" key={placement.id}>
-              <h2>{lang === "en" ? "Cho IELTS Writing và Speaking" : placement.title}</h2>
-              <ul className="rows">
-                <li>
-                  <Link href={`/ngu-phap/kiem-tra?bai=${placement.id}`}>Kiểm tra xếp mức</Link>
-                  <span className="muted">{taken ? `${taken.correct}/${taken.total}` : `${placement.topics.length * 2} câu, 15 phút`}</span>
-                </li>
+            <section className="section sheet" key={placement.id}>
+              <div className="sheet-head">
+                <div>
+                  <h2>{lang === "en" ? "Cho bài Viết và Nói" : placement.title}</h2>
+                  <p className="muted">{taken ? `Kiểm tra xếp mức: ${taken.correct}/${taken.total} câu đúng.` : `Chưa biết bắt đầu từ đâu thì làm ${placement.topics.length * 2} câu xếp mức, 15 phút.`}</p>
+                </div>
+                <Link className="button quiet" href={`/ngu-phap/kiem-tra?bai=${placement.id}`}>{taken ? "Kiểm tra lại" : "Kiểm tra xếp mức"}</Link>
+              </div>
+              <ul className="rows two">
                 {placement.topics.map((topic) => (
                   <li key={topic.id}>
                     <Link href={`/ngu-phap/${topic.id}`} aria-current={topic === next ? "true" : undefined}>{topic.title}</Link>
-                    <span className="muted">{label(status.get(topic.id)!)}</span>
+                    <State topic={status.get(topic.id)!} />
                   </li>
                 ))}
               </ul>
             </section>
           );
         })}
-      </div>
-      <p className="muted">Đạt từ 9/12 câu là có dấu ✓. Câu sai tự vào Sổ lỗi và quay lại theo lịch ôn.</p>
     </>
   );
 }

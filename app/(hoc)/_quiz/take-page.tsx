@@ -1,7 +1,9 @@
 import { notFound } from "next/navigation";
 import { requireSession } from "@/lib/auth";
 import { audioOf } from "@/lib/quiz/keys";
+import { SECTION_NAMES } from "./names";
 import { attemptTitle, findQuiz, partName, pickParts, readPart, type Quiz } from "@/lib/quiz/tests";
+import { Head } from "../head";
 import { RunnerLoader } from "./runner-loader";
 
 type Query = Promise<Record<string, string | string[] | undefined>>;
@@ -20,9 +22,9 @@ export async function TakePage({ section, searchParams }: { section: Quiz["secti
     : undefined;
   return (
     <>
-      <h1>{attemptTitle(test, part)}</h1>
+      <Head title={attemptTitle(test, part)} back={{ href: `/${test.section}`, label: SECTION_NAMES[test.section] }} />
       <RunnerLoader
-        key={`${test.id}-${part}-${practice}`} testId={test.id} part={part} parts={pickParts(test, part)} lang={test.lang}
+        key={`${test.id}-${part}-${practice}`} title={attemptTitle(test, part)} testId={test.id} part={part} parts={pickParts(test, part)} lang={test.lang}
         partName={partName(test)} practice={practice} tracks={tracks}
         limit={tracks ? Math.round(tracks.reduce((sum, track) => sum + track.seconds, 0) / 60) + 2
           : part === null ? test.minutes.full : test.minutes.part}

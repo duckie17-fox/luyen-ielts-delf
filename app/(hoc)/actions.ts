@@ -37,7 +37,7 @@ export async function logStudy(_previous: FormState, form: FormData): Promise<Fo
     console.error("logStudy", error.message);
     return { error: SAVE_FAILED };
   }
-  revalidatePath("/");
+  revalidatePath("/", "layout");
   return { saved: `Đã ghi ${minutes} phút.` };
 }
 
@@ -47,7 +47,7 @@ export async function deleteStudy(form: FormData) {
   if (!Number.isSafeInteger(id)) return;
   const { error } = await supabase.from("study_log").delete().eq("id", id);
   if (error) throw new Error(`deleteStudy: ${error.message}`);
-  revalidatePath("/");
+  revalidatePath("/", "layout");
 }
 
 export async function saveSettings(_previous: FormState, form: FormData): Promise<FormState> {

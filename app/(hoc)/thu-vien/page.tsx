@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { requireSession } from "@/lib/auth";
 import { readMarks } from "@/lib/marks";
-import { LANGS, RESOURCES } from "@/lib/resources";
+import { RESOURCES } from "@/lib/resources";
+import { Head } from "../head";
+import { LangSwitch } from "../lang-switch";
 import { DoneButton, NoteForm } from "../marks";
 
 export const metadata: Metadata = { title: "Thư viện" };
@@ -29,13 +31,10 @@ export default async function LibraryPage({ searchParams }: {
 
   return (
     <>
-      <h1>Thư viện nguồn học</h1>
+      <Head title="Thư viện" lead={`${inLang.length} nguồn bên ngoài, đã dùng ${inLang.filter((resource) => marks.get(resource.id)?.done).length}. Lọc theo kỹ năng đang cần.`}>
+        <LangSwitch lang={lang} href="/thu-vien" />
+      </Head>
       <div className="filters">
-        <nav aria-label="Ngôn ngữ">
-          {Object.entries(LANGS).map(([key, name]) => (
-            <Link key={key} href={href(key, null)} aria-current={key === lang ? "true" : undefined}>{name}</Link>
-          ))}
-        </nav>
         <nav aria-label="Kỹ năng">
           <Link href={href(lang, null)} aria-current={skill === null ? "true" : undefined}>Tất cả</Link>
           {skills.map((name) => (
@@ -44,6 +43,7 @@ export default async function LibraryPage({ searchParams }: {
         </nav>
       </div>
       {shown.length === 0 ? <p className="muted">Chưa có nguồn nào cho kỹ năng này.</p> : (
+        <section className="sheet">
         <ul className="rows library">
           {shown.map((resource) => {
             const mark = marks.get(resource.id);
@@ -51,19 +51,19 @@ export default async function LibraryPage({ searchParams }: {
               <li key={resource.id}>
                 <div>
                   <a href={resource.url} target="_blank" rel="noreferrer">{resource.title}</a>
-                  <p>{resource.use}</p>
                   <p className="muted">
-                    {resource.skill.map((name) => SKILL_NAMES[name]).join(", ")}
-                    {` · ${resource.level === "all" ? "mọi trình độ" : resource.level}`}
-                    {resource.cost !== "free" && " · miễn phí một phần"}
+                    {resource.use}. {resource.skill.map((name) => SKILL_NAMES[name]).join(", ")}
+                    {`, ${resource.level === "all" ? "mọi trình độ" : resource.level}`}
+                    {resource.cost !== "free" && ", miễn phí một phần"}
                   </p>
                   <NoteForm item={resource.id} title={resource.title} note={mark?.note ?? ""} />
                 </div>
-                <DoneButton item={resource.id} title={resource.title} done={mark?.done ?? false} />
+                <DoneButton item={resource.id} title={resource.title} done={mark?.done ?? false} label="Đã học" />
               </li>
             );
           })}
         </ul>
+        </section>
       )}
     </>
   );

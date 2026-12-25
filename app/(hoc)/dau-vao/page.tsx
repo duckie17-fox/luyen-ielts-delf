@@ -5,6 +5,7 @@ import { formatBand } from "@/lib/dates";
 import { IELTS_KEYS, IELTS_SKILLS } from "@/lib/progress";
 import { readProgress } from "@/lib/progress-data";
 import { findQuiz, quizUrl, resultUrl } from "@/lib/quiz/tests";
+import { Head } from "../head";
 import { SelfForm } from "./self-form";
 
 export const metadata: Metadata = { title: "Test đầu vào" };
@@ -42,10 +43,9 @@ export default async function PlacementTestPage() {
 
   return (
     <>
-      <div>
-        <h1>Test đầu vào</h1>
-        <p className="muted">Khoảng 60 phút, chia nhiều buổi cũng được. Dùng để xếp thứ tự kỹ năng, không thay cho đề thi thật.</p>
-      </div>
+      <Head title="Test đầu vào" lead="Khoảng 60 phút, chia nhiều buổi cũng được. Dùng để xếp thứ tự kỹ năng, không thay cho đề thi thật.">
+        <dl className="figures"><div><dt>phần đã xong</dt><dd>{known.length}/4</dd></div></dl>
+      </Head>
       {known.length === 4 && (
         <div className="notice">
           <p>
@@ -59,7 +59,7 @@ export default async function PlacementTestPage() {
         {(["l0", "r0"] as const).map((id, i) => {
           const { test, attempt } = step(id);
           return (
-            <section className="section" key={id}>
+            <section className="section sheet" key={id}>
               <h2>{i + 1}. {test.audio ? "Nghe" : "Đọc"}, {test.minutes.full} phút</h2>
               {attempt ? (
                 <p>
@@ -73,13 +73,13 @@ export default async function PlacementTestPage() {
             </section>
           );
         })}
-        <section className="section">
+        <section className="section sheet">
           <h2>3. Viết, tự chấm</h2>
           <p>Nếu có thời gian, viết 15 phút về đề này trước khi chọn: <span lang="en">Some people prefer to work from home, others prefer the office. Which do you prefer, and why?</span></p>
           {latest.writing !== null && <p className="muted">Đang ghi: band {formatBand(latest.writing)}. Chọn lại nếu muốn đổi.</p>}
           <SelfForm skill="writing" levels={WRITING} />
         </section>
-        <section className="section">
+        <section className="section sheet">
           <h2>4. Nói, tự chấm</h2>
           <p>Nói thử 2 phút trước khi chọn: <span lang="en">Describe a skill you would like to learn.</span></p>
           {latest.speaking !== null && <p className="muted">Đang ghi: band {formatBand(latest.speaking)}. Chọn lại nếu muốn đổi.</p>}

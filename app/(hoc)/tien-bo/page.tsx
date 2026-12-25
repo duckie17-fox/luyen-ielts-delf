@@ -3,11 +3,13 @@ import Link from "next/link";
 import { requireSession } from "@/lib/auth";
 import { addDays, formatBand, formatDate, mondayOf, todayInVietnam } from "@/lib/dates";
 import { topicStatus, type ResultRow } from "@/lib/grammar/progress";
-import { byDate, EXAMS, IELTS_KEYS, IELTS_SKILLS, SOURCES, weeklyMinutes } from "@/lib/progress";
+import { byDate, currentBand, EXAMS, IELTS_KEYS, IELTS_SKILLS, SOURCES, TARGET, weeklyMinutes } from "@/lib/progress";
 import { readProgress } from "@/lib/progress-data";
 import { DECKS } from "@/lib/vocab/deck";
 import { KindBars } from "../_quiz/kind-bars";
+import { BandRuler, SKILL_PAGES } from "../band-ruler";
 import { Bar } from "../bar";
+import { Head } from "../head";
 import { deleteScore } from "../score-actions";
 import { HoursChart } from "./hours-chart";
 import { ScoreChart } from "./score-chart";
@@ -15,7 +17,6 @@ import { ScoreForm } from "./score-form";
 
 export const metadata: Metadata = { title: "Tiến bộ" };
 
-const TARGET = 7.5;
 const WEEKS = 8;
 const REMEMBERED = 3; // đã qua lần ôn 7 ngày
 
@@ -46,22 +47,28 @@ export default async function ProgressPage() {
     ];
   });
 
+  const gaps = IELTS_KEYS.map((skill) => ({ skill, band: currentBand(points, skill) })).filter((row) => row.band !== null)
+    .map(({ skill, band }) => ({ skill, gap: TARGET - band! })).sort((a, b) => b.gap - a.gap);
+  const gapLine = gaps.length > 0 && gaps[0].gap > 0
+    ? `Xa đích nhất là ${IELTS_SKILLS[gaps[0].skill]}, còn ${formatBand(gaps[0].gap)} band.` : `Mọi kỹ năng có điểm đều đã tới band ${formatBand(TARGET)}.`;
+
   return (
     <>
-      <h1>Tiến bộ</h1>
-      <section className="section">
-        <h2>Band IELTS theo thời gian</h2>
+      <Head title="Tiến bộ" lead={points.length === 0 ? <Link href="/dau-vao">Làm test đầu vào để có điểm đầu tiên</Link> : gapLine}
+        below={<BandRuler target={TARGET} rows={IELTS_KEYS.map((skill) => ({ label: IELTS_SKILLS[skill], href: SKILL_PAGES[skill], band: currentBand(points, skill) }))} />} />
+      <section className="section sheet">
+        <h2>Band theo thời gian</h2>
         <div className="charts">
           {IELTS_KEYS.map((skill) => (
             <ScoreChart key={skill} title={IELTS_SKILLS[skill]} target={TARGET} points={points.filter((point) => point.skill === skill)} />
           ))}
         </div>
         <ul className="legend muted">
-          <li><i className="key round s1" />đề thử bên ngoài, thi thật</li>
-          <li><i className="key round hollow s1" />web ước lượng, tự chấm</li>
+          <li><i className="key round own" />đề thử bên ngoài, thi thật</li>
+          <li><i className="key round hollow own" />web ước lượng, tự chấm</li>
           <li><i className="key dashed" />mục tiêu {formatBand(TARGET)}</li>
         </ul>
-        {points.length === 0 ? <p><Link href="/dau-vao">Làm test đầu vào để có điểm đầu tiên</Link></p> : (
+        {points.length > 0 && (
           <details>
             <summary>Xem dạng bảng</summary>
             <div className="scroll">
@@ -78,29 +85,29 @@ export default async function ProgressPage() {
         )}
       </section>
       <div className="columns">
-        <section className="section">
-          <h2>Giờ học</h2>
+        <section className="section sheet">
+          <h2>Giờ học mỗi tuần</h2>
           <HoursChart weeks={weeklyMinutes(log.data!, today, WEEKS)} goal={goal} />
         </section>
-        <section className="section">
+        <section className="section sheet">
           <h2>Đã nhớ và đã đạt</h2>
-          <dl className="bars wide">
+          <dl className="bars">
             {learnt.map(({ name, value, max }) => (
               <div key={name}><dt>{name}</dt><dd><Bar value={value} max={max} label={name} /><span>{value}/{max}</span></dd></div>
             ))}
           </dl>
           <p className="muted">Thẻ tính là đã nhớ khi ôn đúng ba lần liền, tức là qua lần ôn sau 7 ngày.</p>
         </section>
-        <KindBars attempts={section("nghe")} title="Nghe theo dạng câu" />
-        <KindBars attempts={section("doc")} title="Đọc theo dạng câu" />
+        <KindBars attempts={section("nghe")} title="Nghe, dạng câu yếu nhất ở trên" />
+        <KindBars attempts={section("doc")} title="Đọc, dạng câu yếu nhất ở trên" />
       </div>
-      <div className="columns">
-        <section className="section">
-          <h2>Nhập điểm bên ngoài</h2>
-          <ScoreForm today={today} />
-        </section>
-        <section className="section">
-          <h2>Điểm đã nhập</h2>
+      <div className="stack">
+        <section className="section sheet">
+          <h2>Điểm từ đề bên ngoài</h2>
+          <details className="section-details" open={progress.external.length === 0}>
+            <summary>Thêm điểm</summary>
+            <ScoreForm today={today} />
+          </details>
           {progress.external.length === 0 ? <p className="muted">Chưa có. Cứ hai tuần nên làm một đề chính thức rồi nhập điểm vào đây.</p> : (
             <ul className="log">
               {progress.external.map((row) => (

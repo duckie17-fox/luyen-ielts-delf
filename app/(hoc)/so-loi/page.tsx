@@ -4,6 +4,7 @@ import { formatDate, todayInVietnam } from "@/lib/dates";
 import { exerciseOf } from "@/lib/grammar/content";
 import { NOT_REVIEWED } from "@/lib/review";
 import { Bar } from "../bar";
+import { Head } from "../head";
 import { ErrorCard, errorName, type ErrorView } from "../error-card";
 import { Review, type DueError } from "./review";
 
@@ -39,8 +40,7 @@ export default async function ErrorBookPage({ searchParams }: { searchParams: Pr
   if (ranked.length === 0) {
     return (
       <>
-        <h1>Sổ lỗi</h1>
-        <p>Chưa có lỗi nào. Lỗi trong bài viết đã chấm và câu ngữ pháp làm sai sẽ thành câu ôn ở đây.</p>
+        <Head title="Sổ lỗi" lead="Chưa có lỗi nào. Lỗi trong bài viết đã chấm và câu ngữ pháp làm sai sẽ thành câu ôn ở đây." />
         <div className="toolbar">
           <Link className="button" href="/ngu-phap">Làm bài ngữ pháp</Link>
           <Link className="button quiet" href="/viet">Chọn đề để viết</Link>
@@ -50,23 +50,22 @@ export default async function ErrorBookPage({ searchParams }: { searchParams: Pr
   }
   return (
     <>
-      <h1>Sổ lỗi</h1>
-      <div className="columns">
-        <section className="section">
-          <h2>Ôn hôm nay</h2>
+      <Head title="Sổ lỗi" lead="Tự sửa trước, rồi mới xem đáp án. Lỗi sửa đúng quay lại sau 1, 3, 7, 21 rồi 60 ngày." />
+      <div className={ranked.length > 1 ? "split" : undefined}>
+        <section className="section stage">
           {queue.length > 0 ? (
             <Review key={queue.map((d) => d.id).join()} due={queue} />
           ) : (
-            <p>
-              Hôm nay không còn lỗi nào tới hạn.
-              {upcoming.data![0] && ` Đợt ôn tiếp theo: ${formatDate(upcoming.data![0].due_on)}.`}
-            </p>
+            <>
+              <p className="big">Hôm nay không còn lỗi nào tới hạn</p>
+              {upcoming.data![0] && <p>Đợt ôn tiếp theo: {formatDate(upcoming.data![0].due_on)}.</p>}
+            </>
           )}
         </section>
-        <section className="section">
+        {ranked.length > 1 && <aside className="section sheet">
           <h2>Hay sai nhất</h2>
           <dl className="bars">
-            {ranked.map(([category, count]) => (
+            {ranked.slice(0, 8).map(([category, count]) => (
               <div key={category}>
                 <dt><Link href={`/so-loi?loai=${category}`}>{errorName(category)}</Link></dt>
                 <dd>
@@ -76,9 +75,9 @@ export default async function ErrorBookPage({ searchParams }: { searchParams: Pr
               </div>
             ))}
           </dl>
-        </section>
+        </aside>}
       </div>
-      <section className="section">
+      <section className="section sheet">
         <h2>{typeof filter === "string" ? errorName(filter) : "Lỗi gần đây"}</h2>
         {typeof filter === "string" && <p><Link href="/so-loi">Xem mọi loại lỗi</Link></p>}
         <div>{latest.data!.map((item) => <ErrorCard key={item.id} error={item} />)}</div>

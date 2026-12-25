@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRef, useState } from "react";
 import { isRight } from "@/lib/grammar/check";
 import type { Exercise } from "@/lib/grammar/types";
+import { Steps } from "../steps";
 import { ExerciseForm } from "../exercise-form";
 import { saveDrill, savePlacement, type Given } from "./actions";
 
@@ -28,17 +29,19 @@ export function Drill({ topicId, lang, exercises }: { topicId: string; lang: str
   const ok = answered && right(index);
   return (
     <div className="section">
-      <p className="muted">Câu {index + 1}/{exercises.length}</p>
+      <Steps at={index} of={exercises.length} />
       <ExerciseForm key={index} exercise={exercise} lang={lang} locked={answered !== undefined} onAnswer={answer} />
       {answered && (
         <div role="status" className="section">
-          <p className={ok ? undefined : "error"}>
-            {ok ? "Đúng: " : "Đáp án: "}<strong lang={lang}>{exercise.answer[0] === "–" ? "để trống" : exercise.answer[0]}</strong>
-          </p>
-          {exercise.answer.length > 1 && (
-            <p className="muted">Cũng đúng: <span lang={lang}>{exercise.answer.slice(1, 4).join(" / ")}</span></p>
-          )}
-          <p>{exercise.why}</p>
+          <div className={ok ? "answer" : "answer off"}>
+            <p className={ok ? undefined : "error"}>
+              {ok ? "Đúng: " : "Đáp án: "}<strong lang={lang}>{exercise.answer[0] === "–" ? "để trống" : exercise.answer[0]}</strong>
+            </p>
+            {exercise.answer.length > 1 && (
+              <p className="muted">Cũng đúng: <span lang={lang}>{exercise.answer.slice(1, 4).join(" / ")}</span></p>
+            )}
+            <p>{exercise.why}</p>
+          </div>
           <div className="toolbar">
             <button className="button" autoFocus onClick={next}>{index + 1 < exercises.length ? "Câu tiếp" : "Xem kết quả"}</button>
             {!ok && exercise.type !== "choice" && <button className="link-button" onClick={accept}>Câu của anh cũng đúng</button>}
@@ -67,7 +70,7 @@ export function Placement({ id, lang, items }: {
   };
   return (
     <div className="section">
-      <p className="muted">Câu {index + 1}/{items.length}</p>
+      <Steps at={index} of={items.length} />
       <ExerciseForm key={index} exercise={items[index]} lang={lang} locked={false} onAnswer={go} />
       <div><button className="link-button" onClick={() => go("")}>Không biết, sang câu sau</button></div>
     </div>
