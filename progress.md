@@ -56,3 +56,9 @@
 - Database trên Supabase đủ 10 bảng, web chạy trên Render gói Free, người dùng đăng nhập được.
 - Tạm thời chưa dùng khóa Claude: Viết và Nói chưa có AI chấm, bài vẫn lưu để chấm sau.
 - **Chưa kiểm trên web thật:** lưu tiến độ, giọng đọc, link Thư viện.
+
+## 25/12/2026 (tiếp): làm lại giao diện
+- Agent `ux-reviewer` review hai lượt: lượt 1 "Chặn" với 15 lỗi, lượt 2 "Đạt". Chi tiết và cách xử lý ở `docs/review-giao-dien.md`.
+- Thanh bên mới có icon, số thẻ và lỗi tới hạn, giờ học trong tuần, thu gọn được; chế độ thi toàn màn hình; trang Hôm nay dẫn việc.
+- Tiếng Pháp có bốn trang kỹ năng riêng trên nav, dùng lại nội dung A1 và A2 đã có.
+- Thêm gói `lucide-react` cho icon.

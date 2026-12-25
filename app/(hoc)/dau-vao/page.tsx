@@ -66,7 +66,7 @@ export default async function PlacementTestPage() {
                   <Link href={resultUrl(test, attempt.id)}>{attempt.correct}/{attempt.marks.length} câu đúng</Link>
                   {attempt.band !== null && `, khoảng band ${formatBand(attempt.band)}`}
                 </p>
-              ) : <p>20 câu, web chấm ngay.{test.audio && " Băng chỉ phát một lần, nên đeo tai nghe."}</p>}
+              ) : <p>20 câu, có điểm ngay khi nộp.{test.audio && " Băng chỉ phát một lần, nên đeo tai nghe."}</p>}
               <div>
                 <Link className={attempt ? "button quiet" : "button"} href={quizUrl(test, null)}>{attempt ? "Làm lại" : test.audio ? "Làm phần Nghe" : "Làm phần Đọc"}</Link>
               </div>

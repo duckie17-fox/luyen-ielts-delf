@@ -96,7 +96,7 @@ export function Runner({ title, testId, part, parts, limit, lang, partName, trac
   return (
     <form action={submit} className="exam">
       <div className="exam-bar">
-        <Link className="quit" href={home}>← Rời bài</Link>
+        <Link className="quit" href={home} aria-label="Rời bài">←<span> Rời bài</span></Link>
         <span className="exam-title">{title}</span>
         {(!tracks || draft.endedMs !== null) && (
           <span className={left.late ? "amount error" : "amount"} role="timer">{left.text}</span>

@@ -23,7 +23,7 @@ export function BandRuler({ rows, target }: {
               {band !== null && <div className={band >= target ? "ruler-fill met" : "ruler-fill"} style={{ width: at(band) }} />}
             </div>
             <strong>{band === null ? "–" : formatBand(band)}</strong>
-            <span className="ruler-gap">
+            <span className={band !== null && band < target ? "ruler-gap" : "ruler-gap long"}>
               {band === null ? "chưa có điểm" : band >= target ? "đã tới đích" : `còn ${formatBand(target - band)}`}
             </span>
           </li>

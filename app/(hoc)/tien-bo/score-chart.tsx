@@ -22,7 +22,7 @@ export function ScoreChart({ title, points, target }: { title: string; points: P
       <h3>{title}</h3>
       {points.length === 0 ? <p className="muted">Chưa có điểm.</p> : (
         <>
-          <p className="readout"><strong>{formatBand(shown!.band)}</strong> <span className="muted">{formatDate(shown!.date)}, {SOURCES[shown!.source]}</span></p>
+          <p className="readout"><strong>{formatBand(shown!.band)}</strong> <span className="muted">{active === null && "lần gần nhất, "}{formatDate(shown!.date)}, {SOURCES[shown!.source]}</span></p>
           <svg viewBox={`0 0 ${W} ${H}`} role="group" aria-label={`${title}: band theo ngày, mục tiêu ${formatBand(target)}`} onPointerLeave={() => setActive(null)}>
             {ticks.map((t) => (
               <g key={t}>

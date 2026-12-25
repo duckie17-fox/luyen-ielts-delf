@@ -50,7 +50,7 @@ export default async function ProgressPage() {
   const gaps = IELTS_KEYS.map((skill) => ({ skill, band: currentBand(points, skill) })).filter((row) => row.band !== null)
     .map(({ skill, band }) => ({ skill, gap: TARGET - band! })).sort((a, b) => b.gap - a.gap);
   const gapLine = gaps.length > 0 && gaps[0].gap > 0
-    ? `Xa đích nhất là ${IELTS_SKILLS[gaps[0].skill]}, còn ${formatBand(gaps[0].gap)} band.` : `Mọi kỹ năng có điểm đều đã tới band ${formatBand(TARGET)}.`;
+    ? `Xa đích nhất là ${IELTS_SKILLS[gaps[0].skill]}, còn ${formatBand(gaps[0].gap)} band. Mỗi thanh là trung bình ba điểm mới nhất.` : `Mọi kỹ năng có điểm đều đã tới band ${formatBand(TARGET)}.`;
 
   return (
     <>

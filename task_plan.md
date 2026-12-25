@@ -4,7 +4,7 @@
 Một website riêng, đăng nhập một người dùng, luyện đủ 4 kỹ năng IELTS Academic (đích 7.5, không kỹ năng nào dưới 7.0, thi lần 1 vào 3–4/2027) và tiếng Pháp từ số 0 tới **DELF B2** (dự kiến thi 11/2028 hoặc 3/2029), có tài liệu IELTS đủ dùng 13 tuần, lưu tiến độ online, chi dưới 10 USD/tháng.
 
 ## Next Step
-Đợt 1 tới 6 đã xong ở nhánh `claude/nen-tang`. Dừng ở đây: người dùng đưa web lên mạng và dùng thử, rồi mới duyệt Đợt 7 (nhân kho) theo dạng câu còn yếu. Đợt 8 (B1) trước 9/2027.
+Web chạy trên Render từ `main`. Giao diện mới ở nhánh `claude/nen-tang`, chờ người dùng đồng ý gộp. Sau đó người dùng dùng thử rồi mới duyệt Đợt 7 (nhân kho) theo dạng câu còn yếu. Đợt 8 (B1) trước 9/2027.
 
 ## Current Phase
 Phase 1–3 và 5: phần không cần tài khoản đã xong theo "Plan bổ sung", Đợt 1 tới 6; phần cần khóa chờ người dùng.
@@ -50,7 +50,7 @@ Bán hàng và thanh toán; nhiều người dùng; app điện thoại; nạp P
 | Link thư viện | 46 nguồn đã gom (`content/resources.json`) | khoảng 60 | 41 nguồn thấy trang gốc khi tìm kiếm; 5 nguồn phải mở thử trước khi hiện |
 | Tạo thêm bằng AI | nút "Tạo bài mới" từ Phase 5 | khoảng 8 bài/tháng | giữ trong ngân sách |
 
-**Kiểm chất lượng bài tự soạn:** (1) script kiểm đáp án có thật trong bài, đúng giới hạn số từ, không trùng lựa chọn; (2) một lượt AI giải mà không thấy đáp án, câu nào lệch thì sửa hoặc bỏ; (3) nút "Câu này sai" để loại câu lỗi khỏi điểm. Bài tự soạn không thay đề thật: 2 tuần một lần làm đề chính thức bên ngoài và nhập điểm.
+**Kiểm chất lượng bài tự soạn:** (1) script kiểm đáp án có thật trong bài, đúng giới hạn số từ, không trùng lựa chọn; (2) một lượt AI giải mà không thấy đáp án, câu nào lệch thì sửa hoặc bỏ; (3) nút "Bỏ câu này" để loại câu lỗi khỏi điểm. Bài tự soạn không thay đề thật: 2 tuần một lần làm đề chính thức bên ngoài và nhập điểm.
 
 ## Kiến trúc
 - **Web:** Next.js + TypeScript trên Vercel Hobby. Khóa API chỉ nằm ở server.
@@ -176,7 +176,7 @@ Hiện có: một bài ngữ pháp Pháp A1; phần sửa ngữ pháp trong bài
 - [x] Hôm nay: 2–3 việc cụ thể theo giờ còn lại trong tuần và kỹ năng yếu, bấm vào mở đúng bài; tuần Tết chỉ xếp ôn thẻ; nhắc hạn đăng ký thi (người dùng nhập); nhắc tải dữ liệu mỗi tuần
 - [x] Tiến bộ: điểm từng kỹ năng theo thời gian, dạng câu hay sai, giờ học theo tuần, số thẻ đã nhớ
 - [x] Nhập điểm thi thử bên ngoài và điểm thi thật (bảng `external_scores`)
-- [x] Nút "Câu này sai" để loại câu lỗi khỏi điểm
+- [x] Nút "Bỏ câu này" để loại câu lỗi khỏi điểm
 - [x] Test đầu vào khoảng 60 phút: Nghe, Đọc chấm ngay; Viết và Nói tự chấm theo bảng tiêu chí cho tới khi có khóa Claude
 - **Xong khi:** với dữ liệu trống, ít và nhiều, Hôm nay luôn đưa ra việc mở được; số ở Tiến bộ khớp database
 
