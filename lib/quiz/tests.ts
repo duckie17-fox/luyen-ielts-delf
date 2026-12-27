@@ -9,9 +9,13 @@ import a2Nghe from "@/content/delf/a2-nghe.json";
 import l0 from "@/content/listening/l0.json";
 import l1 from "@/content/listening/l1.json";
 import l2 from "@/content/listening/l2.json";
+import l3 from "@/content/listening/l3.json";
+import l4 from "@/content/listening/l4.json";
 import r0 from "@/content/reading/r0.json";
 import r1 from "@/content/reading/r1.json";
 import r2 from "@/content/reading/r2.json";
+import r3 from "@/content/reading/r3.json";
+import r4 from "@/content/reading/r4.json";
 import type { TestContent } from "./types";
 
 /**
@@ -32,9 +36,13 @@ export const QUIZZES: Quiz[] = [
   quiz(r0, { ...reading, use: "placement", minutes: { full: 25, part: 13 } }),
   quiz(r1, { ...reading, use: "full", minutes: { full: 60, part: 20 } }),
   quiz(r2, { ...reading, use: "full", minutes: { full: 60, part: 20 } }),
+  quiz(r3, { ...reading, use: "full", minutes: { full: 60, part: 20 } }),
+  quiz(r4, { ...reading, use: "full", minutes: { full: 60, part: 20 } }),
   quiz(l0, { ...listening, use: "placement", minutes: { full: 13, part: 7 } }),
   quiz(l1, { ...listening, use: "full", minutes: { full: 32, part: 8 } }),
   quiz(l2, { ...listening, use: "full", minutes: { full: 32, part: 8 } }),
+  quiz(l3, { ...listening, use: "full", minutes: { full: 32, part: 8 } }),
+  quiz(l4, { ...listening, use: "full", minutes: { full: 32, part: 8 } }),
   quiz(a1Nghe, { ...delf, level: "A1", use: "short", audio: true, minutes: { full: 9, part: 3 } }),
   quiz(a1Doc, { ...delf, level: "A1", use: "short", audio: false, minutes: { full: 15, part: 5 } }),
   quiz(a1Co, { ...delf, level: "A1", use: "full", audio: true, minutes: { full: 20, part: 5 } }),

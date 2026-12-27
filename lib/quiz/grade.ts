@@ -2,12 +2,15 @@ import { numbersOf, type AnswerKey, type Answers, type Kind, type Part } from ".
 
 /**
  * Bỏ khác biệt không tính điểm: hoa thường, khoảng trắng, kiểu nháy, dấu chấm phẩy ở hai đầu,
- * và cách viết số (7.30 và 7:30, 1,500 và 1500, £45 và 45).
+ * và cách viết số (7.30 và 07:30, 9.15am và 9:15 a.m., 1,500 và 1500, £45 và 45, số điện thoại cách kiểu nào cũng được).
  */
 export const normalize = (text: string) =>
   text.normalize("NFC").toLowerCase().replace(/[‘’]/g, "'").replace(/[\u00a0\u202f\s]+/g, " ")
     .replace(/^[\s.,;:"“”£$€]+|[\s.,;:"“”€]+$/g, "")
-    .replace(/(\d),(?=\d{3}\b)/g, "$1").replace(/(\d)[.:](?=\d\d\b)/g, "$1:");
+    .replace(/^[\d -]{8,}$/, (number) => number.replace(/[ -]/g, ""))
+    .replace(/(\d) ?([ap])\.? ?m$/, "$1 $2m")
+    .replace(/(\d),(?=\d{3}\b)/g, "$1").replace(/(\d)[.:](?=\d\d\b)/g, "$1:")
+    .replace(/^0(?=\d:\d\d\b)/, "");
 
 export type Marked = { n: number; kind: Kind; given: string; correct: boolean };
 

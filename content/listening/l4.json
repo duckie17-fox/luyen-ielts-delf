@@ -1,0 +1,401 @@
+{
+  "id": "l4",
+  "title": "Đề Listening 4",
+  "parts": [
+    {
+      "title": "A weekend cookery course",
+      "topic": "Đặt khoá học nấu ăn",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "gap",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "limit": 1,
+          "number": true,
+          "title": "Millstream Cookery School: booking for two",
+          "lines": [
+            "**Course**",
+            "Course chosen: {1} for beginners",
+            "Cost per person: £{2}",
+            "Price includes ingredients, lunches and an {3}",
+            "**Getting there**",
+            "Address: The Old Mill, {4} Street",
+            "Free parking: behind the {5}",
+            "**Special requests**",
+            "Brother is allergic to {6}"
+          ]
+        },
+        {
+          "kind": "table",
+          "instruction": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "limit": 1,
+          "number": true,
+          "title": "Programme for the weekend",
+          "head": [
+            "Day",
+            "Start time",
+            "Morning",
+            "Afternoon"
+          ],
+          "rows": [
+            [
+              "Saturday",
+              "{7} am",
+              "Make a lemon tart",
+              "Visit a {8}"
+            ],
+            [
+              "Sunday",
+              "10 am",
+              "Make a {9} pie",
+              "Learn about {10}"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The new leisure centre",
+      "topic": "Trung tâm thể thao mở lại",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "n": 11,
+              "text": "Why was the whole centre closed during the work?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "to keep the public out of danger"
+                },
+                {
+                  "key": "B",
+                  "text": "to have it ready in time for an event"
+                },
+                {
+                  "key": "C",
+                  "text": "to reduce the cost of the project"
+                }
+              ]
+            },
+            {
+              "n": 12,
+              "text": "What has changed about the price of using the centre?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "It is cheaper at certain times of the week."
+                },
+                {
+                  "key": "B",
+                  "text": "It has gone up slightly for everyone."
+                },
+                {
+                  "key": "C",
+                  "text": "It is now free for children."
+                }
+              ]
+            },
+            {
+              "n": 13,
+              "text": "What should people who have an old membership card do?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "exchange it at the reception desk"
+                },
+                {
+                  "key": "B",
+                  "text": "replace it with an app on their phone"
+                },
+                {
+                  "key": "C",
+                  "text": "go on using it until it expires"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "multi",
+          "instruction": "Choose TWO letters, A–E. Which TWO improvements were made because of the survey?",
+          "numbers": [
+            14,
+            15
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "a more modern entrance"
+            },
+            {
+              "key": "B",
+              "text": "private spaces for changing"
+            },
+            {
+              "key": "C",
+              "text": "longer opening hours"
+            },
+            {
+              "key": "D",
+              "text": "better lighting outside"
+            },
+            {
+              "key": "E",
+              "text": "a new heating system"
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "instruction": "What change has been made to each of the following facilities? Choose FIVE answers from the list, A–G.",
+          "options": [
+            {
+              "key": "A",
+              "text": "It has to be booked in advance."
+            },
+            {
+              "key": "B",
+              "text": "It is now under different management."
+            },
+            {
+              "key": "C",
+              "text": "It has been moved to another floor."
+            },
+            {
+              "key": "D",
+              "text": "It is now used for more than one purpose."
+            },
+            {
+              "key": "E",
+              "text": "It is easier for disabled people to use."
+            },
+            {
+              "key": "F",
+              "text": "It has room for more people."
+            },
+            {
+              "key": "G",
+              "text": "It has a new minimum age for users."
+            }
+          ],
+          "items": [
+            {
+              "n": 16,
+              "text": "swimming pool"
+            },
+            {
+              "n": 17,
+              "text": "gym"
+            },
+            {
+              "n": 18,
+              "text": "sports hall"
+            },
+            {
+              "n": 19,
+              "text": "café"
+            },
+            {
+              "n": 20,
+              "text": "crèche"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A report on a salt marsh",
+      "topic": "Báo cáo thực địa đầm lầy mặn",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "n": 21,
+              "text": "What did Hannah find hardest about the field trip?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "identifying the different plants"
+                },
+                {
+                  "key": "B",
+                  "text": "working in wet weather"
+                },
+                {
+                  "key": "C",
+                  "text": "having a limited time to take measurements"
+                }
+              ]
+            },
+            {
+              "n": 22,
+              "text": "Why did Hannah change the subject of her project?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Another student had chosen a similar one."
+                },
+                {
+                  "key": "B",
+                  "text": "She lacked the skills that she needed."
+                },
+                {
+                  "key": "C",
+                  "text": "There was too little for her to study."
+                }
+              ]
+            },
+            {
+              "n": 23,
+              "text": "What surprised Hannah about her results?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the small number of species that she found"
+                },
+                {
+                  "key": "B",
+                  "text": "the effect of a slight difference in height"
+                },
+                {
+                  "key": "C",
+                  "text": "the amount of damage caused by animals"
+                }
+              ]
+            },
+            {
+              "n": 24,
+              "text": "What does Dr Whitlock advise Hannah to do about the missing soil data?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "leave out that part of the marsh"
+                },
+                {
+                  "key": "B",
+                  "text": "estimate the figures from other readings"
+                },
+                {
+                  "key": "C",
+                  "text": "explain why the figures are not there"
+                }
+              ]
+            },
+            {
+              "n": 25,
+              "text": "How does Hannah think that next year's trip should be different?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "It should take place at another time of year."
+                },
+                {
+                  "key": "B",
+                  "text": "It should last for more days."
+                },
+                {
+                  "key": "C",
+                  "text": "It should involve fewer students."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "instruction": "What is Dr Whitlock's opinion of each section of Hannah's report? Choose FIVE answers from the list, A–G.",
+          "options": [
+            {
+              "key": "A",
+              "text": "It makes a claim that is not justified."
+            },
+            {
+              "key": "B",
+              "text": "It refers to too few sources."
+            },
+            {
+              "key": "C",
+              "text": "It is written in an unsuitable style."
+            },
+            {
+              "key": "D",
+              "text": "It contains errors in the figures."
+            },
+            {
+              "key": "E",
+              "text": "It does not need any changes."
+            },
+            {
+              "key": "F",
+              "text": "It gives information in the wrong order."
+            },
+            {
+              "key": "G",
+              "text": "It includes unnecessary detail."
+            }
+          ],
+          "items": [
+            {
+              "n": 26,
+              "text": "introduction"
+            },
+            {
+              "n": 27,
+              "text": "methods"
+            },
+            {
+              "n": 28,
+              "text": "results"
+            },
+            {
+              "n": 29,
+              "text": "discussion"
+            },
+            {
+              "n": 30,
+              "text": "conclusion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The science of queuing",
+      "topic": "Khoa học về xếp hàng",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "gap",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "limit": 1,
+          "title": "The science of queuing",
+          "lines": [
+            "**Origins**",
+            "Erlang's 1909 paper, written in Copenhagen, treated the timing of telephone calls as {31}",
+            "The unit called the 'erlang' measures {32} on a telephone network",
+            "**Why queues form**",
+            "The cause is often not a shortage of staff but {33}",
+            "Waiting times rise sharply unless a business has some unused {34}",
+            "**Separate queues or a single queue**",
+            "With separate queues, customers often believe that theirs is the {35}",
+            "The main benefit of a single queue is its {36}",
+            "A single queue may put new customers off because of its {37}",
+            "**The psychology of waiting**",
+            "In one story, office workers stopped complaining about the lifts once {38} had been put up",
+            "People accept a delay more calmly if they are given an {39}",
+            "**Other uses of queuing theory**",
+            "The design of computer networks",
+            "Hospitals: especially valuable for planning the number of {40}"
+          ]
+        }
+      ]
+    }
+  ]
+}

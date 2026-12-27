@@ -41,6 +41,9 @@ test("chấm bỏ qua hoa thường, khoảng trắng, dấu cuối; không bỏ
   expect(right(12, "museum")).toBe(false);
   expect(right(9, "the mercury")).toBe(false);
   expect(normalize("it’s  A")).toBe("it's a");
+  for (const time of ["9.15am", "9:15 a.m.", "09.15 AM", "9.15 am."]) expect(normalize(time)).toBe("9:15 am");
+  for (const phone of ["0770 0900 263", "07700-900-263", "07700 900263"]) expect(normalize(phone)).toBe("07700900263");
+  expect([normalize("13-6"), normalize("0.75"), normalize("team"), normalize("7.30"), normalize("7.30 pm")]).toEqual(["13-6", "0:75", "team", "7:30", "7:30 pm"]);
 });
 
 test("chọn hai đáp án: đảo thứ tự vẫn đúng, chọn trùng chỉ được một điểm", () => {

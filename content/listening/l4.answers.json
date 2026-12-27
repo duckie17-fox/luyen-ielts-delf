@@ -1,0 +1,303 @@
+{
+  "1": {
+    "accept": [
+      "pastry"
+    ],
+    "evidence": "Then how about pastry?",
+    "why": "“Bread” là ý định ban đầu nhưng đã kín chỗ tới mùa thu, còn “fish” thì người anh em của Tom không ăn. Tom chốt bằng câu “let's do that one”."
+  },
+  "2": {
+    "accept": [
+      "215",
+      "£215",
+      "215 pounds",
+      "two hundred and fifteen",
+      "two hundred fifteen",
+      "two hundred and fifteen pounds",
+      "215.00"
+    ],
+    "evidence": "It's two hundred and fifteen each now",
+    "why": "“Each” là “per person”. £185 là giá năm ngoái còn sót trên trang web, cô Sally sửa lại ngay sau đó."
+  },
+  "3": {
+    "accept": [
+      "apron"
+    ],
+    "evidence": "we give everybody an apron",
+    "why": "“It covers” và “we give everybody” ứng với “price includes”. “Recipe book” thì phải mua riêng."
+  },
+  "4": {
+    "accept": [
+      "Pellworth"
+    ],
+    "evidence": "P, E, double L, W, O, R, T, H",
+    "why": "“Double L” là hai chữ L liền nhau. Anh cứ chép theo từng chữ cái được đánh vần."
+  },
+  "5": {
+    "accept": [
+      "library"
+    ],
+    "evidence": "The best place is behind the library",
+    "why": "“You won't pay a penny” là “free”. “Station” cũng có chỗ đậu nhưng nay thu phí rất đắt, còn chỗ trước cối xay phải để trống cho xe giao hàng."
+  },
+  "6": {
+    "accept": [
+      "mustard"
+    ],
+    "evidence": "It's mustard he can't have",
+    "why": "Cô Sally đoán “nuts” vì đó là dị ứng hay gặp, nhưng Tom bác ngay: “he's fine with nuts”."
+  },
+  "7": {
+    "accept": [
+      "9.15",
+      "9:15",
+      "09.15",
+      "09:15",
+      "9.15 am",
+      "9:15 am",
+      "quarter past nine",
+      "a quarter past nine",
+      "nine fifteen",
+      "9 15",
+      "915",
+      "quarter past 9",
+      "a quarter past 9",
+      "nine-fifteen",
+      "0915"
+    ],
+    "evidence": "at quarter past nine",
+    "why": "Mười giờ là giờ bắt đầu của Chủ nhật. Thứ Bảy phải tới sớm hơn để nghe hướng dẫn an toàn; tám giờ là lúc Tom định ra khỏi nhà."
+  },
+  "8": {
+    "accept": [
+      "farm"
+    ],
+    "evidence": "So we walk up the hill to a farm instead",
+    "why": "“Used to” báo rằng “market” là hoạt động cũ. “Instead” dẫn vào nơi đang đi hiện nay."
+  },
+  "9": {
+    "accept": [
+      "mushroom"
+    ],
+    "evidence": "we've switched to mushroom",
+    "why": "Tom đoán “steak”, còn “chicken” là loại bánh trước đây. “Switched to” mới cho biết loại đang làm."
+  },
+  "10": {
+    "accept": [
+      "photography"
+    ],
+    "evidence": "He gives everybody a lesson in photography",
+    "why": "“A lesson in” ứng với “learn about”. “Wine” là hoạt động cũ đã bỏ vì khách còn phải lái xe về."
+  },
+  "11": {
+    "accept": [
+      "B"
+    ],
+    "evidence": "The county swimming finals are being held here in March",
+    "why": "Ngày thi bơi đã ấn định từ hai năm trước nên phải xong kịp. An toàn chỉ là điều người dân đoán, còn chi phí thì thực ra cao hơn một chút."
+  },
+  "12": {
+    "accept": [
+      "A"
+    ],
+    "evidence": "a lower rate on weekday mornings",
+    "why": "“A lower rate” là “cheaper”, “weekday mornings” là “certain times of the week”. Vé trẻ em miễn phí có được tính tới nhưng không làm được."
+  },
+  "13": {
+    "accept": [
+      "C"
+    ],
+    "evidence": "will let you through the gates until the date that's printed on it",
+    "why": "“Until the date that's printed on it” là “until it expires”. Đổi thẻ ở quầy là kế hoạch đã bỏ, còn ứng dụng chỉ để xem giờ lớp học."
+  },
+  "14": {
+    "accept": [
+      "B"
+    ],
+    "evidence": "everybody gets a cubicle, with a door that locks",
+    "why": "“A cubicle, with a door that locks” là “private spaces for changing”. Giờ mở cửa sớm hơn là ý của nhân viên, trong khảo sát gần như không ai nhắc."
+  },
+  "15": {
+    "accept": [
+      "D"
+    ],
+    "evidence": "So now there are lamps all along the path",
+    "why": "Người dân than đường ra xe tối đen nên trung tâm lắp đèn. Hệ thống sưởi thì đằng nào cũng phải thay, còn lối vào mới là ý của kiến trúc sư."
+  },
+  "16": {
+    "accept": [
+      "E"
+    ],
+    "evidence": "there's a special seat at the side that lowers you in",
+    "why": "Ghế nâng giúp người ngồi xe lăn xuống nước, tức là dễ dùng hơn cho người khuyết tật. Đừng chọn F: “It isn't any bigger”."
+  },
+  "17": {
+    "accept": [
+      "C"
+    ],
+    "evidence": "It's up on the top floor now",
+    "why": "Phòng tập chuyển từ tầng hầm lên tầng trên cùng. G là bẫy: người mười sáu tuổi vẫn được vào, quy định không đổi."
+  },
+  "18": {
+    "accept": [
+      "A"
+    ],
+    "evidence": "you'll have to reserve a court",
+    "why": "“Reserve” là “book in advance”, không còn chuyện cứ tới là chơi. Ý tưởng tổ chức hoà nhạc bị hàng xóm phản đối nên D sai."
+  },
+  "19": {
+    "accept": [
+      "B"
+    ],
+    "evidence": "we've handed it over to the family who have the bakery",
+    "why": "Hội đồng giao hẳn quán cho một gia đình làm chủ, tức là đổi người quản lý. Quán vẫn “in the same spot” nên không phải C."
+  },
+  "20": {
+    "accept": [
+      "F"
+    ],
+    "evidence": "We can take thirty children now",
+    "why": "Phá một bức tường nên nhận được ba mươi trẻ, trước chỉ mười sáu. Không cần gọi trước (“you don't have to ring up first”) nên A sai."
+  },
+  "21": {
+    "accept": [
+      "C"
+    ],
+    "evidence": "You've got, like, four hours, and then the water's back over the path",
+    "why": "Thuỷ triều chỉ cho bốn tiếng để đo, vừa làm vừa nhìn đồng hồ. Mưa thì đã có đồ bảo hộ, còn tên các loài cây Hannah đã học từ trước."
+  },
+  "22": {
+    "accept": [
+      "A"
+    ],
+    "evidence": "Marcus was doing practically the same thing as me",
+    "why": "“Practically the same thing” là “a similar one”. Hannah có lo mình đếm chim kém, nhưng buổi tập cho thấy cô làm được, và chim thì có hàng nghìn con."
+  },
+  "23": {
+    "accept": [
+      "B"
+    ],
+    "evidence": "you go up by, like, the height of a coffee mug",
+    "why": "“The thing I couldn't believe” là “surprised”: cao hơn chừng một cái cốc là cây đã khác hẳn. Ít loài là chuyện bình thường, còn dấu vết cừu gặm thì nhìn là thấy ngay."
+  },
+  "24": {
+    "accept": [
+      "C"
+    ],
+    "evidence": "leave the spaces blank, and tell the reader what went wrong",
+    "why": "“Tell the reader what went wrong” là “explain why”. Bỏ hẳn hàng đo và ước lượng số liệu đều là ý của Hannah, thầy bác cả hai."
+  },
+  "25": {
+    "accept": [
+      "A"
+    ],
+    "evidence": "If you went in July, it'd all be in flower",
+    "why": "Hannah muốn đổi từ tháng Mười sang tháng Bảy. Ba ngày với cô đã “plenty”, còn nhóm đông thì chỉ chật lúc ngồi xe."
+  },
+  "26": {
+    "accept": [
+      "C"
+    ],
+    "evidence": "it sounds like a letter to a friend",
+    "why": "Viết như thư gửi bạn tức là văn phong không hợp với báo cáo. G sai vì thầy nói nội dung vẫn cần, chỉ là “not in those words”, và độ dài một trang rưỡi là vừa."
+  },
+  "27": {
+    "accept": [
+      "G"
+    ],
+    "evidence": "I could repeat the whole study with half of what's on that page",
+    "why": "Chỉ cần một nửa là đủ, vậy nửa kia là chi tiết thừa. Hannah lo mình viết thiếu, thầy đáp “Quite the reverse”."
+  },
+  "28": {
+    "accept": [
+      "F"
+    ],
+    "evidence": "Surely the height is where it starts",
+    "why": "Độ cao đáng ra phải đứng đầu nhưng lại nằm cuối, tức là sai thứ tự. D là bẫy: thầy xác nhận các con số “all correct”."
+  },
+  "29": {
+    "accept": [
+      "E"
+    ],
+    "evidence": "I wouldn't touch it",
+    "why": "“I wouldn't touch it” nghĩa là cứ để nguyên. Hannah định thêm nguồn, nhưng thầy bảo một tá nguồn là đủ nên B sai."
+  },
+  "30": {
+    "accept": [
+      "A"
+    ],
+    "evidence": "You tell us that sheep are destroying salt marshes all over the country",
+    "why": "Hannah chỉ xem một đầm trong ba ngày mà kết luận cho cả nước, nên nhận định không có cơ sở. “Too strong” ở đây là chê, không phải khen."
+  },
+  "31": {
+    "accept": [
+      "random"
+    ],
+    "evidence": "a paper that assumed they come in at random",
+    "why": "“Assumed” ứng với “treated … as”. “Spread evenly” chỉ là điều người ta mong muốn, bị bác bằng chữ “But”."
+  },
+  "32": {
+    "accept": [
+      "traffic"
+    ],
+    "evidence": "how much traffic a phone network is carrying",
+    "why": "“It tells you how much” ứng với “measures”. “Speed” và “distance” bị loại ngay trước đó."
+  },
+  "33": {
+    "accept": [
+      "variation",
+      "variations"
+    ],
+    "evidence": "What creates the line is variation",
+    "why": "“What creates” là “the cause”. Quán có dư nhân viên mà vẫn có hàng, vì khách tới lúc dồn lúc vắng và mua nhiều ít khác nhau."
+  },
+  "34": {
+    "accept": [
+      "capacity"
+    ],
+    "evidence": "a little spare capacity is exactly what stops",
+    "why": "“Spare” là “unused”. Người quản lý tưởng nhân viên ngồi không là mất lợi nhuận (“profits”), nhưng chính khoảng dư đó giữ cho hàng khỏi ùn lại."
+  },
+  "35": {
+    "accept": [
+      "slowest"
+    ],
+    "evidence": "convinced that you've joined the slowest",
+    "why": "“Convinced” là “believe”. Phải viết dạng so sánh nhất vì trước chỗ trống có “the”; “faster” là nói về hàng bên cạnh."
+  },
+  "36": {
+    "accept": [
+      "fairness"
+    ],
+    "evidence": "What you really gain is fairness",
+    "why": "“What you really gain” là “the main benefit”. “Speed” là điều đa số tưởng, nhưng thời gian chờ trung bình thường gần như nhau."
+  },
+  "37": {
+    "accept": [
+      "length"
+    ],
+    "evidence": "What strikes them is its length",
+    "why": "“Turn right around and leave” là “put new customers off”. “Floor space” cũng được nhắc nhưng dễ giải quyết bằng cách gấp hàng qua lại."
+  },
+  "38": {
+    "accept": [
+      "mirrors"
+    ],
+    "evidence": "Then somebody suggested hanging mirrors",
+    "why": "“Hanging” là “put up”, “elevators” là “lifts”. “Motors” là đề xuất tốn kém của kỹ sư, không được chọn; phải viết số nhiều."
+  },
+  "39": {
+    "accept": [
+      "explanation"
+    ],
+    "evidence": "Give them an explanation, even a dull one",
+    "why": "“An apology” cũng vừa với chữ “an”, nhưng diễn giả nói lời xin lỗi hiếm khi làm người ta bình tĩnh lại. Nói rõ lý do thì mới có tác dụng."
+  },
+  "40": {
+    "accept": [
+      "beds"
+    ],
+    "evidence": "deciding how many beds a ward should have",
+    "why": "“Really proves its worth” là “especially valuable”, “deciding how many” là “planning the number of”. “Nurses” cũng được nhắc nhưng không phải chỗ có ích nhất."
+  }
+}

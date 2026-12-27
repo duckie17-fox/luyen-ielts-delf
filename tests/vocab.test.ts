@@ -3,16 +3,19 @@ import { hint, sameButMarks, splitExample, type Card } from "@/lib/vocab/cards";
 import { DECKS, planSession, type Progress } from "@/lib/vocab/deck";
 import { sameAnswer } from "@/lib/writing/text";
 
-const SIZES = { en: [10, 20], fr: [24, 15], "fr-a2": 25 } as const;
+// Mười chủ đề IELTS đầu có 20 thẻ, bảy chủ đề thêm ở Đợt 7 có 18 thẻ.
+const TOPIC_COUNT = { en: 17, fr: 24 };
+const sizeOf = (lang: "en" | "fr", id: string, index: number) =>
+  (lang === "en" ? (index < 10 ? 20 : 18) : id.startsWith("a2-") ? 25 : 15);
 
 for (const lang of ["en", "fr"] as const) {
   const cards = DECKS[lang].flatMap((topic) => topic.cards.map((card) => ({ ...card, topic: topic.id })));
 
   test(`${lang}: đủ thẻ, id và cụm không trùng`, () => {
-    expect(DECKS[lang]).toHaveLength(SIZES[lang][0]);
-    for (const topic of DECKS[lang]) {
+    expect(DECKS[lang]).toHaveLength(TOPIC_COUNT[lang]);
+    for (const [index, topic] of DECKS[lang].entries()) {
       expect(topic.cards.map((card) => card.id)).toEqual(
-        Array.from({ length: topic.id.startsWith("a2-") ? SIZES["fr-a2"] : SIZES[lang][1] }, (_, i) => `${lang}-${topic.id}-${String(i + 1).padStart(2, "0")}`));
+        Array.from({ length: sizeOf(lang, topic.id, index) }, (_, i) => `${lang}-${topic.id}-${String(i + 1).padStart(2, "0")}`));
     }
     expect(new Set(cards.map((card) => card.term.toLowerCase())).size).toBe(cards.length);
   });

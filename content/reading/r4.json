@@ -1,0 +1,207 @@
+{
+  "id": "r4",
+  "title": "Đề Reading 4",
+  "parts": [
+    {
+      "title": "Food That Would Keep",
+      "topic": "Lịch sử thực phẩm",
+      "paragraphs": [
+        { "text": "For most of human history, food that had to last through a winter or a long voyage was salted, dried, smoked or pickled. These methods worked, but every one of them altered the taste of what was preserved, and sailors who lived for months on salt meat and hard biscuit often fell ill. By the end of the eighteenth century, when European governments were sending larger armies and fleets further from home than ever before, the search for something better had become a matter of national importance." },
+        { "text": "The answer came not from a scientist but from a man who made sweets. Nicolas Appert had worked as a cook before opening a confectioner's shop in Paris, and he knew that fruit could be kept in sugar. In the 1790s he began to ask whether other foods might be kept without it. He experimented for years, and in 1804 he opened a factory at Massy, a short distance south of the capital, where vegetables, meat, fruit and even milk were put into glass." },
+        { "text": "His method was simple enough to be carried out in any large kitchen. The food was partly cooked and packed into a bottle of thick glass. It was important not to fill the bottle completely; a small space was left at the top so that the pressure inside would not break it. The mouth was closed with a cork, which was driven in by force and held down with wire, and a paste of cheese and lime was used to make the seal complete. Each bottle was next wrapped in canvas to protect it and lowered into a large boiler of water. The water was brought to the boil and kept there for a period that varied according to the contents: green peas needed less time than a piece of beef. When everything had cooled, the bottles were lifted out and stored." },
+        { "text": "Appert was sure that heat was essential and that air had to be shut out, but beyond this he had no idea why his food did not go bad. The part played by microbes was not understood until the work of Louis Pasteur, half a century later. The French government was satisfied with the results. In 1810 it granted Appert 12,000 francs, on condition that he made his process public, and his book on the subject appeared in the same year." },
+        { "text": "Within months a similar idea had been registered on the other side of the English Channel. In August 1810 a London merchant named Peter Durand obtained a patent for preserving food in containers of glass, pottery, tin 'or other metals'. Durand did not pretend to be the inventor, and stated openly that the idea had been communicated to him by a foreigner living abroad. Nor did he set up a factory. He sold his patent instead, reportedly for £1,000, and it passed into the hands of men who knew a great deal about metal." },
+        { "text": "These were Bryan Donkin, an engineer already known for his paper-making machines, and John Hall, the owner of an ironworks. By 1813 their firm was producing food in cans at Bermondsey in south London. The cans were made of iron sheets coated with a thin layer of tin, which prevented rust. Unlike glass, they could be dropped without disaster. However, they were slow to produce, since each one was cut out and joined by hand, and even a skilled worker is said to have finished no more than about six in an hour. Only the wealthy, or a government, could afford the result. The Royal Navy placed an early order, at first to provide nourishing meals for sick sailors, and before long cans were travelling to the Arctic with parties of explorers. One can of veal that was carried there in the 1820s was opened by scientists more than a century later, and the meat was found to be in remarkably good condition." },
+        { "text": "Not every supplier was so careful. In the early 1850s officials at a naval yard on the south coast of England opened more than two thousand cans provided by a single contractor and discovered that most of the meat inside was rotten. The public was horrified by the newspaper reports, and it took the industry years to win back its customers' confidence." },
+        { "text": "There was, in addition, a problem that nobody seems to have thought about at the beginning: how was the customer supposed to get at the food? The iron of the early cans was so thick that some carried instructions to cut round the top with a chisel and hammer, and soldiers are said to have used knives or even their guns. Special tools for the purpose were not patented until the 1850s, more than forty years after Durand's containers. One was the work of Robert Yeates, an English maker of knives, and another, patented in 1858, that of Ezra Warner in the United States. Warner's device had a curved blade that was pushed through the lid and worked round the edge. It was used by the army during the American Civil War, but it was considered dangerous in inexperienced hands, and in many towns it was the grocer who cut open the can before the customer carried it home. As cans came to be made from thinner metal, lighter tools became practical. In 1870 another American, William Lyman, patented an opener with a wheel that rolled around the lid as it cut, and in the 1920s a second wheel, with teeth to grip the rim, gave the device the form that is still found in kitchen drawers all over the world." }
+      ],
+      "groups": [
+        {
+          "kind": "gap",
+          "instruction": "Complete the flow chart below. Choose ONE WORD ONLY from the passage for each answer.",
+          "limit": 1,
+          "title": "How Appert preserved food",
+          "flow": true,
+          "lines": [
+            "The food is partly cooked and put into a thick glass bottle, with a small {1} left above it.",
+            "A {2} is pushed firmly into the mouth of the bottle.",
+            "It is secured with {3}, and a paste containing lime and {4} is applied.",
+            "The bottle is covered with {5} so that it will not be damaged.",
+            "The bottle is heated in boiling water for a time that depends on its {6}.",
+            "The bottle is allowed to cool, taken out and stored."
+          ]
+        },
+        {
+          "kind": "tfng",
+          "instruction": "Do the following statements agree with the information given in the passage?",
+          "items": [
+            { "n": 7, "text": "The older ways of preserving food had an effect on its flavour." },
+            { "n": 8, "text": "Appert was able to explain why heating the bottles kept the food from spoiling." },
+            { "n": 9, "text": "Appert used the money he received in 1810 to enlarge his factory." },
+            { "n": 10, "text": "Durand claimed to have thought of the new method of preserving food himself." },
+            { "n": 11, "text": "The first cans made by Donkin and Hall were more expensive to buy than Appert's bottles." },
+            { "n": 12, "text": "The navy's first use for canned food was to feed men who were unwell." },
+            { "n": 13, "text": "Some shopkeepers opened cans for the people who bought them." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gardening Beneath the Waves",
+      "topic": "Phục hồi sinh thái biển",
+      "paragraphs": [
+        { "label": "A", "text": "Visitors to the coast will pay to float above a coral reef, but few would cross the road to look at seagrass. Most of those who notice it at all take it for seaweed, which it is not. Seaweeds are algae, without true roots or flowers. Seagrasses are flowering plants whose ancestors lived on land and returned to the sea in the age of the dinosaurs, and they have kept the habits of their relatives on shore. They send roots into the sand, produce seeds, and release pollen that is carried by the water instead of by wind or insects. There are only about seventy species, yet between them they grow off every continent except Antarctica." },
+        { "label": "B", "text": "What these meadows do for their surroundings is out of proportion to their size. They cover well under one per cent of the ocean floor, but young fish shelter among the leaves in great numbers, and turtles and dugongs graze on them directly. By weakening the force of the waves they help to protect the shore behind. They also store carbon. Dead leaves and roots are buried in the mud, where there is so little oxygen that the bacteria which would normally break them down can hardly function, and the material may remain there for centuries." },
+        { "label": "C", "text": "Few habitats are easier to destroy. In the early 1930s a wasting disease swept through the eelgrass on both sides of the North Atlantic and killed the greater part of it. More recent losses have been largely our own doing. Fertiliser and sewage feed algae, which shade the plants below. The chains that hold boats in place drag to and fro with the tide, leaving bare circles in the meadow like the marks of a giant compass. Rising temperatures are a further threat. In the summer of 2010 to 2011 a marine heatwave struck Shark Bay in Western Australia, and more than a third of its meadows were damaged. As the exposed mud was washed away, carbon that had been locked up beneath the plants is estimated to have returned to the atmosphere as millions of tonnes of carbon dioxide." },
+        { "label": "D", "text": "The obvious response is to plant some more, and people have been trying to do so for decades. The results have often been discouraging. A review published in 2016, which brought together more than 1,700 trials from around the world, put the overall rate of survival at only about 37 per cent. Part of the difficulty is that a meadow creates the conditions on which it depends. Its leaves slow the water down, and particles drifting past sink to the bottom. The sea therefore stays clear, and light can reach the plants. Take the meadow away and the process runs backwards: with no roots to hold it in place, the mud is stirred up by every storm, and new shoots are left in the gloom. A few square metres of transplants can seldom overcome this. The same review found that large plantings did better than small ones." },
+        { "label": "E", "text": "The most celebrated success bears this out. The shallow lagoons on the ocean side of Virginia, in the United States, lost all their eelgrass in 1933, when a hurricane finished what the disease had begun. For more than sixty years almost nothing grew back, although the lagoons, which lie well away from any large town, were regularly flushed with clean water from the Atlantic. Researchers came to suspect that the plants were absent simply because the nearest surviving meadows were too far away for their seeds to arrive. From 1999 onwards they and a large team of volunteers scattered more than seventy million of them. The plots that were sown added up to little more than two hundred hectares. By 2020 the plants had spread by themselves to some 3,600 hectares, fish had become far more numerous, and scallops, which had once supported a local industry, were being reintroduced." },
+        { "label": "F", "text": "Elsewhere the challenge has been as much social as biological. When scientists planned to sow over a million seeds at Dale, a sailing village in west Wales, they could not take a welcome for granted, as an earlier proposal to give the bay strict legal protection had met with strong opposition. This time a group representing residents and boat owners was set up, the exact position of the two-hectare site was settled with its help, and new mooring buoys were later installed so that visiting yachts need not drop anchor among the plants. At Cockburn Sound in Western Australia the public has gone further and supplied much of the labour. Each year anglers and amateur divers collect the floating fruit of the local seagrass. The seeds are separated out in tanks and then thrown by hand from small boats. Many of those who take part are keen to see more snapper, a popular fish that is thought to shelter among the leaves when young." },
+        { "label": "G", "text": "It would be a mistake, all the same, to regard sowing as a cure for everything. At Tampa Bay in Florida meadows had been dying since the middle of the last century as nitrogen poured in from sewage works and other sources. The authorities concentrated on cutting off the supply, the water cleared, and seagrass returned over thousands of hectares, with replanting playing only a minor part. Even that achievement proved fragile: after reaching a peak in 2016, the total area shrank again by more than a quarter within a few years, for reasons that are still being studied. Companies now hope to pay for new meadows in order to balance their own emissions, but seeds dropped into dirty or overheated water are seeds wasted. The cheapest hectare of seagrass is still the one that has never been lost." }
+      ],
+      "groups": [
+        {
+          "kind": "match",
+          "instruction": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? You may use any letter more than once.",
+          "options": [
+            { "key": "A", "text": "Paragraph A" },
+            { "key": "B", "text": "Paragraph B" },
+            { "key": "C", "text": "Paragraph C" },
+            { "key": "D", "text": "Paragraph D" },
+            { "key": "E", "text": "Paragraph E" },
+            { "key": "F", "text": "Paragraph F" },
+            { "key": "G", "text": "Paragraph G" }
+          ],
+          "items": [
+            { "n": 14, "text": "an account of how the loss of seagrass can add to a global problem" },
+            { "n": 15, "text": "a correction of a common belief about what seagrass is" },
+            { "n": 16, "text": "an example of progress that was later partly reversed" },
+            { "n": 17, "text": "a description of the marks that boating equipment leaves on the seabed" },
+            { "n": 18, "text": "a figure suggesting that most attempts at planting do not last" },
+            { "n": 19, "text": "the reason why dead plant material can stay in the seabed for a very long time" }
+          ]
+        },
+        {
+          "kind": "match",
+          "instruction": "Look at the following statements (Questions 20–23) and the list of places below. Match each statement with the correct place, A–E. There is one more place than you need.",
+          "options": [
+            { "key": "A", "text": "Shark Bay" },
+            { "key": "B", "text": "Virginia" },
+            { "key": "C", "text": "Dale" },
+            { "key": "D", "text": "Cockburn Sound" },
+            { "key": "E", "text": "Tampa Bay" }
+          ],
+          "items": [
+            { "n": 20, "text": "Seagrass came back mainly because less pollution was allowed to enter the water." },
+            { "n": 21, "text": "Local people had a say in where the planting would take place." },
+            { "n": 22, "text": "The failure of seagrass to return was blamed on distance from other meadows, not on poor water." },
+            { "n": 23, "text": "People who enjoy fishing help to gather what is needed for planting." }
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "limit": 1,
+          "title": "Why lost meadows are hard to replace",
+          "lines": [
+            "A healthy meadow improves its own surroundings. Because its leaves reduce the speed of the water, {24} fall to the seabed and the sea stays clear, so that the plants receive enough {25}. Once the plants have disappeared, their {26} no longer keep the mud where it is. The water becomes cloudy, and young plants find it difficult to survive."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Pilot Who Did Not Exist",
+      "topic": "Thống kê và con người",
+      "paragraphs": [
+        { "text": "In the early 1950s the United States Air Force possessed a thorough collection of measurements of its own fliers, and a young researcher named Gilbert Daniels put to it a question that few had thought worth asking. Cockpits were designed around the average pilot. How many pilots were average? Daniels took ten dimensions that mattered to anyone designing equipment, and he was generous in his definition: a man passed as average on any one of them if he fell roughly within the middle thirty per cent. Of 4,063 men, the number who passed on all ten was not small. It was zero. After only the first three dimensions, fewer than one man in twenty was left." },
+        { "text": "There is no mystery about the arithmetic. The parts of the body are only loosely connected in size: a man of middling height may have long arms or a narrow chest. The Air Force took the point, and the seats, pedals and straps of its aircraft were in time made adjustable. The story is now a favourite of motivational speakers, who conclude from it that every one of us is unique. That is true, and it is also useless, for it leaves us no wiser about the mistake that was made. Nobody had supposed that pilots were identical. What had been supposed was that if you take the middle value of one quality after another and put the results together, you will have described a person. You will have described nobody, and a seat built for nobody will fit accordingly." },
+        { "text": "The error has a distinguished ancestry. Adolphe Quetelet, a Belgian born in 1796, was an astronomer, and it was from astronomy that he borrowed his most influential idea. Two readings of the position of a star seldom agree, and astronomers had learned to take the mean of a large number, on the reasonable assumption that their slips in one direction would cancel out those in the other. Quetelet carried the procedure over to human beings. From published figures for the chests of more than five thousand Scottish soldiers he worked out an average of about forty inches, and he proceeded to treat it as though it were the star: as the figure at which nature had been aiming, and from which flesh-and-blood soldiers departed in the way that faulty readings do. It is an elegant step, and a false one. Behind the astronomer's numbers there is one thing, in one place. Behind the soldiers' chests there are only soldiers." },
+        { "text": "It would be unjust to leave him there. Quetelet also drew attention to the fact that the number of marriages in a country, and even the number of crimes, altered remarkably little from one year to the next. Such acts, it followed, could not be put down to private character alone. A good deal of what we now call social science descends from that insight. The trouble began when the 'average man' ceased to be a tool for describing crowds and was offered as a standard for judging the people in them." },
+        { "text": "How easily the one becomes the other was shown in Ohio in 1945. A Cleveland museum had acquired a statue called Norma, whose proportions had been calculated from the measurements of some fifteen thousand young American women, and a local newspaper offered a prize to the reader who came closest to matching her. In due course a theatre cashier was declared the winner. The organisers seem never to have been troubled by the thought that, if Norma had been typical in any ordinary sense of the word, there would have been no need for a competition. One does not hold a contest to find a pair of brown shoes. An average had been turned into an ideal." },
+        { "text": "More often, though, the mistake is made silently, by a reader. We learn that life expectancy at birth in some past century was thirty-five, and we picture a world in which a man of forty was ancient. In fact so many children died before the age of five that they dragged the figure down, while those who survived to adulthood had a fair chance of seeing sixty. There is nothing the matter with the number. It has merely been asked to describe a typical life, when what it does is to blend two very different kinds of life into one that was comparatively rare." },
+        { "text": "At this point it has become fashionable to demand that averages be thrown out altogether. I have little patience with this. An insurance company does not need to know whose house will burn down, only how many will; an engineer planning a city's water supply would learn nothing by interviewing its inhabitants one by one; and a doctor who refused to be guided by how patients in general respond to a drug would not be respecting the person in front of her but guessing. When the question concerns a population, the average is not a crude substitute for the answer. Very often it is the answer." },
+        { "text": "The discipline required is therefore modest, though it is rarely practised. Before relying on an average we should ask whether the decision to be taken is about the many or about the one, and, if it is about the one, what it will cost those who lie far from the middle. Sometimes the cost is trifling: a park bench of average height inconveniences hardly anyone. In a cockpit, or a classroom, the price may be a good deal higher, and it is paid by people who are apt to be told that the fault is theirs. The average of the pilots was perfectly real. It was the average pilot who did not exist." }
+      ],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "n": 27,
+              "text": "The writer calls Daniels' definition of 'average' generous in order to show that",
+              "options": [
+                { "key": "A", "text": "the Air Force had put pressure on him to find suitable pilots." },
+                { "key": "B", "text": "his result cannot be explained by unreasonably strict limits." },
+                { "key": "C", "text": "his method was less exact than it should have been." },
+                { "key": "D", "text": "the dimensions he selected were of little practical importance." }
+              ]
+            },
+            {
+              "n": 28,
+              "text": "What is the writer's objection to the lesson drawn by motivational speakers?",
+              "options": [
+                { "key": "A", "text": "It is contradicted by Daniels' figures." },
+                { "key": "B", "text": "It exaggerates the differences between pilots." },
+                { "key": "C", "text": "It does not identify the faulty reasoning involved." },
+                { "key": "D", "text": "It ignores the improvements made by the Air Force." }
+              ]
+            },
+            {
+              "n": 29,
+              "text": "What point does the writer make about the competition held in Cleveland?",
+              "options": [
+                { "key": "A", "text": "The fact that it was needed showed that Norma was not really typical." },
+                { "key": "B", "text": "The prize should have gone to someone with more ordinary proportions." },
+                { "key": "C", "text": "The statue had been based on too small a number of women." },
+                { "key": "D", "text": "The organisers knew that nobody would match the statue." }
+              ]
+            },
+            {
+              "n": 30,
+              "text": "The writer refers to life expectancy in the past in order to show that",
+              "options": [
+                { "key": "A", "text": "historical figures are often calculated carelessly." },
+                { "key": "B", "text": "very few adults used to live beyond the age of forty." },
+                { "key": "C", "text": "deaths in childhood should be left out of such calculations." },
+                { "key": "D", "text": "an accurate figure may give rise to a false impression." }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "ynng",
+          "instruction": "Do the following statements agree with the views of the writer?",
+          "items": [
+            { "n": 31, "text": "Knowing a man's height makes it possible to judge the size of the rest of his body reliably." },
+            { "n": 32, "text": "Quetelet's work included an idea that was of real value to the study of society." },
+            { "n": 33, "text": "The woman who won the Cleveland competition was embarrassed by the attention she received." },
+            { "n": 34, "text": "Those who want to stop using averages completely are right to do so." },
+            { "n": 35, "text": "There are situations in which designing something for the average person is good enough." }
+          ]
+        },
+        {
+          "kind": "match",
+          "instruction": "Complete the summary of Quetelet's ideas using the list of words, A–I, below. Choose the correct letter for each gap.",
+          "options": [
+            { "key": "A", "text": "accuracy" },
+            { "key": "B", "text": "growth" },
+            { "key": "C", "text": "ideal" },
+            { "key": "D", "text": "identical" },
+            { "key": "E", "text": "mistakes" },
+            { "key": "F", "text": "object" },
+            { "key": "G", "text": "stability" },
+            { "key": "H", "text": "theories" },
+            { "key": "I", "text": "useful" }
+          ],
+          "items": [
+            { "n": 36, "text": "Astronomers found that repeated readings of a star's position were rarely …… to one another." },
+            { "n": 37, "text": "They therefore calculated an average, expecting the observers' …… to balance one another out." },
+            { "n": 38, "text": "Quetelet did the same with the chests of soldiers, and treated the average as the …… that real men failed to match." },
+            { "n": 39, "text": "The writer replies that astronomers are measuring a single …… , whereas a group of soldiers is not one thing." },
+            { "n": 40, "text": "However, the writer gives Quetelet credit for pointing out the …… of figures such as the yearly number of marriages." }
+          ]
+        }
+      ]
+    }
+  ]
+}

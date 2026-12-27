@@ -1,0 +1,680 @@
+{
+  "parts": [
+    {
+      "voices": {
+        "Sally": "bf_lily",
+        "Tom": "bm_daniel"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part one. You will hear a man phoning a cookery school to book a weekend course. First, you have some time to look at questions 1 to 6."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions 1 to 6."
+        },
+        {
+          "who": "Sally",
+          "text": "Good morning, Millstream Cookery School, Sally speaking."
+        },
+        {
+          "who": "Tom",
+          "text": "Oh, hello. I'm ringing about your weekend courses. My brother's turning forty in the spring, and I thought I'd book something for the two of us."
+        },
+        {
+          "who": "Sally",
+          "text": "What a nice idea. Had you got a particular course in mind?"
+        },
+        {
+          "who": "Tom",
+          "text": "Well, we'd love to do bread. He's been trying to make his own for months, and, um, you could build a house with it, to be honest."
+        },
+        {
+          "who": "Sally",
+          "text": "Oh dear. I'm afraid bread's full until the autumn. It always goes first. I could offer you fish, that's in April."
+        },
+        {
+          "who": "Tom",
+          "text": "Hm, he won't touch fish."
+        },
+        {
+          "who": "Sally",
+          "text": "Then how about pastry? It's meant for beginners, and I've still got three places on the second weekend in March."
+        },
+        {
+          "who": "Tom",
+          "text": "He does love a good pie. Yes, go on, let's do that one."
+        },
+        {
+          "who": "Sally",
+          "text": "Lovely. I'll put you both down for it."
+        },
+        {
+          "who": "Tom",
+          "text": "And how much is it? I think I saw a hundred and eighty-five pounds on your website."
+        },
+        {
+          "who": "Sally",
+          "text": "Ah, I'm so sorry, that page should have been changed. That was last year's price. It's two hundred and fifteen each now."
+        },
+        {
+          "who": "Tom",
+          "text": "Right. That's quite a jump."
+        },
+        {
+          "who": "Sally",
+          "text": "It is, but it covers all your ingredients, and lunch on both days. Oh, and we give everybody an apron, which is yours to keep."
+        },
+        {
+          "who": "Tom",
+          "text": "That's nice. And is there a recipe book as well?"
+        },
+        {
+          "who": "Sally",
+          "text": "There is one, but you'd have to buy that separately, I'm afraid. We've got them in the shop."
+        },
+        {
+          "who": "Tom",
+          "text": "Fair enough. Now, where are you, exactly?"
+        },
+        {
+          "who": "Sally",
+          "text": "We're in the Old Mill, on Pellworth Street."
+        },
+        {
+          "who": "Tom",
+          "text": "Let me get a pen. How do you spell that?"
+        },
+        {
+          "who": "Sally",
+          "text": "It's P, E, double L, W, O, R, T, H. If you get to the river, you've gone too far."
+        },
+        {
+          "who": "Tom",
+          "text": "Got it. And can I park there?"
+        },
+        {
+          "who": "Sally",
+          "text": "Not at the mill itself, because we need to keep it clear for deliveries. People used to leave their cars at the station, but they charge a fortune now. The best place is behind the library. It's two minutes' walk, and you won't pay a penny."
+        },
+        {
+          "who": "Tom",
+          "text": "Perfect. I'll make a note of that."
+        },
+        {
+          "who": "Sally",
+          "text": "Now, is there anything either of you can't eat?"
+        },
+        {
+          "who": "Tom",
+          "text": "Yes, I was going to mention that. My brother's got an allergy."
+        },
+        {
+          "who": "Sally",
+          "text": "Is it nuts? That's what we usually hear, and there are almonds in one of the recipes."
+        },
+        {
+          "who": "Tom",
+          "text": "No, he's fine with nuts. It's mustard he can't have. Even a tiny bit makes his face swell up."
+        },
+        {
+          "who": "Sally",
+          "text": "Goodness. Well, I'll make sure the chef keeps it out of the kitchen that weekend."
+        },
+        {
+          "who": "narrator",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen and answer questions 7 to 10."
+        },
+        {
+          "who": "Tom",
+          "text": "So what would we actually be doing over the two days?"
+        },
+        {
+          "who": "Sally",
+          "text": "Well, on the Sunday we don't get going till ten. But on the Saturday there's a safety talk first, so we'll need you a bit earlier, at quarter past nine."
+        },
+        {
+          "who": "Tom",
+          "text": "OK. We'd better set off by eight, then."
+        },
+        {
+          "who": "Sally",
+          "text": "Then you'll spend the morning on a lemon tart. It sounds simple, but getting the base nice and thin takes a fair bit of practice."
+        },
+        {
+          "who": "Tom",
+          "text": "I can imagine. And after lunch?"
+        },
+        {
+          "who": "Sally",
+          "text": "By then everybody's ready for some fresh air. We used to take people round the market, but that's only on Thursdays now. So we walk up the hill to a farm instead, and you can watch the butter being made."
+        },
+        {
+          "who": "Tom",
+          "text": "Oh, he'll like that. And do we get to take our tarts home with us?"
+        },
+        {
+          "who": "Sally",
+          "text": "You do, yes, if there's any left. We've got plenty of boxes, so you needn't bring one."
+        },
+        {
+          "who": "Tom",
+          "text": "Great. And what about the Sunday?"
+        },
+        {
+          "who": "Sally",
+          "text": "Sunday morning's the big one. You each make a whole pie, from start to finish."
+        },
+        {
+          "who": "Tom",
+          "text": "What kind? Steak, I hope."
+        },
+        {
+          "who": "Sally",
+          "text": "Not steak, no. It was always chicken, but we get so many vegetarians these days that we've switched to mushroom. Nobody's complained so far."
+        },
+        {
+          "who": "Tom",
+          "text": "Well, that's fine by me. And then do we finish at lunchtime?"
+        },
+        {
+          "who": "Sally",
+          "text": "No, we go on until about four. In the past we ended with a wine tasting, but people were driving home, so it wasn't very sensible."
+        },
+        {
+          "who": "Tom",
+          "text": "No, I suppose not."
+        },
+        {
+          "who": "Sally",
+          "text": "What we've got now is a chap who works for the food magazines. He gives everybody a lesson in photography, so that what you've made looks as good as it tastes."
+        },
+        {
+          "who": "Tom",
+          "text": "My brother will be putting it all over the internet, then. Do you need any money from me today?"
+        },
+        {
+          "who": "Sally",
+          "text": "Just fifty pounds to hold the places. You can do that by card now, and then the rest when you get here."
+        },
+        {
+          "who": "Tom",
+          "text": "Great. I'll just find my wallet."
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part one. You now have half a minute to check your answers."
+        },
+        {
+          "pause": 30
+        }
+      ]
+    },
+    {
+      "voices": {
+        "Presenter": "bm_lewis",
+        "Karen": "bf_alice"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part two. You will hear a local radio presenter talking to Karen Doyle, a council officer, about changes at a leisure centre. First, you have some time to look at questions 11 to 15."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions 11 to 15."
+        },
+        {
+          "who": "Presenter",
+          "text": "Welcome back. Now, after eight long months, Brindley Leisure Centre opens its doors again on Saturday. Karen Doyle from the council is here to tell us what's new. Karen, first of all, why did you have to shut the whole place?"
+        },
+        {
+          "who": "Karen",
+          "text": "Morning, Neil. Yes, we did get a few letters about that. People assumed it was for safety, with builders all over the place, but you can always fence off a building site. And it certainly didn't save us any money. If anything, it cost a bit more."
+        },
+        {
+          "who": "Karen",
+          "text": "No, it was the calendar. The county swimming finals are being held here in March, and that date was fixed two years ago. If we'd tried to work round the public, we'd never have made it."
+        },
+        {
+          "who": "Presenter",
+          "text": "And I have to ask, are the prices going up?"
+        },
+        {
+          "who": "Karen",
+          "text": "They're not, no. A swim will cost you exactly what it did last year. What we've brought in is a lower rate on weekday mornings, because the place is half empty then, and we'd love to see more people in."
+        },
+        {
+          "who": "Karen",
+          "text": "We did look at letting children in for nothing, but, well, we did the sums and it just wasn't possible."
+        },
+        {
+          "who": "Presenter",
+          "text": "I've still got my old membership card here. Is that any good to me?"
+        },
+        {
+          "who": "Karen",
+          "text": "Hang on to it. The plan was to hand out new ones at reception, but you'd have had queues out of the door. And you may have heard about the phone app, but that's just for looking up class times. The card you've got will let you through the gates until the date that's printed on it."
+        },
+        {
+          "who": "Presenter",
+          "text": "That's good to know. Now, I gather you carried out a survey before the work started."
+        },
+        {
+          "who": "Karen",
+          "text": "We did, and over two thousand people filled it in. Some of the work had to be done whatever they said. The heating, for example. That boiler was older than I am. And the smart new entrance was the architect's idea."
+        },
+        {
+          "who": "Karen",
+          "text": "But there were a couple of things that kept coming up. One was the big open changing rooms. Nobody had a good word to say about those. So they've gone, and everybody gets a cubicle, with a door that locks."
+        },
+        {
+          "who": "Karen",
+          "text": "The other was walking back to the car on a winter's evening. A lot of people told us it was pitch black out there and they felt nervous. So now there are lamps all along the path."
+        },
+        {
+          "who": "Presenter",
+          "text": "Well, I'm glad to hear it. And you're opening earlier, I see."
+        },
+        {
+          "who": "Karen",
+          "text": "Six o'clock, yes. Funnily enough, hardly anyone mentioned that in the survey. That came from our own staff."
+        },
+        {
+          "who": "narrator",
+          "text": "Before you hear the rest of the interview, you have some time to look at questions 16 to 20."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen and answer questions 16 to 20."
+        },
+        {
+          "who": "Presenter",
+          "text": "So let's go round the building, Karen. What will people notice?"
+        },
+        {
+          "who": "Karen",
+          "text": "Well, let's start with the swimming pool. It isn't any bigger, I'm afraid, there simply wasn't the room. But if you use a wheelchair, getting into the water used to be very difficult. Now there's a special seat at the side that lowers you in, and lifts you out again when you've had enough."
+        },
+        {
+          "who": "Presenter",
+          "text": "That'll make a real difference. And what about the gym?"
+        },
+        {
+          "who": "Karen",
+          "text": "If you go down to the basement, where it used to be, you'll find a store cupboard. It's up on the top floor now, with lovely views over the park. The machines are the same ones, and the rules haven't changed either, so sixteen-year-olds are still welcome."
+        },
+        {
+          "who": "Presenter",
+          "text": "I might even use it, with a view like that. Now, the sports hall."
+        },
+        {
+          "who": "Karen",
+          "text": "Ah, yes. There was talk of using it for concerts at the weekend, but the neighbours weren't keen, so it's sport only."
+        },
+        {
+          "who": "Karen",
+          "text": "But please don't just turn up with your racket, as people always have done. From Saturday, you'll have to reserve a court, either on the website or over the phone. We had too many people driving over and finding it full."
+        },
+        {
+          "who": "Presenter",
+          "text": "And I always end up in the café. Tell me that's still there."
+        },
+        {
+          "who": "Karen",
+          "text": "It is, in the same spot, just past reception. You'll see new faces behind the counter, though. The council never made a success of it, if I'm honest, so we've handed it over to the family who have the bakery on the High Street. It's their business from now on."
+        },
+        {
+          "who": "Presenter",
+          "text": "Their cheese scones are wonderful. And finally, the crèche."
+        },
+        {
+          "who": "Karen",
+          "text": "The crèche used to be this tiny little room, and parents were always being turned away. So we knocked down a wall. We can take thirty children now, and it was only sixteen before. And no, you don't have to ring up first. Just bring them along."
+        },
+        {
+          "who": "Presenter",
+          "text": "Karen, thank you. The doors open at six on Saturday morning, and I'll be there. Well, perhaps not at six."
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part two. You now have half a minute to check your answers."
+        },
+        {
+          "pause": 30
+        }
+      ]
+    },
+    {
+      "voices": {
+        "Dr Whitlock": "bm_george",
+        "Hannah": "af_bella"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part three. You will hear a student called Hannah talking to her tutor, Dr Whitlock, about her report on a field trip to a salt marsh. First, you have some time to look at questions 21 to 25."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions 21 to 25."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "Hannah, come in, have a seat. I've been reading your report on the salt marsh. But tell me about the trip first. I wasn't there, and I heard you all got soaked."
+        },
+        {
+          "who": "Hannah",
+          "text": "We did, but we had the proper gear, so I didn't really mind that."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "And the plants? People usually complain that they can't tell one from another."
+        },
+        {
+          "who": "Hannah",
+          "text": "Yeah, I'd been warned, so I learned them all before we went. No, what got to me was the tide. You've got, like, four hours, and then the water's back over the path. So you're trying to measure things properly with one eye on your watch. I never got used to it."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "No, it's not a comfortable way to work. Now, your original plan was to count wading birds, wasn't it? Why the change?"
+        },
+        {
+          "who": "Hannah",
+          "text": "Right. Well, I was nervous about that, because I'd never counted birds before, but we had a practice session and I was actually OK at it."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "And there can't have been any shortage of them, not at that time of year."
+        },
+        {
+          "who": "Hannah",
+          "text": "No, there were thousands. It was just, the first evening, we all went through our plans, and it turned out Marcus was doing practically the same thing as me. So I thought, OK, plants. I'd look at which ones grow at which height above the sea."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "And I think it's a better project for it. Did anything in the results take you by surprise?"
+        },
+        {
+          "who": "Hannah",
+          "text": "Well, I only found seven species, but that's normal, isn't it? Not much can live with all that salt."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "Quite normal. And I suppose you could see where the sheep had been grazing."
+        },
+        {
+          "who": "Hannah",
+          "text": "Oh, that was obvious from the minute we got there. No, the thing I couldn't believe was, you go up by, like, the height of a coffee mug, and you're looking at a completely different set of plants."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "Yes, it's extraordinary how sensitive they are. Now, there's a hole in your data. Your third line across the marsh has plant counts, but nothing on how salty the soil was."
+        },
+        {
+          "who": "Hannah",
+          "text": "I know. The meter died on the last day. I was wondering whether to drop that line altogether."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "But the plant counts are perfectly good. It would be a pity to waste them."
+        },
+        {
+          "who": "Hannah",
+          "text": "Or I could work out what the numbers probably were, from the other two lines?"
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "I'd be very uneasy about that. Nobody could tell what you'd measured and what you'd guessed. No, leave the spaces blank, and tell the reader what went wrong. It happens to all of us."
+        },
+        {
+          "who": "Hannah",
+          "text": "OK. That's a relief, actually."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "And before we go through the report, a quick question. I'm planning next year's trip. Is there anything you'd do differently? Should we stay longer, for instance?"
+        },
+        {
+          "who": "Hannah",
+          "text": "Three days was plenty, I'd say. We were all exhausted."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "One or two people told me the group was too big."
+        },
+        {
+          "who": "Hannah",
+          "text": "Only in the minibus. Once you're out there, you hardly see each other. But by October, half the plants have died back. If you went in July, it'd all be in flower. That's what I'd change."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "That's a good point. I'll see what I can do."
+        },
+        {
+          "who": "narrator",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen and answer questions 26 to 30."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "Right, let's take the report section by section. The introduction, to begin with."
+        },
+        {
+          "who": "Hannah",
+          "text": "Is it too long? I had a feeling it went on a bit."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "No, a page and a half is fine. But listen to what you wrote. We all piled into the minibus, and I couldn't wait to get my boots muddy. It's charming, but it sounds like a letter to a friend."
+        },
+        {
+          "who": "Hannah",
+          "text": "Oh no. That's really embarrassing."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "You do need to tell us how you got there. Just not in those words. Then we come to the methods."
+        },
+        {
+          "who": "Hannah",
+          "text": "I was worried I'd forgotten something there."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "Quite the reverse. You tell me what make of tape measure you used, and who was holding the other end. I could repeat the whole study with half of what's on that page."
+        },
+        {
+          "who": "Hannah",
+          "text": "OK, so I'll cut it right down. And the results? Do the numbers match the graphs? I must have checked them ten times."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "They do, they're all correct. But I kept having to turn back. You give me the plants first, and then the soil, and the height of the ground comes last of all. Surely the height is where it starts, because everything else depends on it."
+        },
+        {
+          "who": "Hannah",
+          "text": "So height, then soil, then plants. Yeah, that makes sense."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "Now, the discussion."
+        },
+        {
+          "who": "Hannah",
+          "text": "Ugh. That's the part I'm least happy with. Should I put in some more sources?"
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "You've got a dozen, and you've used them sensibly. I don't know why you're worried. You take each finding, you weigh up two or three possible reasons for it, and you tell me which is the most likely. I've had final-year students who couldn't do that. I wouldn't touch it."
+        },
+        {
+          "who": "Hannah",
+          "text": "Really? Wow. OK. I nearly rewrote the whole thing last night."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "I'm glad you didn't. Which leaves the conclusion."
+        },
+        {
+          "who": "Hannah",
+          "text": "I was quite pleased with that. I thought it ended on a strong note."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "Perhaps a little too strong. You tell us that sheep are destroying salt marshes all over the country. Now, how many marshes did you look at?"
+        },
+        {
+          "who": "Hannah",
+          "text": "One. For three days."
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "Exactly. So say what you found on that one, and stop there."
+        },
+        {
+          "who": "Hannah",
+          "text": "Got it. When do you need the final version?"
+        },
+        {
+          "who": "Dr Whitlock",
+          "text": "A week on Monday. And do put in some of your photographs. They're very good."
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part three. You now have half a minute to check your answers."
+        },
+        {
+          "pause": 30
+        }
+      ]
+    },
+    {
+      "voices": {
+        "Lecturer": "am_michael"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part four. You will hear part of a lecture about the science of queuing. First, you have some time to look at questions 31 to 40."
+        },
+        {
+          "pause": 45
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions 31 to 40."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Good morning, everyone. So, how long did you stand in line for your coffee today? You probably can't tell me exactly, but I bet you know how annoying it was. And that gap, between the wait we measure and the wait we feel, is what I want to look at this morning."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Let's begin with the mathematics, because that came first. In the early nineteen hundreds, a Danish mathematician named Erlang was working for the telephone company in Copenhagen. In those days, every call had to be connected by hand, so the company needed to know what to expect."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Now, it would be very convenient if calls were spread evenly through the hour, like trains on a timetable. But in nineteen oh nine, Erlang published a paper that assumed they come in at random. And the clever part is, that doesn't stop you making good predictions about them."
+        },
+        {
+          "who": "Lecturer",
+          "text": "That was the start of what we now call queuing theory, and engineers haven't forgotten him. They still use a unit called the erlang. It isn't a measure of speed, as people tend to guess, or of distance. It tells you how much traffic a phone network is carrying."
+        },
+        {
+          "who": "Lecturer",
+          "text": "So why do lines form at all? Here's a puzzle for you. Imagine a coffee shop that can serve sixty people an hour, and only fifty show up. That's more than enough staff. So there shouldn't be a line, right?"
+        },
+        {
+          "who": "Lecturer",
+          "text": "And yet there is. If one customer walked in every seventy-two seconds, and each of them took exactly a minute, nobody would ever wait. But real people turn up four at a time, and then there's no one for a while, and then some guy wants six different drinks. So don't blame the staff. What creates the line is variation."
+        },
+        {
+          "who": "Lecturer",
+          "text": "There's a second point, and, uh, managers never like this one. Suppose the shop gets busier. Fifty-five customers an hour, then fifty-eight. You'd think the wait would creep up gradually. Well, it doesn't. As you get close to the limit, it shoots up."
+        },
+        {
+          "who": "Lecturer",
+          "text": "So if you run a store, and you see somebody at the checkout with nothing to do, you might think, there go my profits. But a little spare capacity is exactly what stops the whole place grinding to a halt. Take it away, and one slow customer can ruin everybody's afternoon."
+        },
+        {
+          "who": "Lecturer",
+          "text": "OK, so people are going to have to wait. How should we arrange them? The traditional way, in a supermarket, is a separate line for each register. And I'm sure you've all stood there, convinced that you've joined the slowest."
+        },
+        {
+          "who": "Lecturer",
+          "text": "That isn't just bad luck, by the way. Say there are three lines, yours and one on either side. All else being equal, it's two to one that at least one of your neighbors will move faster than you do. And of course, that's the one you'll be watching."
+        },
+        {
+          "who": "Lecturer",
+          "text": "The alternative is one long line that feeds all the registers, the way they do it in a lot of banks and airports. Now, most people assume that the big advantage is speed. But when the lines are separate, customers hop from one to another, so the average wait often comes out pretty similar."
+        },
+        {
+          "who": "Lecturer",
+          "text": "What you really gain is fairness. Nobody who came in after you gets served before you. And we seem to care about that a great deal, sometimes more than the wait itself."
+        },
+        {
+          "who": "Lecturer",
+          "text": "There is a drawback, though. You may be thinking of the floor space, but you can fold a line back and forth between ropes, so that's easily solved. The trouble is what people see from the door. What strikes them is its length, and not how quickly it's moving, so some of them turn right around and leave."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Which brings me to psychology. Time that's filled with something feels shorter than time that's empty. There's a story people love to tell, about an office building where people kept complaining that the elevators were slow."
+        },
+        {
+          "who": "Lecturer",
+          "text": "The engineers wanted to put in faster motors, which would have cost a fortune. Then somebody suggested hanging mirrors beside the doors. People checked their hair, they straightened their ties, and the complaints stopped. I can't tell you which building it was, and maybe the story's gotten better with age, but the idea behind it is sound."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Not knowing what's going on is another big factor. Imagine your train stops in the middle of nowhere. The driver can say sorry as often as he likes, and an apology is good manners, but it rarely settles anybody down. Give them an explanation, even a dull one, and they'll stop looking at their watches."
+        },
+        {
+          "who": "Lecturer",
+          "text": "One last thing. This isn't all about stores and coffee. Every time you open a web page, little packets of data are waiting their turn inside a machine, and the people who design those networks rely on the same mathematics."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Hospitals use it too. You might think first of the nurses, and, sure, it can help there. But where it really proves its worth is in deciding how many beds a ward should have. Too few, and sick people are left in the hallway. Too many, and there's no money for anything else."
+        },
+        {
+          "who": "Lecturer",
+          "text": "So here's a job for you before next week. Find a real line, time how long people wait, and then ask them how long they think it was. We'll see how far apart the figures are."
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part four. You now have half a minute to check your answers."
+        },
+        {
+          "pause": 30
+        }
+      ]
+    }
+  ]
+}

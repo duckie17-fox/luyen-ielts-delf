@@ -1,0 +1,636 @@
+{
+  "parts": [
+    {
+      "voices": {
+        "Colin": "bm_fable",
+        "Rachel": "bf_lily"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part one. You will hear a woman phoning a coach company about a bag she has lost. First, you have some time to look at questions 1 to 5."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions 1 to 5."
+        },
+        {
+          "who": "Colin",
+          "text": "Good morning, Kestrel Coaches, lost property. Colin speaking."
+        },
+        {
+          "who": "Rachel",
+          "text": "Oh, good, I've got through at last. I was on one of your coaches yesterday, from Leeds to Norwich, and, um, I managed to get off without my bag."
+        },
+        {
+          "who": "Colin",
+          "text": "Oh dear. Well, you're not the first this week. Let me start a form, and we'll see what we can do. Who am I talking to?"
+        },
+        {
+          "who": "Rachel",
+          "text": "It's Rachel Hallett."
+        },
+        {
+          "who": "Colin",
+          "text": "Is that with one L, or two?"
+        },
+        {
+          "who": "Rachel",
+          "text": "Two in the middle, and it's a double T at the end as well. So that's H, A, double L, E, double T."
+        },
+        {
+          "who": "Colin",
+          "text": "Thank you. And what's the best number to get you on? Is there somebody at home during the day?"
+        },
+        {
+          "who": "Rachel",
+          "text": "No, we're all out, so you'd better have my mobile. It's oh seven seven double oh, nine double oh, two six three."
+        },
+        {
+          "who": "Colin",
+          "text": "So that ends in two six eight."
+        },
+        {
+          "who": "Rachel",
+          "text": "No, three. Sorry, it's a terrible line."
+        },
+        {
+          "who": "Colin",
+          "text": "Two six three. Got it. Now, tell me about the journey. You said yesterday, so that's Tuesday. Which coach were you on?"
+        },
+        {
+          "who": "Rachel",
+          "text": "The quarter past four. Oh, no, hang on. That's the one I'd booked, but my train was late getting into Leeds, so they let me go on the next one. That was the ten to five."
+        },
+        {
+          "who": "Colin",
+          "text": "Right, so you'd have been in Norwich by about half past nine."
+        },
+        {
+          "who": "Rachel",
+          "text": "It was nearer ten, actually. The traffic was awful."
+        },
+        {
+          "who": "Colin",
+          "text": "And did you stay on right to the end, to the bus station? I only ask because that's where the cleaners go through the coach."
+        },
+        {
+          "who": "Rachel",
+          "text": "No, I got off one stop before that, at the hospital. My brother was picking me up, and it's easier for him to park there."
+        },
+        {
+          "who": "Colin",
+          "text": "OK, that's useful. So the bag carried on without you. Can you remember where you'd put it? Was it in the hold, underneath?"
+        },
+        {
+          "who": "Rachel",
+          "text": "No, I wanted to keep it where I could see it, which is a bit of a joke now. I did try the rack above my seat, but that was full of coats. So I put it on the floor at the back, beside the toilet. There's a sort of gap there."
+        },
+        {
+          "who": "Colin",
+          "text": "I know the one. Things slide into that corner, and then nobody notices them."
+        },
+        {
+          "who": "narrator",
+          "text": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen and answer questions 6 to 10."
+        },
+        {
+          "who": "Colin",
+          "text": "Right, I'm looking at the list from last night. We had five bags handed in, would you believe? What does yours look like?"
+        },
+        {
+          "who": "Rachel",
+          "text": "It's a backpack, quite a small one, and pretty old."
+        },
+        {
+          "who": "Colin",
+          "text": "OK, there are two of those. One's bright blue, and the other one says, er, black."
+        },
+        {
+          "who": "Rachel",
+          "text": "Well, people always think mine's black, but if you hold it up to the light, it's actually dark green."
+        },
+        {
+          "who": "Colin",
+          "text": "Hm. My colleague could easily have got that wrong. It's very gloomy in our storeroom. Is there anything on the outside that would help me? A label with your name on it, maybe?"
+        },
+        {
+          "who": "Rachel",
+          "text": "There used to be one, but it came off in the summer. Oh, I know. There's a whistle hanging from the zip. My son got it at a football match, and I'm the only one who's allowed to look after it."
+        },
+        {
+          "who": "Colin",
+          "text": "That should do it. Give me a moment, and I'll go and have a look."
+        },
+        {
+          "who": "Rachel",
+          "text": "Thank you. I've got my fingers crossed."
+        },
+        {
+          "who": "Colin",
+          "text": "Hello? Yes, there it is, hanging off the zip, just as you said. Now, I do have to check what's inside before I can hand it over. So if I open it up, what am I going to find?"
+        },
+        {
+          "who": "Rachel",
+          "text": "Well, there's a red scarf, and I think there's an umbrella. My laptop was on my knee the whole way, thank goodness. But the one thing I really can't do without is my notebook. I write recipes, you see, and there's three years' work in there."
+        },
+        {
+          "who": "Colin",
+          "text": "Scarf, umbrella, and, yes, here it is, right at the bottom. Don't worry, I won't steal your ideas."
+        },
+        {
+          "who": "Rachel",
+          "text": "Oh, that's such a relief. So how long can you keep it for? I'm working until Friday."
+        },
+        {
+          "who": "Colin",
+          "text": "Friday's no problem. We hang on to everything for six weeks. After that it all used to be sold at auction, but these days it goes to a charity here in town."
+        },
+        {
+          "who": "Rachel",
+          "text": "Oh, I'll be there well before that. And is there anything to pay?"
+        },
+        {
+          "who": "Colin",
+          "text": "There is a small charge, I'm afraid, if you come in and fetch it. It's five pounds. Oh, no, I'm wrong, it went up in January. It's six pounds fifty now."
+        },
+        {
+          "who": "Rachel",
+          "text": "That's fine. I'd have paid a lot more than that to get it back."
+        },
+        {
+          "who": "Colin",
+          "text": "Or we can send it to you, but then you're looking at twelve pounds."
+        },
+        {
+          "who": "Rachel",
+          "text": "No, no, I'll come in. Are you inside the bus station?"
+        },
+        {
+          "who": "Colin",
+          "text": "We're just behind it, in Garden Street. Look out for a big yellow door. And bring something with your name on it, please. A bank card will do."
+        },
+        {
+          "who": "Rachel",
+          "text": "And what time do you close?"
+        },
+        {
+          "who": "Colin",
+          "text": "Five o'clock on a Friday, and we're not here at the weekend."
+        },
+        {
+          "who": "Rachel",
+          "text": "Right. Well, thank you so much, Colin. You've made my day."
+        },
+        {
+          "who": "Colin",
+          "text": "Not at all. We'll see you on Friday."
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part one. You now have half a minute to check your answers."
+        },
+        {
+          "pause": 30
+        }
+      ]
+    },
+    {
+      "voices": {
+        "Margaret": "bf_isabella"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part two. You will hear a volunteer guide talking to a group of visitors at an old railway station, which is now a museum and market. First, you have some time to look at questions 11 to 14."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions 11 to 14."
+        },
+        {
+          "who": "Margaret",
+          "text": "Good morning, everyone, and welcome to Thornbeck Station. My name's Margaret, and I'm one of the volunteer guides. I should warn you that I used to catch the school train from here when I was a girl, so I do get rather carried away."
+        },
+        {
+          "who": "Margaret",
+          "text": "I'll tell you a little bit about the place, and then I'll send you off to explore. The last passenger train left in nineteen sixty-four, and after that, well, the building was simply left to fall down."
+        },
+        {
+          "who": "Margaret",
+          "text": "Now, when people see it today, they always say, the council must have spent a fortune. Well, the council lets us have the site for a pound a year, and we're very grateful, but that's all it's ever done. And the railway company gave us one clock."
+        },
+        {
+          "who": "Margaret",
+          "text": "No, the bulk of it came from the town itself. There were sponsored walks, there were cake sales, and more than two thousand families bought a share in the station, at twenty pounds a time."
+        },
+        {
+          "who": "Margaret",
+          "text": "The work took us six years. You should have seen the roof. It had trees growing out of it! But we had professionals in for that, and they were finished in two months. Then we ran out of the right sort of brick, but luckily an old factory was being knocked down, so we had theirs."
+        },
+        {
+          "who": "Margaret",
+          "text": "What almost defeated us was the booking hall. There are beautiful old tiles from floor to ceiling in there, and somebody had painted over them. Eleven coats of paint! We had to get it all off by hand, with little wooden scrapers, and that took two whole winters."
+        },
+        {
+          "who": "Margaret",
+          "text": "So, what's new? Well, last year we lent people a recorded guide, with headphones, but half of them couldn't get it to work, so that's gone. And I'd love to say you can come back tonight, but we haven't got enough volunteers to open after five."
+        },
+        {
+          "who": "Margaret",
+          "text": "But do have a look at the carriage, which is standing at platform one. It was built in nineteen twenty-eight, and until now you could only peer in through the windows. This season the floor's been made safe, so you can climb aboard and pretend you're off to the seaside."
+        },
+        {
+          "who": "Margaret",
+          "text": "And one word about our market, which is on every day except Monday. People will tell you to be there the minute it opens, but honestly, there's no need. The stalls are just as full at three in the afternoon. And nobody drops their prices at closing time, so it's no good hanging about for a bargain."
+        },
+        {
+          "who": "Margaret",
+          "text": "What I would say is that only two of the stallholders can take cards. There's a machine outside the post office, just over the road, so you may want to go and get some money out first."
+        },
+        {
+          "who": "narrator",
+          "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen and answer questions 15 to 20."
+        },
+        {
+          "who": "Margaret",
+          "text": "Right, has everybody got a map? We're at the main entrance, at the bottom, with the ticket office on our left, and the path in front of us goes up to platform one. The railway track runs right across the middle, and platform two is on the far side of it."
+        },
+        {
+          "who": "Margaret",
+          "text": "Let's begin with the market, since I've just mentioned it. Go up the path, but before you get to the platform, turn right, into the lane. The first building you come to, on your right, is just our storeroom. The market's on the same side, but it's right down at the far end."
+        },
+        {
+          "who": "Margaret",
+          "text": "Next, the gift shop. That used to be in the ticket office, but it got far too crowded. So now you walk straight up to platform one, and turn right, and it's there almost at once, on your right. If you get to the water tower, you've gone too far."
+        },
+        {
+          "who": "Margaret",
+          "text": "Then there's the model railway, and I warn you, you may lose your husbands in there. Again, you turn right when you get to platform one, but this time you go past the water tower. Just keep walking until you run out of platform, and it's on your right."
+        },
+        {
+          "who": "Margaret",
+          "text": "Now, the photograph exhibition. We did think of putting it beside the gift shop, but the sun would have ruined the pictures. So for that one, you turn left when you get to platform one. Go past the steps up to the footbridge, and it's in the old waiting room, at the end, on your left."
+        },
+        {
+          "who": "Margaret",
+          "text": "For the last two, you'll have to go over the footbridge to the other side. When you come down on platform two, turn left, and at the very end of the platform there's the signal box. You're welcome to pull the levers. They aren't connected to anything!"
+        },
+        {
+          "who": "Margaret",
+          "text": "And finally, the tea room, which I expect you'll be ready for by then. Come down off the footbridge, and this time turn right. Now, there's an old sign telling you it's beyond the engine shed. Please ignore that. You'll come to it well before the shed, on your left."
+        },
+        {
+          "who": "Margaret",
+          "text": "That's quite enough from me. The next guided tour's at two o'clock, if you'd like to hear more. Do enjoy yourselves, and mind the step."
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part two. You now have half a minute to check your answers."
+        },
+        {
+          "pause": 30
+        }
+      ]
+    },
+    {
+      "voices": {
+        "Dr Hale": "bm_george",
+        "Sana": "bf_alice",
+        "Josh": "am_michael"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part three. You will hear two students, Sana and Josh, talking to their tutor, Dr Hale, about a presentation on repair cafés. First, you have some time to look at questions 21 to 26."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions 21 to 26."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "Hello, Sana. Hello, Josh. Have a seat. So, repair cafés, where volunteers mend your broken things and you don't pay a penny. It's a nice subject. Was it the article on my reading list that gave you the idea?"
+        },
+        {
+          "who": "Sana",
+          "text": "Um, to be honest, we only found that afterwards. It was Josh, really."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "Ah, so you're one of the volunteers, are you?"
+        },
+        {
+          "who": "Josh",
+          "text": "Me? No way, I can't even change a light bulb. What happened was, my headphones died, and the store told me it'd be cheaper to buy new ones. Then a guy at the repair café on Mill Road got them working again in, like, ten minutes."
+        },
+        {
+          "who": "Sana",
+          "text": "And he talked about nothing else for a week, so in the end I gave in."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "Well, that's as good a reason as any. And you've been back there since, the two of you?"
+        },
+        {
+          "who": "Sana",
+          "text": "Twice. We talked to about thirty of the visitors. Most of them were retired, but it's only open on Thursday mornings, so that's pretty much what I'd expected."
+        },
+        {
+          "who": "Josh",
+          "text": "What got me was how far some people came. One lady drove forty miles, with a lawnmower in the back of her car!"
+        },
+        {
+          "who": "Sana",
+          "text": "See, I'd read that there aren't many of these places about, so I was prepared for that. But I'd taken it for granted that people went there to save money. And nearly all of them told me they could easily have bought a new one. They just hated the idea of throwing things away."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "That's worth pointing out in your talk. Now, I've been through your outline."
+        },
+        {
+          "who": "Josh",
+          "text": "Is there too much history in there? We kind of went back and forth on that."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "No, I don't think so. You say the first one opened in Amsterdam, in two thousand and nine, and you get through all that on a single slide, which is about right. And there are plenty of figures, so I've no complaints there."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "My difficulty is that by the end, I felt as if I'd been reading an advertisement. Don't the local repair shops lose business, for instance? And who's responsible if a toaster catches fire the next day? You don't mention anything of that kind."
+        },
+        {
+          "who": "Sana",
+          "text": "No, you're right. We did get a bit carried away. We'll put in a section on the arguments against."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "Good. And then you've got a part on the different things that people bring in. What did you find out about phones, for example?"
+        },
+        {
+          "who": "Josh",
+          "text": "So, with phones, I figured the problem would be getting hold of a new screen or whatever, but you can order those online and have them the next day. What drives everybody crazy is just getting inside the thing. The back's glued down, so they have to warm it with a hairdryer first."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "Goodness. And clothes? They must be simpler. At least people can show you exactly what's wrong."
+        },
+        {
+          "who": "Sana",
+          "text": "The jobs are simple, yes. It's mostly buttons and zips, so five minutes each. But there's always a queue, because there are fourteen volunteers, and only one of them knows how to use a sewing machine. The rest are much happier with a screwdriver."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "And what about vacuum cleaners? I'd have thought that anything electrical was a bit of a risk."
+        },
+        {
+          "who": "Josh",
+          "text": "They're super careful about that. They switch it off, they unplug it, and it gets a safety test before it goes home. And vacuums come apart real easy. But then it turns out you need one little plastic wheel, and the company quit making it five years ago."
+        },
+        {
+          "who": "Sana",
+          "text": "They had three of them just sitting on a shelf, poor things."
+        },
+        {
+          "who": "narrator",
+          "text": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30."
+        },
+        {
+          "pause": 25
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen and answer questions 27 to 30."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "Right, so you've got plenty of material. How do you get from here to a finished presentation? You've got three weeks, remember."
+        },
+        {
+          "who": "Sana",
+          "text": "Well, first we were going to go back and interview a few of the volunteers."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "Hm. They'll be busy, won't they? And each of them only sees what's on their own table. Isn't there somebody in charge?"
+        },
+        {
+          "who": "Josh",
+          "text": "Yeah, there's an organiser. She set the whole thing up, so she knows pretty much everything."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "Then I'd talk to her instead."
+        },
+        {
+          "who": "Sana",
+          "text": "OK, we'll do that. Oh, and she's got this big green book, where she writes down every single thing that comes through the door. We could get some figures out of that."
+        },
+        {
+          "who": "Josh",
+          "text": "Like what, the price? So we can say how much money people saved?"
+        },
+        {
+          "who": "Sana",
+          "text": "She doesn't ask about that. But she does put down the age of everything, so we could work out the average."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "Yes, do. And then you could compare it with how long the manufacturers say those things ought to last. That would be very interesting."
+        },
+        {
+          "who": "Josh",
+          "text": "Then we want to take one object and tell its whole story. You know, who it belonged to, what was wrong with it, how they fixed it. I was thinking of my headphones."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "Better to keep yourself out of it, I think."
+        },
+        {
+          "who": "Sana",
+          "text": "There was that kettle. No, that's a bit dull. Oh, Josh, what about the old man with the radio? It was a wedding present, and he actually cried when it came on."
+        },
+        {
+          "who": "Josh",
+          "text": "Oh, wow, yeah. That's way better. Let's go with him."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "Lovely. People will remember that long after they've forgotten your figures."
+        },
+        {
+          "who": "Sana",
+          "text": "And after that we'll do the slides. We thought about fifteen."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "For a talk of ten minutes? No more than ten, please. And then I want you to run through the whole thing, out loud, in front of an audience."
+        },
+        {
+          "who": "Josh",
+          "text": "Sure. I can get some friends to come over."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "Friends will only tell you it's wonderful. You need people who'll ask you awkward questions."
+        },
+        {
+          "who": "Sana",
+          "text": "There are some engineers on my corridor. They argue about absolutely everything."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "Perfect. They'll soon find the weak points for you."
+        },
+        {
+          "who": "Josh",
+          "text": "Great. Then we fix whatever they didn't like, and we're done."
+        },
+        {
+          "who": "Dr Hale",
+          "text": "And let me have the final version of the slides the day before, so that I can check they open on the machine in here."
+        },
+        {
+          "who": "Sana",
+          "text": "We will. Thanks, Dr Hale, that's been really helpful."
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part three. You now have half a minute to check your answers."
+        },
+        {
+          "pause": 30
+        }
+      ]
+    },
+    {
+      "voices": {
+        "Lecturer": "af_bella"
+      },
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "Part four. You will hear part of a lecture about the trade in natural ice in the nineteenth century. First, you have some time to look at questions 31 to 40."
+        },
+        {
+          "pause": 45
+        },
+        {
+          "who": "narrator",
+          "text": "Now listen carefully and answer questions 31 to 40."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Good morning. I'd like to begin today with something so ordinary that you've probably stopped noticing it, and that's the ice in your drink. Two hundred years ago, if you wanted ice in July, somebody had to have cut it out of a lake in January. And for much of the nineteenth century, that was big business."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Now, the idea of saving winter ice wasn't new. Rich families with country houses had been storing it underground for a very long time. What was new was the thought that you could put it on a ship, and sell it somewhere hot."
+        },
+        {
+          "who": "Lecturer",
+          "text": "That thought belonged to a young man from Boston called Frederic Tudor. In eighteen oh six, he sent a cargo of ice to the island of Martinique, in the Caribbean. Most people thought he was out of his mind. When one Boston paper reported that the ship had sailed, it actually began by saying that this was no joke."
+        },
+        {
+          "who": "Lecturer",
+          "text": "The ice got there, but the business failed. There was nowhere on the island to store it, so it soon melted, and Tudor lost several thousand dollars. A few years later his debts even put him in prison. But he didn't give up."
+        },
+        {
+          "who": "Lecturer",
+          "text": "He had two problems to solve, really. The first was how to keep the ice frozen. On that early voyage it was packed in hay, which isn't bad, but it isn't good enough for a long journey. Sawdust turned out to be far better."
+        },
+        {
+          "who": "Lecturer",
+          "text": "And it cost next to nothing, because there was a huge timber trade in New England, and the mills were only too happy for somebody to take the stuff away."
+        },
+        {
+          "who": "Lecturer",
+          "text": "The second problem was the customers. How do you sell ice to people who've never had a cold drink in their lives? You might expect him to have started with the wealthy families, or perhaps with doctors. But no, Tudor went to the bartenders."
+        },
+        {
+          "who": "Lecturer",
+          "text": "He let them have the ice for nothing, to begin with. His theory was that once a man had tasted a cold drink, he'd never want to go back to a warm one. And then, of course, Tudor could start charging."
+        },
+        {
+          "who": "Lecturer",
+          "text": "So, how did they get the ice out of the lake? In the early days it was slow, miserable work, with axes and saws. The man who changed that was Nathaniel Wyeth, whose family ran a hotel beside one of the lakes near Boston."
+        },
+        {
+          "who": "Lecturer",
+          "text": "In the eighteen twenties, he designed a kind of plough, with metal teeth. You may be imagining a steam engine, but this was much simpler. Horses drew it across the frozen lake, first in one direction, and then in the other, until the surface looked like an enormous chessboard."
+        },
+        {
+          "who": "Lecturer",
+          "text": "It was quicker, naturally, but that wasn't the main advantage. The point was that every block came out the same size. That meant you could stack them tightly, like bricks in a wall, with hardly any gaps for the warm air to get into. And so a lot less of it was lost."
+        },
+        {
+          "who": "Lecturer",
+          "text": "After that, the trade really took off. In eighteen thirty-three, Tudor sent a ship all the way to Calcutta, in India. It was at sea for four months. It set out with a hundred and eighty tons of ice, and about a hundred tons were still there when it arrived."
+        },
+        {
+          "who": "Lecturer",
+          "text": "And the transport was cheaper than you might think. American ships went out to India to bring back goods, but Boston had very little that anybody in India wanted to buy. So they'd often leave with nothing on board but stones, just so they wouldn't roll about in the waves. The owners were delighted to carry something that paid."
+        },
+        {
+          "who": "Lecturer",
+          "text": "Next came London. In the eighteen forties, a company selling American ice took a shop there, and every day it put a great block of ice in the window. What stopped people in the street wasn't how big it was. The staff had stood a newspaper behind it, and you could see every word."
+        },
+        {
+          "who": "Lecturer",
+          "text": "But I'd say the deepest effect was on what people ate. Take Chicago. At one time, cattle had to travel east by rail while they were still alive, and a good many died on the way. But once there were wagons packed with ice, it was the beef that made the journey, all the way to New York."
+        },
+        {
+          "who": "Lecturer",
+          "text": "So why did all this come to an end? Well, people were already experimenting with machines. In eighteen fifty-one, a doctor in Florida, John Gorrie, patented one that he hoped would cool the rooms of people with fever. But he lost his main backer, the other investors pulled out, and he died a poor man."
+        },
+        {
+          "who": "Lecturer",
+          "text": "What changed things was partly the Civil War, when the southern states could no longer get ice from the north. And partly it was a question of health."
+        },
+        {
+          "who": "Lecturer",
+          "text": "As the cities grew, the rivers around them became filthy. Now, most people believed that freezing made water clean. It doesn't. And towards the end of the century, doctors began warning the public that there might be typhoid in the ice they were putting in their drinks."
+        },
+        {
+          "who": "Lecturer",
+          "text": "So who bought the new machines? Not families, because the early ones were as big as a room. And not butchers, as you might be thinking, after what I said about Chicago. The first really big customers were breweries. They needed low temperatures all year round, and they could afford to pay for them."
+        },
+        {
+          "who": "Lecturer",
+          "text": "It was well into the twentieth century before most homes had a refrigerator. But notice what Tudor had done. He didn't invent the machine. He taught people to expect things to be cold, and once they expected it, somebody was going to find a way. Next week, we'll look at what that did to farming."
+        },
+        {
+          "who": "narrator",
+          "text": "That is the end of part four. You now have half a minute to check your answers."
+        },
+        {
+          "pause": 30
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "1": {
+    "accept": [
+      "Hallett"
+    ],
+    "evidence": "H, A, double L, E, double T",
+    "why": "“Double L” và “double T” là hai chữ L, hai chữ T. Tên này dễ viết thiếu một chữ, anh cứ ghi theo từng chữ cái được đọc."
+  },
+  "2": {
+    "accept": [
+      "07700 900263",
+      "07700900263",
+      "07700 900 263",
+      "07700-900-263",
+      "07700-900263"
+    ],
+    "evidence": "oh seven seven double oh, nine double oh, two six three",
+    "why": "“Double oh” là 00. Anh Colin nhắc lại nhầm thành “eight” ở cuối, cô Rachel sửa ngay: “No, three”."
+  },
+  "3": {
+    "accept": [
+      "4.50",
+      "04.50",
+      "4.50 pm",
+      "16.50",
+      "1650",
+      "ten to 5",
+      "10 to 5",
+      "four fifty",
+      "four-fifty"
+    ],
+    "evidence": "That was the ten to five",
+    "why": "“Quarter past four” là chuyến cô Rachel đặt nhưng lỡ. Chuyến cô thật sự đi là “the next one”, tức năm giờ kém mười."
+  },
+  "4": {
+    "accept": [
+      "hospital",
+      "the hospital"
+    ],
+    "evidence": "I got off one stop before that, at the hospital",
+    "why": "“Bus station” là bến cuối, cô Rachel xuống trước đó một trạm. Chữ “No” báo cho anh biết phương án đầu đã bị bác."
+  },
+  "5": {
+    "accept": [
+      "toilet",
+      "toilets",
+      "the toilet"
+    ],
+    "evidence": "on the floor at the back, beside the toilet",
+    "why": "“Beside” là “next to”. Giá để đồ phía trên ghế (“rack”) đã đầy áo khoác nên cô không để ở đó."
+  },
+  "6": {
+    "accept": [
+      "green"
+    ],
+    "evidence": "it's actually dark green",
+    "why": "Danh sách ghi “black”, nhưng đó là do nhìn trong kho tối. “Actually” báo màu thật."
+  },
+  "7": {
+    "accept": [
+      "whistle",
+      "the whistle"
+    ],
+    "evidence": "There's a whistle hanging from the zip",
+    "why": "“Hanging from” là “attached to”. Nhãn tên (“label”) thì đã rơi mất từ mùa hè."
+  },
+  "8": {
+    "accept": [
+      "notebook",
+      "note book",
+      "recipe notebook"
+    ],
+    "evidence": "the one thing I really can't do without is my notebook",
+    "why": "“Can't do without” là “most important”. Khăn và ô cũng ở trong túi nhưng không quan trọng bằng, còn laptop thì cô vẫn cầm."
+  },
+  "9": {
+    "accept": [
+      "charity",
+      "local charity"
+    ],
+    "evidence": "these days it goes to a charity here in town",
+    "why": "“Used to be sold at auction” là cách làm cũ. “These days” đánh dấu thông tin đang đúng."
+  },
+  "10": {
+    "accept": [
+      "6.50",
+      "£6.50",
+      "6 pounds 50",
+      "six fifty",
+      "6.50 pounds"
+    ],
+    "evidence": "It's six pounds fifty now",
+    "why": "£5 là giá cũ trước tháng Giêng. £12 là phí gửi về nhà, còn đề hỏi phí khi tự tới lấy (“in person”)."
+  },
+  "11": {
+    "accept": [
+      "B"
+    ],
+    "evidence": "No, the bulk of it came from the town itself",
+    "why": "“The bulk of it” là “most of the money”, “the town itself” là người dân trong vùng. Hội đồng chỉ cho thuê đất giá một bảng một năm, công ty đường sắt chỉ tặng cái đồng hồ."
+  },
+  "12": {
+    "accept": [
+      "C"
+    ],
+    "evidence": "We had to get it all off by hand",
+    "why": "“What almost defeated us” là phần khó nhất: cạo mười một lớp sơn khỏi gạch ốp tường. Mái nhà có thợ làm xong trong hai tháng, còn gạch xây thì may mắn xin được."
+  },
+  "13": {
+    "accept": [
+      "A"
+    ],
+    "evidence": "so you can climb aboard",
+    "why": "“Until now … only peer in through the windows” cho thấy năm nay mới được vào trong toa. Máy thuyết minh đã bỏ, còn buổi tối thì chưa đủ người để mở cửa."
+  },
+  "14": {
+    "accept": [
+      "B"
+    ],
+    "evidence": "only two of the stallholders can take cards",
+    "why": "Hầu hết quầy không nhận thẻ nên cần rút tiền mặt trước. Đến sớm thì “there's no need”, còn cuối ngày cũng không ai giảm giá."
+  },
+  "15": {
+    "accept": [
+      "B"
+    ],
+    "evidence": "but it's right down at the far end",
+    "why": "Rẽ phải vào lối nhỏ là đi về phía đông, bên phải là phía nam. A là nhà kho gặp trước; chợ cùng bên nhưng ở cuối lối: B."
+  },
+  "16": {
+    "accept": [
+      "C"
+    ],
+    "evidence": "If you get to the water tower, you've gone too far",
+    "why": "Rẽ phải ở sân ga 1, cửa hàng ở ngay bên phải, trước tháp nước: C. E cũng bên phải nhưng nằm sau tháp nước."
+  },
+  "17": {
+    "accept": [
+      "E"
+    ],
+    "evidence": "Just keep walking until you run out of platform",
+    "why": "Vẫn rẽ phải ở sân ga 1 nhưng đi quá tháp nước tới hết sân ga, bên phải: E. B ở gần đó nhưng thuộc lối nhỏ phía dưới."
+  },
+  "18": {
+    "accept": [
+      "D"
+    ],
+    "evidence": "it's in the old waiting room, at the end, on your left",
+    "why": "Rẽ trái ở sân ga 1 là đi về phía tây, qua chân cầu vượt, bên trái là phía nam: D. F cũng ở đầu phía tây nhưng thuộc sân ga 2."
+  },
+  "19": {
+    "accept": [
+      "F"
+    ],
+    "evidence": "at the very end of the platform there's the signal box",
+    "why": "Qua cầu sang sân ga 2 rồi rẽ trái, tức là về phía tây, tới tận cuối: F. D nằm ở sân ga 1, chưa qua cầu."
+  },
+  "20": {
+    "accept": [
+      "G"
+    ],
+    "evidence": "You'll come to it well before the shed",
+    "why": "Xuống cầu rẽ phải là đi về phía đông, bên trái là phía bắc, trước nhà đầu máy: G. H nằm sau nhà đầu máy, theo tấm biển cũ mà bà Margaret dặn bỏ qua."
+  },
+  "21": {
+    "accept": [
+      "B"
+    ],
+    "evidence": "got them working again in, like, ten minutes",
+    "why": "Tai nghe của Josh hỏng và được sửa ở đó, tức “had something mended”. Josh không phải tình nguyện viên, còn bài báo thì hai bạn đọc sau khi đã chọn đề tài."
+  },
+  "22": {
+    "accept": [
+      "A"
+    ],
+    "evidence": "I'd taken it for granted that people went there to save money",
+    "why": "“Taken it for granted” cho biết Sana nghĩ sai về lý do người ta đến. Quãng đường xa là điều làm Josh bất ngờ, còn tuổi tác thì đúng như Sana đoán."
+  },
+  "23": {
+    "accept": [
+      "C"
+    ],
+    "evidence": "I felt as if I'd been reading an advertisement",
+    "why": "Giống quảng cáo nghĩa là chỉ khen, không nêu mặt trái. Phần lịch sử “about right” và số liệu “plenty”, nên A và B sai."
+  },
+  "24": {
+    "accept": [
+      "A"
+    ],
+    "evidence": "What drives everybody crazy is just getting inside the thing",
+    "why": "“Getting inside” là “open”: nắp lưng bị dán keo. Đừng chọn C, vì màn hình mới đặt trên mạng hôm sau có ngay."
+  },
+  "25": {
+    "accept": [
+      "E"
+    ],
+    "evidence": "only one of them knows how to use a sewing machine",
+    "why": "Mười bốn người mà chỉ một người biết dùng máy khâu. D là bẫy vì có “queue”, nhưng mỗi món chỉ mất năm phút."
+  },
+  "26": {
+    "accept": [
+      "C"
+    ],
+    "evidence": "the company quit making it five years ago",
+    "why": "“Quit making it” nghĩa là linh kiện không còn bán. Dr Hale lo nguy hiểm (B) nhưng Josh bác lại, và máy này tháo rất dễ nên không phải A."
+  },
+  "27": {
+    "accept": [
+      "organiser",
+      "organizer"
+    ],
+    "evidence": "there's an organiser",
+    "why": "“Volunteers” là ý định ban đầu, Dr Hale khuyên bỏ vì họ bận. “Somebody in charge” dẫn tới “organiser”."
+  },
+  "28": {
+    "accept": [
+      "age"
+    ],
+    "evidence": "she does put down the age of everything",
+    "why": "“Put down” là ghi vào sổ, tức “written records”. “Price” do Josh đề xuất nhưng cuốn sổ không có thông tin này."
+  },
+  "29": {
+    "accept": [
+      "radio"
+    ],
+    "evidence": "what about the old man with the radio",
+    "why": "“Headphones” bị Dr Hale gạt, “kettle” thì Sana tự thấy chán. Josh nói “Let's go with him”, tức là chốt ông cụ có chiếc radio."
+  },
+  "30": {
+    "accept": [
+      "engineers"
+    ],
+    "evidence": "There are some engineers on my corridor",
+    "why": "“Friends” bị loại vì chỉ biết khen. Phải viết số nhiều vì phía trước là “some”."
+  },
+  "31": {
+    "accept": [
+      "joke"
+    ],
+    "evidence": "it actually began by saying that this was no joke",
+    "why": "“No joke” ứng với “not a …”. “Paper” trong lời giảng là “the press” trong đề."
+  },
+  "32": {
+    "accept": [
+      "timber"
+    ],
+    "evidence": "there was a huge timber trade in New England",
+    "why": "Mùn cưa rẻ vì xưởng gỗ muốn tống đi, tức “waste”. “Hay” là vật liệu cũ, đề đã ghi sẵn."
+  },
+  "33": {
+    "accept": [
+      "bartenders"
+    ],
+    "evidence": "Tudor went to the bartenders",
+    "why": "“For nothing” là “free of charge”. “Wealthy families” và “doctors” chỉ là phỏng đoán bị bác bằng “But no”."
+  },
+  "34": {
+    "accept": [
+      "chessboard",
+      "chess board"
+    ],
+    "evidence": "until the surface looked like an enormous chessboard",
+    "why": "“Looked like” là “similar to”. Ngựa kéo cày theo hai chiều nên các đường cắt tạo thành ô vuông như bàn cờ."
+  },
+  "35": {
+    "accept": [
+      "size"
+    ],
+    "evidence": "every block came out the same size",
+    "why": "“The same” là “identical”. Nhanh hơn cũng là lợi thế, nhưng băng ít tan là nhờ các khối bằng nhau, xếp khít."
+  },
+  "36": {
+    "accept": [
+      "stones"
+    ],
+    "evidence": "they'd often leave with nothing on board but stones",
+    "why": "“Nothing … but” nghĩa là “only”. “Wouldn't roll about” là “keep them stable”. “Goods” là thứ chở về, không phải chở đi."
+  },
+  "37": {
+    "accept": [
+      "newspaper"
+    ],
+    "evidence": "The staff had stood a newspaper behind it",
+    "why": "Tờ báo đặt sau khối băng mà vẫn đọc được từng chữ, tức là băng rất trong. Đoạn này không nói chữ “clear” hay “read”, anh phải tự suy ra."
+  },
+  "38": {
+    "accept": [
+      "beef"
+    ],
+    "evidence": "it was the beef that made the journey",
+    "why": "“Cattle” là bò sống, chở theo cách cũ. Từ khi có toa chứa băng thì chỉ chở thịt."
+  },
+  "39": {
+    "accept": [
+      "typhoid"
+    ],
+    "evidence": "there might be typhoid in the ice",
+    "why": "“Filthy” là “dirty”, “warning the public” là “warned”. “Fever” nằm ở đoạn về bác sĩ Gorrie, không liên quan tới băng bẩn."
+  },
+  "40": {
+    "accept": [
+      "breweries"
+    ],
+    "evidence": "The first really big customers were breweries",
+    "why": "“Families” và “butchers” đều bị bác bằng “Not”. Phải viết số nhiều, và đổi y thành ies."
+  }
+}

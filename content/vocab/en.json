@@ -1530,6 +1530,1030 @@
           "note": "Downward đứng trước danh từ thì không có -s. Trái nghĩa: an upward trend."
         }
       ]
+    },
+    {
+      "id": "society",
+      "title": "Gia đình và xã hội",
+      "cards": [
+        {
+          "id": "en-society-01",
+          "term": "bring up children",
+          "meaning": "nuôi dạy con cái",
+          "example": "It is harder to [bring up children] when both parents work long hours.",
+          "note": "Nghĩa là nuôi dạy, khác give birth to (sinh con). Dạng bị động hay gặp: be brought up in a village."
+        },
+        {
+          "id": "en-society-02",
+          "term": "the ageing population",
+          "meaning": "dân số già hóa",
+          "example": "[The ageing population] means that fewer workers must support more pensioners.",
+          "also": [
+            "The aging population"
+          ],
+          "note": "Nói về cả xã hội. Người Mỹ viết aging, không có chữ e."
+        },
+        {
+          "id": "en-society-03",
+          "term": "the generation gap",
+          "meaning": "khoảng cách thế hệ",
+          "example": "Shared hobbies can help to close [the generation gap].",
+          "note": "Đi với close, bridge hoặc widen. Khác a gap year (một năm nghỉ trước khi học tiếp)."
+        },
+        {
+          "id": "en-society-04",
+          "term": "the nuclear family",
+          "meaning": "gia đình hạt nhân, chỉ có bố mẹ và con",
+          "example": "In most cities, [the nuclear family] has replaced larger households.",
+          "note": "Đối lập với the extended family. Nuclear ở đây không liên quan tới hạt nhân nguyên tử."
+        },
+        {
+          "id": "en-society-05",
+          "term": "the extended family",
+          "meaning": "gia đình nhiều thế hệ, gồm cả họ hàng",
+          "example": "In rural areas, [the extended family] often lives under one roof.",
+          "note": "Dùng extended, không dùng expanded hay large."
+        },
+        {
+          "id": "en-society-06",
+          "term": "gender equality",
+          "meaning": "bình đẳng giới",
+          "example": "Paid leave for fathers is an important step towards [gender equality].",
+          "note": "Không đếm được, không có the. Hay đi với promote, achieve."
+        },
+        {
+          "id": "en-society-07",
+          "term": "social inequality",
+          "meaning": "bất bình đẳng xã hội",
+          "example": "Unequal access to good schools can deepen [social inequality].",
+          "also": [
+            "social inequalities"
+          ],
+          "note": "Trái nghĩa của equality là inequality, không phải unequality."
+        },
+        {
+          "id": "en-society-08",
+          "term": "live below the poverty line",
+          "meaning": "sống dưới mức nghèo",
+          "example": "Millions of families still [live below the poverty line].",
+          "note": "Có the trước poverty line. Cũng nói live in poverty; không nói live in poor vì poor là tính từ."
+        },
+        {
+          "id": "en-society-09",
+          "term": "the younger generation",
+          "meaning": "thế hệ trẻ",
+          "example": "[The younger generation] tends to change jobs more often.",
+          "note": "Dùng so sánh hơn younger, vì ngầm so với the older generation."
+        },
+        {
+          "id": "en-society-10",
+          "term": "peer pressure",
+          "meaning": "áp lực từ bạn bè cùng lứa",
+          "example": "Many teenagers start smoking because of [peer pressure].",
+          "note": "Không đếm được. Peer là người cùng tuổi hoặc cùng vị trí, không nhất thiết là bạn thân."
+        },
+        {
+          "id": "en-society-11",
+          "term": "set a good example for",
+          "meaning": "làm gương tốt cho",
+          "example": "Parents should [set a good example for] their children by reading at home.",
+          "note": "Dùng set, không dùng make hay do. Cũng nói set a good example to."
+        },
+        {
+          "id": "en-society-12",
+          "term": "voluntary work",
+          "meaning": "công việc tình nguyện",
+          "example": "Doing [voluntary work] teaches young people to think about others.",
+          "also": [
+            "volunteer work"
+          ],
+          "note": "Work không đếm được nên không nói a voluntary work. Người làm là volunteer."
+        },
+        {
+          "id": "en-society-13",
+          "term": "be cut off from",
+          "meaning": "bị tách biệt khỏi",
+          "example": "Elderly people who live alone can [be cut off from] the rest of society.",
+          "note": "Dùng cho cả người lẫn nơi chốn. Đừng nhầm với cut down on (giảm bớt)."
+        },
+        {
+          "id": "en-society-14",
+          "term": "close-knit community",
+          "meaning": "cộng đồng gắn bó",
+          "example": "Everyone knows everyone in this [close-knit community].",
+          "also": [
+            "close community"
+          ],
+          "note": "Knit đọc là /nɪt/, chữ k câm. Cũng nói tight-knit community."
+        },
+        {
+          "id": "en-society-15",
+          "term": "the birth rate",
+          "meaning": "tỉ lệ sinh",
+          "example": "[The birth rate] has fallen in almost every developed country.",
+          "note": "Rate là tỉ lệ, đi với fall, rise, decline. Không viết decrease down vì decrease đã có nghĩa là giảm."
+        },
+        {
+          "id": "en-society-16",
+          "term": "have a say in",
+          "meaning": "có tiếng nói trong",
+          "example": "Local people should [have a say in] how their area is developed.",
+          "note": "Say ở đây là danh từ. Sau in là danh từ, V-ing hoặc mệnh đề bắt đầu bằng how."
+        },
+        {
+          "id": "en-society-17",
+          "term": "the vast majority of",
+          "meaning": "đại đa số",
+          "example": "[The vast majority of] parents want the best for their children.",
+          "note": "Vast chỉ nhấn mạnh thêm cho majority; không nói the very majority. Danh từ sau of chia số nhiều nếu đếm được."
+        },
+        {
+          "id": "en-society-18",
+          "term": "treat everyone equally",
+          "meaning": "đối xử bình đẳng với mọi người",
+          "example": "A fair society should [treat everyone equally].",
+          "also": [
+            "treat everybody equally"
+          ],
+          "note": "Everyone số ít nhưng động từ treat chia theo chủ ngữ. Equally là trạng từ, không dùng equal ở đây."
+        }
+      ]
+    },
+    {
+      "id": "government",
+      "title": "Chính phủ và chi tiêu công",
+      "cards": [
+        {
+          "id": "en-government-01",
+          "term": "government spending on",
+          "meaning": "chi tiêu của chính phủ cho",
+          "example": "[Government spending on] health has doubled in ten years.",
+          "note": "Spending và spend đều đi với on, không đi với for."
+        },
+        {
+          "id": "en-government-02",
+          "term": "allocate funds to",
+          "meaning": "phân bổ ngân sách cho",
+          "example": "The council plans to [allocate funds to] three new libraries.",
+          "also": [
+            "allocate funding to"
+          ],
+          "note": "Trang trọng hơn give money to. Funds ở nghĩa tiền ngân sách luôn số nhiều."
+        },
+        {
+          "id": "en-government-03",
+          "term": "raise taxes",
+          "meaning": "tăng thuế",
+          "example": "Few politicians want to [raise taxes] before an election.",
+          "note": "Raise cần tân ngữ; thuế tự tăng thì nói taxes rise."
+        },
+        {
+          "id": "en-government-04",
+          "term": "public services",
+          "meaning": "dịch vụ công",
+          "example": "Cuts to [public services] hit poorer families hardest.",
+          "note": "Thường dùng số nhiều: trường học, bệnh viện, xe buýt, thư viện."
+        },
+        {
+          "id": "en-government-05",
+          "term": "taxpayers' money",
+          "meaning": "tiền thuế của dân",
+          "example": "Some people see space travel as a waste of [taxpayers' money].",
+          "also": [
+            "taxpayer money"
+          ],
+          "note": "Dấu nháy đứng sau s vì là của nhiều người nộp thuế."
+        },
+        {
+          "id": "en-government-06",
+          "term": "be funded by",
+          "meaning": "được cấp tiền bởi",
+          "example": "Museums in the city [are funded by] the state.",
+          "also": [
+            "are financed by"
+          ],
+          "note": "Fund là động từ có quy tắc. Đừng nhầm với found (thành lập)."
+        },
+        {
+          "id": "en-government-07",
+          "term": "take responsibility for",
+          "meaning": "nhận trách nhiệm về",
+          "example": "Governments must [take responsibility for] the health of their citizens.",
+          "note": "Đi với for. Khác be responsible for ở chỗ nhấn vào hành động nhận lấy."
+        },
+        {
+          "id": "en-government-08",
+          "term": "introduce a ban on",
+          "meaning": "ban hành lệnh cấm",
+          "example": "Several cities have decided to [introduce a ban on] plastic bags.",
+          "also": [
+            "impose a ban on"
+          ],
+          "note": "Danh từ ban đi với on; động từ ban không cần giới từ: ban plastic bags."
+        },
+        {
+          "id": "en-government-09",
+          "term": "strict regulations",
+          "meaning": "quy định chặt chẽ",
+          "example": "[Strict regulations] are needed to keep food safe.",
+          "also": [
+            "Strict rules",
+            "Stringent regulations"
+          ],
+          "note": "Regulation đếm được ở nghĩa quy định. Strict đi với rules, laws, regulations."
+        },
+        {
+          "id": "en-government-10",
+          "term": "be a top priority",
+          "meaning": "là ưu tiên hàng đầu",
+          "example": "Clean drinking water should [be a top priority] in every country.",
+          "note": "Dùng a hoặc the đều được. Không nói the most priority."
+        },
+        {
+          "id": "en-government-11",
+          "term": "make a decision",
+          "meaning": "đưa ra quyết định",
+          "example": "Voters need reliable facts before they [make a decision].",
+          "note": "Dùng make, không dùng do. Cũng nói reach a decision, trang trọng hơn."
+        },
+        {
+          "id": "en-government-12",
+          "term": "cut costs",
+          "meaning": "cắt giảm chi phí",
+          "example": "Closing small hospitals may [cut costs] but it harms patients.",
+          "note": "Costs số nhiều. Tránh nói decrease the price khi ý là chi phí vận hành."
+        },
+        {
+          "id": "en-government-13",
+          "term": "at the expense of",
+          "meaning": "gây thiệt hại cho, đánh đổi bằng",
+          "example": "Economic growth should not come [at the expense of] nature.",
+          "note": "Có the. Nghĩa bóng, không phải chi phí bằng tiền."
+        },
+        {
+          "id": "en-government-14",
+          "term": "in the long run",
+          "meaning": "về lâu dài",
+          "example": "Good schools save public money [in the long run].",
+          "note": "Trái nghĩa là in the short term. Cũng nói in the long term."
+        },
+        {
+          "id": "en-government-15",
+          "term": "the public sector",
+          "meaning": "khu vực nhà nước",
+          "example": "Wages in [the public sector] are often lower but more stable.",
+          "note": "Đối lập với the private sector. Đi với giới từ in."
+        },
+        {
+          "id": "en-government-16",
+          "term": "provide financial support for",
+          "meaning": "hỗ trợ tài chính cho",
+          "example": "The state should [provide financial support for] students from poor families.",
+          "note": "Support không đếm được, không thêm -s. Cũng dùng được giới từ to trước bên nhận, là người hoặc tổ chức."
+        },
+        {
+          "id": "en-government-17",
+          "term": "invest heavily in",
+          "meaning": "đầu tư mạnh vào",
+          "example": "The country began to [invest heavily in] railways.",
+          "note": "Invest đi với in. Dùng heavily, không dùng strongly."
+        },
+        {
+          "id": "en-government-18",
+          "term": "hold a referendum",
+          "meaning": "tổ chức trưng cầu dân ý",
+          "example": "The government may [hold a referendum] on the new law.",
+          "note": "Hold dùng cho sự kiện: hold a meeting, hold an election."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Kinh tế và tiêu dùng",
+      "cards": [
+        {
+          "id": "en-economy-01",
+          "term": "consumer society",
+          "meaning": "xã hội tiêu dùng",
+          "example": "In a [consumer society], people are judged by what they own.",
+          "also": [
+            "consumerist society"
+          ],
+          "note": "Consumer là danh từ đứng trước bổ nghĩa, không thêm 's."
+        },
+        {
+          "id": "en-economy-02",
+          "term": "economic growth",
+          "meaning": "tăng trưởng kinh tế",
+          "example": "[Economic growth] does not always make people happier.",
+          "note": "Economic là thuộc về kinh tế; economical là tiết kiệm. Hai từ này rất hay bị nhầm."
+        },
+        {
+          "id": "en-economy-03",
+          "term": "disposable income",
+          "meaning": "thu nhập khả dụng, sau thuế",
+          "example": "Households with more [disposable income] spend more on travel.",
+          "note": "Không đếm được. Disposable ở đây không có nghĩa là dùng một lần."
+        },
+        {
+          "id": "en-economy-04",
+          "term": "be good value for money",
+          "meaning": "đáng đồng tiền",
+          "example": "Second-hand furniture can [be good value for money].",
+          "note": "Không có a trước good value. Khác valuable (quý giá)."
+        },
+        {
+          "id": "en-economy-05",
+          "term": "buy on impulse",
+          "meaning": "mua theo cảm hứng, không tính trước",
+          "example": "Shoppers often [buy on impulse] when goods are on sale.",
+          "note": "Danh từ là impulse buying. Đi với on, không đi với by."
+        },
+        {
+          "id": "en-economy-06",
+          "term": "get into debt",
+          "meaning": "mắc nợ",
+          "example": "Young people can easily [get into debt] with credit cards.",
+          "note": "Debt đọc là /det/, chữ b câm. Đang nợ thì nói be in debt."
+        },
+        {
+          "id": "en-economy-07",
+          "term": "pay off a loan",
+          "meaning": "trả hết khoản vay",
+          "example": "It took her ten years to [pay off a loan] from the bank.",
+          "note": "Pay off là trả cho hết; pay back là trả lại, chưa chắc đã hết."
+        },
+        {
+          "id": "en-economy-08",
+          "term": "throw-away culture",
+          "meaning": "văn hóa dùng rồi bỏ",
+          "example": "Cheap fashion encourages a [throw-away culture].",
+          "also": [
+            "throwaway culture"
+          ],
+          "note": "Cũng viết liền là throwaway culture. Culture ở nghĩa này đếm được nên cần a hoặc the đứng trước."
+        },
+        {
+          "id": "en-economy-09",
+          "term": "supply and demand",
+          "meaning": "cung và cầu",
+          "example": "The price of housing depends on [supply and demand].",
+          "note": "Tiếng Anh thường nói theo thứ tự này: cung trước, cầu sau."
+        },
+        {
+          "id": "en-economy-10",
+          "term": "small businesses",
+          "meaning": "doanh nghiệp nhỏ",
+          "example": "High rents force many [small businesses] to close.",
+          "note": "Business đếm được khi là công ty; không đếm được khi là việc kinh doanh nói chung."
+        },
+        {
+          "id": "en-economy-11",
+          "term": "household expenses",
+          "meaning": "chi phí trong gia đình",
+          "example": "Rent takes up almost half of our [household expenses].",
+          "also": [
+            "household expenditure"
+          ],
+          "note": "Expenses số nhiều. Outgoings là từ tương tự trong tiếng Anh Anh."
+        },
+        {
+          "id": "en-economy-12",
+          "term": "a luxury item",
+          "meaning": "món hàng xa xỉ",
+          "example": "A smartphone is no longer [a luxury item].",
+          "note": "Dùng danh từ luxury làm định ngữ; luxurious thì tả khách sạn, căn phòng."
+        },
+        {
+          "id": "en-economy-13",
+          "term": "brand loyalty",
+          "meaning": "sự trung thành với nhãn hiệu",
+          "example": "Companies use reward cards to build [brand loyalty].",
+          "note": "Không đếm được. Tính từ là loyal to a brand."
+        },
+        {
+          "id": "en-economy-14",
+          "term": "go out of business",
+          "meaning": "phải đóng cửa vì làm ăn thua lỗ",
+          "example": "Several bookshops have [gone out of business] this year.",
+          "note": "Go đổi theo thì: went, gone. Go bankrupt nghĩa hẹp hơn: vỡ nợ, phá sản."
+        },
+        {
+          "id": "en-economy-15",
+          "term": "financial stability",
+          "meaning": "sự ổn định tài chính",
+          "example": "Many couples wait for [financial stability] before having children.",
+          "also": [
+            "financial security"
+          ],
+          "note": "Không đếm được. Tính từ là financially stable."
+        },
+        {
+          "id": "en-economy-16",
+          "term": "the global economy",
+          "meaning": "nền kinh tế toàn cầu",
+          "example": "Higher oil prices affect [the global economy].",
+          "note": "Dùng the khi nói nền kinh tế thế giới nói chung. Cũng nói the world economy."
+        },
+        {
+          "id": "en-economy-17",
+          "term": "be on a tight budget",
+          "meaning": "có ngân sách eo hẹp",
+          "example": "Students who [are on a tight budget] cook at home.",
+          "note": "Đi với on. Tight ở đây là chặt, ít tiền."
+        },
+        {
+          "id": "en-economy-18",
+          "term": "the gap between rich and poor",
+          "meaning": "khoảng cách giàu nghèo",
+          "example": "Taxes can narrow [the gap between rich and poor].",
+          "also": [
+            "the gulf between rich and poor"
+          ],
+          "note": "Rich and poor đi thành cặp thì bỏ the. Đi với narrow, widen."
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "Khoa học và nghiên cứu",
+      "cards": [
+        {
+          "id": "en-science-01",
+          "term": "conduct research into",
+          "meaning": "tiến hành nghiên cứu về",
+          "example": "Universities [conduct research into] new sources of energy.",
+          "note": "Research không đếm được: không nói a research, researches. Cũng dùng on thay cho into."
+        },
+        {
+          "id": "en-science-02",
+          "term": "scientific evidence",
+          "meaning": "bằng chứng khoa học",
+          "example": "There is strong [scientific evidence] that sleep improves memory.",
+          "note": "Evidence không đếm được; một bằng chứng là a piece of evidence."
+        },
+        {
+          "id": "en-science-03",
+          "term": "make a breakthrough",
+          "meaning": "tạo ra bước đột phá",
+          "example": "Researchers hope to [make a breakthrough] in cancer treatment.",
+          "note": "Dùng make hoặc achieve. Lĩnh vực đứng sau in."
+        },
+        {
+          "id": "en-science-04",
+          "term": "carry out an experiment",
+          "meaning": "làm thí nghiệm",
+          "example": "Pupils learn more when they [carry out an experiment] themselves.",
+          "note": "Cũng nói do hoặc conduct an experiment, không nói make an experiment."
+        },
+        {
+          "id": "en-science-05",
+          "term": "space exploration",
+          "meaning": "khám phá vũ trụ",
+          "example": "Is [space exploration] worth the money that it costs?",
+          "note": "Space ở nghĩa vũ trụ không có the: in space, không nói in the space."
+        },
+        {
+          "id": "en-science-06",
+          "term": "genetically modified food",
+          "meaning": "thực phẩm biến đổi gen",
+          "example": "Some shoppers refuse to buy [genetically modified food].",
+          "also": [
+            "genetically modified foods"
+          ],
+          "note": "Trạng từ genetically bổ nghĩa cho modified. Viết tắt là GM food."
+        },
+        {
+          "id": "en-science-07",
+          "term": "medical advances",
+          "meaning": "tiến bộ y học",
+          "example": "People live longer thanks to [medical advances].",
+          "also": [
+            "medical advancements"
+          ],
+          "note": "Advance đếm được, thường số nhiều, đi với in: advances in medicine."
+        },
+        {
+          "id": "en-science-08",
+          "term": "be based on",
+          "meaning": "dựa trên",
+          "example": "A good argument should [be based on] facts.",
+          "note": "Đi với on. Đầu câu có thể viết Based on these figures."
+        },
+        {
+          "id": "en-science-09",
+          "term": "raise ethical questions",
+          "meaning": "đặt ra câu hỏi đạo đức",
+          "example": "Testing drugs on animals can [raise ethical questions].",
+          "note": "Raise a question là nêu vấn đề; ask a question là hỏi một ai đó."
+        },
+        {
+          "id": "en-science-10",
+          "term": "play it safe",
+          "meaning": "chọn cách an toàn",
+          "example": "Companies that always [play it safe] rarely invent anything new.",
+          "note": "Cụm cố định, dùng tính từ safe, không dùng safely. Hợp với Speaking hơn Writing."
+        },
+        {
+          "id": "en-science-11",
+          "term": "prove to be",
+          "meaning": "hóa ra là, tỏ ra là",
+          "example": "The new vaccine may [prove to be] more effective.",
+          "note": "Sau be là tính từ hoặc danh từ. Turn out to be nghĩa tương tự, ít trang trọng hơn."
+        },
+        {
+          "id": "en-science-12",
+          "term": "in theory",
+          "meaning": "về lý thuyết",
+          "example": "[In theory], online courses are open to everyone.",
+          "note": "Thường đi cặp với in practice để nêu thực tế khác. Không có the."
+        },
+        {
+          "id": "en-science-13",
+          "term": "a growing body of research",
+          "meaning": "ngày càng nhiều nghiên cứu",
+          "example": "[A growing body of research] links diet to mood.",
+          "note": "Body ở đây là một khối lớn. Động từ theo sau chia số ít."
+        },
+        {
+          "id": "en-science-14",
+          "term": "put into practice",
+          "meaning": "áp dụng vào thực tế",
+          "example": "Good ideas are useless unless they are [put into practice].",
+          "note": "Practice là danh từ. Tiếng Anh Anh viết động từ là practise."
+        },
+        {
+          "id": "en-science-15",
+          "term": "side effects",
+          "meaning": "tác dụng phụ",
+          "example": "Every medicine has possible [side effects].",
+          "note": "Thường số nhiều. Side đứng trước, không nói secondary effects cho thuốc."
+        },
+        {
+          "id": "en-science-16",
+          "term": "technological progress",
+          "meaning": "tiến bộ công nghệ",
+          "example": "[Technological progress] has changed the way we work.",
+          "note": "Progress không đếm được: không nói a progress, progresses."
+        },
+        {
+          "id": "en-science-17",
+          "term": "gather data",
+          "meaning": "thu thập dữ liệu",
+          "example": "Satellites help scientists to [gather data] on the oceans.",
+          "note": "Cũng nói collect data. Data đọc là /ˈdeɪtə/ hoặc /ˈdɑːtə/."
+        },
+        {
+          "id": "en-science-18",
+          "term": "draw a conclusion from",
+          "meaning": "rút ra kết luận từ",
+          "example": "It is too early to [draw a conclusion from] these results.",
+          "note": "Dùng draw hoặc reach, không dùng take. Đầu câu kết dùng In conclusion."
+        }
+      ]
+    },
+    {
+      "id": "argument",
+      "title": "Lập luận trong Task 2",
+      "cards": [
+        {
+          "id": "en-argument-01",
+          "term": "it is widely believed that",
+          "meaning": "nhiều người tin rằng",
+          "example": "[It is widely believed that] travel broadens the mind.",
+          "note": "Chủ ngữ giả it. Cách này tránh lặp Many people think."
+        },
+        {
+          "id": "en-argument-02",
+          "term": "a strong case for",
+          "meaning": "lý lẽ vững chắc ủng hộ",
+          "example": "There is [a strong case for] making museums free.",
+          "also": [
+            "a solid case for"
+          ],
+          "note": "Sau for là danh từ hoặc V-ing. Phản đối thì nói a strong case against."
+        },
+        {
+          "id": "en-argument-03",
+          "term": "outweigh the disadvantages",
+          "meaning": "lớn hơn mặt hại",
+          "example": "I believe that the benefits [outweigh the disadvantages].",
+          "also": [
+            "outweigh the drawbacks",
+            "outweigh the downsides"
+          ],
+          "note": "Outweigh là ngoại động từ, không cần than. Đọc là /ˌaʊtˈweɪ/."
+        },
+        {
+          "id": "en-argument-04",
+          "term": "a major drawback",
+          "meaning": "nhược điểm lớn",
+          "example": "The high price is [a major drawback] of electric cars.",
+          "also": [
+            "a major disadvantage",
+            "a major downside"
+          ],
+          "note": "Đồng nghĩa với disadvantage. Đi với of hoặc to: a drawback of the plan, a drawback to the plan."
+        },
+        {
+          "id": "en-argument-05",
+          "term": "to a large extent",
+          "meaning": "ở mức độ lớn",
+          "example": "I agree with this view [to a large extent].",
+          "note": "Đi với to. Đồng ý một phần thì nói to some extent."
+        },
+        {
+          "id": "en-argument-06",
+          "term": "be partly responsible for",
+          "meaning": "chịu một phần trách nhiệm về",
+          "example": "Social media may [be partly responsible for] this change.",
+          "also": [
+            "be partially responsible for"
+          ],
+          "note": "Partly giúp câu khẳng định bớt tuyệt đối, đúng văn phong học thuật."
+        },
+        {
+          "id": "en-argument-07",
+          "term": "lead to a rise in",
+          "meaning": "dẫn tới sự gia tăng",
+          "example": "Cheaper flights can [lead to a rise in] tourism.",
+          "note": "To ở đây là giới từ, sau nó là danh từ. Rise là danh từ nên đi với in."
+        },
+        {
+          "id": "en-argument-08",
+          "term": "stem from",
+          "meaning": "bắt nguồn từ",
+          "example": "Many health problems [stem from] a poor diet.",
+          "note": "Trang trọng hơn come from. Chủ ngữ là vấn đề, sau from là nguyên nhân."
+        },
+        {
+          "id": "en-argument-09",
+          "term": "address the issue of",
+          "meaning": "giải quyết vấn đề",
+          "example": "New laws alone cannot [address the issue of] homelessness.",
+          "note": "Address là ngoại động từ, không nói address to. Issue đi với of trong cụm này."
+        },
+        {
+          "id": "en-argument-10",
+          "term": "take into account",
+          "meaning": "tính đến, cân nhắc",
+          "example": "Planners should [take into account] the needs of cyclists.",
+          "note": "Tân ngữ ngắn có thể đứng giữa: take this into account. Cũng nói take into consideration."
+        },
+        {
+          "id": "en-argument-11",
+          "term": "a case in point",
+          "meaning": "một ví dụ điển hình",
+          "example": "Some cities have cut traffic by charging drivers; London is [a case in point].",
+          "note": "Dùng thay For example khi ví dụ là một trường hợp cụ thể."
+        },
+        {
+          "id": "en-argument-12",
+          "term": "on the grounds that",
+          "meaning": "với lý do là",
+          "example": "Some oppose zoos [on the grounds that] animals suffer in cages.",
+          "note": "Sau that là mệnh đề. Trước danh từ thì dùng on the grounds of."
+        },
+        {
+          "id": "en-argument-13",
+          "term": "with this in mind",
+          "meaning": "vì lẽ đó, lưu ý điều này",
+          "example": "[With this in mind], schools should teach cooking.",
+          "note": "Dùng để nối từ lý do sang đề xuất. This chỉ ý vừa nêu."
+        },
+        {
+          "id": "en-argument-14",
+          "term": "there is no doubt that",
+          "meaning": "không nghi ngờ gì rằng",
+          "example": "[There is no doubt that] exercise improves mood.",
+          "also": [
+            "There is no denying that"
+          ],
+          "note": "Chỉ dùng khi ý thật sự hiển nhiên; nếu không, nên viết it is likely that."
+        },
+        {
+          "id": "en-argument-15",
+          "term": "in the absence of",
+          "meaning": "khi không có",
+          "example": "[In the absence of] clear rules, conflicts are common.",
+          "note": "Trang trọng hơn without. Sau of là danh từ."
+        },
+        {
+          "id": "en-argument-16",
+          "term": "a viable alternative to",
+          "meaning": "giải pháp thay thế khả thi cho",
+          "example": "Cycling is [a viable alternative to] driving in small cities.",
+          "note": "Alternative đi với to. Sau to là danh từ hoặc V-ing."
+        },
+        {
+          "id": "en-argument-17",
+          "term": "strike a balance between",
+          "meaning": "cân bằng giữa",
+          "example": "Parents must [strike a balance between] freedom and rules.",
+          "note": "Dùng strike hoặc find. Sau between là hai thứ nối bằng and."
+        },
+        {
+          "id": "en-argument-18",
+          "term": "be counterproductive",
+          "meaning": "phản tác dụng",
+          "example": "Banning phones completely can [be counterproductive].",
+          "also": [
+            "be counter-productive"
+          ],
+          "note": "Là tính từ, viết liền một chữ. Mạnh hơn not useful."
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "title": "Kể chuyện và nêu ý trong Speaking",
+      "cards": [
+        {
+          "id": "en-speaking-01",
+          "term": "be keen on",
+          "meaning": "thích, mê",
+          "example": "I've always [been keen on] photography.",
+          "note": "Sau on là danh từ hoặc V-ing. Thân mật hơn be interested in."
+        },
+        {
+          "id": "en-speaking-02",
+          "term": "have a lot in common",
+          "meaning": "có nhiều điểm chung",
+          "example": "My sister and I [have a lot in common].",
+          "note": "Thêm with khi nêu người kia: have a lot in common with him."
+        },
+        {
+          "id": "en-speaking-03",
+          "term": "once in a while",
+          "meaning": "thỉnh thoảng",
+          "example": "I eat out [once in a while], usually at weekends.",
+          "note": "Thay cho sometimes. Đứng cuối hoặc đầu câu."
+        },
+        {
+          "id": "en-speaking-04",
+          "term": "get on well with",
+          "meaning": "hợp với, hòa thuận với",
+          "example": "I [get on well with] most of my colleagues.",
+          "note": "Người Mỹ nói get along well with. Cần with trước người."
+        },
+        {
+          "id": "en-speaking-05",
+          "term": "look forward to",
+          "meaning": "mong chờ",
+          "example": "I always [look forward to] seeing my grandparents.",
+          "note": "To là giới từ nên sau nó là V-ing: seeing, không phải see."
+        },
+        {
+          "id": "en-speaking-06",
+          "term": "it slipped my mind",
+          "meaning": "tôi quên mất",
+          "example": "I meant to call him, but [it slipped my mind].",
+          "note": "Cách nói nhẹ nhàng hơn I forgot. Chủ ngữ là việc bị quên, không phải người."
+        },
+        {
+          "id": "en-speaking-07",
+          "term": "a breath of fresh air",
+          "meaning": "điều mới mẻ, dễ chịu",
+          "example": "After a week of meetings, the trip was [a breath of fresh air].",
+          "note": "Dùng được cả nghĩa đen lẫn nghĩa bóng. Breath là danh từ, breathe là động từ."
+        },
+        {
+          "id": "en-speaking-08",
+          "term": "off the top of my head",
+          "meaning": "nói ngay theo trí nhớ, chưa kiểm tra lại",
+          "example": "[Off the top of my head], I'd say about ten people came.",
+          "note": "Hợp khi đưa ra con số hoặc ví dụ ước chừng trong Speaking. Không dùng trong Writing."
+        },
+        {
+          "id": "en-speaking-09",
+          "term": "be over the moon",
+          "meaning": "vui sướng tột độ",
+          "example": "I [was over the moon] when I got the job.",
+          "note": "Thành ngữ thân mật. Chỉ dùng cho niềm vui lớn, một lần trong bài là đủ."
+        },
+        {
+          "id": "en-speaking-10",
+          "term": "take my mind off",
+          "meaning": "giúp tôi quên đi",
+          "example": "Cooking helps to [take my mind off] work.",
+          "note": "Sau off là điều muốn quên. Đổi my theo người nói."
+        },
+        {
+          "id": "en-speaking-11",
+          "term": "from time to time",
+          "meaning": "đôi khi",
+          "example": "We still meet [from time to time].",
+          "note": "Không thêm s vào time. Nghĩa giống now and then."
+        },
+        {
+          "id": "en-speaking-12",
+          "term": "if I remember correctly",
+          "meaning": "nếu tôi nhớ không nhầm",
+          "example": "It was in 2019, [if I remember correctly].",
+          "also": [
+            "if I recall correctly"
+          ],
+          "note": "Correctly là trạng từ. Cũng nói if I remember rightly."
+        },
+        {
+          "id": "en-speaking-13",
+          "term": "what I like most about",
+          "meaning": "điều tôi thích nhất ở",
+          "example": "[What I like most about] my town is the riverside.",
+          "also": [
+            "What I love most about"
+          ],
+          "note": "Cả cụm là chủ ngữ số ít nên theo sau là is."
+        },
+        {
+          "id": "en-speaking-14",
+          "term": "step out of my comfort zone",
+          "meaning": "bước ra khỏi vùng quen thuộc của tôi",
+          "example": "Speaking in public forced me to [step out of my comfort zone].",
+          "note": "Đổi my theo người nói. Muốn tả trạng thái thì nói be out of my comfort zone."
+        },
+        {
+          "id": "en-speaking-15",
+          "term": "it depends on",
+          "meaning": "còn tùy vào",
+          "example": "I like most kinds of music, but [it depends on] my mood.",
+          "note": "Có s vì chủ ngữ là it. Không nói it's depend on."
+        },
+        {
+          "id": "en-speaking-16",
+          "term": "learn the hard way",
+          "meaning": "rút ra bài học sau khi đã phải trả giá",
+          "example": "I had to [learn the hard way] that sleep matters.",
+          "note": "Hard ở đây là tính từ, không dùng hardly (hầu như không)."
+        },
+        {
+          "id": "en-speaking-17",
+          "term": "have mixed feelings about",
+          "meaning": "có cảm xúc lẫn lộn về",
+          "example": "I [have mixed feelings about] working from home.",
+          "note": "Feelings số nhiều. Hợp khi thấy cả mặt tốt lẫn mặt xấu."
+        },
+        {
+          "id": "en-speaking-18",
+          "term": "bring back memories of",
+          "meaning": "gợi lại kỷ niệm về",
+          "example": "This song [brings back memories of] my school days.",
+          "note": "Bring chia theo chủ ngữ. Remind me of nghĩa gần giống."
+        }
+      ]
+    },
+    {
+      "id": "maps",
+      "title": "Bản đồ và quy trình trong Task 1",
+      "cards": [
+        {
+          "id": "en-maps-01",
+          "term": "be replaced by",
+          "meaning": "bị thay bằng",
+          "example": "The old factory will [be replaced by] a shopping centre.",
+          "note": "Bị động, đi với by. Bản đồ quá khứ dùng was replaced by."
+        },
+        {
+          "id": "en-maps-02",
+          "term": "be converted into",
+          "meaning": "được chuyển thành",
+          "example": "The warehouse was [converted into] flats in 2010.",
+          "note": "Dùng khi công trình cũ còn đó nhưng đổi chức năng. Bị phá đi rồi xây mới thì dùng replaced."
+        },
+        {
+          "id": "en-maps-03",
+          "term": "be demolished to make way for",
+          "meaning": "bị phá để nhường chỗ cho",
+          "example": "Several houses were [demolished to make way for] a new road.",
+          "note": "Way không có the trong cụm này. Demolish dùng cho công trình, không dùng cho cây."
+        },
+        {
+          "id": "en-maps-04",
+          "term": "undergo significant changes",
+          "meaning": "trải qua nhiều thay đổi lớn",
+          "example": "The village is expected to [undergo significant changes].",
+          "also": [
+            "undergo substantial changes"
+          ],
+          "note": "Undergo chia: underwent, undergone. Hợp cho câu tổng quan."
+        },
+        {
+          "id": "en-maps-05",
+          "term": "be situated on the outskirts of",
+          "meaning": "nằm ở ngoại ô của",
+          "example": "The new school will [be situated on the outskirts of] town.",
+          "note": "Outskirts luôn số nhiều, đi với on."
+        },
+        {
+          "id": "en-maps-06",
+          "term": "in the north-east of",
+          "meaning": "ở phía đông bắc của",
+          "example": "A car park was built [in the north-east of] the site.",
+          "also": [
+            "in the northeast of"
+          ],
+          "note": "In là nằm bên trong khu đất; to the north-east of là nằm bên ngoài."
+        },
+        {
+          "id": "en-maps-07",
+          "term": "be surrounded by",
+          "meaning": "được bao quanh bởi",
+          "example": "The lake is now [surrounded by] trees.",
+          "note": "Đi với by. Bên cạnh thôi thì dùng next to, adjacent to."
+        },
+        {
+          "id": "en-maps-08",
+          "term": "run parallel to",
+          "meaning": "chạy song song với",
+          "example": "The cycle path will [run parallel to] the river.",
+          "note": "Run dùng cho đường, sông, hàng rào. Parallel đi với to hoặc with."
+        },
+        {
+          "id": "en-maps-09",
+          "term": "remain unchanged",
+          "meaning": "giữ nguyên, không đổi",
+          "example": "The church and the bridge [remained unchanged] throughout the period.",
+          "note": "Remain là động từ nối, sau nó là tính từ. Không nói be remained."
+        },
+        {
+          "id": "en-maps-10",
+          "term": "the first stage involves",
+          "meaning": "bước đầu tiên gồm",
+          "example": "[The first stage involves] washing the fruit.",
+          "also": [
+            "The first step involves"
+          ],
+          "note": "Sau involves là V-ing hoặc danh từ, không phải to V."
+        },
+        {
+          "id": "en-maps-11",
+          "term": "be followed by",
+          "meaning": "tiếp theo là",
+          "example": "The drying process is [followed by] packaging.",
+          "note": "Bước nêu trước là chủ ngữ, bước sau đứng sau by. Dễ viết ngược thứ tự."
+        },
+        {
+          "id": "en-maps-12",
+          "term": "once this has been done",
+          "meaning": "khi bước này xong",
+          "example": "[Once this has been done], the paper is cut into sheets.",
+          "note": "Hiện tại hoàn thành bị động, dùng để nối hai bước mà không lặp then."
+        },
+        {
+          "id": "en-maps-13",
+          "term": "be turned into",
+          "meaning": "được biến thành",
+          "example": "The liquid is heated until it is [turned into] gas.",
+          "also": [
+            "transformed into"
+          ],
+          "note": "Đi với into. Trong quy trình, dùng bị động vì không cần nói ai làm."
+        },
+        {
+          "id": "en-maps-14",
+          "term": "be delivered to",
+          "meaning": "được giao tới",
+          "example": "The bottles are packed and [delivered to] shops.",
+          "also": [
+            "dispatched to"
+          ],
+          "note": "Deliver something to someone; không nói deliver someone something."
+        },
+        {
+          "id": "en-maps-15",
+          "term": "at the final stage",
+          "meaning": "ở bước cuối cùng",
+          "example": "[At the final stage], the goods are checked by hand.",
+          "also": [
+            "At the final step"
+          ],
+          "note": "Dùng at hoặc in. Khác finally ở chỗ gọi rõ đây là một bước."
+        },
+        {
+          "id": "en-maps-16",
+          "term": "the raw materials",
+          "meaning": "nguyên liệu thô",
+          "example": "[The raw materials] are brought to the factory by train.",
+          "note": "Thường số nhiều. Material ở nghĩa vải, chất liệu nói chung có thể không đếm được."
+        },
+        {
+          "id": "en-maps-17",
+          "term": "a cyclical process",
+          "meaning": "quy trình khép kín, lặp lại",
+          "example": "Recycling glass is [a cyclical process] with seven stages.",
+          "also": [
+            "a cyclic process",
+            "a circular process"
+          ],
+          "note": "Dùng khi bước cuối quay về bước đầu; có điểm đầu, điểm cuối thì nói a linear process."
+        },
+        {
+          "id": "en-maps-18",
+          "term": "it can be seen that",
+          "meaning": "có thể thấy rằng",
+          "example": "Overall, [it can be seen that] the town has become more modern.",
+          "note": "Mở câu tổng quan. Chỉ dùng một lần, tránh lặp ở mỗi đoạn."
+        }
+      ]
     }
   ]
 }

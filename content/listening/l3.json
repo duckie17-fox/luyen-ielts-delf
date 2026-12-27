@@ -1,0 +1,533 @@
+{
+  "id": "l3",
+  "title": "Đề Listening 3",
+  "parts": [
+    {
+      "title": "Lost property",
+      "topic": "Tìm đồ thất lạc",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "gap",
+          "instruction": "Complete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "limit": 2,
+          "number": true,
+          "title": "Kestrel Coaches: lost property form",
+          "lines": [
+            "**Passenger**",
+            "Name: Rachel {1}",
+            "Mobile number: {2}",
+            "**Journey**",
+            "Route: Leeds to Norwich, Tuesday",
+            "Departure time: {3} pm",
+            "Got off at: the {4}",
+            "Bag was left: on the floor, next to the {5}"
+          ]
+        },
+        {
+          "kind": "gap",
+          "instruction": "Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "limit": 2,
+          "number": true,
+          "title": "Rachel's bag",
+          "lines": [
+            "**Description**",
+            "Small backpack, dark {6} in colour",
+            "Attached to the zip: a {7}",
+            "Most important item inside: a {8}",
+            "**Getting it back**",
+            "Bags not collected within six weeks are given to a {9}",
+            "Charge for collecting a bag in person: £{10}"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Thornbeck Station",
+      "topic": "Nhà ga cũ thành bảo tàng",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "n": 11,
+              "text": "Where did most of the money for the restoration come from?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "the local council"
+                },
+                {
+                  "key": "B",
+                  "text": "people living in the area"
+                },
+                {
+                  "key": "C",
+                  "text": "a railway company"
+                }
+              ]
+            },
+            {
+              "n": 12,
+              "text": "Which part of the restoration was the most difficult?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "repairing the roof"
+                },
+                {
+                  "key": "B",
+                  "text": "finding suitable bricks"
+                },
+                {
+                  "key": "C",
+                  "text": "cleaning the walls"
+                }
+              ]
+            },
+            {
+              "n": 13,
+              "text": "What can visitors do for the first time this year?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "go inside an old railway carriage"
+                },
+                {
+                  "key": "B",
+                  "text": "listen to a recorded guide"
+                },
+                {
+                  "key": "C",
+                  "text": "look round the museum in the evening"
+                }
+              ]
+            },
+            {
+              "n": 14,
+              "text": "What does the guide advise people who want to shop at the market to do?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "get there early in the day"
+                },
+                {
+                  "key": "B",
+                  "text": "make sure they have some cash"
+                },
+                {
+                  "key": "C",
+                  "text": "wait until the prices are reduced"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "map",
+          "instruction": "Label the map below. Write the correct letter, A–H, next to questions 15–20.",
+          "letters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "items": [
+            {
+              "n": 15,
+              "text": "market"
+            },
+            {
+              "n": 16,
+              "text": "gift shop"
+            },
+            {
+              "n": 17,
+              "text": "model railway"
+            },
+            {
+              "n": 18,
+              "text": "photograph exhibition"
+            },
+            {
+              "n": 19,
+              "text": "signal box"
+            },
+            {
+              "n": 20,
+              "text": "tea room"
+            }
+          ],
+          "figure": [
+            {
+              "path": [
+                [
+                  320,
+                  388
+                ],
+                [
+                  320,
+                  240
+                ]
+              ]
+            },
+            {
+              "path": [
+                [
+                  320,
+                  316
+                ],
+                [
+                  600,
+                  316
+                ]
+              ]
+            },
+            {
+              "path": [
+                [
+                  40,
+                  240
+                ],
+                [
+                  600,
+                  240
+                ]
+              ]
+            },
+            {
+              "path": [
+                [
+                  180,
+                  240
+                ],
+                [
+                  180,
+                  110
+                ]
+              ]
+            },
+            {
+              "path": [
+                [
+                  40,
+                  110
+                ],
+                [
+                  600,
+                  110
+                ]
+              ]
+            },
+            {
+              "rect": [
+                30,
+                160,
+                135,
+                34
+              ],
+              "text": "Track"
+            },
+            {
+              "rect": [
+                195,
+                160,
+                415,
+                34
+              ],
+              "text": "Railway track"
+            },
+            {
+              "rect": [
+                190,
+                338,
+                100,
+                40
+              ],
+              "text": "Ticket office"
+            },
+            {
+              "rect": [
+                30,
+                345,
+                110,
+                45
+              ],
+              "text": "Car park"
+            },
+            {
+              "rect": [
+                410,
+                258,
+                110,
+                40
+              ],
+              "text": "Water tower"
+            },
+            {
+              "rect": [
+                370,
+                38,
+                120,
+                50
+              ],
+              "text": "Engine shed"
+            },
+            {
+              "label": [
+                120,
+                138
+              ],
+              "text": "Footbridge"
+            },
+            {
+              "label": [
+                480,
+                216
+              ],
+              "text": "Platform 1"
+            },
+            {
+              "label": [
+                480,
+                138
+              ],
+              "text": "Platform 2"
+            },
+            {
+              "label": [
+                320,
+                406
+              ],
+              "text": "Main entrance"
+            },
+            {
+              "key": [
+                410,
+                356
+              ],
+              "text": "A"
+            },
+            {
+              "key": [
+                565,
+                356
+              ],
+              "text": "B"
+            },
+            {
+              "key": [
+                365,
+                278
+              ],
+              "text": "C"
+            },
+            {
+              "key": [
+                65,
+                278
+              ],
+              "text": "D"
+            },
+            {
+              "key": [
+                565,
+                278
+              ],
+              "text": "E"
+            },
+            {
+              "key": [
+                65,
+                72
+              ],
+              "text": "F"
+            },
+            {
+              "key": [
+                250,
+                72
+              ],
+              "text": "G"
+            },
+            {
+              "key": [
+                565,
+                72
+              ],
+              "text": "H"
+            },
+            {
+              "north": [
+                615,
+                384
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Repair cafés",
+      "topic": "Quán sửa đồ miễn phí",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "choice",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "n": 21,
+              "text": "What made the students choose repair cafés as their subject?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "One of them helps out at a repair café."
+                },
+                {
+                  "key": "B",
+                  "text": "One of them had something mended at a repair café."
+                },
+                {
+                  "key": "C",
+                  "text": "They had read about repair cafés for their course."
+                }
+              ]
+            },
+            {
+              "n": 22,
+              "text": "What surprised Sana about the visitors to the repair café?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "their reasons for coming"
+                },
+                {
+                  "key": "B",
+                  "text": "the distance they had travelled"
+                },
+                {
+                  "key": "C",
+                  "text": "the age group they belonged to"
+                }
+              ]
+            },
+            {
+              "n": 23,
+              "text": "What does Dr Hale criticise about the students' outline?",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "It gives too much space to the background."
+                },
+                {
+                  "key": "B",
+                  "text": "It does not contain enough statistics."
+                },
+                {
+                  "key": "C",
+                  "text": "It presents only one side of the subject."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "instruction": "What problem is mentioned with repairing each of the following items? Choose THREE answers from the box and write the correct letter, A–F, next to questions 24–26.",
+          "options": [
+            {
+              "key": "A",
+              "text": "They are hard to open."
+            },
+            {
+              "key": "B",
+              "text": "They are dangerous to work on."
+            },
+            {
+              "key": "C",
+              "text": "The necessary parts are not available."
+            },
+            {
+              "key": "D",
+              "text": "Each repair takes a long time."
+            },
+            {
+              "key": "E",
+              "text": "Few of the volunteers have the right skills."
+            },
+            {
+              "key": "F",
+              "text": "Their owners cannot explain what is wrong."
+            }
+          ],
+          "items": [
+            {
+              "n": 24,
+              "text": "phones"
+            },
+            {
+              "n": 25,
+              "text": "clothes"
+            },
+            {
+              "n": 26,
+              "text": "vacuum cleaners"
+            }
+          ]
+        },
+        {
+          "kind": "gap",
+          "flow": true,
+          "instruction": "Complete the flow-chart below. Write ONE WORD ONLY for each answer.",
+          "limit": 1,
+          "title": "Preparing the presentation",
+          "lines": [
+            "Interview the {27} of the repair café.",
+            "Use the café's written records to work out the average {28} of the items.",
+            "Tell the story of how one object, a {29}, was repaired.",
+            "Prepare a maximum of ten slides.",
+            "Practise the presentation in front of some {30}.",
+            "Make changes and send the final slides to Dr Hale."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The trade in natural ice",
+      "topic": "Buôn băng thế kỷ 19",
+      "paragraphs": [],
+      "groups": [
+        {
+          "kind": "gap",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "limit": 1,
+          "title": "The trade in natural ice",
+          "lines": [
+            "**Frederic Tudor's business**",
+            "1806: sent ice from Boston to Martinique; the Boston press assured readers that this was not a {31}",
+            "Hay was replaced as packing by sawdust, which was cheap waste from the {32} industry",
+            "He created a demand for ice by giving it free of charge to {33}",
+            "**Cutting the ice**",
+            "The pattern left by Nathaniel Wyeth's ice plough was similar to a {34}",
+            "The blocks it produced were identical in {35}, so less ice melted",
+            "**Wider markets**",
+            "India: ships from Boston had often carried only {36}, to keep them stable",
+            "London, 1840s: ice in a shop window was so clear that people could read a {37} through it",
+            "USA: wagons cooled with ice allowed {38} to be sent from Chicago to New York",
+            "**From ice to machines**",
+            "1851: John Gorrie, a doctor in Florida, patented a cooling machine",
+            "Doctors warned that ice from dirty rivers might contain {39}",
+            "Cooling machines were first bought in large numbers by {40}"
+          ]
+        }
+      ]
+    }
+  ]
+}
