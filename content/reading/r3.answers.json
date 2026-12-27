@@ -1,42 +1,282 @@
 {
-  "1": { "accept": ["FALSE"], "evidence": "Howe never seriously tried to sell it", "why": "“made serious efforts to find buyers” trái hẳn với “never seriously tried to sell it”. Ông bận quảng bá máy khâu nên bỏ quên phát minh này." },
-  "2": { "accept": ["TRUE"], "evidence": "had already patented a street railway driven by compressed air", "why": "“a form of transport” là “a street railway”. Chữ “already” cho biết việc này có trước bằng sáng chế năm 1893." },
-  "3": { "accept": ["NOT GIVEN"], "evidence": null, "why": "Bài chỉ nói bưu điện hủy đơn vì khóa hay kẹt, không nói sau đó có mua của công ty khác hay không." },
-  "4": { "accept": ["FALSE"], "evidence": "in 1913 he patented a fastener that used no hooks at all", "why": "Lúc đầu ông có thử cải tiến mẫu của Judson, nhưng mẫu năm 1913 thì bỏ hẳn móc (“no hooks at all”)." },
-  "5": { "accept": ["TRUE"], "evidence": "they accounted for nearly all of the 24,000 that the company sold in that year", "why": "“most of” khớp với “nearly all of”; “they” là những chiếc thắt lưng đựng tiền bán cho lính thủy." },
-  "6": { "accept": ["NOT GIVEN"], "evidence": null, "why": "Bài kể cái tên ra đời và lan sang chính chiếc khóa, không cho biết số ủng bán được tăng hay giảm." },
-  "7": { "accept": ["string"], "evidence": "were drawn together with a string", "why": "“closed by means of” là “drawn together with”. Sau “a” cần danh từ số ít." },
-  "8": { "accept": ["rust"], "evidence": "As the metal was liable to rust", "why": "“could” ứng với “was liable to”, sau đó cần động từ nguyên thể. Bung ra hay làm rách vải là lỗi khác, không phải lý do phải tháo khóa trước khi giặt." },
-  "9": { "accept": ["teeth"], "evidence": "Two rows of small metal teeth, set closely together along strips of cloth, are locked into each other", "why": "“locked together” là “locked into each other”. “hooks” thuộc mẫu cũ của Judson, Sundback đã bỏ." },
-  "10": { "accept": ["pockets"], "evidence": "the uniforms worn by its sailors had no pockets", "why": "“did not have any” là “had no”. Giữ số nhiều như trong bài." },
-  "11": { "accept": ["tobacco"], "evidence": "tobacco pouches became the most important market", "why": "“After the First World War” là “Once peace had returned”, “main use” là “most important market”. “money” thuộc thắt lưng thời chiến." },
-  "12": { "accept": ["sound"], "evidence": "it was suggested by the sound of the fastener as it was opened and closed", "why": "“inspired by” là “suggested by”. Các nguồn chỉ bất đồng về người nghĩ ra cái tên, không bất đồng về chuyện này." },
-  "13": { "accept": ["independence"], "evidence": "zips on children's clothes would encourage independence", "why": "“promote” là “encourage”, “claim” là “argued that”. Sau đó cần danh từ, nên không viết “independent”." },
-  "14": { "accept": ["iv"], "evidence": "The habit has much to recommend it", "why": "Đoạn A nêu lợi ích của việc bay đêm: gió lặng, ít diều hâu, mát, ban ngày rảnh để kiếm ăn. “advantages” là “has much to recommend it”." },
-  "15": { "accept": ["vii"], "evidence": "To scientists these interruptions were a gift", "why": "Lễ tưởng niệm ngày 11/9 diễn ra hằng năm, và đèn lúc bật lúc tắt giúp so sánh hai tình huống. Tiêu đề vi không hợp vì đoạn B chỉ đo tác động, chưa giải thích vì sao." },
-  "16": { "accept": ["i"], "evidence": "That was the kind of question for which such records might have been designed. The next was not.", "why": "“unplanned question” là chuyện chim nhỏ dần đi, điều mà việc nhặt xác chim vốn không nhằm trả lời. Đoạn này nói cơ thể chim thay đổi, không nói chúng thích nghi với thành phố, nên ii sai." },
-  "17": { "accept": ["vi"], "evidence": "No single answer has won general acceptance", "why": "Đoạn D đưa ra nhiều giả thuyết về việc chim bị đèn thu hút mà chưa giả thuyết nào được chấp nhận chung, đúng với “competing explanations”." },
-  "18": { "accept": ["ix"], "evidence": "Such events encourage the belief that the problem is one of giant structures in a handful of city centres", "why": "“mistaken impression” là niềm tin rằng lỗi ở các tòa nhà khổng lồ. Tiêu đề v chính là niềm tin bị bác bỏ: nhà cao tầng gây chưa tới 1% số ca." },
-  "19": { "accept": ["iii"], "evidence": "it may be wiser to ask for less", "why": "“the right time” là vài đêm chim bay đông, “materials” là lớp phim dán lên kính. Hai cách này đều cho kết quả tốt hơn việc xin tắt đèn suốt nhiều tháng." },
-  "20": { "accept": ["C"], "evidence": "the bodies of almost all of the 52 species had become smaller, while their wings had grown slightly longer", "why": "“physical proportions” là thân nhỏ đi còn cánh dài ra; “several decades” là từ 1978 đến 2016." },
-  "21": { "accept": ["D"], "evidence": "migrants were disoriented by red and white light but much less so by green", "why": "“confusing” là “disoriented”. Poot so sánh màu đèn, còn Van Doren chỉ so lúc đèn bật với lúc đèn tắt." },
-  "22": { "accept": ["E"], "evidence": "a disproportionate number of species that utter short calls to one another as they travel at night", "why": "“communicate with one another in flight” là “utter short calls to one another as they travel”. Đoạn B cũng tả chim kêu liên tục, nhưng nhóm Van Doren không so khả năng va vào nhà của từng loài." },
-  "23": { "accept": ["G"], "evidence": "has argued that action should be concentrated on those dates", "why": "“focused on” là “concentrated on”; “those dates” là vài đêm chim bay đông nhất, tức “a limited part of the season”." },
-  "24": { "accept": ["reflections"], "evidence": "birds fly at the reflections of trees in a pane of glass", "why": "“deceived by” diễn đạt việc chim lao vào hình cây phản chiếu trên kính. Giữ số nhiều." },
-  "25": { "accept": ["wind"], "evidence": "a few nights when the wind is behind them", "why": "“helps the birds on their way” là gió thổi từ phía sau. “radar” chỉ giúp con người dự báo, không giúp chim bay." },
-  "26": { "accept": ["film"], "evidence": "were covered with a film printed all over with small dots", "why": "Cần tên vật phủ lên kính. “dots” đã có sẵn trong câu, là thứ được in trên lớp phim." },
-  "27": { "accept": ["B"], "evidence": "Economists had long taken it for granted that an additional option can at worst be ignored", "why": "“accepted without question” là “taken it for granted”, “appeared to disprove” là “seemed to have been refuted”. A nói ngược; D sai vì bàn lớn thu hút đông người hơn; C bài không kết luận." },
-  "28": { "accept": ["D"], "evidence": "it gives their vague weariness the dignity of a scientific diagnosis", "why": "“feeling of tiredness” là “weariness”, “worthy of respect” là “dignity”. B dễ nhầm: lý thuyết được đem ra giải thích đủ thứ, nhưng không có nghĩa là đã có bằng chứng." },
-  "29": { "accept": ["A"], "evidence": "the result applies, at most, to people who arrive without a firm preference", "why": "Hành khách đi Leeds đã biết mình đi đâu nên các chuyến khác không làm phiền. C sai vì chi tiết này “openly reported”; B không phải điều ví dụ nhằm chứng minh." },
-  "30": { "accept": ["C"], "evidence": "An average of nothing is not the same thing as nothing", "why": "Nửa số bệnh nhân khá lên, nửa nặng thêm thì trung bình bằng 0 dù thuốc có tác dụng thật. D hiểu ví dụ theo nghĩa đen; A và B bài không nói." },
-  "31": { "accept": ["YES"], "evidence": "This seems to me a good deal more persuasive than either of the popular slogans", "why": "“more convincing” là “more persuasive”, “popular views” là hai khẩu hiệu: nhiều lựa chọn là gánh nặng, và gánh nặng ấy không có thật." },
-  "32": { "accept": ["NOT GIVEN"], "evidence": null, "why": "Bài nói bao nhiêu người tự chọn và bao nhiêu người để tiền ở quỹ mặc định, không so nhóm nào lãi hơn." },
-  "33": { "accept": ["NO"], "evidence": "It would be a mistake to call them lazy", "why": "Tác giả cho rằng họ khôn ngoan khi từ chối một việc mà cả dân chuyên nghiệp cũng khó làm, nên không phải vì “laziness”." },
-  "34": { "accept": ["YES"], "evidence": "a customer who cannot compare cannot easily leave", "why": "Công ty giữ được khách nhờ làm cho các gói khó so sánh. “confusing” là “difficult to compare”." },
-  "35": { "accept": ["NOT GIVEN"], "evidence": null, "why": "Tác giả nghi ngờ cả nhà độc quyền lẫn quan chức, nhưng không so bên nào hay làm vậy hơn." },
-  "36": { "accept": ["NO"], "evidence": "A library of a million volumes makes nobody miserable", "why": "“makes nobody miserable” trái hẳn với “made unhappy”. Thư viện có danh mục và thủ thư nên nhiều sách không thành gánh nặng." },
-  "37": { "accept": ["C"], "evidence": "The finding travelled at remarkable speed, and shed its qualifications on the way", "why": "“shed its qualifications” là mất đi các điều kiện giới hạn, tức “without their original limits”. E sai: tổng hợp năm 2010 cho hiệu ứng trung bình gần bằng 0." },
-  "38": { "accept": ["D"], "evidence": "a verdict every bit as hasty as the welcome it had once been given", "why": "“as quick to judge” là “every bit as hasty”; “those who had first accepted it” ứng với “the welcome it had once been given”." },
-  "39": { "accept": ["A"], "evidence": "the proportion of employees who joined the scheme at all fell by between one and a half and two percentage points", "why": "“less inclined to take part” là tỉ lệ tham gia giảm. F dễ nhầm với chuyện quỹ mặc định ở Thụy Điển, nhưng bài không nói tới quỹ “an toàn nhất”." },
-  "40": { "accept": ["B"], "evidence": "The sensible remedy is seldom a shorter list but a better-ordered one", "why": "“clear organisation” là “better-ordered”, “a cut in numbers” là “a shorter list”. G là quan điểm mà tác giả phản đối." }
+  "1": {
+    "accept": [
+      "FALSE"
+    ],
+    "evidence": "Howe never seriously tried to sell it",
+    "why": "“made serious efforts to find buyers” trái hẳn với “never seriously tried to sell it”. Theo bài, có lẽ ông quá bận quảng bá máy khâu."
+  },
+  "2": {
+    "accept": [
+      "TRUE"
+    ],
+    "evidence": "had already patented a street railway driven by compressed air",
+    "why": "“a form of transport” là “a street railway”. Chữ “already” cho biết việc này có trước bằng sáng chế năm 1893."
+  },
+  "3": {
+    "accept": [
+      "NOT GIVEN"
+    ],
+    "evidence": null,
+    "why": "Bài chỉ nói bưu điện hủy đơn vì khóa hay kẹt, không nói sau đó có mua của công ty khác hay không."
+  },
+  "4": {
+    "accept": [
+      "FALSE"
+    ],
+    "evidence": "in 1913 he patented a fastener that used no hooks at all",
+    "why": "Lúc đầu ông có thử cải tiến mẫu của Judson, nhưng mẫu năm 1913 thì bỏ hẳn móc (“no hooks at all”)."
+  },
+  "5": {
+    "accept": [
+      "TRUE"
+    ],
+    "evidence": "they accounted for nearly all of the 24,000 that the company sold in that year",
+    "why": "“most of” khớp với “nearly all of”; “they” là những chiếc thắt lưng đựng tiền bán cho lính thủy."
+  },
+  "6": {
+    "accept": [
+      "NOT GIVEN"
+    ],
+    "evidence": null,
+    "why": "Bài kể cái tên ra đời và lan sang chính chiếc khóa, không cho biết số ủng bán được tăng hay giảm."
+  },
+  "7": {
+    "accept": [
+      "string"
+    ],
+    "evidence": "were drawn together with a string",
+    "why": "“closed by means of” là “drawn together with”. Sau “a” cần danh từ số ít."
+  },
+  "8": {
+    "accept": [
+      "rust"
+    ],
+    "evidence": "As the metal was liable to rust",
+    "why": "“could” ứng với “was liable to”, sau đó cần động từ nguyên thể. Bung ra hay làm rách vải là lỗi khác, không phải lý do phải tháo khóa trước khi giặt."
+  },
+  "9": {
+    "accept": [
+      "teeth"
+    ],
+    "evidence": "Two rows of small metal teeth, set closely together along strips of cloth, are locked into each other",
+    "why": "“locked together” là “locked into each other”. “hooks” thuộc mẫu cũ của Judson, Sundback đã bỏ."
+  },
+  "10": {
+    "accept": [
+      "pockets"
+    ],
+    "evidence": "the uniforms worn by its sailors had no pockets",
+    "why": "“did not have any” là “had no”. Giữ số nhiều như trong bài."
+  },
+  "11": {
+    "accept": [
+      "tobacco"
+    ],
+    "evidence": "tobacco pouches became the most important market",
+    "why": "“After the First World War” là “Once peace had returned”, “main use” là “most important market”. “money” thuộc thắt lưng thời chiến."
+  },
+  "12": {
+    "accept": [
+      "sound"
+    ],
+    "evidence": "it was suggested by the sound of the fastener as it was opened and closed",
+    "why": "“inspired by” là “suggested by”. Các nguồn chỉ bất đồng về người nghĩ ra cái tên, không bất đồng về chuyện này."
+  },
+  "13": {
+    "accept": [
+      "independence"
+    ],
+    "evidence": "zips on children's clothes would encourage independence",
+    "why": "“promote” là “encourage”, “claim” là “argued that”. Sau đó cần danh từ, nên không viết “independent”."
+  },
+  "14": {
+    "accept": [
+      "iv"
+    ],
+    "evidence": "The habit has much to recommend it",
+    "why": "Đoạn A nêu lợi ích của việc bay đêm: gió lặng, ít diều hâu, mát, ban ngày rảnh để kiếm ăn. “advantages” là “has much to recommend it”."
+  },
+  "15": {
+    "accept": [
+      "vii"
+    ],
+    "evidence": "To scientists these interruptions were a gift",
+    "why": "Lễ tưởng niệm ngày 11/9 diễn ra hằng năm, và đèn lúc bật lúc tắt giúp so sánh hai tình huống. Tiêu đề vi không hợp vì đoạn B chỉ đo tác động, chưa giải thích vì sao."
+  },
+  "16": {
+    "accept": [
+      "i"
+    ],
+    "evidence": "That was the kind of question for which such records might have been designed. The next was not.",
+    "why": "“unplanned question” là chuyện chim nhỏ dần đi, điều mà việc nhặt xác chim vốn không nhằm trả lời. Đoạn này nói cơ thể chim thay đổi, không nói chúng thích nghi với thành phố, nên ii sai."
+  },
+  "17": {
+    "accept": [
+      "vi"
+    ],
+    "evidence": "No single answer has won general acceptance",
+    "why": "Đoạn D đưa ra nhiều giả thuyết về việc chim bị đèn thu hút mà chưa giả thuyết nào được chấp nhận chung, đúng với “competing explanations”."
+  },
+  "18": {
+    "accept": [
+      "ix"
+    ],
+    "evidence": "Such events encourage the belief that the problem is one of giant structures in a handful of city centres",
+    "why": "“mistaken impression” là niềm tin rằng lỗi ở các tòa nhà khổng lồ. Tiêu đề v chính là niềm tin bị bác bỏ: nhà cao tầng gây chưa tới 1% số ca."
+  },
+  "19": {
+    "accept": [
+      "iii"
+    ],
+    "evidence": "it may be wiser to ask for less",
+    "why": "“the right time” là vài đêm chim bay đông, “materials” là lớp phim dán lên kính. Hai cách này đều cho kết quả tốt hơn việc xin tắt đèn suốt nhiều tháng."
+  },
+  "20": {
+    "accept": [
+      "C"
+    ],
+    "evidence": "the bodies of all 52 species had become smaller, while the wings of most had grown slightly longer",
+    "why": "“physical proportions” là thân nhỏ đi còn cánh dài ra; “several decades” là từ 1978 đến 2016."
+  },
+  "21": {
+    "accept": [
+      "D"
+    ],
+    "evidence": "migrants were disoriented by red and white light but much less so by green",
+    "why": "“confusing” là “disoriented”. Poot so sánh màu đèn, còn Van Doren chỉ so lúc đèn bật với lúc đèn tắt."
+  },
+  "22": {
+    "accept": [
+      "E"
+    ],
+    "evidence": "a disproportionate number of species that utter short calls to one another as they travel at night",
+    "why": "“communicate with one another in flight” là “utter short calls to one another as they travel”. Đoạn B cũng tả chim kêu liên tục, nhưng nhóm Van Doren không so khả năng va vào nhà của từng loài."
+  },
+  "23": {
+    "accept": [
+      "G"
+    ],
+    "evidence": "has argued that action should be concentrated on those dates",
+    "why": "“focused on” là “concentrated on”; “those dates” là vài đêm chim bay đông nhất, tức “a limited part of the season”."
+  },
+  "24": {
+    "accept": [
+      "reflections"
+    ],
+    "evidence": "birds fly at the reflections of trees in a pane of glass",
+    "why": "“deceived by” diễn đạt việc chim lao vào hình cây phản chiếu trên kính. Giữ số nhiều."
+  },
+  "25": {
+    "accept": [
+      "wind"
+    ],
+    "evidence": "a few nights when the wind is behind them",
+    "why": "“helps the birds on their way” là gió thổi từ phía sau. “radar” chỉ giúp con người dự báo, không giúp chim bay."
+  },
+  "26": {
+    "accept": [
+      "film"
+    ],
+    "evidence": "were covered with a film printed all over with small dots",
+    "why": "Cần tên vật phủ lên kính. “dots” đã có sẵn trong câu, là thứ được in trên lớp phim."
+  },
+  "27": {
+    "accept": [
+      "B"
+    ],
+    "evidence": "Economists had long taken it for granted that an additional option can at worst be ignored",
+    "why": "“accepted without question” là “taken it for granted”, “appeared to disprove” là “seemed to have been refuted”. A nói ngược; D sai vì bàn lớn thu hút đông người hơn; C bài không kết luận."
+  },
+  "28": {
+    "accept": [
+      "D"
+    ],
+    "evidence": "it gives their vague weariness the dignity of a scientific diagnosis",
+    "why": "“feeling of tiredness” là “weariness”, “worthy of respect” là “dignity”. B dễ nhầm: lý thuyết được đem ra giải thích đủ thứ, nhưng không có nghĩa là đã có bằng chứng."
+  },
+  "29": {
+    "accept": [
+      "A"
+    ],
+    "evidence": "the result applies, at most, to people who arrive without a firm preference",
+    "why": "Hành khách đi Leeds đã biết mình đi đâu nên các chuyến khác không làm phiền. C sai vì chi tiết này “openly reported”; B không phải điều ví dụ nhằm chứng minh."
+  },
+  "30": {
+    "accept": [
+      "C"
+    ],
+    "evidence": "An average of nothing is not the same thing as nothing",
+    "why": "Nửa số bệnh nhân khá lên, nửa nặng thêm thì trung bình bằng 0 dù thuốc có tác dụng thật. D hiểu ví dụ theo nghĩa đen; A và B bài không nói."
+  },
+  "31": {
+    "accept": [
+      "YES"
+    ],
+    "evidence": "This seems to me a good deal more persuasive than either of the popular slogans",
+    "why": "“more convincing” là “more persuasive”, “popular views” là hai khẩu hiệu: nhiều lựa chọn là gánh nặng, và gánh nặng ấy không có thật."
+  },
+  "32": {
+    "accept": [
+      "NOT GIVEN"
+    ],
+    "evidence": null,
+    "why": "Bài nói bao nhiêu người tự chọn và bao nhiêu người để tiền ở quỹ mặc định, không so nhóm nào lãi hơn."
+  },
+  "33": {
+    "accept": [
+      "NO"
+    ],
+    "evidence": "It would be a mistake to call them lazy",
+    "why": "Tác giả cho rằng họ khôn ngoan khi từ chối một việc mà cả dân chuyên nghiệp cũng khó làm, nên không phải vì “laziness”."
+  },
+  "34": {
+    "accept": [
+      "YES"
+    ],
+    "evidence": "a customer who cannot compare cannot easily leave",
+    "why": "Công ty giữ được khách nhờ làm cho các gói khó so sánh. “confusing” là “difficult to compare”."
+  },
+  "35": {
+    "accept": [
+      "NOT GIVEN"
+    ],
+    "evidence": null,
+    "why": "Tác giả nghi ngờ cả nhà độc quyền lẫn quan chức, nhưng không so bên nào hay làm vậy hơn."
+  },
+  "36": {
+    "accept": [
+      "NO"
+    ],
+    "evidence": "A library of a million volumes makes nobody miserable",
+    "why": "“makes nobody miserable” trái hẳn với “made unhappy”. Thư viện có danh mục và thủ thư nên nhiều sách không thành gánh nặng."
+  },
+  "37": {
+    "accept": [
+      "C"
+    ],
+    "evidence": "The finding travelled at remarkable speed, and shed its qualifications on the way",
+    "why": "“shed its qualifications” là mất đi các điều kiện giới hạn, tức “without their original limits”. E sai: tổng hợp năm 2010 cho hiệu ứng trung bình gần bằng 0."
+  },
+  "38": {
+    "accept": [
+      "D"
+    ],
+    "evidence": "a verdict every bit as hasty as the welcome it had once been given",
+    "why": "“as quick to judge” là “every bit as hasty”; “those who had first accepted it” ứng với “the welcome it had once been given”."
+  },
+  "39": {
+    "accept": [
+      "A"
+    ],
+    "evidence": "the proportion of employees who joined the scheme at all fell by between one and a half and two percentage points",
+    "why": "“less inclined to take part” là tỉ lệ tham gia giảm. F dễ nhầm với chuyện quỹ mặc định ở Thụy Điển, nhưng bài không nói tới quỹ “an toàn nhất”."
+  },
+  "40": {
+    "accept": [
+      "B"
+    ],
+    "evidence": "The sensible remedy is seldom a shorter list but a better-ordered one",
+    "why": "“clear organisation” là “better-ordered”, “a cut in numbers” là “a shorter list”. G là quan điểm mà tác giả phản đối."
+  }
 }

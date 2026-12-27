@@ -4,7 +4,7 @@
 Một website riêng, đăng nhập một người dùng, luyện đủ 4 kỹ năng IELTS Academic (đích 7.5, không kỹ năng nào dưới 7.0, thi lần 1 vào 3–4/2027) và tiếng Pháp từ số 0 tới **DELF B2** (dự kiến thi 11/2028 hoặc 3/2029), có tài liệu IELTS đủ dùng 13 tuần, lưu tiến độ online, chi dưới 10 USD/tháng.
 
 ## Next Step
-Web chạy trên Render từ `main`. Giao diện mới ở nhánh `claude/nen-tang`, chờ người dùng đồng ý gộp. Sau đó người dùng dùng thử rồi mới duyệt Đợt 7 (nhân kho) theo dạng câu còn yếu. Đợt 8 (B1) trước 9/2027.
+Web chạy trên Render từ `main`. Đợt 7 lượt 1 đã xong ở nhánh `claude/nen-tang`, chờ người dùng đồng ý gộp. Lượt 2 làm sau khi có điểm test đầu vào, theo dạng câu còn yếu. Đợt 8 (B1) trước 9/2027.
 
 ## Current Phase
 Phase 1–3 và 5: phần không cần tài khoản đã xong theo "Plan bổ sung", Đợt 1 tới 6; phần cần khóa chờ người dùng.
@@ -204,15 +204,16 @@ Hiện có: một bài ngữ pháp Pháp A1; phần sửa ngữ pháp trong bài
 - **Xong khi:** đủ 12 bài, từng link có trạng thái đã kiểm hoặc chưa kiểm
 
 ### Đợt 7: Nhân kho cho đủ 13 tuần
-| Loại | Đang có sau Đợt 6 | Đích |
+| Loại | Đang có sau lượt 1 | Đích |
 |---|---|---|
-| Đề nghe | 2 | 6 |
-| Đề đọc | 2 | 6 |
-| Đề viết | 17 | 40 |
+| Đề nghe | 4 | 6 |
+| Đề đọc | 4 | 6 |
+| Đề viết | 25 | 40 |
 | Bộ nói | 10 | 30 |
 | Bài giảng IELTS | 12 | 30 |
-| Cụm từ IELTS | 200 | 600 |
+| Cụm từ IELTS | 326 | 600 |
 | Pháp A1–A2: phát âm / từ / bài ngắn / đề | 6 / 500 / 18 / 2 | 12 / 1.000 / 48 / 5 |
+- [x] Lượt 1 (27/12/2026): 2 đề nghe, 2 đề đọc, 8 đề viết, 126 cụm từ
 - [ ] Chia ba lượt, mỗi lượt thêm hai đề nghe hoặc đọc kèm từ vựng và đề viết; lượt đầu ưu tiên dạng câu chưa có trong kho
 - **Xong khi:** đủ bảng trên, mọi đề nghe và đọc đã giải mù
 - Khoảng 11 MB âm thanh mỗi đề nghe (48 kbps). Tổng 6 đề khoảng 65 MB trong repo; nếu nặng thì chuyển sang Supabase Storage sau

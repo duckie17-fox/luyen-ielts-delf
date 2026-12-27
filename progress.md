@@ -75,3 +75,10 @@
 - Người dùng nhìn đề không biết đang làm cho band nào. Trang Nghe, Đọc, màn hình làm bài và trang kết quả giờ ghi số câu cần đúng để đạt 7,5; trang kỹ năng có bảng quy đổi và nhắc làm test đầu vào khi chưa có band.
 - Mức dễ, vừa, khó chỉ so giữa các phần trong cùng đề, chưa so với đề thật.
 - Đã kiểm: 161 test, luồng Đọc, Nghe, DELF, Hôm nay, không tràn ở 360 và 1366px.
+
+## 27/12/2026: Đợt 7, lượt 1
+- Người dùng thấy đề nghe và đọc còn ít, nên lượt này tăng lên 2 đề mỗi loại: l3, l4, r3, r4; thêm đề viết a6–a8, t13–t17 và bảy chủ đề từ (126 cụm).
+- Bài 1 của r3 ban đầu trùng chủ đề bút chì với test đầu vào nên đã thay bằng bài về khóa kéo. Trước khi giao chủ đề mới, đối chiếu cả l0 và r0.
+- Mỗi đề do một agent soạn, một agent khác giải mù: cả bốn đề khớp 40/40. Người kiểm tìm ra câu đoán được không cần nghe (l3 câu 34; l4 câu 10, 31, 32, 40), dữ kiện sai (Erlang 1909, John Gorrie, thí nghiệm của Poot), một câu có hai đáp án (r3 câu 35); đã sửa hết. Dữ kiện chỉ đối chiếu qua kết quả tìm kiếm.
+- Chấm mềm hơn cho mọi đề: số điện thoại cách kiểu nào cũng được; 9.15am, 9:15 a.m., 09:15 am là một.
+- Máy nghe lại băng l3, l4 nhận ra mọi đáp án.
