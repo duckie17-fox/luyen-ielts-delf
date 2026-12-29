@@ -4,7 +4,6 @@ import { requireSession } from "@/lib/auth";
 import { nextTopic, topicStatus, type ResultRow, type TopicStatus } from "@/lib/grammar/progress";
 import { PLACEMENTS, type Lang } from "@/lib/grammar/topics";
 import { Head } from "../head";
-import { LangSwitch } from "../lang-switch";
 
 export const metadata: Metadata = { title: "Ngữ pháp" };
 
@@ -28,9 +27,7 @@ export default async function GrammarPage({ searchParams }: { searchParams: Prom
 
   return (
     <>
-      <Head title="Ngữ pháp" lead={`Đã đạt ${passed}/${status.size} chủ điểm. Câu làm sai tự vào Sổ lỗi và quay lại theo lịch ôn.`}>
-        <LangSwitch lang={lang} href="/ngu-phap" />
-      </Head>
+      <Head title={`Ngữ pháp tiếng ${lang === "fr" ? "Pháp" : "Anh"}`} lead={`Đã đạt ${passed}/${status.size} chủ điểm. Câu làm sai tự vào Sổ lỗi và quay lại theo lịch ôn.`} />
       {next && (
         <section className="section sheet next">
           <div className="sheet-head">

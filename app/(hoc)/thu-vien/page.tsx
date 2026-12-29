@@ -4,7 +4,6 @@ import { requireSession } from "@/lib/auth";
 import { readMarks } from "@/lib/marks";
 import { RESOURCES, startWith } from "@/lib/resources";
 import { Head } from "../head";
-import { LangSwitch } from "../lang-switch";
 import { DoneButton, NoteForm } from "../marks";
 
 export const metadata: Metadata = { title: "Thư viện" };
@@ -34,9 +33,7 @@ export default async function LibraryPage({ searchParams }: {
 
   return (
     <>
-      <Head title="Thư viện" lead={`${inLang.length} nguồn bên ngoài, đã dùng ${inLang.filter((resource) => marks.get(resource.id)?.done).length}. Lọc theo kỹ năng đang cần.`}>
-        <LangSwitch lang={lang} href="/thu-vien" />
-      </Head>
+      <Head title={`Thư viện tiếng ${lang === "fr" ? "Pháp" : "Anh"}`} lead={`${inLang.length} nguồn bên ngoài, đã dùng ${inLang.filter((resource) => marks.get(resource.id)?.done).length}. Lọc theo kỹ năng đang cần.`} />
       <div className="filters">
         <nav aria-label="Kỹ năng">
           <Link href={href(lang, null)} aria-current={skill === null ? "true" : undefined}>Tất cả</Link>

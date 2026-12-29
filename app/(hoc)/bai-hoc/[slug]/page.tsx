@@ -12,7 +12,7 @@ import { SayArea } from "../../say-area";
 const BACK = {
   en: { href: "/bai-hoc", label: "Bài giảng IELTS" },
   fr: { href: "/delf", label: "Lộ trình DELF" },
-  zh: { href: "/trung", label: "Tiếng Trung" },
+  zh: { href: "/trung/bai-hoc", label: "Bài học tiếng Trung" },
 };
 type Params = { params: Promise<{ slug: string }> };
 

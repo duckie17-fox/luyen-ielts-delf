@@ -88,3 +88,7 @@
 - Trung: `/trung`, 180 từ/15 chủ đề, 4 bài học, ô viết từng nét (hanzi-writer) nhận kéo chuột, giữ Shift hoặc phím cách rồi lướt. Sai 3 lần một nét thì gợi ý và tính chưa nhớ. Giờ học lưu mục từ vựng, ghi chú "Viết chữ Hán". Không cần SQL mới.
 - Kiểm: agent khác soát thẻ Pháp mới và toàn bộ tiếng Trung; máy nghe lại 200 câu Trung, 192 khớp; 178 test và các luồng trình duyệt đạt.
 - Chưa kiểm: trackpad thật trên máy Mac, người bản ngữ nghe/đọc, âm Hán Việt chưa đối chiếu từ điển.
+
+## 29/12/2026: chọn tiếng ở thanh bên, đổi tên web thành "Học Tiếng"
+- Thanh bên: mục chung, nút chọn Anh/Pháp/Trung, menu riêng của tiếng đang chọn (`lib/nav.ts`); nhớ bằng cookie `tieng`. Bỏ nút chọn tiếng trong trang Từ vựng, Ngữ pháp, Thư viện. Thêm trang `/trung/bai-hoc`.
+- 180 test và các luồng trình duyệt đạt.

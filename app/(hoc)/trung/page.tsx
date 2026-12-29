@@ -2,8 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { requireSession } from "@/lib/auth";
 import { formatDate, todayInVietnam } from "@/lib/dates";
-import { LESSONS, lessonItem } from "@/lib/lesson-list";
-import { readMarks } from "@/lib/marks";
 import { HANZI_TOPICS, planSession, type Progress } from "@/lib/vocab/deck";
 import { Head } from "../head";
 import { HanziSession } from "./session";
@@ -18,11 +16,8 @@ export default async function ChinesePage({ searchParams }: {
   const topic = HANZI_TOPICS.find((t) => t.id === query["chu-de"]);
   const round = Math.max(0, Math.min(99, Math.trunc(Number(query.them) || 0)));
   const today = todayInVietnam();
-  const [{ data, error }, marks] = await Promise.all([
-    supabase.from("vocab_cards").select("card_id, box, due_on, created_at").like("card_id", "zh-%")
-      .overrideTypes<Progress[], { merge: false }>(),
-    readMarks(supabase),
-  ]);
+  const { data, error } = await supabase.from("vocab_cards").select("card_id, box, due_on, created_at").like("card_id", "zh-%")
+    .overrideTypes<Progress[], { merge: false }>();
   if (error) throw new Error(`ChinesePage: ${error.message}`);
   const progress = new Map(data.map((row) => [row.card_id, row]));
   const { cards } = planSession(HANZI_TOPICS, progress, today, "zh", { topic, extra: round > 0 });
@@ -36,10 +31,11 @@ export default async function ChinesePage({ searchParams }: {
 
   return (
     <>
-      <Head title="Tiếng Trung" lead={`Đã học ${data.length}/${total} từ. Chữ giản thể, viết từng nét bằng trackpad.`} />
+      <Head title="Viết chữ Hán" lead={`Đã học ${data.length}/${total} từ. Chữ giản thể, viết từng nét bằng trackpad.`} />
       <div className="split">
         <section className="section stage">
           {topic && <h2>Từ mới trong {topic.title}</h2>}
+          {data.length === 0 && <p>Mới bắt đầu thì đọc bài <Link href="/bai-hoc/zh-strokes">Nét chữ và thứ tự viết</Link> trước, 6 phút.</p>}
           <HanziSession key={`${topic?.id}-${round}`} cards={cards} moreHref={href(topic?.id, round + 1)} empty={
             <>
               <p className="big">Đã xong từ của hôm nay</p>
@@ -49,21 +45,7 @@ export default async function ChinesePage({ searchParams }: {
             </>
           } />
         </section>
-        <aside className="stack">
-          <section className="section sheet">
-            <h2>Đọc trước khi viết</h2>
-            <ul className="rows">
-              {LESSONS.filter((lesson) => lesson.lang === "zh").map((lesson) => {
-                const done = marks.get(lessonItem(lesson.slug))?.done;
-                return (
-                  <li key={lesson.slug}>
-                    <Link href={`/bai-hoc/${lesson.slug}`}>{lesson.title}</Link>
-                    <span className={done ? "state done" : "state"}>{done ? "✓ đã học" : `${lesson.minutes} phút`}</span>
-                  </li>
-                );
-              })}
-            </ul>
-          </section>
+        <aside>
           <section className="section sheet">
             <h2>Chủ đề</h2>
             <ul className="rows">

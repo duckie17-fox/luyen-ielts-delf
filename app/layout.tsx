@@ -7,7 +7,7 @@ const ui = Be_Vietnam_Pro({ subsets: ["latin", "latin-ext", "vietnamese"], weigh
 const text = Source_Serif_4({ subsets: ["latin", "latin-ext"], variable: "--font-text" });
 
 export const metadata: Metadata = {
-  title: { default: "Luyện IELTS và DELF", template: "%s · Luyện IELTS và DELF" },
+  title: { default: "Học Tiếng", template: "%s · Học Tiếng" },
   robots: { index: false, follow: false },
 };
 

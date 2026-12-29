@@ -5,7 +5,6 @@ import { formatDate, todayInVietnam } from "@/lib/dates";
 import type { Lang } from "@/lib/vocab/cards";
 import { DECKS, FRENCH_LEVELS, levelOf, planSession, type Progress } from "@/lib/vocab/deck";
 import { Head } from "../head";
-import { LangSwitch } from "../lang-switch";
 import { Session } from "./session";
 import { WordList } from "./word-list";
 
@@ -37,9 +36,7 @@ export default async function VocabPage({ searchParams }: {
 
   return (
     <>
-      <Head title="Từ vựng" lead={`Đã học ${data.length}/${total} thẻ. Thẻ nhớ đúng quay lại sau 1, 3, 7, 21 rồi 60 ngày.`}>
-        <LangSwitch lang={lang} href="/tu-vung" />
-      </Head>
+      <Head title={`Từ vựng tiếng ${lang === "fr" ? "Pháp" : "Anh"}`} lead={`Đã học ${data.length}/${total} thẻ. Thẻ nhớ đúng quay lại sau 1, 3, 7, 21 rồi 60 ngày.`} />
       <div className="split">
         <section className="section stage">
           {topic && <h2>Thẻ mới từ {topic.title}</h2>}

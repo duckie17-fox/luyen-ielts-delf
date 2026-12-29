@@ -55,7 +55,7 @@ export default async function FrenchPage({ searchParams }: { searchParams: Promi
 
   return (
     <>
-      <Head title="Tiếng Pháp tới DELF B2" lead={`${LEVEL_INFO[level].can} ${LEVEL_INFO[level].when}.`} below={
+      <Head title="Lộ trình tiếng Pháp" lead={`${LEVEL_INFO[level].can} ${LEVEL_INFO[level].when}.`} below={
         <nav className="levels" aria-label="Cấp độ">
           {LEVELS.map((name) => (
             <Link key={name} href={`/delf?cap=${name}`} aria-current={name === level ? "true" : undefined} className={name === "B2" ? "goal" : undefined}>

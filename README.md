@@ -1,4 +1,4 @@
-# Luyện IELTS và DELF
+# Học Tiếng: Anh, Pháp, Trung
 
 Website tự học của một người dùng: IELTS Academic và tiếng Pháp. Kế hoạch ở [task_plan.md](task_plan.md), nhật ký ở [progress.md](progress.md).
 
