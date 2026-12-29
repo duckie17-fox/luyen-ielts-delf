@@ -671,6 +671,13 @@ svg g[tabindex]:focus-visible { outline: 2px solid var(--ink); outline-offset: 1
     linear-gradient(var(--line), var(--line)) center / 100% 1px no-repeat, var(--surface);
 }
 .pad-box svg { display: block; }
+.pad-area { position: relative; width: fit-content; max-width: 100%; }
+.pad-area[data-swipe] .pad-box { border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink); }
+.pad-ink { position: absolute; inset: 1px; width: calc(100% - 2px); height: calc(100% - 2px); pointer-events: none; overflow: hidden; }
+.pad-ink path { fill: none; stroke: var(--ink); stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; }
+.pad-ink circle { fill: var(--s2); }
+.pad-start { position: absolute; inset: 0; display: grid; align-items: end; padding: 0.75rem; border: 0; border-radius: var(--r); background: none; cursor: pointer; font: inherit; }
+.pad-start span { justify-self: center; padding: 0.5rem 0.875rem; border-radius: var(--r); background: var(--ink); color: var(--on-ink); font-size: 0.9375rem; font-weight: 600; }
 .pad-note { min-height: 1.5rem; }
 .pad-note.off { color: var(--red); }
 .pad-word { display: flex; gap: 0.5rem; }

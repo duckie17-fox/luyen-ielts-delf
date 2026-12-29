@@ -35,8 +35,7 @@ export default async function ChinesePage({ searchParams }: {
       <div className="split">
         <section className="section stage">
           {topic && <h2>Từ mới trong {topic.title}</h2>}
-          {data.length === 0 && <p>Mới bắt đầu thì đọc bài <Link href="/bai-hoc/zh-strokes">Nét chữ và thứ tự viết</Link> trước, 6 phút.</p>}
-          <HanziSession key={`${topic?.id}-${round}`} cards={cards} moreHref={href(topic?.id, round + 1)} empty={
+          <HanziSession key={`${topic?.id}-${round}`} cards={cards} moreHref={href(topic?.id, round + 1)} first={data.length === 0} empty={
             <>
               <p className="big">Đã xong từ của hôm nay</p>
               {upcoming && <p>Lượt ôn tiếp theo: {formatDate(upcoming)}.</p>}

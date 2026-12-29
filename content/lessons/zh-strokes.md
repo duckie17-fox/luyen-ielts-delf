@@ -30,21 +30,17 @@ Gập và móc thường gắn vào nét khác. Dù bẻ góc mấy lần, chưa
 Có một số chữ đi lệch quy tắc. Khi phân vân, xem nét mẫu chạy một lượt rồi hãy viết.
 
 ## Viết bằng trackpad
-Đưa con trỏ vào ô viết trước, rồi chọn một trong hai cách:
+**Mỗi cú vuốt là một nét.** Bấm vào ô viết một lần, rồi cứ vuốt, nhấc tay, vuốt nét tiếp theo. Không cần nhấn trackpad.
 
-- **Giữ Shift rồi lướt ngón tay.** Tay kia giữ phím **Shift** (hoặc phím cách), ngón trỏ lướt nhẹ trên trackpad. Thả phím là hết nét. Cách này đỡ mỏi vì không phải ấn trackpad.
-- **Nhấn và kéo.** Nhấn trackpad xuống, giữ nguyên rồi kéo. Nhả ra là hết nét.
+Bút tự tới đầu nét kế tiếp, nên anh không phải rê con trỏ. Vuốt to hay nhỏ cũng được, web tự chỉnh theo tay anh.
 
-**Mỗi nét phải viết riêng.** Hết một nét thì thả phím, đưa con trỏ tới đầu nét sau rồi mới giữ phím lại. Sai ba lần ở cùng một nét thì nét đó sáng lên, anh viết theo.
+1. **Đúng hướng.** Nét ngang từ trái sang phải, nét sổ từ trên xuống.
+2. **Nét gập thì đi một hơi.** Tới góc thì đổi hướng luôn, đừng dừng lại, vì dừng là web hiểu đã hết nét.
+3. **Nhấc tay giữa hai nét.** Nghỉ một nhịp ngắn để web biết nét trước đã xong.
 
-Bốn điều giúp nét được nhận đúng:
+Sai ba lần ở cùng một nét thì nét đó sáng lên, anh viết theo. Bấm **Esc** khi cần con trỏ trở lại.
 
-1. **Đặt con trỏ vào điểm đầu trước.** Đưa con trỏ tới chỗ nét bắt đầu rồi mới giữ phím hoặc nhấn.
-2. **Đi chậm và đều.** Trackpad nhỏ hơn màn hình, vội tay là nét văng xa.
-3. **Dừng đúng điểm cuối.** Tới cuối nét thì dừng hẳn rồi mới nhả. Nét quá ngắn hoặc quá dài dễ bị tính là sai.
-4. **Nét gập thì đi một hơi.** Tới góc chậm lại, đổi hướng, không nhả giữa chừng.
-
-Nét không cần đẹp. Cần đúng ba thứ: chỗ bắt đầu, hướng đi, chỗ kết thúc.
+Nếu dùng chuột, anh tắt ô "Viết bằng cách vuốt trackpad", rồi nhấn giữ và kéo từng nét.
 
 ## Đếm nét của bốn chữ mẫu
 | Chữ | Số nét | Thứ tự |

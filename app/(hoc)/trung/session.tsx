@@ -1,13 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { HanziCard } from "@/lib/vocab/cards";
 import type { SessionCard } from "@/lib/vocab/deck";
 import { Steps } from "../steps";
 import { logVocab, rateCard } from "../tu-vung/actions";
 import { useSpeech } from "../use-speech";
-import { PadHelp, WordPad } from "./hanzi-pad";
+import { PadHelp, startSwiping, stopSwiping, WordPad } from "./hanzi-pad";
 import { WordCard } from "./word-card";
 
 const MAX_CARD_MS = 120_000; // rời máy giữa chừng thì không tính cả buổi
@@ -15,7 +15,7 @@ type Entry = SessionCard<HanziCard> & { again?: boolean };
 /** learn: viết theo chữ mờ; write: tự viết lại từ trí nhớ. */
 type Step = "ready" | "learn" | "write" | "right" | "wrong" | "done";
 
-export function HanziSession({ cards, moreHref, empty }: { cards: SessionCard<HanziCard>[]; moreHref: string; empty: React.ReactNode }) {
+export function HanziSession({ cards, moreHref, first, empty }: { cards: SessionCard<HanziCard>[]; moreHref: string; first: boolean; empty: React.ReactNode }) {
   const [queue, setQueue] = useState<Entry[]>(cards); // giữ nguyên danh sách trong một lượt
   const [index, setIndex] = useState(0);
   const [step, setStep] = useState<Step>("ready");
@@ -27,6 +27,11 @@ export function HanziSession({ cards, moreHref, empty }: { cards: SessionCard<Ha
   const card = queue[index];
   const fresh = cards.filter((c) => c.fresh).length;
 
+  // Đang viết thì con trỏ được giữ lại; hết phần viết phải trả con trỏ để bấm nút.
+  const writing = step === "learn" || step === "write";
+  useEffect(() => { if (!writing) stopSwiping(); }, [writing]);
+  useEffect(() => stopSwiping, []);
+
   const tick = () => {
     const now = Date.now();
     if (time.current.since) time.current.total += Math.min(MAX_CARD_MS, now - time.current.since);
@@ -35,6 +40,7 @@ export function HanziSession({ cards, moreHref, empty }: { cards: SessionCard<Ha
   const open = (entry: Entry) => {
     setError("");
     setStep(entry.fresh && !entry.again ? "learn" : "write");
+    startSwiping();
     void say(entry.term, "zh");
   };
   async function rate(correct: boolean) {
@@ -80,6 +86,7 @@ export function HanziSession({ cards, moreHref, empty }: { cards: SessionCard<Ha
           {cards.length - fresh > 0 && <div><dt>từ ôn</dt><dd>{cards.length - fresh}</dd></div>}
           {fresh > 0 && <div><dt>từ mới</dt><dd>{fresh}</dd></div>}
         </dl>
+        {first && <p>Lần đầu thì đọc bài <Link href="/bai-hoc/zh-strokes">Nét chữ và thứ tự viết</Link> trước, 6 phút.</p>}
         <PadHelp />
         <div><button className="button" onClick={() => { tick(); open(card); }}>Bắt đầu</button></div>
       </div>

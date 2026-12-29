@@ -1,7 +1,8 @@
 "use client";
 
 import type HanziWriter from "hanzi-writer";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { fitStroke, looksDone, pathLength, toPad, type Point } from "@/lib/swipe";
 
 const HINT_AFTER = 3; // sai ba lần ở một nét thì nét đó được tô lên
 
@@ -14,14 +15,47 @@ function color(node: HTMLElement, name: string) {
   return value;
 }
 
+const TINY = 12; // vuốt ngắn hơn ngần này điểm ảnh là tay chạm nhẹ, bỏ qua
+const REST = 130; // ngừng ngần này mili giây mà đã ra dáng nét thì nhận luôn
+const LIFTED = 420; // ngừng lâu hơn thì chắc chắn đã nhấc tay
+
+const store = (name: string, fallback: string) => { try { return localStorage.getItem(name) ?? fallback; } catch { return fallback; } };
+const keep = (name: string, value: string) => { try { localStorage.setItem(name, value); } catch { /* chế độ riêng tư: không nhớ được thì thôi */ } };
+const listen = (change: () => void) => {
+  document.addEventListener("pointerlockchange", change);
+  window.addEventListener("cach-viet", change);
+  return () => { document.removeEventListener("pointerlockchange", change); window.removeEventListener("cach-viet", change); };
+};
+/** Màn hình cảm ứng thì viết thẳng lên ô, không cần vuốt kiểu trackpad. */
+const wantsSwipe = () => "requestPointerLock" in document.body && matchMedia("(pointer: fine)").matches && store("cach-viet", "vuot") === "vuot";
+const isLocked = () => document.pointerLockElement === document.body;
+const useSwipe = () => useSyncExternalStore(listen, wantsSwipe, () => true);
+const useLocked = () => useSyncExternalStore(listen, isLocked, () => false);
+
 /**
- * Ô viết một chữ Hán. Hai cách viết: nhấn giữ rồi kéo, hoặc giữ Shift (hay phím cách) rồi lướt ngón tay trên trackpad.
+ * Giữ con trỏ lại để mỗi cú vuốt thành một nét. Gọi trong lúc xử lý một cú bấm; khóa trên body để không bị nhả khi đổi chữ.
+ * Trình duyệt từ chối thì ô vẫn hiện lời nhắc bấm vào.
+ */
+export function startSwiping() {
+  if (!wantsSwipe() || isLocked()) return;
+  try { void Promise.resolve(document.body.requestPointerLock()).catch(() => {}); } catch { /* như trên */ }
+}
+export const stopSwiping = () => { if (isLocked()) document.exitPointerLock(); };
+
+/**
+ * Ô viết một chữ Hán. Mặc định mỗi cú vuốt trên trackpad là một nét. Tắt vuốt thì nhấn giữ rồi kéo, hoặc giữ Shift (hay phím cách) rồi lướt.
  * guide: hiện chữ mờ để viết theo. onDone báo số nét phải nhờ gợi ý.
  */
 export function HanziPad({ char, guide, onDone }: { char: string; guide: boolean; onDone: (hinted: number) => void }) {
   const box = useRef<HTMLDivElement>(null);
   const writer = useRef<HanziWriter | null>(null);
   const begin = useRef<(() => void) | null>(null);
+  const ink = useRef<SVGPathElement>(null);
+  const strokes = useRef<number[][][]>([]);
+  const nextStroke = useRef(-1); // -1: chưa tới lúc viết
+  const swipe = useSwipe();
+  const locked = useLocked();
+  const [start, setStart] = useState<Point | null>(null);
   const seen = useRef(false); // đã bấm xem cách viết
   const done = useRef(onDone);
   const [total, setTotal] = useState(0);
@@ -42,23 +76,29 @@ export function HanziPad({ char, guide, onDone }: { char: string; guide: boolean
         if (!response.ok) throw new Error(String(response.status));
         const data = await response.json();
         if (!alive) return;
-        const ink = color(node, "--text");
+        const text = color(node, "--text");
         const size = node.clientWidth; // thư viện tính tọa độ theo kích thước này nên phải đúng cỡ đang hiện
         const made = Writer.create(node, char, {
           width: size, height: size, padding: size / 16, showCharacter: false, showOutline: guide,
-          strokeColor: ink, drawingColor: color(node, "--ink"), outlineColor: color(node, "--track"),
+          strokeColor: text, drawingColor: color(node, "--ink"), outlineColor: color(node, "--track"),
           highlightColor: color(node, "--s2"), drawingWidth: 14, delayBetweenStrokes: 250,
           charDataLoader: () => data,
         });
         writer.current = made;
         setTotal(data.strokes.length);
+        strokes.current = data.medians;
+        const aim = (stroke: number) => {
+          nextStroke.current = stroke;
+          setStart(data.medians[stroke] ? toPad(data.medians[stroke], size)[0] : null);
+        };
         begin.current = () => {
           let hinted = 0;
           setDrawn(0);
           setState("writing");
+          aim(0);
           void made.quiz({
             leniency: 1.3, showHintAfterMisses: HINT_AFTER,
-            onCorrectStroke: ({ strokeNum }) => { setDrawn(strokeNum + 1); setMessage(""); },
+            onCorrectStroke: ({ strokeNum }) => { setDrawn(strokeNum + 1); aim(strokeNum + 1); setMessage(""); },
             onMistake: ({ mistakesOnStroke, isBackwards }) => {
               if (mistakesOnStroke === HINT_AFTER) hinted++;
               setMessage(isBackwards ? "Đúng nét nhưng ngược chiều" : mistakesOnStroke >= HINT_AFTER ? "Viết theo nét vừa sáng lên" : "Chưa đúng nét này, thử lại");
@@ -82,9 +122,61 @@ export function HanziPad({ char, guide, onDone }: { char: string; guide: boolean
       writer.current?.cancelQuiz();
       writer.current = null;
       begin.current = null;
+      nextStroke.current = -1;
       node.replaceChildren();
     };
   }, [char, guide]);
+
+  // Mỗi cú vuốt là một nét: ngón tay ngừng thì coi như nhấc lên. Nét vẽ luôn bắt đầu ở đầu nét kế tiếp.
+  useEffect(() => {
+    if (!locked) return;
+    const node = box.current!;
+    let path: Point[] = [];
+    let timer = 0;
+    let first = true;
+    let gain = Number(store("do-nhay", "0.6")) || 0.6; // tự chỉnh dần theo tay người viết
+    const draw = (points: Point[]) => ink.current?.setAttribute("d", points.map((p, i) => `${i ? "L" : "M"}${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(""));
+    const reset = () => { path = []; draw([]); };
+    const target = () => (strokes.current[nextStroke.current] ? toPad(strokes.current[nextStroke.current], node.clientWidth) : null);
+    const finish = () => {
+      const median = target(), svg = node.querySelector("svg");
+      if (!median || !svg || pathLength(path) < TINY) return reset();
+      if (looksDone(path, median)) {
+        gain = Math.min(2.5, Math.max(0.15, gain * 0.8 + (pathLength(median) / pathLength(path)) * 0.2));
+        keep("do-nhay", gain.toFixed(3));
+      }
+      const { left, top } = node.getBoundingClientRect();
+      const send = (type: string, p: Point) => svg.dispatchEvent(new MouseEvent(type, { clientX: left + node.clientLeft + p.x, clientY: top + node.clientTop + p.y, bubbles: true }));
+      const points = fitStroke(path, median);
+      reset();
+      send("mousedown", points[0]);
+      for (const point of points.slice(1)) send("mousemove", point);
+      document.dispatchEvent(new MouseEvent("mouseup"));
+    };
+    const rest = () => {
+      const median = target();
+      if (median && pathLength(path) >= TINY && looksDone(path, median)) finish();
+      else timer = window.setTimeout(finish, LIFTED - REST);
+    };
+    const move = (event: MouseEvent) => {
+      // Bỏ sự kiện do finish gửi cho thư viện, và sự kiện không có chuyển động: nếu tính thì nét không bao giờ hết.
+      if (!event.isTrusted || (event.movementX === 0 && event.movementY === 0)) return;
+      // Ngay sau khi khóa con trỏ, trình duyệt có thể báo dồn quãng đường cũ thành một bước nhảy.
+      const jump = first && Math.hypot(event.movementX, event.movementY) > 60;
+      first = false;
+      if (jump) return;
+      const median = target();
+      if (!median) return reset();
+      const last = path.at(-1) ?? { x: 0, y: 0 };
+      if (path.length === 0) path.push(last);
+      path.push({ x: last.x + event.movementX, y: last.y + event.movementY });
+      draw(path.map((p) => ({ x: median[0].x + p.x * gain, y: median[0].y + p.y * gain })));
+      clearTimeout(timer);
+      timer = window.setTimeout(rest, REST);
+    };
+    document.addEventListener("mousemove", move);
+    return () => { document.removeEventListener("mousemove", move); clearTimeout(timer); reset(); };
+  }, [locked]);
 
   // Giữ phím thay cho nhấn trackpad: gửi đúng các sự kiện chuột mà thư viện đang nghe.
   useEffect(() => {
@@ -130,6 +222,8 @@ export function HanziPad({ char, guide, onDone }: { char: string; guide: boolean
     if (!current) return;
     seen.current = true;
     current.cancelQuiz();
+    nextStroke.current = -1;
+    setStart(null);
     setMessage("");
     setState("showing");
     await current.animateCharacter();
@@ -146,7 +240,16 @@ export function HanziPad({ char, guide, onDone }: { char: string; guide: boolean
           : state === "showing" ? "Xem thứ tự nét"
           : message || `Nét ${Math.min(drawn + 1, total)}/${total}`}
       </p>
-      <div className="pad-box" ref={box} lang="zh" role="img" aria-label="Ô viết chữ" />
+      <div className="pad-area" data-swipe={locked || undefined}>
+        <div className="pad-box" ref={box} lang="zh" role="img" aria-label="Ô viết chữ" />
+        <svg className="pad-ink" aria-hidden>
+          {locked && guide && state === "writing" && start && <circle cx={start.x} cy={start.y} r="7" />}
+          <path ref={ink} />
+        </svg>
+        {swipe && !locked && state !== "failed" && (
+          <button type="button" className="pad-start" onClick={startSwiping}><span>Bấm một lần để bắt đầu vuốt</span></button>
+        )}
+      </div>
       <button type="button" className="link-button" disabled={state !== "writing"} onClick={() => { void show(); }}>Xem cách viết</button>
     </div>
   );
@@ -177,6 +280,18 @@ export function WordPad({ term, guide, onDone }: { term: string; guide: boolean;
   );
 }
 
-export const PadHelp = () => (
-  <p className="muted">Đưa con trỏ vào ô, giữ <kbd>Shift</kbd> rồi lướt ngón tay trên trackpad để viết, nhấc phím là hết nét. Nhấn giữ rồi kéo cũng được.</p>
-);
+/** Lời chỉ cách viết và nút đổi giữa vuốt và kéo. */
+export function PadHelp() {
+  const swipe = useSwipe();
+  return (
+    <div className="section">
+      {swipe
+        ? <p className="muted">Mỗi cú vuốt trên trackpad là một nét: vuốt, nhấc tay, vuốt nét tiếp theo. Không cần nhấn. Bút tự tới đầu nét nên anh chỉ cần đúng hướng và dáng nét. Bấm <kbd>Esc</kbd> để hiện lại con trỏ.</p>
+        : <p className="muted">Đưa con trỏ tới đầu nét rồi nhấn giữ và kéo, hoặc giữ <kbd>Shift</kbd> rồi lướt ngón tay.</p>}
+      <label className="check"><input type="checkbox" checked={swipe} onChange={(event) => {
+        keep("cach-viet", event.target.checked ? "vuot" : "keo");
+        window.dispatchEvent(new Event("cach-viet"));
+      }} /> Viết bằng cách vuốt trackpad</label>
+    </div>
+  );
+}
