@@ -3,6 +3,12 @@
 ## Goal
 Một website riêng, đăng nhập một người dùng, luyện đủ 4 kỹ năng IELTS Academic (đích 7.5, không kỹ năng nào dưới 7.0, thi lần 1 vào 3–4/2027) và tiếng Pháp từ số 0 tới **DELF B2** (dự kiến thi 11/2028 hoặc 3/2029), có tài liệu IELTS đủ dùng 13 tuần, lưu tiến độ online, chi dưới 10 USD/tháng.
 
+## Đổi hướng 29/12/2026 (theo người dùng)
+- Không có kế hoạch thi IELTS, nên ba tiếng học song song; các mốc thi bên dưới chỉ còn để tham khảo.
+- Tiếng Pháp học qua tiếng Anh: toàn bộ nghĩa, ghi chú, ngữ pháp, bài học, giải thích đáp án. Từ vựng theo chủ đề, từ đời thường tới B1.
+- Thêm tiếng Trung: giao tiếp đời thường, chữ giản thể, giải thích tiếng Việt kèm Hán Việt, viết chữ bằng trackpad.
+- Chưa làm cho tiếng Trung: bài nghe, đọc, hội thoại; từ vựng sau HSK 3. Tiếng Pháp: từ vựng B2.
+
 ## Next Step
 Web chạy trên Render từ `main`. Đợt 7 lượt 1 đã xong ở nhánh `claude/nen-tang`, chờ người dùng đồng ý gộp. Lượt 2 làm sau khi có điểm test đầu vào, theo dạng câu còn yếu. Đợt 8 (B1) trước 9/2027.
 

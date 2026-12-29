@@ -2,62 +2,62 @@
   "id": "fr-places",
   "lang": "fr",
   "level": "A1",
-  "title": "Giới từ nơi chốn: à, au, en, chez, dans, sur",
-  "summary": "Nói đúng mình ở đâu, đi đâu, kể cả tên thành phố và tên nước.",
+  "title": "Prepositions of place: à, au, en, chez, dans, sur",
+  "summary": "Say where you are and where you are going, including cities and countries.",
   "rules": [
     {
-      "title": "à, và à + le thành au",
-      "body": "À dùng cho cả \"ở\" lẫn \"đến\": je suis à la gare, je vais à la gare. À + le viết gộp thành au, à + les thành aux. À la và à l' giữ nguyên.",
+      "title": "à, and à + le becomes au",
+      "body": "À means both \"at\" and \"to\": je suis à la gare, je vais à la gare. À + le becomes au, and à + les becomes aux. À la and à l' do not change.",
       "examples": [
         {
           "text": "Je vais au marché.",
-          "meaning": "Tôi đi chợ."
+          "meaning": "I'm going to the market."
         },
         {
           "text": "Elle est à la gare.",
-          "meaning": "Cô ấy ở nhà ga."
+          "meaning": "She is at the station."
         }
       ]
     },
     {
-      "title": "Thành phố dùng à, nước dùng en, au, aux",
-      "body": "Thành phố: à Paris, à Hanoï. Nước giống cái (thường có đuôi -e) hoặc bắt đầu bằng nguyên âm: en France, en Italie. Nước giống đực: au Vietnam, au Japon, au Canada. Nước số nhiều: aux États-Unis. Ngoại lệ hay gặp: au Cambodge, au Mexique.",
+      "title": "Cities take à; countries take en, au or aux",
+      "body": "Cities: à Paris, à Hanoï. Feminine countries (they usually end in -e) and countries that start with a vowel: en France, en Italie. Masculine countries: au Vietnam, au Japon, au Canada. Plural countries: aux États-Unis. Common exceptions in -e: au Cambodge, au Mexique.",
       "examples": [
         {
           "text": "J'habite à Hanoï, au Vietnam.",
-          "meaning": "Tôi sống ở Hà Nội, Việt Nam."
+          "meaning": "I live in Hanoi, in Vietnam."
         },
         {
           "text": "Elle travaille en France.",
-          "meaning": "Cô ấy làm việc ở Pháp."
+          "meaning": "She works in France."
         }
       ]
     },
     {
-      "title": "chez + người",
-      "body": "Dùng khi tới nhà ai hoặc tới chỗ một người làm nghề gì, như bác sĩ. Sau chez là người, không phải địa điểm.",
+      "title": "chez + person",
+      "body": "Use it for someone's home or for the place where a professional works, such as a doctor. It is like \"at Paul's\" or \"at the doctor's\". After chez comes a person, not a place.",
       "examples": [
         {
           "text": "Je suis chez moi.",
-          "meaning": "Tôi đang ở nhà tôi."
+          "meaning": "I'm at home."
         },
         {
           "text": "Il va chez le médecin.",
-          "meaning": "Anh ấy đi khám bác sĩ."
+          "meaning": "He's going to the doctor's."
         }
       ]
     },
     {
-      "title": "dans: trong, sur: trên",
-      "body": "Dans là ở bên trong. Sur là ở trên bề mặt. Với xe buýt, tàu hỏa, tiếng Pháp nói dans, khác on the bus của tiếng Anh.",
+      "title": "dans: in, sur: on",
+      "body": "Dans means inside something. Sur means on a surface. For buses and trains, French uses dans, although English says \"on the bus\".",
       "examples": [
         {
           "text": "La clé est sur la table.",
-          "meaning": "Chìa khóa ở trên bàn."
+          "meaning": "The key is on the table."
         },
         {
           "text": "Je suis dans le bus.",
-          "meaning": "Tôi đang ở trên xe buýt."
+          "meaning": "I'm on the bus."
         }
       ]
     }
@@ -66,32 +66,32 @@
     {
       "wrong": "Je vais à le marché.",
       "right": "Je vais au marché.",
-      "why": "À + le luôn viết gộp thành au."
+      "why": "À + le always becomes au."
     },
     {
       "wrong": "J'habite en Hanoï.",
       "right": "J'habite à Hanoï.",
-      "why": "Trước tên thành phố dùng à. En dành cho tên nước."
+      "why": "Use à before the name of a city. En is for countries."
     },
     {
       "wrong": "J'habite à Vietnam.",
       "right": "J'habite au Vietnam.",
-      "why": "Vietnam là tên nước giống đực nên dùng au."
+      "why": "Vietnam is a masculine country, so use au."
     },
     {
       "wrong": "Je vais au médecin.",
       "right": "Je vais chez le médecin.",
-      "why": "Tới chỗ một người thì dùng chez."
+      "why": "To go to see a person, use chez."
     },
     {
       "wrong": "Je suis sur le bus.",
       "right": "Je suis dans le bus.",
-      "why": "Ngồi trong xe thì dùng dans. Đây là lỗi dịch từ on the bus."
+      "why": "You are inside the bus, so use dans. This mistake comes from translating \"on the bus\"."
     },
     {
       "wrong": "Il travaille à la France.",
       "right": "Il travaille en France.",
-      "why": "Tên nước giống cái đi với en, không có la."
+      "why": "Feminine countries take en, without la."
     }
   ],
   "exercises": [
@@ -107,7 +107,7 @@
       "answer": [
         "à"
       ],
-      "why": "Trước tên thành phố dùng à."
+      "why": "Use à before the name of a city."
     },
     {
       "type": "choice",
@@ -121,11 +121,11 @@
       "answer": [
         "en"
       ],
-      "why": "France là tên nước giống cái nên dùng en, không có mạo từ."
+      "why": "France is a feminine country, so use en, without an article."
     },
     {
       "type": "choice",
-      "prompt": "Les clés sont ___ la table. (ở trên)",
+      "prompt": "Les clés sont ___ la table. (on)",
       "options": [
         "dans",
         "chez",
@@ -135,7 +135,7 @@
       "answer": [
         "sur"
       ],
-      "why": "Ở trên bề mặt thì dùng sur."
+      "why": "For something on a surface, use sur."
     },
     {
       "type": "fill",
@@ -143,7 +143,7 @@
       "answer": [
         "au"
       ],
-      "why": "À + le viết gộp thành au."
+      "why": "À + le becomes au."
     },
     {
       "type": "choice",
@@ -157,19 +157,19 @@
       "answer": [
         "à la"
       ],
-      "why": "Gare là giống cái, bắt đầu bằng phụ âm nên giữ à la."
+      "why": "Gare is feminine and starts with a consonant, so à la does not change."
     },
     {
       "type": "fill",
-      "prompt": "Il habite ___ Vietnam. (một từ)",
+      "prompt": "Il habite ___ Vietnam. (one word)",
       "answer": [
         "au"
       ],
-      "why": "Vietnam là tên nước giống đực nên dùng au."
+      "why": "Vietnam is a masculine country, so use au."
     },
     {
       "type": "choice",
-      "prompt": "Le lait est ___ le frigo. (ở trong tủ lạnh)",
+      "prompt": "Le lait est ___ le frigo. (inside the fridge)",
       "options": [
         "à",
         "sur",
@@ -179,23 +179,23 @@
       "answer": [
         "dans"
       ],
-      "why": "Ở bên trong thì dùng dans."
+      "why": "For something inside, use dans."
     },
     {
       "type": "fill",
-      "prompt": "Le soir, je rentre ___ moi à vingt heures. (về nhà tôi, một từ)",
+      "prompt": "Le soir, je rentre ___ moi à vingt heures. (to my home, one word)",
       "answer": [
         "chez"
       ],
-      "why": "Nhà của ai thì dùng chez + người: chez moi."
+      "why": "For someone's home, use chez + person: chez moi."
     },
     {
       "type": "fill",
-      "prompt": "Ma tante habite ___ États-Unis. (một từ; nước Mỹ)",
+      "prompt": "Ma tante habite ___ États-Unis. (one word; the United States)",
       "answer": [
         "aux"
       ],
-      "why": "États-Unis là tên nước số nhiều nên dùng aux."
+      "why": "États-Unis is a plural country name, so use aux."
     },
     {
       "type": "fix",
@@ -203,7 +203,7 @@
       "answer": [
         "Nous allons au cinéma ce soir."
       ],
-      "why": "À + le luôn viết gộp thành au."
+      "why": "À + le always becomes au."
     },
     {
       "type": "fix",
@@ -211,16 +211,16 @@
       "answer": [
         "Je vais au Japon cet été."
       ],
-      "why": "Japon (Nhật Bản) là tên nước giống đực nên dùng au."
+      "why": "Japon (Japan) is a masculine country, so use au."
     },
     {
       "type": "rewrite",
       "prompt": "Il habite à Rome.",
-      "cue": "Thay Rome bằng Italie (nước Ý)",
+      "cue": "Replace Rome with Italie (Italy)",
       "answer": [
         "Il habite en Italie."
       ],
-      "why": "Italie là tên nước giống cái và bắt đầu bằng nguyên âm nên dùng en."
+      "why": "Italie is a feminine country and starts with a vowel, so use en."
     }
   ],
   "placement": [
@@ -236,7 +236,7 @@
       "answer": [
         "au"
       ],
-      "why": "Canada là tên nước giống đực nên dùng au."
+      "why": "Canada is a masculine country, so use au."
     },
     {
       "type": "fill",
@@ -244,7 +244,7 @@
       "answer": [
         "aux"
       ],
-      "why": "À + les viết gộp thành aux."
+      "why": "À + les becomes aux."
     }
   ]
 }

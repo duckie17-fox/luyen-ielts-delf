@@ -1,0 +1,2074 @@
+{
+  "topics": [
+    {
+      "id": "greetings",
+      "title": "Chào hỏi",
+      "cards": [
+        {
+          "id": "zh-greetings-01",
+          "term": "你好",
+          "pinyin": "nǐ hǎo",
+          "hanviet": "nhĩ hảo",
+          "meaning": "xin chào",
+          "example": "[你好]，我叫小明。",
+          "examplePinyin": "Nǐ hǎo, wǒ jiào Xiǎomíng.",
+          "translation": "Xin chào, tôi tên là Tiểu Minh.",
+          "note": "Hai thanh 3 đi liền nên nói thành ní hǎo. Với người lớn tuổi hoặc khách hàng thì dùng 您好."
+        },
+        {
+          "id": "zh-greetings-02",
+          "term": "早",
+          "pinyin": "zǎo",
+          "hanviet": "tảo",
+          "meaning": "chào buổi sáng; sớm",
+          "example": "[早]！今天很冷。",
+          "examplePinyin": "Zǎo! Jīntiān hěn lěng.",
+          "translation": "Chào buổi sáng! Hôm nay lạnh thật.",
+          "note": "Một chữ 早 là đủ để chào người quen buổi sáng, đầy đủ hơn là 早上好. Mẹo nhớ: mặt trời 日 nằm trên chữ 十."
+        },
+        {
+          "id": "zh-greetings-03",
+          "term": "再见",
+          "pinyin": "zài jiàn",
+          "hanviet": "tái kiến",
+          "meaning": "tạm biệt",
+          "example": "我走了，[再见]！",
+          "examplePinyin": "Wǒ zǒu le, zàijiàn!",
+          "translation": "Tôi đi đây, tạm biệt!",
+          "note": "Nghĩa đen là \"gặp lại\". Muốn hẹn cụ thể thì thay 再 bằng thời gian: 明天见 là \"mai gặp\"."
+        },
+        {
+          "id": "zh-greetings-04",
+          "term": "谢谢",
+          "pinyin": "xiè xie",
+          "hanviet": "tạ tạ",
+          "meaning": "cảm ơn",
+          "example": "[谢谢]你，我很喜欢。",
+          "examplePinyin": "Xièxie nǐ, wǒ hěn xǐhuan.",
+          "translation": "Cảm ơn anh, tôi rất thích.",
+          "note": "Chữ thứ hai đọc nhẹ và ngắn. Người được cảm ơn đứng ngay sau: 谢谢你, 谢谢老师."
+        },
+        {
+          "id": "zh-greetings-05",
+          "term": "不客气",
+          "pinyin": "bù kè qi",
+          "hanviet": "bất khách khí",
+          "meaning": "không có gì",
+          "example": "[不客气]，我们是朋友。",
+          "examplePinyin": "Bù kèqi, wǒmen shì péngyou.",
+          "translation": "Không có gì, chúng ta là bạn mà.",
+          "note": "Câu đáp khi được cảm ơn, nghĩa đen là \"đừng khách sáo\". 不 đứng trước thanh 4 nên nói thành bú."
+        },
+        {
+          "id": "zh-greetings-06",
+          "term": "对不起",
+          "pinyin": "duì bu qǐ",
+          "hanviet": "đối bất khởi",
+          "meaning": "xin lỗi",
+          "example": "[对不起]，我来晚了。",
+          "examplePinyin": "Duìbuqǐ, wǒ lái wǎn le.",
+          "translation": "Xin lỗi, tôi đến muộn.",
+          "note": "Dùng khi mình có lỗi. Muốn gọi ai đó hoặc xin đi qua thì 不好意思 nhẹ nhàng hơn. Chữ 不 ở giữa đọc lướt."
+        },
+        {
+          "id": "zh-greetings-07",
+          "term": "没关系",
+          "pinyin": "méi guān xi",
+          "hanviet": "một quan hệ",
+          "meaning": "không sao",
+          "example": "[没关系]，我等你。",
+          "examplePinyin": "Méi guānxi, wǒ děng nǐ.",
+          "translation": "Không sao, tôi đợi anh.",
+          "note": "Câu đáp khi người khác xin lỗi. Đứng riêng, 关系 vẫn là \"quan hệ\" như tiếng Việt."
+        },
+        {
+          "id": "zh-greetings-08",
+          "term": "请问",
+          "pinyin": "qǐng wèn",
+          "hanviet": "thỉnh vấn",
+          "meaning": "cho tôi hỏi",
+          "example": "[请问]，洗手间在哪里？",
+          "examplePinyin": "Qǐngwèn, xǐshǒujiān zài nǎlǐ?",
+          "translation": "Cho tôi hỏi, nhà vệ sinh ở đâu?",
+          "note": "Mở đầu câu hỏi với người lạ. 问 phải rơi dứt khoát ở thanh 4: đọc thành wěn là 吻, \"hôn\"."
+        },
+        {
+          "id": "zh-greetings-09",
+          "term": "是",
+          "pinyin": "shì",
+          "hanviet": "thị",
+          "meaning": "là",
+          "example": "我[是]越南人。",
+          "examplePinyin": "Wǒ shì Yuènán rén.",
+          "translation": "Tôi là người Việt Nam.",
+          "note": "Nối hai danh từ. Không đặt trước tính từ: \"tôi mệt\" là 我很累, không nói 我是累."
+        },
+        {
+          "id": "zh-greetings-10",
+          "term": "不",
+          "pinyin": "bù",
+          "hanviet": "bất",
+          "meaning": "không",
+          "example": "我[不]喝咖啡。",
+          "examplePinyin": "Wǒ bù hē kāfēi.",
+          "translation": "Tôi không uống cà phê.",
+          "note": "Đứng ngay trước động từ hoặc tính từ. Trước thanh 4 thì nói thành bú, ví dụ 不是. Riêng 有 phủ định bằng 没."
+        },
+        {
+          "id": "zh-greetings-11",
+          "term": "叫",
+          "pinyin": "jiào",
+          "hanviet": "khiếu",
+          "meaning": "tên là; gọi",
+          "example": "你[叫]什么名字？",
+          "examplePinyin": "Nǐ jiào shénme míngzi?",
+          "translation": "Anh tên là gì?",
+          "note": "Đi thẳng với tên, không thêm 是: 我叫小明. Bộ 口 (miệng) bên trái vì gọi bằng miệng."
+        },
+        {
+          "id": "zh-greetings-12",
+          "term": "名字",
+          "pinyin": "míng zi",
+          "hanviet": "danh tự",
+          "meaning": "tên",
+          "example": "你的[名字]很好听。",
+          "examplePinyin": "Nǐ de míngzi hěn hǎotīng.",
+          "translation": "Tên của anh nghe hay lắm.",
+          "note": "字 đứng riêng nghĩa là \"chữ\". Hỏi họ một cách lịch sự thì dùng 您贵姓？"
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "title": "Người và gia đình",
+      "cards": [
+        {
+          "id": "zh-people-01",
+          "term": "人",
+          "pinyin": "rén",
+          "hanviet": "nhân",
+          "meaning": "người",
+          "example": "他是好[人]。",
+          "examplePinyin": "Tā shì hǎo rén.",
+          "translation": "Anh ấy là người tốt.",
+          "note": "Chữ vẽ hình một người, chỉ hai nét: phẩy trước, mác sau. Ghép sau tên nước để nói quốc tịch: 越南人, 中国人."
+        },
+        {
+          "id": "zh-people-02",
+          "term": "我",
+          "pinyin": "wǒ",
+          "hanviet": "ngã",
+          "meaning": "tôi",
+          "example": "[我]在家。",
+          "examplePinyin": "Wǒ zài jiā.",
+          "translation": "Tôi đang ở nhà.",
+          "note": "Một chữ dùng cho cả tôi, anh, em, con, không đổi theo tuổi. Thêm 们 thành số nhiều: 我们 là \"chúng tôi, chúng ta\"."
+        },
+        {
+          "id": "zh-people-03",
+          "term": "你",
+          "pinyin": "nǐ",
+          "hanviet": "nhĩ",
+          "meaning": "bạn, anh, chị, em",
+          "example": "[你]是哪国人？",
+          "examplePinyin": "Nǐ shì nǎ guó rén?",
+          "translation": "Anh là người nước nào?",
+          "note": "Bên trái là bộ 亻 (người). Dạng lịch sự 您 nín có thêm 心 (tim) ở dưới."
+        },
+        {
+          "id": "zh-people-04",
+          "term": "他",
+          "pinyin": "tā",
+          "hanviet": "tha",
+          "meaning": "anh ấy, ông ấy",
+          "example": "[他]是我朋友。",
+          "examplePinyin": "Tā shì wǒ péngyou.",
+          "translation": "Anh ấy là bạn tôi.",
+          "note": "他 (anh ấy), 她 (cô ấy), 它 (nó, vật) đều đọc là tā, chỉ khác nhau khi viết."
+        },
+        {
+          "id": "zh-people-05",
+          "term": "她",
+          "pinyin": "tā",
+          "hanviet": "tha",
+          "meaning": "cô ấy, bà ấy",
+          "example": "[她]不在家。",
+          "examplePinyin": "Tā bù zài jiā.",
+          "translation": "Cô ấy không có nhà.",
+          "note": "Giống 他 nhưng thay bộ 亻 bằng 女 (nữ). Khi nghe, phải dựa vào ngữ cảnh mới biết là nam hay nữ."
+        },
+        {
+          "id": "zh-people-06",
+          "term": "爸爸",
+          "pinyin": "bà ba",
+          "hanviet": "bá bá",
+          "meaning": "bố",
+          "example": "我[爸爸]是老师。",
+          "examplePinyin": "Wǒ bàba shì lǎoshī.",
+          "translation": "Bố tôi là giáo viên.",
+          "note": "父 ở trên nghĩa là cha, 巴 bā ở dưới gợi âm. Với người nhà thường bỏ 的: 我爸爸."
+        },
+        {
+          "id": "zh-people-07",
+          "term": "妈妈",
+          "pinyin": "mā ma",
+          "hanviet": "ma ma",
+          "meaning": "mẹ",
+          "example": "[妈妈]做的菜很好吃。",
+          "examplePinyin": "Māma zuò de cài hěn hǎochī.",
+          "translation": "Món mẹ nấu rất ngon.",
+          "note": "女 chỉ nghĩa, 马 mǎ gợi âm. Giữ thanh 1 cao và ngang, vì mǎ (thanh 3) là con ngựa."
+        },
+        {
+          "id": "zh-people-08",
+          "term": "哥哥",
+          "pinyin": "gē ge",
+          "hanviet": "ca ca",
+          "meaning": "anh trai",
+          "example": "我有一个[哥哥]。",
+          "examplePinyin": "Wǒ yǒu yī gè gēge.",
+          "translation": "Tôi có một anh trai.",
+          "note": "Chữ 哥 là hai chữ 可 chồng lên nhau. Âm e ở đây gần \"ơ\", không phải \"e\" tiếng Việt."
+        },
+        {
+          "id": "zh-people-09",
+          "term": "姐姐",
+          "pinyin": "jiě jie",
+          "hanviet": "thư thư",
+          "meaning": "chị gái",
+          "example": "我[姐姐]在北京工作。",
+          "examplePinyin": "Wǒ jiějie zài Běijīng gōngzuò.",
+          "translation": "Chị tôi làm việc ở Bắc Kinh.",
+          "note": "女 chỉ nghĩa, 且 qiě gợi âm. Tránh gọi người lạ là 小姐, vì ở nhiều nơi tại Trung Quốc từ này có nghĩa xấu."
+        },
+        {
+          "id": "zh-people-10",
+          "term": "弟弟",
+          "pinyin": "dì di",
+          "hanviet": "đệ đệ",
+          "meaning": "em trai",
+          "example": "他是我[弟弟]。",
+          "examplePinyin": "Tā shì wǒ dìdi.",
+          "translation": "Cậu ấy là em trai tôi.",
+          "note": "Chữ d trong pinyin đọc gần \"t\" tiếng Việt, không phải \"đ\". Tiếng Trung luôn nói rõ em trai hay em gái."
+        },
+        {
+          "id": "zh-people-11",
+          "term": "妹妹",
+          "pinyin": "mèi mei",
+          "hanviet": "muội muội",
+          "meaning": "em gái",
+          "example": "你[妹妹]几岁？",
+          "examplePinyin": "Nǐ mèimei jǐ suì?",
+          "translation": "Em gái anh mấy tuổi?",
+          "note": "女 chỉ nghĩa, 未 wèi gợi âm. Khi viết 未, nét ngang trên ngắn hơn nét ngang dưới."
+        },
+        {
+          "id": "zh-people-12",
+          "term": "朋友",
+          "pinyin": "péng you",
+          "hanviet": "bằng hữu",
+          "meaning": "bạn bè",
+          "example": "她是我的好[朋友]。",
+          "examplePinyin": "Tā shì wǒ de hǎo péngyou.",
+          "translation": "Cô ấy là bạn tốt của tôi.",
+          "note": "朋 là hai chữ 月 đứng cạnh nhau. Cẩn thận: 男朋友 và 女朋友 là người yêu, không phải bạn nam, bạn nữ."
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": "Số đếm",
+      "cards": [
+        {
+          "id": "zh-numbers-01",
+          "term": "一",
+          "pinyin": "yī",
+          "hanviet": "nhất",
+          "meaning": "một",
+          "example": "我要[一]杯水。",
+          "examplePinyin": "Wǒ yào yī bēi shuǐ.",
+          "translation": "Tôi muốn một cốc nước.",
+          "note": "Đọc riêng là yī. Trước thanh 4 nói yí, trước thanh 1, 2, 3 nói yì, nên 一杯 nghe là yì bēi."
+        },
+        {
+          "id": "zh-numbers-02",
+          "term": "二",
+          "pinyin": "èr",
+          "hanviet": "nhị",
+          "meaning": "hai",
+          "example": "今天是[二]月十号。",
+          "examplePinyin": "Jīntiān shì èr yuè shí hào.",
+          "translation": "Hôm nay là ngày 10 tháng 2.",
+          "note": "Nét trên ngắn, nét dưới dài. Dùng khi đếm số, nói ngày tháng và số thứ tự; đếm đồ vật thì dùng 两."
+        },
+        {
+          "id": "zh-numbers-03",
+          "term": "三",
+          "pinyin": "sān",
+          "hanviet": "tam",
+          "meaning": "ba",
+          "example": "我家有[三]口人。",
+          "examplePinyin": "Wǒ jiā yǒu sān kǒu rén.",
+          "translation": "Nhà tôi có ba người.",
+          "note": "Ba nét ngang viết từ trên xuống, nét giữa ngắn nhất, nét cuối dài nhất. 口 là lượng từ đếm người trong nhà."
+        },
+        {
+          "id": "zh-numbers-04",
+          "term": "四",
+          "pinyin": "sì",
+          "hanviet": "tứ",
+          "meaning": "bốn",
+          "example": "我住在[四]楼。",
+          "examplePinyin": "Wǒ zhù zài sì lóu.",
+          "translation": "Tôi ở tầng bốn.",
+          "note": "Đừng lẫn với 十 shí (mười): sì đầu lưỡi thẳng, shí cong lưỡi. Nhiều người kiêng số này vì gần âm 死 sǐ (chết)."
+        },
+        {
+          "id": "zh-numbers-05",
+          "term": "五",
+          "pinyin": "wǔ",
+          "hanviet": "ngũ",
+          "meaning": "năm",
+          "example": "我们[五]点见。",
+          "examplePinyin": "Wǒmen wǔ diǎn jiàn.",
+          "translation": "Năm giờ mình gặp nhau.",
+          "note": "Chỉ là số 5; \"năm\" thời gian là 年. Pinyin viết wu nhưng âm là \"u\", không có tiếng \"v\"."
+        },
+        {
+          "id": "zh-numbers-06",
+          "term": "六",
+          "pinyin": "liù",
+          "hanviet": "lục",
+          "meaning": "sáu",
+          "example": "我[六]点起床。",
+          "examplePinyin": "Wǒ liù diǎn qǐchuáng.",
+          "translation": "Tôi dậy lúc sáu giờ.",
+          "note": "iu là cách viết gọn của iou, nên có âm \"ô\" lướt ở giữa. Người Trung coi số 6 là may mắn, suôn sẻ."
+        },
+        {
+          "id": "zh-numbers-07",
+          "term": "七",
+          "pinyin": "qī",
+          "hanviet": "thất",
+          "meaning": "bảy",
+          "example": "一个星期有[七]天。",
+          "examplePinyin": "Yī gè xīngqī yǒu qī tiān.",
+          "translation": "Một tuần có bảy ngày.",
+          "note": "q gần \"ch\" tiếng Việt nhưng bật hơi mạnh. Hai nét: nét ngang hơi chếch lên, rồi nét sổ cong có móc."
+        },
+        {
+          "id": "zh-numbers-08",
+          "term": "八",
+          "pinyin": "bā",
+          "hanviet": "bát",
+          "meaning": "tám",
+          "example": "他女儿[八]岁。",
+          "examplePinyin": "Tā nǚ'ér bā suì.",
+          "translation": "Con gái anh ấy tám tuổi.",
+          "note": "Hai nét tách rời, khác với 人 có hai nét chạm nhau. Số 8 được ưa vì gần âm 发 fā trong 发财 (phát tài)."
+        },
+        {
+          "id": "zh-numbers-09",
+          "term": "九",
+          "pinyin": "jiǔ",
+          "hanviet": "cửu",
+          "meaning": "chín",
+          "example": "飞机[九]点到。",
+          "examplePinyin": "Fēijī jiǔ diǎn dào.",
+          "translation": "Máy bay đến lúc chín giờ.",
+          "note": "Viết nét phẩy trước, rồi nét ngang gập cong có móc. Đồng âm với 久 (lâu dài) nên số 9 hay xuất hiện trong lời chúc bền lâu."
+        },
+        {
+          "id": "zh-numbers-10",
+          "term": "十",
+          "pinyin": "shí",
+          "hanviet": "thập",
+          "meaning": "mười",
+          "example": "我等了[十]分钟。",
+          "examplePinyin": "Wǒ děng le shí fēnzhōng.",
+          "translation": "Tôi đã đợi mười phút.",
+          "note": "Ngang trước, sổ sau. Ghép số như Hán Việt: 十一 (thập nhất) là 11, 二十 (nhị thập) là 20."
+        },
+        {
+          "id": "zh-numbers-11",
+          "term": "两",
+          "pinyin": "liǎng",
+          "hanviet": "lưỡng",
+          "meaning": "hai (khi đếm)",
+          "example": "我有[两]个孩子。",
+          "examplePinyin": "Wǒ yǒu liǎng gè háizi.",
+          "translation": "Tôi có hai đứa con.",
+          "note": "Dùng trước lượng từ thay cho 二: 两个, 两杯. Hai giờ cũng là 两点."
+        },
+        {
+          "id": "zh-numbers-12",
+          "term": "百",
+          "pinyin": "bǎi",
+          "hanviet": "bách",
+          "meaning": "trăm",
+          "example": "这件衣服一[百]块。",
+          "examplePinyin": "Zhè jiàn yīfu yī bǎi kuài.",
+          "translation": "Cái áo này một trăm tệ.",
+          "note": "Một trăm phải nói đủ 一百, không bỏ 一. Nghìn là 千, mười nghìn là 万: 100.000 nói là 十万."
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": "Thời gian",
+      "cards": [
+        {
+          "id": "zh-time-01",
+          "term": "今天",
+          "pinyin": "jīn tiān",
+          "hanviet": "kim thiên",
+          "meaning": "hôm nay",
+          "example": "[今天]我很忙。",
+          "examplePinyin": "Jīntiān wǒ hěn máng.",
+          "translation": "Hôm nay tôi rất bận.",
+          "note": "天 vừa là \"trời\" vừa là \"ngày\". Từ chỉ thời gian đứng trước động từ, không để cuối câu."
+        },
+        {
+          "id": "zh-time-02",
+          "term": "明天",
+          "pinyin": "míng tiān",
+          "hanviet": "minh thiên",
+          "meaning": "ngày mai",
+          "example": "[明天]你来吗？",
+          "examplePinyin": "Míngtiān nǐ lái ma?",
+          "translation": "Ngày mai anh có đến không?",
+          "note": "明 gồm 日 (mặt trời) và 月 (mặt trăng), nghĩa gốc là sáng. Ngày kia là 后天."
+        },
+        {
+          "id": "zh-time-03",
+          "term": "昨天",
+          "pinyin": "zuó tiān",
+          "hanviet": "tạc thiên",
+          "meaning": "hôm qua",
+          "example": "我[昨天]没去。",
+          "examplePinyin": "Wǒ zuótiān méi qù.",
+          "translation": "Hôm qua tôi không đi.",
+          "note": "Việc đã không xảy ra thì phủ định bằng 没, không dùng 不. Bên trái chữ 昨 là 日 (ngày)."
+        },
+        {
+          "id": "zh-time-04",
+          "term": "年",
+          "pinyin": "nián",
+          "hanviet": "niên",
+          "meaning": "năm (thời gian)",
+          "example": "我学了一[年]中文。",
+          "examplePinyin": "Wǒ xué le yī nián Zhōngwén.",
+          "translation": "Tôi đã học tiếng Trung một năm.",
+          "note": "Không cần lượng từ: 一年, 两年. Năm nay là 今年, sang năm là 明年, năm ngoái là 去年."
+        },
+        {
+          "id": "zh-time-05",
+          "term": "月",
+          "pinyin": "yuè",
+          "hanviet": "nguyệt",
+          "meaning": "tháng; mặt trăng",
+          "example": "我三[月]去中国。",
+          "examplePinyin": "Wǒ sān yuè qù Zhōngguó.",
+          "translation": "Tháng ba tôi đi Trung Quốc.",
+          "note": "三月 là \"tháng ba\", còn \"ba tháng\" là 三个月. Chữ gốc vẽ hình trăng khuyết."
+        },
+        {
+          "id": "zh-time-06",
+          "term": "号",
+          "pinyin": "hào",
+          "hanviet": "hiệu",
+          "meaning": "ngày (trong tháng); số",
+          "example": "今天几[号]？",
+          "examplePinyin": "Jīntiān jǐ hào?",
+          "translation": "Hôm nay ngày mấy?",
+          "note": "Khi nói dùng 号, trên giấy tờ dùng 日. Còn chỉ số thứ tự: 三号 cũng có thể là \"số 3\"."
+        },
+        {
+          "id": "zh-time-07",
+          "term": "点",
+          "pinyin": "diǎn",
+          "hanviet": "điểm",
+          "meaning": "giờ (đồng hồ)",
+          "example": "现在三[点]。",
+          "examplePinyin": "Xiànzài sān diǎn.",
+          "translation": "Bây giờ là ba giờ.",
+          "note": "点 là mốc giờ; khoảng \"ba tiếng\" là 三个小时. Cũng có nghĩa gọi món: 点菜. Bốn chấm dưới viết từ trái sang phải."
+        },
+        {
+          "id": "zh-time-08",
+          "term": "半",
+          "pinyin": "bàn",
+          "hanviet": "bán",
+          "meaning": "rưỡi; một nửa",
+          "example": "我八点[半]上班。",
+          "examplePinyin": "Wǒ bā diǎn bàn shàngbān.",
+          "translation": "Tôi đi làm lúc tám rưỡi.",
+          "note": "Giờ rưỡi thì 半 đứng sau 点. Nửa tiếng thì 半 đứng trước: 半个小时."
+        },
+        {
+          "id": "zh-time-09",
+          "term": "星期",
+          "pinyin": "xīng qī",
+          "hanviet": "tinh kỳ",
+          "meaning": "tuần; thứ",
+          "example": "今天[星期]几？",
+          "examplePinyin": "Jīntiān xīngqī jǐ?",
+          "translation": "Hôm nay thứ mấy?",
+          "note": "Thứ lệch một số so với tiếng Việt: thứ hai là 星期一, thứ bảy là 星期六, chủ nhật là 星期天."
+        },
+        {
+          "id": "zh-time-10",
+          "term": "现在",
+          "pinyin": "xiàn zài",
+          "hanviet": "hiện tại",
+          "meaning": "bây giờ",
+          "example": "你[现在]在哪里？",
+          "examplePinyin": "Nǐ xiànzài zài nǎlǐ?",
+          "translation": "Bây giờ anh ở đâu?",
+          "note": "Dùng hằng ngày với nghĩa \"bây giờ\", không trang trọng như \"hiện tại\". Trong ví dụ, chữ 在 thứ hai là động từ \"ở\"."
+        },
+        {
+          "id": "zh-time-11",
+          "term": "早上",
+          "pinyin": "zǎo shang",
+          "hanviet": "tảo thượng",
+          "meaning": "buổi sáng (sớm)",
+          "example": "我[早上]喝咖啡。",
+          "examplePinyin": "Wǒ zǎoshang hē kāfēi.",
+          "translation": "Buổi sáng tôi uống cà phê.",
+          "note": "Chỉ lúc sáng sớm; giữa buổi sáng là 上午, buổi chiều là 下午. 上 ở đây đọc nhẹ."
+        },
+        {
+          "id": "zh-time-12",
+          "term": "晚上",
+          "pinyin": "wǎn shang",
+          "hanviet": "vãn thượng",
+          "meaning": "buổi tối",
+          "example": "你[晚上]有时间吗？",
+          "examplePinyin": "Nǐ wǎnshang yǒu shíjiān ma?",
+          "translation": "Buổi tối anh có thời gian không?",
+          "note": "晚 đứng riêng nghĩa là muộn. 晚上好 là lời chào khi gặp, còn 晚安 là chúc ngủ ngon."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Đồ ăn",
+      "cards": [
+        {
+          "id": "zh-food-01",
+          "term": "米饭",
+          "pinyin": "mǐ fàn",
+          "hanviet": "mễ phạn",
+          "meaning": "cơm",
+          "example": "我要一碗[米饭]。",
+          "examplePinyin": "Wǒ yào yī wǎn mǐfàn.",
+          "translation": "Cho tôi một bát cơm.",
+          "note": "Lượng từ là 碗 (bát). 吃饭 là ăn một bữa nói chung, không nhất thiết có cơm."
+        },
+        {
+          "id": "zh-food-02",
+          "term": "面条",
+          "pinyin": "miàn tiáo",
+          "hanviet": "miến điều",
+          "meaning": "mì sợi",
+          "example": "我中午吃[面条]。",
+          "examplePinyin": "Wǒ zhōngwǔ chī miàntiáo.",
+          "translation": "Buổi trưa tôi ăn mì.",
+          "note": "Khác \"miến\" tiếng Việt: 面条 là sợi làm từ bột mì, miến dong là 粉丝. Chữ giản thể 面 còn có nghĩa \"mặt\"."
+        },
+        {
+          "id": "zh-food-03",
+          "term": "肉",
+          "pinyin": "ròu",
+          "hanviet": "nhục",
+          "meaning": "thịt",
+          "example": "他不吃[肉]。",
+          "examplePinyin": "Tā bù chī ròu.",
+          "translation": "Anh ấy không ăn thịt.",
+          "note": "Ghép tên con vật đứng trước: 牛肉 thịt bò, 鸡肉 thịt gà. Nói 肉 trống không trong món ăn thường là thịt lợn."
+        },
+        {
+          "id": "zh-food-04",
+          "term": "鱼",
+          "pinyin": "yú",
+          "hanviet": "ngư",
+          "meaning": "cá",
+          "example": "妈妈买了一条[鱼]。",
+          "examplePinyin": "Māma mǎi le yī tiáo yú.",
+          "translation": "Mẹ mua một con cá.",
+          "note": "Chữ gốc vẽ hình con cá. Lượng từ 条 dùng cho vật dài. yu đọc là ü, tròn môi, không phải \"du\"."
+        },
+        {
+          "id": "zh-food-05",
+          "term": "菜",
+          "pinyin": "cài",
+          "hanviet": "thái",
+          "meaning": "món ăn; rau",
+          "example": "这个[菜]有点辣。",
+          "examplePinyin": "Zhège cài yǒudiǎn là.",
+          "translation": "Món này hơi cay.",
+          "note": "Bộ 艹 (cỏ) ở trên. Trong quán ăn thường nghĩa là \"món\": 点菜 gọi món, 越南菜 món Việt."
+        },
+        {
+          "id": "zh-food-06",
+          "term": "鸡蛋",
+          "pinyin": "jī dàn",
+          "hanviet": "kê đản",
+          "meaning": "trứng gà",
+          "example": "早上我吃两个[鸡蛋]。",
+          "examplePinyin": "Zǎoshang wǒ chī liǎng gè jīdàn.",
+          "translation": "Buổi sáng tôi ăn hai quả trứng.",
+          "note": "Đếm bằng 个. Bên phải chữ 鸡 là 鸟 (chim)."
+        },
+        {
+          "id": "zh-food-07",
+          "term": "汤",
+          "pinyin": "tāng",
+          "hanviet": "thang",
+          "meaning": "canh, súp",
+          "example": "这碗[汤]很好喝。",
+          "examplePinyin": "Zhè wǎn tāng hěn hǎohē.",
+          "translation": "Bát canh này rất ngon.",
+          "note": "Tiếng Trung \"uống\" canh (喝汤) nên khen bằng 好喝. Đọc thanh 1; táng thanh 2 là 糖 (đường)."
+        },
+        {
+          "id": "zh-food-08",
+          "term": "水果",
+          "pinyin": "shuǐ guǒ",
+          "hanviet": "thủy quả",
+          "meaning": "hoa quả, trái cây",
+          "example": "我每天吃[水果]。",
+          "examplePinyin": "Wǒ měi tiān chī shuǐguǒ.",
+          "translation": "Ngày nào tôi cũng ăn hoa quả.",
+          "note": "Là hoa quả nói chung, không phải quả mọc dưới nước. Hai thanh 3 đi liền nên nói thành shuí guǒ."
+        },
+        {
+          "id": "zh-food-09",
+          "term": "苹果",
+          "pinyin": "píng guǒ",
+          "hanviet": "bình quả",
+          "meaning": "quả táo",
+          "example": "这些[苹果]多少钱？",
+          "examplePinyin": "Zhèxiē píngguǒ duōshao qián?",
+          "translation": "Chỗ táo này bao nhiêu tiền?",
+          "note": "平 píng nằm trong 苹 để gợi âm. Cũng là tên hãng Apple: 苹果手机 là iPhone."
+        },
+        {
+          "id": "zh-food-10",
+          "term": "饺子",
+          "pinyin": "jiǎo zi",
+          "hanviet": "giảo tử",
+          "meaning": "sủi cảo",
+          "example": "我们一起包[饺子]。",
+          "examplePinyin": "Wǒmen yīqǐ bāo jiǎozi.",
+          "translation": "Chúng ta cùng gói sủi cảo.",
+          "note": "包 là gói, bọc. Đây là món Tết quen thuộc ở miền Bắc Trung Quốc. 饣 là bộ chỉ đồ ăn."
+        },
+        {
+          "id": "zh-food-11",
+          "term": "豆腐",
+          "pinyin": "dòu fu",
+          "hanviet": "đậu hủ",
+          "meaning": "đậu phụ",
+          "example": "这家的[豆腐]很有名。",
+          "examplePinyin": "Zhè jiā de dòufu hěn yǒumíng.",
+          "translation": "Đậu phụ của quán này rất nổi tiếng.",
+          "note": "Cùng gốc với \"đậu hũ\", \"đậu phụ\" trong tiếng Việt. 腐 vốn nghĩa là mục, thối rữa, ở đây đọc nhẹ."
+        },
+        {
+          "id": "zh-food-12",
+          "term": "好吃",
+          "pinyin": "hǎo chī",
+          "hanviet": "hảo cật",
+          "meaning": "ngon (đồ ăn)",
+          "example": "你做的菜真[好吃]！",
+          "examplePinyin": "Nǐ zuò de cài zhēn hǎochī!",
+          "translation": "Món anh nấu ngon thật!",
+          "note": "好 ghép trước động từ để khen: 好喝 (uống ngon), 好看 (đẹp), 好听 (nghe hay)."
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Đồ uống",
+      "cards": [
+        {
+          "id": "zh-drinks-01",
+          "term": "水",
+          "pinyin": "shuǐ",
+          "hanviet": "thủy",
+          "meaning": "nước",
+          "example": "请给我一杯[水]。",
+          "examplePinyin": "Qǐng gěi wǒ yī bēi shuǐ.",
+          "translation": "Cho tôi xin một cốc nước.",
+          "note": "Viết nét sổ móc ở giữa trước, rồi bên trái, bên phải. Đứng bên trái chữ khác thì thành ba chấm 氵."
+        },
+        {
+          "id": "zh-drinks-02",
+          "term": "茶",
+          "pinyin": "chá",
+          "hanviet": "trà",
+          "meaning": "trà",
+          "example": "你喝[茶]还是咖啡？",
+          "examplePinyin": "Nǐ hē chá háishi kāfēi?",
+          "translation": "Anh uống trà hay cà phê?",
+          "note": "Bộ 艹 (cỏ) ở trên. 红茶 dịch từng chữ là \"hồng trà\" nhưng chính là trà đen; trà xanh là 绿茶."
+        },
+        {
+          "id": "zh-drinks-03",
+          "term": "喝",
+          "pinyin": "hē",
+          "hanviet": "hát",
+          "meaning": "uống",
+          "example": "你想[喝]什么？",
+          "examplePinyin": "Nǐ xiǎng hē shénme?",
+          "translation": "Anh muốn uống gì?",
+          "note": "Hán Việt là \"hát\" nhưng không liên quan tới ca hát, hát là 唱. Bộ 口 (miệng) bên trái."
+        },
+        {
+          "id": "zh-drinks-04",
+          "term": "酒",
+          "pinyin": "jiǔ",
+          "hanviet": "tửu",
+          "meaning": "rượu, đồ có cồn",
+          "example": "我开车，不喝[酒]。",
+          "examplePinyin": "Wǒ kāichē, bù hē jiǔ.",
+          "translation": "Tôi lái xe, không uống rượu.",
+          "note": "氵 là nước, 酉 vốn là hình vò rượu. 酒 gồm cả bia. Khi cụng ly nói 干杯."
+        },
+        {
+          "id": "zh-drinks-05",
+          "term": "啤酒",
+          "pinyin": "pí jiǔ",
+          "hanviet": "tì tửu",
+          "meaning": "bia",
+          "example": "两瓶[啤酒]，谢谢。",
+          "examplePinyin": "Liǎng píng píjiǔ, xièxie.",
+          "translation": "Cho hai chai bia, cảm ơn.",
+          "note": "啤 phiên âm từ tiếng châu Âu (beer, Bier), 酒 cho biết là đồ có cồn. 瓶 là chai, 杯 là cốc."
+        },
+        {
+          "id": "zh-drinks-06",
+          "term": "牛奶",
+          "pinyin": "niú nǎi",
+          "hanviet": "ngưu nãi",
+          "meaning": "sữa bò",
+          "example": "孩子每天喝[牛奶]。",
+          "examplePinyin": "Háizi měi tiān hē niúnǎi.",
+          "translation": "Bọn trẻ ngày nào cũng uống sữa.",
+          "note": "牛 là bò, 奶 là sữa. Sữa chua là 酸奶, trà sữa là 奶茶, còn 奶奶 là bà nội."
+        },
+        {
+          "id": "zh-drinks-07",
+          "term": "咖啡",
+          "pinyin": "kā fēi",
+          "hanviet": "ca phi",
+          "meaning": "cà phê",
+          "example": "这杯[咖啡]太苦了。",
+          "examplePinyin": "Zhè bēi kāfēi tài kǔ le.",
+          "translation": "Cốc cà phê này đắng quá.",
+          "note": "Từ phiên âm nên cả hai chữ đều có bộ 口. k bật hơi mạnh, không đọc như \"kh\" tiếng Việt."
+        },
+        {
+          "id": "zh-drinks-08",
+          "term": "果汁",
+          "pinyin": "guǒ zhī",
+          "hanviet": "quả trấp",
+          "meaning": "nước ép trái cây",
+          "example": "妹妹喜欢喝[果汁]。",
+          "examplePinyin": "Mèimei xǐhuan hē guǒzhī.",
+          "translation": "Em gái tôi thích uống nước ép.",
+          "note": "汁 là nước ép, có 氵 bên trái. Thay 果 bằng tên quả: 苹果汁 nước táo, 橙汁 nước cam."
+        },
+        {
+          "id": "zh-drinks-09",
+          "term": "冰",
+          "pinyin": "bīng",
+          "hanviet": "băng",
+          "meaning": "đá; lạnh như đá",
+          "example": "我的可乐不要[冰]。",
+          "examplePinyin": "Wǒ de kělè bù yào bīng.",
+          "translation": "Coca của tôi không lấy đá.",
+          "note": "冫 (băng) cộng 水 (nước). Khi gọi đồ uống: 少冰 là ít đá, 去冰 là bỏ đá."
+        },
+        {
+          "id": "zh-drinks-10",
+          "term": "糖",
+          "pinyin": "táng",
+          "hanviet": "đường",
+          "meaning": "đường; kẹo",
+          "example": "我喝咖啡不加[糖]。",
+          "examplePinyin": "Wǒ hē kāfēi bù jiā táng.",
+          "translation": "Tôi uống cà phê không thêm đường.",
+          "note": "米 (gạo) chỉ nghĩa, 唐 táng gợi âm. Gọi trà sữa: 少糖 ít đường, 无糖 không đường."
+        },
+        {
+          "id": "zh-drinks-11",
+          "term": "杯子",
+          "pinyin": "bēi zi",
+          "hanviet": "bôi tử",
+          "meaning": "cái cốc",
+          "example": "这个[杯子]是谁的？",
+          "examplePinyin": "Zhège bēizi shì shéi de?",
+          "translation": "Cái cốc này của ai?",
+          "note": "Có 子 là đồ vật \"cái cốc\"; bỏ 子 thì 杯 là lượng từ: 一杯茶 là một cốc trà."
+        },
+        {
+          "id": "zh-drinks-12",
+          "term": "渴",
+          "pinyin": "kě",
+          "hanviet": "khát",
+          "meaning": "khát",
+          "example": "我很[渴]，想喝水。",
+          "examplePinyin": "Wǒ hěn kě, xiǎng hē shuǐ.",
+          "translation": "Tôi khát lắm, muốn uống nước.",
+          "note": "Dễ lẫn với 喝 vì nửa phải giống nhau: 渴 có 氵 (nước), 喝 có 口 (miệng). Mẹo nhớ: khát thì cần nước."
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": "Nhà cửa và đồ dùng",
+      "cards": [
+        {
+          "id": "zh-home-01",
+          "term": "家",
+          "pinyin": "jiā",
+          "hanviet": "gia",
+          "meaning": "nhà; gia đình",
+          "example": "我八点回[家]。",
+          "examplePinyin": "Wǒ bā diǎn huí jiā.",
+          "translation": "Tám giờ tôi về nhà.",
+          "note": "宀 là mái nhà, 豕 ở dưới là con lợn. Còn là lượng từ cho quán, cửa hàng, công ty: 一家饭馆."
+        },
+        {
+          "id": "zh-home-02",
+          "term": "门",
+          "pinyin": "mén",
+          "hanviet": "môn",
+          "meaning": "cửa",
+          "example": "请关[门]。",
+          "examplePinyin": "Qǐng guān mén.",
+          "translation": "Làm ơn đóng cửa.",
+          "note": "Chữ phồn thể 門 vẽ cửa hai cánh. Viết chấm, rồi nét sổ trái, cuối cùng là nét gãy móc."
+        },
+        {
+          "id": "zh-home-03",
+          "term": "床",
+          "pinyin": "chuáng",
+          "hanviet": "sàng",
+          "meaning": "giường",
+          "example": "孩子在[床]上睡觉。",
+          "examplePinyin": "Háizi zài chuáng shang shuìjiào.",
+          "translation": "Đứa bé đang ngủ trên giường.",
+          "note": "木 (gỗ) nằm dưới 广. Lượng từ là 张. 起床 là ngủ dậy."
+        },
+        {
+          "id": "zh-home-04",
+          "term": "灯",
+          "pinyin": "dēng",
+          "hanviet": "đăng",
+          "meaning": "đèn",
+          "example": "睡觉前要关[灯]。",
+          "examplePinyin": "Shuìjiào qián yào guān dēng.",
+          "translation": "Trước khi ngủ phải tắt đèn.",
+          "note": "火 (lửa) chỉ nghĩa, 丁 dīng gợi âm. Bật đèn là 开灯, đèn đỏ giao thông là 红灯."
+        },
+        {
+          "id": "zh-home-05",
+          "term": "桌子",
+          "pinyin": "zhuō zi",
+          "hanviet": "trác tử",
+          "meaning": "cái bàn",
+          "example": "手机在[桌子]上。",
+          "examplePinyin": "Shǒujī zài zhuōzi shang.",
+          "translation": "Điện thoại ở trên bàn.",
+          "note": "Lượng từ 张 dùng cho vật có mặt phẳng: bàn, giường, tờ giấy, tấm vé. 上 đặt sau 桌子 để nói \"trên bàn\"."
+        },
+        {
+          "id": "zh-home-06",
+          "term": "椅子",
+          "pinyin": "yǐ zi",
+          "hanviet": "ỷ tử",
+          "meaning": "cái ghế",
+          "example": "这把[椅子]很舒服。",
+          "examplePinyin": "Zhè bǎ yǐzi hěn shūfu.",
+          "translation": "Cái ghế này ngồi rất dễ chịu.",
+          "note": "Lượng từ 把 dùng cho vật có chỗ nắm. 椅子 là ghế có tựa, ghế đẩu là 凳子."
+        },
+        {
+          "id": "zh-home-07",
+          "term": "房间",
+          "pinyin": "fáng jiān",
+          "hanviet": "phòng gian",
+          "meaning": "căn phòng",
+          "example": "我的[房间]不大。",
+          "examplePinyin": "Wǒ de fángjiān bù dà.",
+          "translation": "Phòng của tôi không lớn.",
+          "note": "房间 là một phòng, 房子 là cả ngôi nhà. Trong 间 có 日 (mặt trời) nằm giữa 门 (cửa)."
+        },
+        {
+          "id": "zh-home-08",
+          "term": "厨房",
+          "pinyin": "chú fáng",
+          "hanviet": "trù phòng",
+          "meaning": "nhà bếp",
+          "example": "爸爸在[厨房]做饭。",
+          "examplePinyin": "Bàba zài chúfáng zuò fàn.",
+          "translation": "Bố đang nấu cơm trong bếp.",
+          "note": "Chỉ gian bếp, không phải cái bếp nấu. 在 cộng nơi chốn đứng trước động từ. Đầu bếp là 厨师."
+        },
+        {
+          "id": "zh-home-09",
+          "term": "洗手间",
+          "pinyin": "xǐ shǒu jiān",
+          "hanviet": "tẩy thủ gian",
+          "meaning": "nhà vệ sinh",
+          "example": "[洗手间]在那边。",
+          "examplePinyin": "Xǐshǒujiān zài nàbiān.",
+          "translation": "Nhà vệ sinh ở đằng kia.",
+          "note": "Nghĩa đen là \"phòng rửa tay\", lịch sự hơn 厕所. 洗手 là hai thanh 3 nên nói thành xí shǒu."
+        },
+        {
+          "id": "zh-home-10",
+          "term": "钥匙",
+          "pinyin": "yào shi",
+          "hanviet": "thược thi",
+          "meaning": "chìa khóa",
+          "example": "我的[钥匙]在哪里？",
+          "examplePinyin": "Wǒ de yàoshi zài nǎlǐ?",
+          "translation": "Chìa khóa của tôi ở đâu?",
+          "note": "Lượng từ là 把. 钅 bên trái là bộ kim loại. Chỉ là chìa; ổ khóa là 锁."
+        },
+        {
+          "id": "zh-home-11",
+          "term": "手机",
+          "pinyin": "shǒu jī",
+          "hanviet": "thủ cơ",
+          "meaning": "điện thoại di động",
+          "example": "我的[手机]没电了。",
+          "examplePinyin": "Wǒ de shǒujī méi diàn le.",
+          "translation": "Điện thoại của tôi hết pin rồi.",
+          "note": "Nghĩa đen là \"máy cầm tay\". Gọi điện là 打电话, số điện thoại là 手机号."
+        },
+        {
+          "id": "zh-home-12",
+          "term": "东西",
+          "pinyin": "dōng xi",
+          "hanviet": "đông tây",
+          "meaning": "đồ vật, đồ đạc",
+          "example": "我去超市买[东西]。",
+          "examplePinyin": "Wǒ qù chāoshì mǎi dōngxi.",
+          "translation": "Tôi đi siêu thị mua đồ.",
+          "note": "Viết bằng chữ \"đông\" và \"tây\" nhưng nghĩa là đồ vật khi 西 đọc nhẹ. Đọc đủ thanh dōngxī mới là hướng đông và tây."
+        }
+      ]
+    },
+    {
+      "id": "verbs",
+      "title": "Động từ hằng ngày",
+      "cards": [
+        {
+          "id": "zh-verbs-01",
+          "term": "有",
+          "pinyin": "yǒu",
+          "hanviet": "hữu",
+          "meaning": "có",
+          "example": "你[有]时间吗？",
+          "examplePinyin": "Nǐ yǒu shíjiān ma?",
+          "translation": "Anh có thời gian không?",
+          "note": "Phủ định luôn là 没有, không nói 不有. Dùng cho cả sở hữu lẫn \"ở đâu có gì\"."
+        },
+        {
+          "id": "zh-verbs-02",
+          "term": "去",
+          "pinyin": "qù",
+          "hanviet": "khứ",
+          "meaning": "đi (đến)",
+          "example": "你[去]哪里？",
+          "examplePinyin": "Nǐ qù nǎlǐ?",
+          "translation": "Anh đi đâu?",
+          "note": "Nơi đến đứng ngay sau: 去北京. Chữ u sau q đọc là ü, tròn môi, không phải \"u\"."
+        },
+        {
+          "id": "zh-verbs-03",
+          "term": "来",
+          "pinyin": "lái",
+          "hanviet": "lai",
+          "meaning": "đến",
+          "example": "我朋友明天[来]。",
+          "examplePinyin": "Wǒ péngyou míngtiān lái.",
+          "translation": "Ngày mai bạn tôi đến.",
+          "note": "来 là hướng về phía người nói, 去 là rời đi. Khi gọi món, 来一碗面 nghĩa là \"cho một bát mì\"."
+        },
+        {
+          "id": "zh-verbs-04",
+          "term": "吃",
+          "pinyin": "chī",
+          "hanviet": "cật",
+          "meaning": "ăn",
+          "example": "你[吃]了吗？",
+          "examplePinyin": "Nǐ chī le ma?",
+          "translation": "Anh ăn cơm chưa?",
+          "note": "Câu ví dụ còn là lời hỏi thăm giữa người quen. Uống thuốc trong tiếng Trung là 吃药, \"ăn\" thuốc."
+        },
+        {
+          "id": "zh-verbs-05",
+          "term": "看",
+          "pinyin": "kàn",
+          "hanviet": "khán",
+          "meaning": "xem, nhìn, đọc",
+          "example": "我晚上[看]电视。",
+          "examplePinyin": "Wǒ wǎnshang kàn diànshì.",
+          "translation": "Buổi tối tôi xem tivi.",
+          "note": "Bàn tay 手 (viết nghiêng) đặt trên con mắt 目. Đọc sách là 看书, đi khám bệnh là 看医生 hoặc 看病."
+        },
+        {
+          "id": "zh-verbs-06",
+          "term": "听",
+          "pinyin": "tīng",
+          "hanviet": "thính",
+          "meaning": "nghe",
+          "example": "我喜欢[听]音乐。",
+          "examplePinyin": "Wǒ xǐhuan tīng yīnyuè.",
+          "translation": "Tôi thích nghe nhạc.",
+          "note": "Giản thể gồm 口 và 斤. Câu nên thuộc: 我听不懂, \"tôi nghe không hiểu\"."
+        },
+        {
+          "id": "zh-verbs-07",
+          "term": "说",
+          "pinyin": "shuō",
+          "hanviet": "thuyết",
+          "meaning": "nói",
+          "example": "请[说]慢一点。",
+          "examplePinyin": "Qǐng shuō màn yīdiǎn.",
+          "translation": "Xin anh nói chậm một chút.",
+          "note": "讠 là bộ lời nói. Nói một thứ tiếng thì để tên tiếng ngay sau: 说中文, 说英语."
+        },
+        {
+          "id": "zh-verbs-08",
+          "term": "写",
+          "pinyin": "xiě",
+          "hanviet": "tả",
+          "meaning": "viết",
+          "example": "这个字怎么[写]？",
+          "examplePinyin": "Zhège zì zěnme xiě?",
+          "translation": "Chữ này viết thế nào?",
+          "note": "Năm nét: 冖 ở trên, 与 ở dưới. Phân biệt 写字 (viết chữ) với 画画 (vẽ tranh)."
+        },
+        {
+          "id": "zh-verbs-09",
+          "term": "做",
+          "pinyin": "zuò",
+          "hanviet": "tố",
+          "meaning": "làm",
+          "example": "你周末[做]什么？",
+          "examplePinyin": "Nǐ zhōumò zuò shénme?",
+          "translation": "Cuối tuần anh làm gì?",
+          "note": "做饭 là nấu cơm. Đồng âm với 坐 (ngồi) và 作 trong 工作, nên phải nhớ mặt chữ."
+        },
+        {
+          "id": "zh-verbs-10",
+          "term": "想",
+          "pinyin": "xiǎng",
+          "hanviet": "tưởng",
+          "meaning": "muốn; nghĩ; nhớ",
+          "example": "我[想]学中文。",
+          "examplePinyin": "Wǒ xiǎng xué Zhōngwén.",
+          "translation": "Tôi muốn học tiếng Trung.",
+          "note": "Trước động từ là \"muốn\", trước người là \"nhớ\": 我想你. 心 (tim) ở dưới chỉ nghĩa, 相 ở trên gợi âm."
+        },
+        {
+          "id": "zh-verbs-11",
+          "term": "会",
+          "pinyin": "huì",
+          "hanviet": "hội",
+          "meaning": "biết (làm gì); sẽ",
+          "example": "你[会]说英语吗？",
+          "examplePinyin": "Nǐ huì shuō Yīngyǔ ma?",
+          "translation": "Anh biết nói tiếng Anh không?",
+          "note": "Chỉ kỹ năng học mà có, như bơi, lái xe, ngoại ngữ. \"Có thể\" do điều kiện cho phép thì dùng 能."
+        },
+        {
+          "id": "zh-verbs-12",
+          "term": "喜欢",
+          "pinyin": "xǐ huan",
+          "hanviet": "hỉ hoan",
+          "meaning": "thích",
+          "example": "我[喜欢]这个地方。",
+          "examplePinyin": "Wǒ xǐhuan zhège dìfang.",
+          "translation": "Tôi thích chỗ này.",
+          "note": "Theo sau là danh từ hoặc động từ: 喜欢喝茶. Muốn nói \"rất thích\" thì thêm 很 ở trước."
+        }
+      ]
+    },
+    {
+      "id": "places",
+      "title": "Địa điểm",
+      "cards": [
+        {
+          "id": "zh-places-01",
+          "term": "这里",
+          "pinyin": "zhè lǐ",
+          "hanviet": "giá lý",
+          "meaning": "ở đây, chỗ này",
+          "example": "请在[这里]等我。",
+          "examplePinyin": "Qǐng zài zhèlǐ děng wǒ.",
+          "translation": "Xin đợi tôi ở đây.",
+          "note": "Người miền Bắc hay nói 这儿 zhèr. Viết 文 trước, bộ 辶 sau cùng. 里 thường được đọc nhẹ."
+        },
+        {
+          "id": "zh-places-02",
+          "term": "哪里",
+          "pinyin": "nǎ lǐ",
+          "hanviet": "na lý",
+          "meaning": "ở đâu",
+          "example": "你住在[哪里]？",
+          "examplePinyin": "Nǐ zhù zài nǎlǐ?",
+          "translation": "Anh sống ở đâu?",
+          "note": "Nói thành ná lǐ vì hai thanh 3 đi liền. Đừng lẫn với 那里 nà lǐ (chỗ kia), không có bộ 口."
+        },
+        {
+          "id": "zh-places-03",
+          "term": "学校",
+          "pinyin": "xué xiào",
+          "hanviet": "học hiệu",
+          "meaning": "trường học",
+          "example": "孩子走路去[学校]。",
+          "examplePinyin": "Háizi zǒulù qù xuéxiào.",
+          "translation": "Bọn trẻ đi bộ đến trường.",
+          "note": "校 là \"hiệu\" trong \"hiệu trưởng\" (校长). Đi học nói gọn là 上学."
+        },
+        {
+          "id": "zh-places-04",
+          "term": "医院",
+          "pinyin": "yī yuàn",
+          "hanviet": "y viện",
+          "meaning": "bệnh viện",
+          "example": "他在[医院]工作。",
+          "examplePinyin": "Tā zài yīyuàn gōngzuò.",
+          "translation": "Anh ấy làm việc ở bệnh viện.",
+          "note": "Tiếng Trung hiện đại nói \"y viện\", không nói \"bệnh viện\". Người Trung Quốc bị ốm nhẹ cũng thường đi 医院."
+        },
+        {
+          "id": "zh-places-05",
+          "term": "超市",
+          "pinyin": "chāo shì",
+          "hanviet": "siêu thị",
+          "meaning": "siêu thị",
+          "example": "[超市]晚上十点关门。",
+          "examplePinyin": "Chāoshì wǎnshang shí diǎn guānmén.",
+          "translation": "Siêu thị đóng cửa lúc mười giờ tối.",
+          "note": "Nói gọn của 超级市场 (siêu cấp thị trường). ch cong lưỡi và bật hơi. Chợ thực phẩm là 菜市场."
+        },
+        {
+          "id": "zh-places-06",
+          "term": "饭馆",
+          "pinyin": "fàn guǎn",
+          "hanviet": "phạn quán",
+          "meaning": "quán ăn",
+          "example": "这家[饭馆]很便宜。",
+          "examplePinyin": "Zhè jiā fànguǎn hěn piányi.",
+          "translation": "Quán ăn này rất rẻ.",
+          "note": "Lượng từ là 家. 饭馆 bình dân hơn 餐厅 (nhà hàng). Cả 饭 và 馆 đều có bộ 饣 (ăn)."
+        },
+        {
+          "id": "zh-places-07",
+          "term": "公园",
+          "pinyin": "gōng yuán",
+          "hanviet": "công viên",
+          "meaning": "công viên",
+          "example": "我们去[公园]走走吧。",
+          "examplePinyin": "Wǒmen qù gōngyuán zǒuzou ba.",
+          "translation": "Mình ra công viên đi dạo nhé.",
+          "note": "Trong 园, 元 yuán gợi âm. Khung 囗 viết hai nét đầu, viết 元 bên trong, rồi mới đóng nét đáy."
+        },
+        {
+          "id": "zh-places-08",
+          "term": "银行",
+          "pinyin": "yín háng",
+          "hanviet": "ngân hàng",
+          "meaning": "ngân hàng",
+          "example": "[银行]几点开门？",
+          "examplePinyin": "Yínháng jǐ diǎn kāimén?",
+          "translation": "Ngân hàng mấy giờ mở cửa?",
+          "note": "行 có hai âm: háng trong 银行, xíng trong 自行车. Bộ 钅 trong 银 (bạc) chỉ kim loại."
+        },
+        {
+          "id": "zh-places-09",
+          "term": "机场",
+          "pinyin": "jī chǎng",
+          "hanviet": "cơ trường",
+          "meaning": "sân bay",
+          "example": "我坐地铁去[机场]。",
+          "examplePinyin": "Wǒ zuò dìtiě qù jīchǎng.",
+          "translation": "Tôi đi tàu điện ngầm ra sân bay.",
+          "note": "机 lấy từ 飞机 (máy bay), 场 là bãi, sân. Chú ý 场 ở đây là thanh 3."
+        },
+        {
+          "id": "zh-places-10",
+          "term": "酒店",
+          "pinyin": "jiǔ diàn",
+          "hanviet": "tửu điếm",
+          "meaning": "khách sạn",
+          "example": "我们的[酒店]在哪里？",
+          "examplePinyin": "Wǒmen de jiǔdiàn zài nǎlǐ?",
+          "translation": "Khách sạn của chúng ta ở đâu?",
+          "note": "Có chữ \"rượu\" nhưng thường là khách sạn, không phải quán rượu; quán bar là 酒吧. Hai thanh khác nhau: jiǔ thấp, diàn rơi."
+        },
+        {
+          "id": "zh-places-11",
+          "term": "旁边",
+          "pinyin": "páng biān",
+          "hanviet": "bàng biên",
+          "meaning": "bên cạnh",
+          "example": "银行在超市[旁边]。",
+          "examplePinyin": "Yínháng zài chāoshì pángbiān.",
+          "translation": "Ngân hàng ở bên cạnh siêu thị.",
+          "note": "Trật tự ngược tiếng Việt: vật làm mốc đứng trước, 旁边 đứng sau."
+        },
+        {
+          "id": "zh-places-12",
+          "term": "前面",
+          "pinyin": "qián miàn",
+          "hanviet": "tiền diện",
+          "meaning": "phía trước",
+          "example": "车站就在[前面]。",
+          "examplePinyin": "Chēzhàn jiù zài qiánmiàn.",
+          "translation": "Bến xe ở ngay phía trước.",
+          "note": "Trái nghĩa là 后面 (phía sau). Rất hay gặp khi hỏi đường, cùng với 左边 (bên trái) và 右边 (bên phải)."
+        }
+      ]
+    },
+    {
+      "id": "shopping",
+      "title": "Mua sắm",
+      "cards": [
+        {
+          "id": "zh-shopping-01",
+          "term": "买",
+          "pinyin": "mǎi",
+          "hanviet": "mãi",
+          "meaning": "mua",
+          "example": "我想[买]一件衣服。",
+          "examplePinyin": "Wǒ xiǎng mǎi yī jiàn yīfu.",
+          "translation": "Tôi muốn mua một cái áo.",
+          "note": "mǎi thanh 3 là mua, mài thanh 4 là bán. Đọc sai thanh là ngược nghĩa."
+        },
+        {
+          "id": "zh-shopping-02",
+          "term": "卖",
+          "pinyin": "mài",
+          "hanviet": "mại",
+          "meaning": "bán",
+          "example": "这里[卖]水果吗？",
+          "examplePinyin": "Zhèlǐ mài shuǐguǒ ma?",
+          "translation": "Ở đây có bán hoa quả không?",
+          "note": "Giống 买 nhưng có thêm 十 ở trên. Mẹo nhớ: có thêm hàng thì mới bán được."
+        },
+        {
+          "id": "zh-shopping-03",
+          "term": "钱",
+          "pinyin": "qián",
+          "hanviet": "tiền",
+          "meaning": "tiền",
+          "example": "一共多少[钱]？",
+          "examplePinyin": "Yīgòng duōshao qián?",
+          "translation": "Tổng cộng bao nhiêu tiền?",
+          "note": "Bộ 钅 là kim loại. Ở Trung Quốc phần lớn nơi trả tiền bằng 扫码, tức quét mã trên điện thoại."
+        },
+        {
+          "id": "zh-shopping-04",
+          "term": "块",
+          "pinyin": "kuài",
+          "hanviet": "khối",
+          "meaning": "đồng, tệ; miếng",
+          "example": "一杯茶十五[块]。",
+          "examplePinyin": "Yī bēi chá shíwǔ kuài.",
+          "translation": "Một cốc trà mười lăm tệ.",
+          "note": "Khi nói dùng 块, trên bảng giá ghi 元. Cũng là lượng từ \"miếng\": 一块蛋糕 là một miếng bánh ngọt."
+        },
+        {
+          "id": "zh-shopping-05",
+          "term": "几",
+          "pinyin": "jǐ",
+          "hanviet": "kỷ",
+          "meaning": "mấy",
+          "example": "你要[几]个？",
+          "examplePinyin": "Nǐ yào jǐ gè?",
+          "translation": "Anh muốn mấy cái?",
+          "note": "Hỏi số nhỏ, thường dưới mười, và cần lượng từ theo sau. Số lớn hoặc không đoán được thì dùng 多少."
+        },
+        {
+          "id": "zh-shopping-06",
+          "term": "多少",
+          "pinyin": "duō shao",
+          "hanviet": "đa thiểu",
+          "meaning": "bao nhiêu",
+          "example": "你的手机号是[多少]？",
+          "examplePinyin": "Nǐ de shǒujīhào shì duōshao?",
+          "translation": "Số điện thoại của anh là bao nhiêu?",
+          "note": "Ghép 多 (nhiều) và 少 (ít), 少 đọc nhẹ. Không bắt buộc có lượng từ: 多少钱, 多少人."
+        },
+        {
+          "id": "zh-shopping-07",
+          "term": "大",
+          "pinyin": "dà",
+          "hanviet": "đại",
+          "meaning": "to, lớn",
+          "example": "这件太[大]了。",
+          "examplePinyin": "Zhè jiàn tài dà le.",
+          "translation": "Cái này rộng quá.",
+          "note": "Chữ vẽ một người dang tay. Hỏi tuổi người lớn: 你多大？ Mẫu 太…了 nghĩa là \"quá\"."
+        },
+        {
+          "id": "zh-shopping-08",
+          "term": "小",
+          "pinyin": "xiǎo",
+          "hanviet": "tiểu",
+          "meaning": "nhỏ, bé",
+          "example": "有没有[小]一点的？",
+          "examplePinyin": "Yǒu méiyǒu xiǎo yīdiǎn de?",
+          "translation": "Có cái nào nhỏ hơn một chút không?",
+          "note": "Viết nét sổ móc ở giữa trước, rồi nét trái, nét phải. Câu ví dụ dùng được ngay khi thử đồ."
+        },
+        {
+          "id": "zh-shopping-09",
+          "term": "贵",
+          "pinyin": "guì",
+          "hanviet": "quý",
+          "meaning": "đắt",
+          "example": "太[贵]了，便宜一点吧。",
+          "examplePinyin": "Tài guì le, piányi yīdiǎn ba.",
+          "translation": "Đắt quá, bớt một chút đi.",
+          "note": "Trong hàng hóa, 贵 là đắt, không phải quý hiếm. 贝 ở dưới là vỏ sò, thời cổ dùng làm tiền."
+        },
+        {
+          "id": "zh-shopping-10",
+          "term": "便宜",
+          "pinyin": "pián yi",
+          "hanviet": "tiện nghi",
+          "meaning": "rẻ",
+          "example": "这个比那个[便宜]。",
+          "examplePinyin": "Zhège bǐ nàge piányi.",
+          "translation": "Cái này rẻ hơn cái kia.",
+          "note": "Đừng hiểu theo \"tiện nghi\" tiếng Việt; thuận tiện là 方便. 便 đọc pián ở từ này, còn trong 方便 đọc biàn."
+        },
+        {
+          "id": "zh-shopping-11",
+          "term": "衣服",
+          "pinyin": "yī fu",
+          "hanviet": "y phục",
+          "meaning": "quần áo",
+          "example": "这件[衣服]很好看。",
+          "examplePinyin": "Zhè jiàn yīfu hěn hǎokàn.",
+          "translation": "Cái áo này rất đẹp.",
+          "note": "Dùng hằng ngày, không trang trọng như \"y phục\". Áo đếm bằng 件, quần (裤子) đếm bằng 条."
+        },
+        {
+          "id": "zh-shopping-12",
+          "term": "试",
+          "pinyin": "shì",
+          "hanviet": "thí",
+          "meaning": "thử",
+          "example": "我可以[试]一下吗？",
+          "examplePinyin": "Wǒ kěyǐ shì yīxià ma?",
+          "translation": "Tôi thử một chút được không?",
+          "note": "讠 bên trái, 式 shì bên phải gợi âm. 一下 làm câu nhẹ nhàng hơn. Phòng thử đồ là 试衣间."
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Đi lại",
+      "cards": [
+        {
+          "id": "zh-transport-01",
+          "term": "车",
+          "pinyin": "chē",
+          "hanviet": "xa",
+          "meaning": "xe",
+          "example": "我的[车]在外面。",
+          "examplePinyin": "Wǒ de chē zài wàimiàn.",
+          "translation": "Xe của tôi ở bên ngoài.",
+          "note": "Lượng từ là 辆. Nói 车 trống không thường là ô tô. Chữ này có bốn nét, nét sổ viết cuối."
+        },
+        {
+          "id": "zh-transport-02",
+          "term": "路",
+          "pinyin": "lù",
+          "hanviet": "lộ",
+          "meaning": "đường, con đường",
+          "example": "这条[路]很长。",
+          "examplePinyin": "Zhè tiáo lù hěn cháng.",
+          "translation": "Con đường này rất dài.",
+          "note": "足 (chân) nằm bên trái. Lượng từ là 条. Cũng dùng cho số tuyến xe buýt: 五路 là tuyến số 5."
+        },
+        {
+          "id": "zh-transport-03",
+          "term": "走",
+          "pinyin": "zǒu",
+          "hanviet": "tẩu",
+          "meaning": "đi bộ; rời đi",
+          "example": "我每天[走]路上班。",
+          "examplePinyin": "Wǒ měi tiān zǒulù shàngbān.",
+          "translation": "Ngày nào tôi cũng đi bộ đến chỗ làm.",
+          "note": "\"Tẩu\" xưa là chạy, nay 走 là đi bộ, còn chạy là 跑. 我走了 nghĩa là \"tôi đi đây\"."
+        },
+        {
+          "id": "zh-transport-04",
+          "term": "坐",
+          "pinyin": "zuò",
+          "hanviet": "tọa",
+          "meaning": "ngồi; đi (bằng xe)",
+          "example": "我们[坐]火车去吧。",
+          "examplePinyin": "Wǒmen zuò huǒchē qù ba.",
+          "translation": "Mình đi tàu hỏa nhé.",
+          "note": "Hai người 人 ngồi trên đất 土. Dùng cho xe mình là hành khách; xe đạp, xe máy thì dùng 骑."
+        },
+        {
+          "id": "zh-transport-05",
+          "term": "票",
+          "pinyin": "piào",
+          "hanviet": "phiếu",
+          "meaning": "vé",
+          "example": "我买了两张[票]。",
+          "examplePinyin": "Wǒ mǎi le liǎng zhāng piào.",
+          "translation": "Tôi đã mua hai vé.",
+          "note": "Lượng từ là 张. Ghép tên phương tiện ở trước: 火车票 vé tàu, 机票 vé máy bay."
+        },
+        {
+          "id": "zh-transport-06",
+          "term": "开车",
+          "pinyin": "kāi chē",
+          "hanviet": "khai xa",
+          "meaning": "lái xe",
+          "example": "你会[开车]吗？",
+          "examplePinyin": "Nǐ huì kāichē ma?",
+          "translation": "Anh biết lái xe không?",
+          "note": "开 còn là mở (开门) và bật (开灯). Với xe máy, xe đạp thì dùng 骑, không dùng 开."
+        },
+        {
+          "id": "zh-transport-07",
+          "term": "火车",
+          "pinyin": "huǒ chē",
+          "hanviet": "hỏa xa",
+          "meaning": "tàu hỏa",
+          "example": "[火车]几点到？",
+          "examplePinyin": "Huǒchē jǐ diǎn dào?",
+          "translation": "Tàu mấy giờ đến?",
+          "note": "Nghĩa đen là \"xe lửa\", giống tiếng Việt. Ga tàu là 火车站, tàu cao tốc là 高铁."
+        },
+        {
+          "id": "zh-transport-08",
+          "term": "飞机",
+          "pinyin": "fēi jī",
+          "hanviet": "phi cơ",
+          "meaning": "máy bay",
+          "example": "我第一次坐[飞机]。",
+          "examplePinyin": "Wǒ dì yī cì zuò fēijī.",
+          "translation": "Tôi đi máy bay lần đầu.",
+          "note": "飞 là bay, 机 là máy. Đi máy bay dùng động từ 坐. Cả hai chữ đều thanh 1, giữ cao và ngang."
+        },
+        {
+          "id": "zh-transport-09",
+          "term": "地铁",
+          "pinyin": "dì tiě",
+          "hanviet": "địa thiết",
+          "meaning": "tàu điện ngầm",
+          "example": "坐[地铁]很方便。",
+          "examplePinyin": "Zuò dìtiě hěn fāngbiàn.",
+          "translation": "Đi tàu điện ngầm rất tiện.",
+          "note": "地 là đất, 铁 là sắt (bộ 钅). Ga tàu điện ngầm là 地铁站, tuyến số 2 là 二号线."
+        },
+        {
+          "id": "zh-transport-10",
+          "term": "出租车",
+          "pinyin": "chū zū chē",
+          "hanviet": "xuất tô xa",
+          "meaning": "taxi",
+          "example": "我们坐[出租车]吧。",
+          "examplePinyin": "Wǒmen zuò chūzūchē ba.",
+          "translation": "Mình đi taxi nhé.",
+          "note": "出租 là cho thuê, nên biển 出租 trước nhà là \"cho thuê nhà\". Bắt taxi hoặc gọi xe nói gọn là 打车."
+        },
+        {
+          "id": "zh-transport-11",
+          "term": "公交车",
+          "pinyin": "gōng jiāo chē",
+          "hanviet": "công giao xa",
+          "meaning": "xe buýt",
+          "example": "这辆[公交车]去机场吗？",
+          "examplePinyin": "Zhè liàng gōngjiāochē qù jīchǎng ma?",
+          "translation": "Xe buýt này có đi sân bay không?",
+          "note": "公交 rút gọn từ 公共交通 (giao thông công cộng). Còn gọi là 公共汽车. Lượng từ là 辆."
+        },
+        {
+          "id": "zh-transport-12",
+          "term": "自行车",
+          "pinyin": "zì xíng chē",
+          "hanviet": "tự hành xa",
+          "meaning": "xe đạp",
+          "example": "他骑[自行车]上学。",
+          "examplePinyin": "Tā qí zìxíngchē shàngxué.",
+          "translation": "Cậu ấy đạp xe đi học.",
+          "note": "Đi với động từ 骑, không dùng 坐 hay 开. 行 ở đây đọc xíng, khác háng trong 银行."
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Thời tiết và bốn mùa",
+      "cards": [
+        {
+          "id": "zh-weather-01",
+          "term": "天气",
+          "pinyin": "tiān qì",
+          "hanviet": "thiên khí",
+          "meaning": "thời tiết",
+          "example": "今天[天气]真好。",
+          "examplePinyin": "Jīntiān tiānqì zhēn hǎo.",
+          "translation": "Thời tiết hôm nay đẹp thật.",
+          "note": "Hỏi thời tiết: 天气怎么样？ Đừng nhầm với 空气 là không khí để thở."
+        },
+        {
+          "id": "zh-weather-02",
+          "term": "冷",
+          "pinyin": "lěng",
+          "hanviet": "lãnh",
+          "meaning": "lạnh",
+          "example": "外面很[冷]，多穿点。",
+          "examplePinyin": "Wàimiàn hěn lěng, duō chuān diǎn.",
+          "translation": "Bên ngoài lạnh lắm, mặc thêm vào.",
+          "note": "冫 hai chấm là bộ băng, 令 lìng gợi âm. Cẩn thận: bộ này chỉ hai chấm, không phải ba như 氵."
+        },
+        {
+          "id": "zh-weather-03",
+          "term": "热",
+          "pinyin": "rè",
+          "hanviet": "nhiệt",
+          "meaning": "nóng",
+          "example": "越南夏天很[热]。",
+          "examplePinyin": "Yuènán xiàtiān hěn rè.",
+          "translation": "Mùa hè Việt Nam rất nóng.",
+          "note": "Bốn chấm 灬 ở dưới là dạng khác của 火 (lửa). Dùng cho cả thời tiết lẫn đồ uống: 热水 là nước nóng."
+        },
+        {
+          "id": "zh-weather-04",
+          "term": "风",
+          "pinyin": "fēng",
+          "hanviet": "phong",
+          "meaning": "gió",
+          "example": "今天[风]很大。",
+          "examplePinyin": "Jīntiān fēng hěn dà.",
+          "translation": "Hôm nay gió to.",
+          "note": "Gió mạnh nói là 风大, không nói 风强 trong khẩu ngữ. Trời nổi gió là 刮风."
+        },
+        {
+          "id": "zh-weather-05",
+          "term": "晴",
+          "pinyin": "qíng",
+          "hanviet": "tình",
+          "meaning": "nắng, quang mây",
+          "example": "明天是[晴]天。",
+          "examplePinyin": "Míngtiān shì qíngtiān.",
+          "translation": "Ngày mai trời nắng.",
+          "note": "日 (mặt trời) chỉ nghĩa, 青 qīng gợi âm. Đổi 日 thành 目 (mắt) thì ra 睛 trong 眼睛."
+        },
+        {
+          "id": "zh-weather-06",
+          "term": "下雨",
+          "pinyin": "xià yǔ",
+          "hanviet": "hạ vũ",
+          "meaning": "mưa",
+          "example": "外面[下雨]了。",
+          "examplePinyin": "Wàimiàn xiàyǔ le.",
+          "translation": "Bên ngoài mưa rồi.",
+          "note": "Nghĩa đen là \"rơi mưa\". Chữ 雨 vẽ hình hạt mưa. 了 cho biết trời vừa chuyển sang mưa."
+        },
+        {
+          "id": "zh-weather-07",
+          "term": "下雪",
+          "pinyin": "xià xuě",
+          "hanviet": "hạ tuyết",
+          "meaning": "có tuyết rơi",
+          "example": "北京冬天会[下雪]。",
+          "examplePinyin": "Běijīng dōngtiān huì xiàxuě.",
+          "translation": "Mùa đông Bắc Kinh có tuyết.",
+          "note": "雪 có 雨 (mưa) ở trên, bộ này gặp ở nhiều chữ thời tiết. xue đọc với ü, tròn môi."
+        },
+        {
+          "id": "zh-weather-08",
+          "term": "伞",
+          "pinyin": "sǎn",
+          "hanviet": "tán",
+          "meaning": "cái ô, cái dù",
+          "example": "别忘了带[伞]。",
+          "examplePinyin": "Bié wàng le dài sǎn.",
+          "translation": "Đừng quên mang ô.",
+          "note": "Hình chữ giống cái ô đang mở. Lượng từ là 把 vì có cán để nắm."
+        },
+        {
+          "id": "zh-weather-09",
+          "term": "春天",
+          "pinyin": "chūn tiān",
+          "hanviet": "xuân thiên",
+          "meaning": "mùa xuân",
+          "example": "[春天]花都开了。",
+          "examplePinyin": "Chūntiān huā dōu kāi le.",
+          "translation": "Mùa xuân, hoa đã nở cả rồi.",
+          "note": "天 ghép sau tên mùa, không dịch là \"trời\". 春节 là Tết Nguyên đán."
+        },
+        {
+          "id": "zh-weather-10",
+          "term": "夏天",
+          "pinyin": "xià tiān",
+          "hanviet": "hạ thiên",
+          "meaning": "mùa hè",
+          "example": "我不喜欢[夏天]。",
+          "examplePinyin": "Wǒ bù xǐhuan xiàtiān.",
+          "translation": "Tôi không thích mùa hè.",
+          "note": "夏 xià đồng âm với 下 (dưới). Nói \"vào mùa hè\" chỉ cần 夏天, không cần từ \"vào\"."
+        },
+        {
+          "id": "zh-weather-11",
+          "term": "秋天",
+          "pinyin": "qiū tiān",
+          "hanviet": "thu thiên",
+          "meaning": "mùa thu",
+          "example": "北京的[秋天]很美。",
+          "examplePinyin": "Běijīng de qiūtiān hěn měi.",
+          "translation": "Mùa thu Bắc Kinh rất đẹp.",
+          "note": "秋 gồm 禾 (cây lúa) và 火 (lửa). Mẹo nhớ: mùa lúa chín vàng như lửa."
+        },
+        {
+          "id": "zh-weather-12",
+          "term": "冬天",
+          "pinyin": "dōng tiān",
+          "hanviet": "đông thiên",
+          "meaning": "mùa đông",
+          "example": "今年[冬天]不冷。",
+          "examplePinyin": "Jīnnián dōngtiān bù lěng.",
+          "translation": "Mùa đông năm nay không lạnh.",
+          "note": "冬 (mùa đông) và 东 (phía đông) cùng đọc dōng, cùng âm Hán Việt, nhưng là hai chữ khác nhau."
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "title": "Cơ thể và sức khỏe",
+      "cards": [
+        {
+          "id": "zh-body-01",
+          "term": "手",
+          "pinyin": "shǒu",
+          "hanviet": "thủ",
+          "meaning": "bàn tay",
+          "example": "吃饭前要洗[手]。",
+          "examplePinyin": "Chī fàn qián yào xǐ shǒu.",
+          "translation": "Trước khi ăn phải rửa tay.",
+          "note": "Khi đứng bên trái chữ khác thì thành 扌, như trong 打 (đánh). Cánh tay là 胳膊."
+        },
+        {
+          "id": "zh-body-02",
+          "term": "头",
+          "pinyin": "tóu",
+          "hanviet": "đầu",
+          "meaning": "đầu",
+          "example": "我[头]很疼。",
+          "examplePinyin": "Wǒ tóu hěn téng.",
+          "translation": "Tôi đau đầu lắm.",
+          "note": "Năm nét: hai chấm trước, rồi ngang, phẩy, chấm. 头发 là tóc."
+        },
+        {
+          "id": "zh-body-03",
+          "term": "眼睛",
+          "pinyin": "yǎn jing",
+          "hanviet": "nhãn tình",
+          "meaning": "mắt",
+          "example": "她的[眼睛]很漂亮。",
+          "examplePinyin": "Tā de yǎnjing hěn piàoliang.",
+          "translation": "Mắt cô ấy rất đẹp.",
+          "note": "Cả hai chữ có 目 (mắt) bên trái. 睛 đọc nhẹ; đọc thanh 4 yǎnjìng là 眼镜, cái kính."
+        },
+        {
+          "id": "zh-body-04",
+          "term": "嘴",
+          "pinyin": "zuǐ",
+          "hanviet": "chủy",
+          "meaning": "miệng",
+          "example": "张开[嘴]，我看看。",
+          "examplePinyin": "Zhāngkāi zuǐ, wǒ kànkan.",
+          "translation": "Há miệng ra, tôi xem nào.",
+          "note": "Bộ 口 cũng nghĩa là miệng, nhưng khi nói chuyện thì dùng 嘴. z đầu lưỡi thẳng, không cong như zh."
+        },
+        {
+          "id": "zh-body-05",
+          "term": "脚",
+          "pinyin": "jiǎo",
+          "hanviet": "cước",
+          "meaning": "bàn chân",
+          "example": "走了一天，[脚]很疼。",
+          "examplePinyin": "Zǒu le yī tiān, jiǎo hěn téng.",
+          "translation": "Đi cả ngày, chân đau quá.",
+          "note": "Chỉ từ cổ chân xuống; phần trên là 腿. 月 bên trái ở đây là bộ thịt, dùng cho các bộ phận cơ thể."
+        },
+        {
+          "id": "zh-body-06",
+          "term": "牙",
+          "pinyin": "yá",
+          "hanviet": "nha",
+          "meaning": "răng",
+          "example": "睡觉前要刷[牙]。",
+          "examplePinyin": "Shuìjiào qián yào shuā yá.",
+          "translation": "Trước khi ngủ phải đánh răng.",
+          "note": "Như \"nha\" trong \"nha khoa\". Nha sĩ là 牙医, đau răng là 牙疼."
+        },
+        {
+          "id": "zh-body-07",
+          "term": "肚子",
+          "pinyin": "dù zi",
+          "hanviet": "đỗ tử",
+          "meaning": "bụng",
+          "example": "我[肚子]饿了。",
+          "examplePinyin": "Wǒ dùzi è le.",
+          "translation": "Tôi đói bụng rồi.",
+          "note": "月 là bộ thịt, 土 tǔ gợi âm. Bị tiêu chảy là 拉肚子, rất nên biết khi đi du lịch."
+        },
+        {
+          "id": "zh-body-08",
+          "term": "疼",
+          "pinyin": "téng",
+          "hanviet": "đông",
+          "meaning": "đau",
+          "example": "你哪里[疼]？",
+          "examplePinyin": "Nǐ nǎlǐ téng?",
+          "translation": "Anh đau ở đâu?",
+          "note": "Bộ phận đau đứng trước: 头疼, 牙疼, ngược với tiếng Việt. 疒 là bộ bệnh tật."
+        },
+        {
+          "id": "zh-body-09",
+          "term": "病",
+          "pinyin": "bìng",
+          "hanviet": "bệnh",
+          "meaning": "ốm; bệnh",
+          "example": "他[病]了，没来上班。",
+          "examplePinyin": "Tā bìng le, méi lái shàngbān.",
+          "translation": "Anh ấy ốm, không đi làm.",
+          "note": "Vừa là danh từ vừa là động từ: 他病了 là \"anh ấy ốm rồi\". 疒 chỉ nghĩa, 丙 bǐng gợi âm."
+        },
+        {
+          "id": "zh-body-10",
+          "term": "药",
+          "pinyin": "yào",
+          "hanviet": "dược",
+          "meaning": "thuốc",
+          "example": "这个[药]一天吃三次。",
+          "examplePinyin": "Zhège yào yī tiān chī sān cì.",
+          "translation": "Thuốc này uống ngày ba lần.",
+          "note": "Đi với động từ 吃 (ăn). 艹 (cỏ) ở trên vì thuốc xưa chủ yếu từ cây cỏ. Hiệu thuốc là 药店."
+        },
+        {
+          "id": "zh-body-11",
+          "term": "感冒",
+          "pinyin": "gǎn mào",
+          "hanviet": "cảm mạo",
+          "meaning": "bị cảm",
+          "example": "我[感冒]了，有点累。",
+          "examplePinyin": "Wǒ gǎnmào le, yǒudiǎn lèi.",
+          "translation": "Tôi bị cảm, hơi mệt.",
+          "note": "Dùng thẳng làm động từ, không thêm 有 hay 是: 我感冒了. Cúm là 流感."
+        },
+        {
+          "id": "zh-body-12",
+          "term": "发烧",
+          "pinyin": "fā shāo",
+          "hanviet": "phát thiêu",
+          "meaning": "bị sốt",
+          "example": "孩子昨晚[发烧]了。",
+          "examplePinyin": "Háizi zuówǎn fāshāo le.",
+          "translation": "Tối qua cháu bị sốt.",
+          "note": "烧 có 火 (lửa) bên trái, nghĩa là đốt. Sốt 39 độ nói là 发烧三十九度."
+        }
+      ]
+    },
+    {
+      "id": "feelings",
+      "title": "Cảm xúc và trạng thái",
+      "cards": [
+        {
+          "id": "zh-feelings-01",
+          "term": "爱",
+          "pinyin": "ài",
+          "hanviet": "ái",
+          "meaning": "yêu; thích",
+          "example": "妈妈，我[爱]你。",
+          "examplePinyin": "Māma, wǒ ài nǐ.",
+          "translation": "Mẹ ơi, con yêu mẹ.",
+          "note": "Trước động từ nghĩa là thích, hay: 我爱吃鱼. Phồn thể 愛 có 心 (tim) ở giữa, giản thể thay phần dưới bằng 友."
+        },
+        {
+          "id": "zh-feelings-02",
+          "term": "累",
+          "pinyin": "lèi",
+          "hanviet": "lụy",
+          "meaning": "mệt",
+          "example": "今天太[累]了。",
+          "examplePinyin": "Jīntiān tài lèi le.",
+          "translation": "Hôm nay mệt quá.",
+          "note": "Mệt vì làm việc, vận động; mệt vì ốm thì nói 不舒服. Trong 积累 (tích lũy) chữ này đọc lěi."
+        },
+        {
+          "id": "zh-feelings-03",
+          "term": "饿",
+          "pinyin": "è",
+          "hanviet": "ngạ",
+          "meaning": "đói",
+          "example": "我[饿]了，去吃饭吧。",
+          "examplePinyin": "Wǒ è le, qù chī fàn ba.",
+          "translation": "Tôi đói rồi, đi ăn đi.",
+          "note": "饣 (ăn) chỉ nghĩa, 我 wǒ gợi âm. Hán Việt \"ngạ\" như trong \"ngạ quỷ\" (quỷ đói). No là 饱."
+        },
+        {
+          "id": "zh-feelings-04",
+          "term": "高兴",
+          "pinyin": "gāo xìng",
+          "hanviet": "cao hứng",
+          "meaning": "vui",
+          "example": "认识你很[高兴]。",
+          "examplePinyin": "Rènshi nǐ hěn gāoxìng.",
+          "translation": "Rất vui được quen anh.",
+          "note": "Chỉ là \"vui\", không phải hứng chí bất chợt như \"cao hứng\" tiếng Việt. Câu ví dụ dùng khi mới gặp."
+        },
+        {
+          "id": "zh-feelings-05",
+          "term": "生气",
+          "pinyin": "shēng qì",
+          "hanviet": "sinh khí",
+          "meaning": "tức giận",
+          "example": "你别[生气]。",
+          "examplePinyin": "Nǐ bié shēngqì.",
+          "translation": "Anh đừng giận.",
+          "note": "Khác \"sinh khí\" (sức sống) tiếng Việt. Giận ai thì nói 生他的气, không nói 生气他."
+        },
+        {
+          "id": "zh-feelings-06",
+          "term": "难过",
+          "pinyin": "nán guò",
+          "hanviet": "nan quá",
+          "meaning": "buồn",
+          "example": "听到这个消息，我很[难过]。",
+          "examplePinyin": "Tīngdào zhège xiāoxi, wǒ hěn nánguò.",
+          "translation": "Nghe tin này tôi rất buồn.",
+          "note": "Ghép 难 (khó) và 过 (qua): trong lòng khó mà qua được. Nhẹ hơn thì nói 不开心."
+        },
+        {
+          "id": "zh-feelings-07",
+          "term": "害怕",
+          "pinyin": "hài pà",
+          "hanviet": "hại phạ",
+          "meaning": "sợ",
+          "example": "我[害怕]一个人坐飞机。",
+          "examplePinyin": "Wǒ hàipà yī gè rén zuò fēijī.",
+          "translation": "Tôi sợ đi máy bay một mình.",
+          "note": "Không có nghĩa \"làm hại\". 怕 dùng riêng cũng được: 我怕冷 (tôi sợ lạnh). 忄 là 心 đứng bên trái."
+        },
+        {
+          "id": "zh-feelings-08",
+          "term": "担心",
+          "pinyin": "dān xīn",
+          "hanviet": "đảm tâm",
+          "meaning": "lo lắng",
+          "example": "别[担心]，没事的。",
+          "examplePinyin": "Bié dānxīn, méi shì de.",
+          "translation": "Đừng lo, không sao đâu.",
+          "note": "担 là gánh, 心 là lòng. Có thể kèm người ngay sau: 我担心你 là \"tôi lo cho anh\"."
+        },
+        {
+          "id": "zh-feelings-09",
+          "term": "放心",
+          "pinyin": "fàng xīn",
+          "hanviet": "phóng tâm",
+          "meaning": "yên tâm",
+          "example": "你[放心]，我会来的。",
+          "examplePinyin": "Nǐ fàngxīn, wǒ huì lái de.",
+          "translation": "Anh yên tâm, tôi sẽ đến mà.",
+          "note": "放 là đặt xuống: đặt nỗi lo xuống. Trái nghĩa với 担心."
+        },
+        {
+          "id": "zh-feelings-10",
+          "term": "紧张",
+          "pinyin": "jǐn zhāng",
+          "hanviet": "khẩn trương",
+          "meaning": "hồi hộp, căng thẳng",
+          "example": "第一天上班，我很[紧张]。",
+          "examplePinyin": "Dì yī tiān shàngbān, wǒ hěn jǐnzhāng.",
+          "translation": "Ngày đầu đi làm, tôi rất hồi hộp.",
+          "note": "Không phải \"nhanh lên\" như \"khẩn trương\" tiếng Việt; giục ai thì nói 快点."
+        },
+        {
+          "id": "zh-feelings-11",
+          "term": "舒服",
+          "pinyin": "shū fu",
+          "hanviet": "thư phục",
+          "meaning": "dễ chịu, thoải mái",
+          "example": "我今天不太[舒服]。",
+          "examplePinyin": "Wǒ jīntiān bù tài shūfu.",
+          "translation": "Hôm nay tôi không được khỏe.",
+          "note": "Nói về người, 不舒服 là cách nhẹ nhàng để nói mình ốm, khó ở. 服 đọc nhẹ, giống 衣服."
+        },
+        {
+          "id": "zh-feelings-12",
+          "term": "无聊",
+          "pinyin": "wú liáo",
+          "hanviet": "vô liêu",
+          "meaning": "chán, buồn tẻ",
+          "example": "一个人在家很[无聊]。",
+          "examplePinyin": "Yī gè rén zài jiā hěn wúliáo.",
+          "translation": "Ở nhà một mình chán lắm.",
+          "note": "Tiếng Việt \"buồn\" gộp hai ý: không có gì làm là 无聊, buồn trong lòng là 难过."
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Công việc",
+      "cards": [
+        {
+          "id": "zh-work-01",
+          "term": "工作",
+          "pinyin": "gōng zuò",
+          "hanviet": "công tác",
+          "meaning": "công việc; làm việc",
+          "example": "你做什么[工作]？",
+          "examplePinyin": "Nǐ zuò shénme gōngzuò?",
+          "translation": "Anh làm công việc gì?",
+          "note": "Vừa là danh từ vừa là động từ. \"Đi công tác\" không dùng từ này mà là 出差 chūchāi."
+        },
+        {
+          "id": "zh-work-02",
+          "term": "上班",
+          "pinyin": "shàng bān",
+          "hanviet": "thượng ban",
+          "meaning": "đi làm, vào làm",
+          "example": "我九点[上班]。",
+          "examplePinyin": "Wǒ jiǔ diǎn shàngbān.",
+          "translation": "Chín giờ tôi vào làm.",
+          "note": "班 là ca làm, lớp học. 上课 là vào học, 上学 là đi học, cùng chữ 上."
+        },
+        {
+          "id": "zh-work-03",
+          "term": "下班",
+          "pinyin": "xià bān",
+          "hanviet": "hạ ban",
+          "meaning": "tan làm",
+          "example": "你几点[下班]？",
+          "examplePinyin": "Nǐ jǐ diǎn xiàbān?",
+          "translation": "Mấy giờ anh tan làm?",
+          "note": "Cặp với 上班: 上 là bắt đầu, 下 là kết thúc. Tan học cũng theo mẫu này: 下课."
+        },
+        {
+          "id": "zh-work-04",
+          "term": "加班",
+          "pinyin": "jiā bān",
+          "hanviet": "gia ban",
+          "meaning": "làm thêm giờ",
+          "example": "我今晚要[加班]。",
+          "examplePinyin": "Wǒ jīnwǎn yào jiābān.",
+          "translation": "Tối nay tôi phải làm thêm giờ.",
+          "note": "加 là thêm, như \"gia tăng\". Chỉ làm quá giờ ở chỗ mình; làm thêm bán thời gian là 兼职."
+        },
+        {
+          "id": "zh-work-05",
+          "term": "忙",
+          "pinyin": "máng",
+          "hanviet": "mang",
+          "meaning": "bận",
+          "example": "最近工作很[忙]。",
+          "examplePinyin": "Zuìjìn gōngzuò hěn máng.",
+          "translation": "Dạo này công việc rất bận.",
+          "note": "忄 (lòng) bên trái, 亡 wáng bên phải gợi âm. Hỏi thăm: 你忙吗？"
+        },
+        {
+          "id": "zh-work-06",
+          "term": "老师",
+          "pinyin": "lǎo shī",
+          "hanviet": "lão sư",
+          "meaning": "giáo viên",
+          "example": "我们[老师]是北京人。",
+          "examplePinyin": "Wǒmen lǎoshī shì Běijīng rén.",
+          "translation": "Cô giáo chúng tôi là người Bắc Kinh.",
+          "note": "老 ở đây không có nghĩa già, thầy cô trẻ cũng gọi vậy. Xưng hô đặt họ ở trước: 王老师."
+        },
+        {
+          "id": "zh-work-07",
+          "term": "同事",
+          "pinyin": "tóng shì",
+          "hanviet": "đồng sự",
+          "meaning": "đồng nghiệp",
+          "example": "我和[同事]一起吃午饭。",
+          "examplePinyin": "Wǒ hé tóngshì yīqǐ chī wǔfàn.",
+          "translation": "Tôi ăn trưa cùng đồng nghiệp.",
+          "note": "同 là cùng, 事 là việc. Cùng mẫu với 同学 (bạn học). 和…一起 là \"cùng với\"."
+        },
+        {
+          "id": "zh-work-08",
+          "term": "老板",
+          "pinyin": "lǎo bǎn",
+          "hanviet": "lão bản",
+          "meaning": "ông chủ, sếp",
+          "example": "[老板]，这个怎么卖？",
+          "examplePinyin": "Lǎobǎn, zhège zěnme mài?",
+          "translation": "Chủ quán ơi, cái này bán thế nào?",
+          "note": "Dùng để gọi cả chủ quán lẫn sếp, nam nữ như nhau. Hai thanh 3 đi liền nên nói thành láo bǎn."
+        },
+        {
+          "id": "zh-work-09",
+          "term": "开会",
+          "pinyin": "kāi huì",
+          "hanviet": "khai hội",
+          "meaning": "họp",
+          "example": "下午三点[开会]。",
+          "examplePinyin": "Xiàwǔ sān diǎn kāihuì.",
+          "translation": "Ba giờ chiều họp.",
+          "note": "Là họp ở cơ quan, không phải \"khai hội\" mùa xuân. Có thể tách ra: 开一个会 là họp một cuộc."
+        },
+        {
+          "id": "zh-work-10",
+          "term": "电脑",
+          "pinyin": "diàn nǎo",
+          "hanviet": "điện não",
+          "meaning": "máy tính",
+          "example": "我的[电脑]坏了。",
+          "examplePinyin": "Wǒ de diànnǎo huài le.",
+          "translation": "Máy tính của tôi hỏng rồi.",
+          "note": "Nghĩa đen là \"bộ não điện\". Lượng từ là 台, dùng cho máy móc."
+        },
+        {
+          "id": "zh-work-11",
+          "term": "请假",
+          "pinyin": "qǐng jià",
+          "hanviet": "thỉnh giá",
+          "meaning": "xin nghỉ phép",
+          "example": "我明天想[请假]。",
+          "examplePinyin": "Wǒ míngtiān xiǎng qǐngjià.",
+          "translation": "Ngày mai tôi muốn xin nghỉ.",
+          "note": "Số ngày chen vào giữa: 请一天假. 假 đọc jià là kỳ nghỉ, đọc jiǎ là giả."
+        },
+        {
+          "id": "zh-work-12",
+          "term": "帮忙",
+          "pinyin": "bāng máng",
+          "hanviet": "bang mang",
+          "meaning": "giúp đỡ",
+          "example": "谢谢你来[帮忙]。",
+          "examplePinyin": "Xièxie nǐ lái bāngmáng.",
+          "translation": "Cảm ơn anh đã đến giúp.",
+          "note": "Không kèm người ở sau: không nói 帮忙我, mà nói 帮我 hoặc 帮我的忙."
+        }
+      ]
+    }
+  ]
+}

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { requireSession } from "@/lib/auth";
 import { formatDate, todayInVietnam } from "@/lib/dates";
 import type { Lang } from "@/lib/vocab/cards";
-import { DECKS, levelOf, planSession, type Progress } from "@/lib/vocab/deck";
+import { DECKS, FRENCH_LEVELS, levelOf, planSession, type Progress } from "@/lib/vocab/deck";
 import { Head } from "../head";
 import { LangSwitch } from "../lang-switch";
 import { Session } from "./session";
@@ -55,14 +55,19 @@ export default async function VocabPage({ searchParams }: {
         </section>
         <aside className="section sheet">
           <h2>Chủ đề</h2>
-          <ul className="rows">
-            {topics.map((t) => (
-              <li key={t.id}>
-                <Link href={href(t.id)} aria-current={t === topic ? "true" : undefined}>{lang === "fr" && `${levelOf(t)}: `}{t.title}</Link>
-                <Learnt done={t.cards.filter((card) => progress.has(card.id)).length} of={t.cards.length} />
-              </li>
-            ))}
-          </ul>
+          {(lang === "fr" ? FRENCH_LEVELS.map(({ title }) => title) : [""]).map((level) => (
+            <div key={level}>
+              {level && <h3>{level}</h3>}
+              <ul className="rows">
+                {topics.filter((t) => !level || levelOf(t) === level).map((t) => (
+                  <li key={t.id}>
+                    <Link href={href(t.id)} aria-current={t === topic ? "true" : undefined}>{t.title}</Link>
+                    <Learnt done={t.cards.filter((card) => progress.has(card.id)).length} of={t.cards.length} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </aside>
       </div>
       {topic && (

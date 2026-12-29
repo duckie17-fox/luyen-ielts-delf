@@ -17,8 +17,8 @@ sys.path.insert(0, str(Path(__file__).parent))
 from voices import RATE, Voices  # noqa: E402
 
 OUT = Path("public/audio/say")
-VOICE = {"en": "bf_emma", "fr": "ff_siwis"}
-SPEED = {"en": 0.95, "fr": 0.85}
+VOICE = {"en": "bf_emma", "fr": "ff_siwis", "zh": "zf_001"}
+SPEED = {"en": 0.95, "fr": 0.85, "zh": 0.8}
 
 
 def tidy(text: str) -> str:
@@ -34,13 +34,13 @@ def name(lang: str, text: str) -> str:
 
 def texts():
     content = Path("content")
-    for file, lang in (("en", "en"), ("fr", "fr"), ("fr-a2", "fr")):
+    for file, lang in (("en", "en"), ("fr", "fr"), ("fr-a2", "fr"), ("fr-daily", "fr"), ("fr-b1", "fr"), ("zh", "zh")):
         for topic in json.loads((content / f"vocab/{file}.json").read_text())["topics"]:
             for card in topic["cards"]:
                 yield lang, card["term"]
                 yield lang, re.sub(r"[\[\]]", "", card["example"])
     for file in sorted((content / "lessons").glob("*.md")):
-        yield from re.findall(r"\{(fr|en):([^}]+)\}", file.read_text())
+        yield from re.findall(r"\{(fr|en|zh):([^}]+)\}", file.read_text())
     for file in sorted((content / "grammar").glob("*.json")):
         for rule in json.loads(file.read_text())["rules"]:
             for example in rule["examples"]:
@@ -69,7 +69,7 @@ def work(models: str, batch: list):
         target = OUT / f"{name(lang, text)}.mp3"
         wav = target.with_suffix(".wav")
         # Từ rời không có dấu câu thì thêm dấu chấm cho giọng xuống tự nhiên.
-        spoken = text if re.search(r"[.!?…]$", text) else f"{text}."
+        spoken = text if re.search(r"[.!?…。！？]$", text) else f"{text}{'。' if lang == 'zh' else '.'}"
         sf.write(wav, reader(models).speak(spoken, VOICE[lang], SPEED[lang]), RATE)
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-ac", "1", "-b:a", "32k", str(target)], check=True)
         wav.unlink()

@@ -2,76 +2,76 @@
   "id": "fr-er-verbs",
   "lang": "fr",
   "level": "A1",
-  "title": "Động từ đuôi -er ở hiện tại",
-  "summary": "Chia được nhóm động từ đông nhất để nói việc hằng ngày.",
+  "title": "-er verbs in the present",
+  "summary": "Conjugate the largest group of French verbs to talk about everyday activities.",
   "rules": [
     {
-      "title": "Bỏ -er, thêm đuôi theo chủ ngữ",
-      "body": "Je -e, tu -es, il/elle/on -e, nous -ons, vous -ez, ils/elles -ent. Ví dụ parler: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. Đuôi -e, -es, -ent đều không đọc, nhưng viết phải đủ. Riêng aller không theo cách này.",
+      "title": "Remove -er and add the ending for the subject",
+      "body": "Je -e, tu -es, il/elle/on -e, nous -ons, vous -ez, ils/elles -ent. For example, parler: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. The endings -e, -es and -ent are silent, but you must write them. Aller does not follow this pattern.",
       "examples": [
         {
           "text": "Tu parles français.",
-          "meaning": "Bạn nói tiếng Pháp."
+          "meaning": "You speak French."
         },
         {
           "text": "Ils travaillent à Lyon.",
-          "meaning": "Họ làm việc ở Lyon."
+          "meaning": "They work in Lyon."
         }
       ]
     },
     {
-      "title": "je thành j' trước nguyên âm",
-      "body": "Động từ bắt đầu bằng nguyên âm hoặc h câm thì je rút thành j'. Hay gặp: j'aime, j'habite, j'écoute, j'achète.",
+      "title": "je becomes j' before a vowel",
+      "body": "When the verb starts with a vowel or a silent h, je becomes j'. Common examples: j'aime, j'habite, j'écoute, j'achète.",
       "examples": [
         {
           "text": "J'habite à Hanoï.",
-          "meaning": "Tôi sống ở Hà Nội."
+          "meaning": "I live in Hanoi."
         },
         {
           "text": "J'écoute la radio.",
-          "meaning": "Tôi nghe đài."
+          "meaning": "I listen to the radio."
         }
       ]
     },
     {
       "title": "nous mangeons, nous commençons",
-      "body": "Động từ đuôi -ger thêm e trước -ons, đuôi -cer đổi c thành ç. Chỉ xảy ra với nous, để giữ nguyên âm đọc.",
+      "body": "Verbs in -ger add an e before -ons, and verbs in -cer change c to ç. This happens only with nous in the present, and it keeps the soft sound.",
       "examples": [
         {
           "text": "Nous mangeons à midi.",
-          "meaning": "Chúng tôi ăn lúc 12 giờ trưa."
+          "meaning": "We eat at noon."
         },
         {
           "text": "Nous commençons demain.",
-          "meaning": "Ngày mai chúng tôi bắt đầu."
+          "meaning": "We start tomorrow."
         }
       ]
     },
     {
-      "title": "s'appeler, acheter: gốc thay đổi",
-      "body": "S'appeler viết hai chữ l, trừ nous và vous: je m'appelle, tu t'appelles, il s'appelle, nous nous appelons, vous vous appelez. Acheter đổi e thành è, cũng trừ nous và vous: j'achète, nous achetons.",
+      "title": "s'appeler, acheter: the stem changes",
+      "body": "S'appeler has a double l, except with nous and vous: je m'appelle, tu t'appelles, il s'appelle, nous nous appelons, vous vous appelez. Acheter changes e to è, again except with nous and vous: j'achète, nous achetons.",
       "examples": [
         {
           "text": "Je m'appelle Nam.",
-          "meaning": "Tôi tên là Nam."
+          "meaning": "My name is Nam."
         },
         {
           "text": "Elle achète du pain.",
-          "meaning": "Cô ấy mua bánh mì."
+          "meaning": "She buys bread."
         }
       ]
     },
     {
-      "title": "Một dạng cho cả hai nghĩa",
-      "body": "Je travaille vừa là tôi làm việc, vừa là tôi đang làm việc. Tiếng Pháp không ghép être kiểu I am working.",
+      "title": "One form for two meanings",
+      "body": "Je travaille means both \"I work\" and \"I am working\". French does not add être to make a form like \"I am working\".",
       "examples": [
         {
           "text": "Je travaille le lundi.",
-          "meaning": "Thứ hai nào tôi cũng đi làm."
+          "meaning": "I work on Mondays."
         },
         {
           "text": "Je travaille maintenant.",
-          "meaning": "Bây giờ tôi đang làm việc."
+          "meaning": "I'm working now."
         }
       ]
     }
@@ -80,32 +80,32 @@
     {
       "wrong": "Je suis travaille.",
       "right": "Je travaille.",
-      "why": "Đừng dịch từng chữ I am working. Một động từ chia là đủ."
+      "why": "Do not translate \"I am working\" word for word. One conjugated verb is enough."
     },
     {
       "wrong": "Ils parle français.",
       "right": "Ils parlent français.",
-      "why": "Đuôi -ent không đọc nhưng bắt buộc viết."
+      "why": "The ending -ent is silent, but you must write it."
     },
     {
       "wrong": "Je habite à Hanoï.",
       "right": "J'habite à Hanoï.",
-      "why": "Trước nguyên âm hoặc h câm, je rút thành j'."
+      "why": "Before a vowel or a silent h, je becomes j'."
     },
     {
       "wrong": "Nous mangons à midi.",
       "right": "Nous mangeons à midi.",
-      "why": "Động từ đuôi -ger thêm e trước -ons."
+      "why": "Verbs in -ger add an e before -ons."
     },
     {
       "wrong": "Je m'appele Nam.",
       "right": "Je m'appelle Nam.",
-      "why": "S'appeler viết hai chữ l, trừ nous và vous."
+      "why": "S'appeler has a double l, except with nous and vous."
     },
     {
       "wrong": "J'écoute à la radio.",
       "right": "J'écoute la radio.",
-      "why": "Écouter đi thẳng với thứ được nghe, không có à như to trong listen to."
+      "why": "Écouter is followed directly by the thing you hear. There is no à, unlike \"to\" in \"listen to\"."
     }
   ],
   "exercises": [
@@ -121,7 +121,7 @@
       "answer": [
         "parlons"
       ],
-      "why": "Với nous, động từ đuôi -er đổi thành -ons."
+      "why": "With nous, -er verbs end in -ons."
     },
     {
       "type": "fill",
@@ -129,7 +129,7 @@
       "answer": [
         "travailles"
       ],
-      "why": "Với tu, đuôi là -es. Chữ s không đọc nhưng phải viết."
+      "why": "With tu, the ending is -es. The s is silent, but you must write it."
     },
     {
       "type": "choice",
@@ -143,7 +143,7 @@
       "answer": [
         "J'habite"
       ],
-      "why": "Habiter bắt đầu bằng h câm nên je thành j'. Đuôi của je là -e."
+      "why": "Habiter starts with a silent h, so je becomes j'. The je ending is -e."
     },
     {
       "type": "fill",
@@ -151,7 +151,7 @@
       "answer": [
         "regardent"
       ],
-      "why": "Mes parents tương đương ils nên đuôi là -ent."
+      "why": "Mes parents is the same as ils, so the ending is -ent."
     },
     {
       "type": "choice",
@@ -165,7 +165,7 @@
       "answer": [
         "écoutez"
       ],
-      "why": "Với vous, đuôi là -ez. Đuôi -er là dạng chưa chia."
+      "why": "With vous, the ending is -ez. The form in -er is the infinitive."
     },
     {
       "type": "choice",
@@ -179,7 +179,7 @@
       "answer": [
         "s'appelle"
       ],
-      "why": "Với elle dùng s', và appelle viết hai chữ l."
+      "why": "With elle, use s', and appelle has a double l."
     },
     {
       "type": "fill",
@@ -187,7 +187,7 @@
       "answer": [
         "mangeons"
       ],
-      "why": "Động từ đuôi -ger giữ chữ e trước -ons: mangeons."
+      "why": "Verbs in -ger keep the e before -ons: mangeons."
     },
     {
       "type": "fill",
@@ -195,11 +195,11 @@
       "answer": [
         "commençons"
       ],
-      "why": "Động từ đuôi -cer đổi c thành ç trước -ons."
+      "why": "Verbs in -cer change c to ç before -ons."
     },
     {
       "type": "choice",
-      "prompt": "Elle ___ en ce moment. (cô ấy đang làm việc)",
+      "prompt": "Elle ___ en ce moment. (she is working)",
       "options": [
         "est travaille",
         "travaille",
@@ -209,7 +209,7 @@
       "answer": [
         "travaille"
       ],
-      "why": "Đang làm cũng dùng thì hiện tại, không ghép với être."
+      "why": "An action happening now also uses the present, without être."
     },
     {
       "type": "fix",
@@ -217,7 +217,7 @@
       "answer": [
         "Paul et Marie jouent dans le jardin."
       ],
-      "why": "Hai người tương đương ils nên động từ có đuôi -ent."
+      "why": "Two people are the same as ils, so the verb ends in -ent."
     },
     {
       "type": "fix",
@@ -225,26 +225,26 @@
       "answer": [
         "Nous écoutons la radio."
       ],
-      "why": "Écouter không cần à, khác với listen to của tiếng Anh."
+      "why": "Écouter does not need à, unlike \"listen to\" in English."
     },
     {
       "type": "rewrite",
       "prompt": "J'achète du pain.",
-      "cue": "Đổi chủ ngữ thành Nous",
+      "cue": "Change the subject to Nous",
       "answer": [
         "Nous achetons du pain."
       ],
-      "why": "Với nous, acheter không có dấu è: nous achetons."
+      "why": "With nous, acheter has no grave accent: nous achetons."
     }
   ],
   "placement": [
     {
       "type": "fill",
-      "prompt": "Ils ___ (habiter, thì hiện tại) à Paris.",
+      "prompt": "Ils ___ (habiter, present) à Paris.",
       "answer": [
         "habitent"
       ],
-      "why": "Với ils, đuôi là -ent, viết đủ dù không đọc."
+      "why": "With ils, the ending is -ent. Write it in full even though it is silent."
     },
     {
       "type": "choice",
@@ -258,7 +258,7 @@
       "answer": [
         "mangeons"
       ],
-      "why": "Động từ đuôi -ger thêm e trước -ons."
+      "why": "Verbs in -ger add an e before -ons."
     }
   ]
 }

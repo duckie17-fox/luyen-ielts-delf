@@ -9,6 +9,7 @@ import { partName, quizUrl, quizzesOf, type Quiz } from "./quiz/tests";
 import type { Attempt } from "./quiz/attempts";
 import { SPEAKING_SETS } from "./speaking";
 import type { Main, TodayInput } from "./today";
+import { HANZI_NOTE } from "./skills";
 import { PROMPTS } from "./writing/prompts";
 
 type Next = TodayInput["next"][Main];
@@ -34,8 +35,8 @@ export async function readToday(supabase: SupabaseClient) {
   const today = todayInVietnam();
   const [progress, log, results, marks] = await Promise.all([
     readProgress(supabase),
-    supabase.from("study_log").select("skill, studied_on").gte("studied_on", addDays(today, -60)).lte("studied_on", today)
-      .order("studied_on", { ascending: false }).overrideTypes<{ skill: string; studied_on: string }[], { merge: false }>(),
+    supabase.from("study_log").select("skill, studied_on, note").gte("studied_on", addDays(today, -60)).lte("studied_on", today)
+      .order("studied_on", { ascending: false }).overrideTypes<{ skill: string; studied_on: string; note: string }[], { merge: false }>(),
     supabase.from("practice_results").select("kind, item_id, correct, total, detail, created_at").order("id", { ascending: false }).limit(1000)
       .overrideTypes<ResultRow[], { merge: false }>(),
     readMarks(supabase),
@@ -68,6 +69,7 @@ export async function readToday(supabase: SupabaseClient) {
       speaking: latest(logged("speaking"), result((row) => row.kind === "speaking")),
       grammar: result((row) => row.kind === "grammar" && row.item_id.startsWith("en")),
       french: logged("french"),
+      chinese: log.data!.find((row) => row.note.startsWith(HANZI_NOTE))?.studied_on,
     } satisfies TodayInput["lastDone"],
     next: {
       listening: nextQuiz("nghe", attempts), reading: nextQuiz("doc", attempts),

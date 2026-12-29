@@ -1,0 +1,1288 @@
+{
+  "topics": [
+    {
+      "id": "daily-kitchen",
+      "title": "In the kitchen",
+      "cards": [
+        {
+          "id": "fr-daily-kitchen-01",
+          "term": "un verre",
+          "meaning": "a glass",
+          "example": "Je bois [un verre] d'eau.",
+          "translation": "I drink a glass of water.",
+          "note": "Masculine, and the final -re is very light. It sounds exactly like vert (green) and vers (towards)."
+        },
+        {
+          "id": "fr-daily-kitchen-02",
+          "term": "une tasse",
+          "meaning": "a cup, a mug",
+          "example": "Je veux [une tasse] de thé, s'il vous plaît.",
+          "translation": "I want a cup of tea, please.",
+          "note": "Feminine. Une tasse de thé is a cup of tea, but une tasse à thé is an empty teacup."
+        },
+        {
+          "id": "fr-daily-kitchen-03",
+          "term": "une assiette",
+          "meaning": "a plate",
+          "example": "Il y a [une assiette] sur la table.",
+          "translation": "There is a plate on the table.",
+          "note": "Feminine. The ending -ette is almost always feminine and the final t sound is pronounced."
+        },
+        {
+          "id": "fr-daily-kitchen-04",
+          "term": "le sucre",
+          "meaning": "sugar",
+          "example": "Tu prends [du sucre] dans ton café ?",
+          "translation": "Do you take sugar in your coffee?",
+          "note": "Masculine. Use du sucre for \"some sugar\"; the u is the tight French u of tu, not the \"oo\" of soup."
+        },
+        {
+          "id": "fr-daily-kitchen-05",
+          "term": "le sel",
+          "meaning": "salt",
+          "example": "Il n'y a pas assez [de sel] dans la soupe.",
+          "translation": "There isn't enough salt in the soup.",
+          "note": "Masculine, and the final l is pronounced. After assez, beaucoup or pas, use de, not du."
+        },
+        {
+          "id": "fr-daily-kitchen-06",
+          "term": "le lait",
+          "meaning": "milk",
+          "example": "Le matin, les enfants boivent [du lait].",
+          "translation": "In the morning, the children drink milk.",
+          "note": "Masculine; the final t is silent, so it sounds like \"leh\". A coffee with milk is un café au lait."
+        },
+        {
+          "id": "fr-daily-kitchen-07",
+          "term": "le beurre",
+          "meaning": "butter",
+          "example": "Je mets [du beurre] sur mon pain.",
+          "translation": "I put butter on my bread.",
+          "note": "Masculine, even though it ends in -e. Do not confuse it with boire (to drink)."
+        },
+        {
+          "id": "fr-daily-kitchen-08",
+          "term": "un œuf",
+          "meaning": "an egg",
+          "example": "Le matin, je mange [un œuf] avec du pain.",
+          "translation": "In the morning, I eat an egg with bread.",
+          "note": "Masculine. The f is pronounced in un œuf but silent in the plural: des œufs ends in the vowel of deux."
+        },
+        {
+          "id": "fr-daily-kitchen-09",
+          "term": "un couteau",
+          "meaning": "a knife",
+          "example": "Je coupe la viande avec [un couteau].",
+          "translation": "I cut the meat with a knife.",
+          "note": "Masculine. Like most nouns in -eau, it takes -x in the plural: des couteaux, pronounced the same."
+        },
+        {
+          "id": "fr-daily-kitchen-10",
+          "term": "une fourchette",
+          "meaning": "a fork",
+          "example": "On mange les pâtes avec [une fourchette].",
+          "translation": "We eat pasta with a fork.",
+          "note": "Feminine. The ch is pronounced \"sh\", as in English \"shop\", and the final t sound is heard."
+        },
+        {
+          "id": "fr-daily-kitchen-11",
+          "term": "une cuillère",
+          "meaning": "a spoon",
+          "example": "Je mange ma soupe avec [une cuillère].",
+          "translation": "I eat my soup with a spoon.",
+          "also": [
+            "une cuiller"
+          ],
+          "note": "Feminine, pronounced roughly \"kwee-yair\": the ll is a y sound. You will also see the spelling cuiller."
+        },
+        {
+          "id": "fr-daily-kitchen-12",
+          "term": "une bouteille",
+          "meaning": "a bottle",
+          "example": "Elle achète [une bouteille] d'eau à la gare.",
+          "translation": "She buys a bottle of water at the station.",
+          "note": "Feminine; the ending -eille sounds like \"ay\". After a container, use de: une bouteille de lait."
+        },
+        {
+          "id": "fr-daily-kitchen-13",
+          "term": "le frigo",
+          "meaning": "the fridge",
+          "example": "Le lait est dans [le frigo].",
+          "translation": "The milk is in the fridge.",
+          "also": [
+            "le frigidaire"
+          ],
+          "note": "Masculine, short for le réfrigérateur. Everyone says frigo in everyday speech."
+        },
+        {
+          "id": "fr-daily-kitchen-14",
+          "term": "le four",
+          "meaning": "the oven",
+          "example": "Le poulet est dans [le four].",
+          "translation": "The chicken is in the oven.",
+          "note": "Masculine. The microwave is le micro-ondes, and au four means \"baked\" or \"roasted\"."
+        },
+        {
+          "id": "fr-daily-kitchen-15",
+          "term": "une poêle",
+          "meaning": "a frying pan",
+          "example": "Je fais cuire les œufs dans [une poêle].",
+          "translation": "I cook the eggs in a frying pan.",
+          "note": "Feminine, pronounced \"pwahl\". Un poêle, masculine, is a heating stove, so the gender matters."
+        }
+      ]
+    },
+    {
+      "id": "daily-fruit-veg",
+      "title": "Fruit and vegetables",
+      "cards": [
+        {
+          "id": "fr-daily-fruit-veg-01",
+          "term": "une pomme",
+          "meaning": "an apple",
+          "example": "Je mange [une pomme] rouge.",
+          "translation": "I am eating a red apple.",
+          "note": "Feminine. Apple juice is du jus de pomme, with no article before pomme."
+        },
+        {
+          "id": "fr-daily-fruit-veg-02",
+          "term": "une banane",
+          "meaning": "a banana",
+          "example": "Le bébé mange [une banane].",
+          "translation": "The baby is eating a banana.",
+          "note": "Feminine. It has one n in the middle, and the final e is silent."
+        },
+        {
+          "id": "fr-daily-fruit-veg-03",
+          "term": "une orange",
+          "meaning": "an orange",
+          "example": "Je voudrais [une orange] pour faire un jus.",
+          "translation": "I would like an orange to make a juice.",
+          "note": "Feminine for the fruit. The n of une links to the next vowel, so it sounds like \"u-norange\"."
+        },
+        {
+          "id": "fr-daily-fruit-veg-04",
+          "term": "une tomate",
+          "meaning": "a tomato",
+          "example": "Je mets [une tomate] dans mon sandwich.",
+          "translation": "I put a tomato in my sandwich.",
+          "note": "Feminine. The plural is simply des tomates; there is no extra -e to add as in English \"tomatoes\"."
+        },
+        {
+          "id": "fr-daily-fruit-veg-05",
+          "term": "une carotte",
+          "meaning": "a carrot",
+          "example": "Le lapin mange [une carotte].",
+          "translation": "The rabbit is eating a carrot.",
+          "note": "Feminine. Watch the spelling: one r and two t's, the reverse of English."
+        },
+        {
+          "id": "fr-daily-fruit-veg-06",
+          "term": "une pomme de terre",
+          "meaning": "a potato",
+          "example": "Il y a [une pomme de terre] dans la soupe.",
+          "translation": "There is a potato in the soup.",
+          "note": "Feminine; literally \"apple of the earth\". Only pomme takes the plural: des pommes de terre."
+        },
+        {
+          "id": "fr-daily-fruit-veg-07",
+          "term": "une salade",
+          "meaning": "a salad, a lettuce",
+          "example": "À midi, je mange [une salade] avec du fromage.",
+          "translation": "At lunchtime, I eat a salad with cheese.",
+          "note": "Feminine. At the market, une salade usually means a whole lettuce, not a prepared dish."
+        },
+        {
+          "id": "fr-daily-fruit-veg-08",
+          "term": "un oignon",
+          "meaning": "an onion",
+          "example": "Je pleure quand je coupe [un oignon].",
+          "translation": "I cry when I cut an onion.",
+          "also": [
+            "un ognon"
+          ],
+          "note": "Masculine. The first i is not pronounced: say \"o-nyon\". The newer spelling ognon also exists."
+        },
+        {
+          "id": "fr-daily-fruit-veg-09",
+          "term": "une fraise",
+          "meaning": "a strawberry",
+          "example": "Il y a [une fraise] sur le gâteau.",
+          "translation": "There is a strawberry on the cake.",
+          "note": "Feminine. The s between vowels sounds like z: \"frez\"."
+        },
+        {
+          "id": "fr-daily-fruit-veg-10",
+          "term": "un citron",
+          "meaning": "a lemon",
+          "example": "Je mets du jus de [citron] dans mon thé.",
+          "translation": "I put lemon juice in my tea.",
+          "note": "Masculine. False friend: it is a lemon, not a citron. A lime is un citron vert."
+        },
+        {
+          "id": "fr-daily-fruit-veg-11",
+          "term": "une poire",
+          "meaning": "a pear",
+          "example": "Je préfère [une poire] à une pomme.",
+          "translation": "I prefer a pear to an apple.",
+          "note": "Feminine; oi is almost always pronounced \"wa\" (oignon is an exception), so it is \"pwar\". It rhymes with boire."
+        },
+        {
+          "id": "fr-daily-fruit-veg-12",
+          "term": "le raisin",
+          "meaning": "grapes",
+          "example": "On fait le vin avec [du raisin].",
+          "translation": "Wine is made with grapes.",
+          "note": "False friend: raisin means grapes, and dried raisins are des raisins secs. It is masculine and usually singular for the fruit in general."
+        },
+        {
+          "id": "fr-daily-fruit-veg-13",
+          "term": "un champignon",
+          "meaning": "a mushroom",
+          "example": "Je trouve [un champignon] dans la forêt.",
+          "translation": "I find a mushroom in the forest.",
+          "note": "Masculine, for any mushroom. The gn sounds like the ny in \"canyon\"."
+        },
+        {
+          "id": "fr-daily-fruit-veg-14",
+          "term": "des haricots verts",
+          "meaning": "green beans",
+          "example": "Je mange du poisson avec [des haricots verts].",
+          "translation": "I am eating fish with green beans.",
+          "note": "Masculine plural. The h blocks the liaison, so do not pronounce the s of des before haricots."
+        },
+        {
+          "id": "fr-daily-fruit-veg-15",
+          "term": "l'ail",
+          "meaning": "garlic",
+          "example": "Il y a trop [d'ail] dans cette sauce.",
+          "translation": "There is too much garlic in this sauce.",
+          "note": "Masculine (m), pronounced like English \"eye\". Some garlic is de l'ail; one clove is une gousse d'ail."
+        }
+      ]
+    },
+    {
+      "id": "daily-clothes",
+      "title": "Clothes",
+      "cards": [
+        {
+          "id": "fr-daily-clothes-01",
+          "term": "une robe",
+          "meaning": "a dress",
+          "example": "Elle porte [une robe] rouge.",
+          "translation": "She is wearing a red dress.",
+          "note": "Feminine. False friend: it is a dress; a bathrobe is un peignoir or une robe de chambre."
+        },
+        {
+          "id": "fr-daily-clothes-02",
+          "term": "un pull",
+          "meaning": "a sweater, a jumper",
+          "example": "J'ai froid, je mets [un pull].",
+          "translation": "I'm cold, I'm putting on a sweater.",
+          "also": [
+            "un pull-over"
+          ],
+          "note": "Masculine, short for pull-over. It is pronounced with the French u, not like the English verb \"pull\"."
+        },
+        {
+          "id": "fr-daily-clothes-03",
+          "term": "un manteau",
+          "meaning": "a coat",
+          "example": "Il fait froid, prends [ton manteau].",
+          "translation": "It's cold, take your coat.",
+          "note": "Masculine, plural des manteaux with -x. It is a warm outdoor coat; a lighter jacket is une veste."
+        },
+        {
+          "id": "fr-daily-clothes-04",
+          "term": "un tee-shirt",
+          "meaning": "a T-shirt",
+          "example": "En été, je porte [un tee-shirt] blanc.",
+          "translation": "In summer, I wear a white T-shirt.",
+          "also": [
+            "un T-shirt"
+          ],
+          "note": "Masculine. The spelling T-shirt is also correct in French."
+        },
+        {
+          "id": "fr-daily-clothes-05",
+          "term": "un jean",
+          "meaning": "jeans",
+          "example": "J'ai acheté [un jean] bleu.",
+          "translation": "I bought a pair of blue jeans.",
+          "note": "Masculine and singular for one pair, like un pantalon. It is pronounced as in English, \"djeen\"."
+        },
+        {
+          "id": "fr-daily-clothes-06",
+          "term": "une jupe",
+          "meaning": "a skirt",
+          "example": "Elle met [une jupe] pour aller au travail.",
+          "translation": "She puts on a skirt to go to work.",
+          "note": "Feminine. The j is soft, like the s in \"measure\"."
+        },
+        {
+          "id": "fr-daily-clothes-07",
+          "term": "une veste",
+          "meaning": "a jacket",
+          "example": "Il porte [une veste] noire au bureau.",
+          "translation": "He wears a black jacket at the office.",
+          "note": "False friend: it is a jacket, not a vest. An undershirt is un maillot de corps and a waistcoat is un gilet."
+        },
+        {
+          "id": "fr-daily-clothes-08",
+          "term": "des chaussettes",
+          "meaning": "socks",
+          "example": "J'ai froid aux pieds, je mets [des chaussettes].",
+          "translation": "My feet are cold, I'm putting on socks.",
+          "note": "Feminine: une chaussette is one sock. Do not mix it up with des chaussures (shoes)."
+        },
+        {
+          "id": "fr-daily-clothes-09",
+          "term": "un chapeau",
+          "meaning": "a hat",
+          "example": "Il porte [un chapeau] sur la tête.",
+          "translation": "He is wearing a hat on his head.",
+          "note": "Masculine, plural des chapeaux. A woolly hat is un bonnet, and a cap is une casquette."
+        },
+        {
+          "id": "fr-daily-clothes-10",
+          "term": "une écharpe",
+          "meaning": "a scarf",
+          "example": "En hiver, je mets [une écharpe] autour du cou.",
+          "translation": "In winter, I put a scarf around my neck.",
+          "note": "Feminine; this is a long, warm scarf. A light or square one is un foulard."
+        },
+        {
+          "id": "fr-daily-clothes-11",
+          "term": "des gants",
+          "meaning": "gloves",
+          "example": "J'ai froid aux mains, je mets [des gants].",
+          "translation": "My hands are cold, I'm putting on gloves.",
+          "note": "Masculine: un gant is one glove. Both the t and the s are silent."
+        },
+        {
+          "id": "fr-daily-clothes-12",
+          "term": "des baskets",
+          "meaning": "trainers, sneakers",
+          "example": "Pour courir, je mets [des baskets].",
+          "translation": "To go running, I put on trainers.",
+          "note": "False friend: these are shoes, not baskets. It is normally feminine (une basket); le basket is the sport basketball."
+        },
+        {
+          "id": "fr-daily-clothes-13",
+          "term": "une ceinture",
+          "meaning": "a belt",
+          "example": "Mon jean est trop grand, je mets [une ceinture].",
+          "translation": "My jeans are too big, I'm putting on a belt.",
+          "note": "Feminine. The same word is used in a car: la ceinture de sécurité is the seat belt."
+        },
+        {
+          "id": "fr-daily-clothes-14",
+          "term": "un maillot de bain",
+          "meaning": "a swimsuit",
+          "example": "Prends [ton maillot de bain] pour la piscine.",
+          "translation": "Take your swimsuit for the pool.",
+          "note": "Masculine, for both men's and women's swimwear. Maillot alone is often a sports shirt."
+        },
+        {
+          "id": "fr-daily-clothes-15",
+          "term": "s'habiller",
+          "meaning": "to get dressed",
+          "example": "Le matin, je [m'habille] après la douche.",
+          "translation": "In the morning, I get dressed after my shower.",
+          "note": "Reflexive, so the pronoun changes: tu t'habilles, il s'habille. The h is silent; to get undressed is se déshabiller."
+        }
+      ]
+    },
+    {
+      "id": "daily-body",
+      "title": "The body",
+      "cards": [
+        {
+          "id": "fr-daily-body-01",
+          "term": "la tête",
+          "meaning": "the head",
+          "example": "J'ai mal à [la tête].",
+          "translation": "I have a headache.",
+          "note": "Feminine. For pain, French says avoir mal à plus the body part, with la or le rather than \"my\"."
+        },
+        {
+          "id": "fr-daily-body-02",
+          "term": "la main",
+          "meaning": "the hand",
+          "example": "Il écrit avec [la main] gauche.",
+          "translation": "He writes with his left hand.",
+          "note": "Feminine, although it does not end in -e. The ain is a nasal vowel, so do not pronounce the n."
+        },
+        {
+          "id": "fr-daily-body-03",
+          "term": "le pied",
+          "meaning": "the foot",
+          "example": "J'ai mal [au pied], je ne peux pas marcher.",
+          "translation": "My foot hurts, I can't walk.",
+          "note": "Masculine, and the d is silent. The preposition à and le combine to make au."
+        },
+        {
+          "id": "fr-daily-body-04",
+          "term": "la bouche",
+          "meaning": "the mouth",
+          "example": "Le dentiste dit : « Ouvrez [la bouche] ! »",
+          "translation": "The dentist says: \"Open your mouth!\"",
+          "note": "Feminine. It is used for people; for a dog or a cat, French says la gueule, which is rude for a person."
+        },
+        {
+          "id": "fr-daily-body-05",
+          "term": "le nez",
+          "meaning": "the nose",
+          "example": "J'ai un rhume et [le nez] rouge.",
+          "translation": "I have a cold and a red nose.",
+          "note": "Masculine. The z is silent: it sounds like né (born)."
+        },
+        {
+          "id": "fr-daily-body-06",
+          "term": "l'oreille",
+          "meaning": "the ear",
+          "example": "Le téléphone est contre [mon oreille].",
+          "translation": "The phone is against my ear.",
+          "note": "Feminine (f), but it is mon oreille, because mon replaces ma before a vowel. The ending sounds like \"ay\"."
+        },
+        {
+          "id": "fr-daily-body-07",
+          "term": "le bras",
+          "meaning": "the arm",
+          "example": "Elle porte son bébé dans [les bras].",
+          "translation": "She is carrying her baby in her arms.",
+          "note": "Masculine. The s is silent and already there in the singular, so the plural is identical: les bras."
+        },
+        {
+          "id": "fr-daily-body-08",
+          "term": "la jambe",
+          "meaning": "the leg",
+          "example": "Il s'est cassé [la jambe] au ski.",
+          "translation": "He broke his leg skiing.",
+          "note": "Feminine. The b is pronounced, but the am is one nasal vowel, as in chambre."
+        },
+        {
+          "id": "fr-daily-body-09",
+          "term": "le ventre",
+          "meaning": "the belly, the stomach",
+          "example": "J'ai trop mangé, j'ai mal [au ventre].",
+          "translation": "I ate too much, my stomach hurts.",
+          "note": "Masculine. This is the everyday word for the tummy; l'estomac is the organ itself."
+        },
+        {
+          "id": "fr-daily-body-10",
+          "term": "une dent",
+          "meaning": "a tooth",
+          "example": "Le dentiste regarde [ma dent].",
+          "translation": "The dentist is looking at my tooth.",
+          "note": "Feminine, and the t is silent. It sounds exactly like dans (in)."
+        },
+        {
+          "id": "fr-daily-body-11",
+          "term": "le doigt",
+          "meaning": "the finger",
+          "example": "Elle a une bague [au doigt].",
+          "translation": "She has a ring on her finger.",
+          "note": "Masculine, pronounced \"dwa\": the g and the t are both silent. A toe is un doigt de pied or un orteil."
+        },
+        {
+          "id": "fr-daily-body-12",
+          "term": "le visage",
+          "meaning": "the face",
+          "example": "Je me lave [le visage] avec de l'eau froide.",
+          "translation": "I wash my face with cold water.",
+          "note": "Masculine, like most nouns in -age. La figure also means the face, not a person's body shape."
+        },
+        {
+          "id": "fr-daily-body-13",
+          "term": "le cou",
+          "meaning": "the neck",
+          "example": "La girafe a [un cou] très long.",
+          "translation": "The giraffe has a very long neck.",
+          "note": "Masculine. It sounds the same as le coup (a blow, a hit), so rely on the context."
+        },
+        {
+          "id": "fr-daily-body-14",
+          "term": "l'épaule",
+          "meaning": "the shoulder",
+          "example": "Elle porte son sac sur [l'épaule].",
+          "translation": "She carries her bag on her shoulder.",
+          "note": "Feminine (f). The au is pronounced \"o\", so say \"ay-pohl\"."
+        },
+        {
+          "id": "fr-daily-body-15",
+          "term": "le cœur",
+          "meaning": "the heart",
+          "example": "Après le sport, [mon cœur] bat vite.",
+          "translation": "After sport, my heart beats fast.",
+          "note": "Masculine, pronounced \"kur\". Careful: avoir mal au cœur means to feel sick, not to have heart pain."
+        }
+      ]
+    },
+    {
+      "id": "daily-colours",
+      "title": "Colours",
+      "cards": [
+        {
+          "id": "fr-daily-colours-01",
+          "term": "une couleur",
+          "meaning": "a colour",
+          "example": "Le bleu est [une couleur] froide.",
+          "translation": "Blue is a cold colour.",
+          "note": "Feminine, but the names of colours are masculine: le bleu, le rouge."
+        },
+        {
+          "id": "fr-daily-colours-02",
+          "term": "rouge",
+          "meaning": "red",
+          "example": "La tomate est [rouge].",
+          "translation": "The tomato is red.",
+          "note": "The form is the same for masculine and feminine. Colours come after the noun: une voiture rouge."
+        },
+        {
+          "id": "fr-daily-colours-03",
+          "term": "bleu",
+          "meaning": "blue",
+          "example": "Aujourd'hui, le ciel est [bleu].",
+          "translation": "Today, the sky is blue.",
+          "note": "Feminine bleue, with no change in sound. The masculine plural takes -s, not -x: bleus."
+        },
+        {
+          "id": "fr-daily-colours-04",
+          "term": "vert",
+          "meaning": "green",
+          "example": "En été, l'arbre est [vert].",
+          "translation": "In summer, the tree is green.",
+          "note": "The t is silent in vert but pronounced in the feminine verte."
+        },
+        {
+          "id": "fr-daily-colours-05",
+          "term": "jaune",
+          "meaning": "yellow",
+          "example": "La banane est [jaune].",
+          "translation": "The banana is yellow.",
+          "note": "Same form for masculine and feminine. The au has a long \"oh\" sound: \"zhohn\"."
+        },
+        {
+          "id": "fr-daily-colours-06",
+          "term": "noir",
+          "meaning": "black",
+          "example": "Je bois mon café [noir], sans lait.",
+          "translation": "I drink my coffee black, without milk.",
+          "note": "Feminine noire, pronounced the same. A black and white film is un film en noir et blanc."
+        },
+        {
+          "id": "fr-daily-colours-07",
+          "term": "blanc",
+          "meaning": "white",
+          "example": "Le lait est [blanc].",
+          "translation": "Milk is white.",
+          "note": "The c is silent. The feminine is irregular: blanche, pronounced \"blahnsh\"."
+        },
+        {
+          "id": "fr-daily-colours-08",
+          "term": "gris",
+          "meaning": "grey",
+          "example": "Il va pleuvoir, le ciel est [gris].",
+          "translation": "It's going to rain, the sky is grey.",
+          "note": "The s is silent in gris but sounds like z in the feminine grise."
+        },
+        {
+          "id": "fr-daily-colours-09",
+          "term": "rose",
+          "meaning": "pink",
+          "example": "Le petit cochon est [rose].",
+          "translation": "The little pig is pink.",
+          "note": "False friend: as a colour, rose means pink. Une rose is the flower, as in English."
+        },
+        {
+          "id": "fr-daily-colours-10",
+          "term": "orange",
+          "meaning": "orange",
+          "example": "Une carotte est [orange].",
+          "translation": "A carrot is orange.",
+          "note": "As a colour it never changes, because it comes from the fruit: des chaussures orange, with no -s."
+        },
+        {
+          "id": "fr-daily-colours-11",
+          "term": "marron",
+          "meaning": "brown",
+          "example": "Le chocolat est [marron].",
+          "translation": "Chocolate is brown.",
+          "note": "It never changes: des yeux marron. False friend: it is plain brown, not the dark red \"maroon\". Hair is brun or châtain, not marron."
+        },
+        {
+          "id": "fr-daily-colours-12",
+          "term": "violet",
+          "meaning": "purple",
+          "example": "Le rouge et le bleu font du [violet].",
+          "translation": "Red and blue make purple.",
+          "note": "The t is silent in violet but heard in the feminine violette. It covers most shades of purple."
+        },
+        {
+          "id": "fr-daily-colours-13",
+          "term": "beige",
+          "meaning": "beige",
+          "example": "Son manteau [beige] est presque blanc.",
+          "translation": "His beige coat is almost white.",
+          "note": "Same form for masculine and feminine. The ei is an open \"e\" sound and the g is soft: \"bezh\"."
+        },
+        {
+          "id": "fr-daily-colours-14",
+          "term": "clair",
+          "meaning": "light, pale",
+          "example": "Elle a les yeux bleu [clair].",
+          "translation": "She has light blue eyes.",
+          "note": "The opposite is foncé (dark). After another colour neither word agrees: une robe vert clair."
+        },
+        {
+          "id": "fr-daily-colours-15",
+          "term": "de quelle couleur",
+          "meaning": "what colour",
+          "example": "[De quelle couleur] est ta voiture ?",
+          "translation": "What colour is your car?",
+          "note": "Do not forget the de at the start. Quelle has -lle because couleur is feminine."
+        }
+      ]
+    },
+    {
+      "id": "daily-animals",
+      "title": "Animals",
+      "cards": [
+        {
+          "id": "fr-daily-animals-01",
+          "term": "un chat",
+          "meaning": "a cat",
+          "example": "Mon ami a [un chat] noir.",
+          "translation": "My friend has a black cat.",
+          "note": "Masculine, and the t is silent. A female cat is une chatte, but that word is also vulgar slang, so un chat is safer in general."
+        },
+        {
+          "id": "fr-daily-animals-02",
+          "term": "un chien",
+          "meaning": "a dog",
+          "example": "Je promène [mon chien] dans le parc.",
+          "translation": "I walk my dog in the park.",
+          "note": "Masculine; a female dog is une chienne. The ien is nasal, as in bien."
+        },
+        {
+          "id": "fr-daily-animals-03",
+          "term": "un animal",
+          "meaning": "an animal",
+          "example": "Le chat est [un animal] calme.",
+          "translation": "The cat is a calm animal.",
+          "note": "Masculine. Nouns in -al change to -aux in the plural: des animaux."
+        },
+        {
+          "id": "fr-daily-animals-04",
+          "term": "un cheval",
+          "meaning": "a horse",
+          "example": "Elle monte sur [un cheval] blanc.",
+          "translation": "She gets on a white horse.",
+          "note": "Masculine, plural des chevaux. To ride a horse is faire du cheval."
+        },
+        {
+          "id": "fr-daily-animals-05",
+          "term": "une vache",
+          "meaning": "a cow",
+          "example": "Le lait vient de [la vache].",
+          "translation": "Milk comes from the cow.",
+          "note": "Feminine. Oh la vache ! is an informal way to say \"wow!\" or \"oh my!\"."
+        },
+        {
+          "id": "fr-daily-animals-06",
+          "term": "une poule",
+          "meaning": "a hen",
+          "example": "À la ferme, [la poule] fait un œuf.",
+          "translation": "On the farm, the hen lays an egg.",
+          "note": "Feminine, for the live bird. The meat you eat is du poulet."
+        },
+        {
+          "id": "fr-daily-animals-07",
+          "term": "un cochon",
+          "meaning": "a pig",
+          "example": "À la ferme, [le cochon] est gros et rose.",
+          "translation": "On the farm, the pig is fat and pink.",
+          "note": "Masculine. The animal is cochon, but the meat is du porc, with a silent c."
+        },
+        {
+          "id": "fr-daily-animals-08",
+          "term": "un mouton",
+          "meaning": "a sheep",
+          "example": "La laine vient [du mouton].",
+          "translation": "Wool comes from sheep.",
+          "also": [
+            "des moutons"
+          ],
+          "note": "Masculine. French uses the same word for the meat (mutton), but lamb is de l'agneau."
+        },
+        {
+          "id": "fr-daily-animals-09",
+          "term": "un lapin",
+          "meaning": "a rabbit",
+          "example": "[Le lapin] a de grandes oreilles.",
+          "translation": "The rabbit has big ears.",
+          "note": "Masculine; the in is nasal, so the n is not pronounced. Mon lapin is also a sweet name for a child."
+        },
+        {
+          "id": "fr-daily-animals-10",
+          "term": "une souris",
+          "meaning": "a mouse",
+          "example": "Le chat court après [une souris].",
+          "translation": "The cat runs after a mouse.",
+          "note": "Feminine, and the final s is silent even in the singular. It is also the word for a computer mouse."
+        },
+        {
+          "id": "fr-daily-animals-11",
+          "term": "un canard",
+          "meaning": "a duck",
+          "example": "Il y a [un canard] sur le lac.",
+          "translation": "There is a duck on the lake.",
+          "note": "Masculine, and the d is silent. Informally, un canard can also mean a newspaper."
+        },
+        {
+          "id": "fr-daily-animals-12",
+          "term": "un poisson rouge",
+          "meaning": "a goldfish",
+          "example": "Le petit garçon a [un poisson rouge] dans sa chambre.",
+          "translation": "The little boy has a goldfish in his bedroom.",
+          "note": "Masculine; literally \"red fish\". Say poisson with an s sound: with a z sound it becomes poison."
+        },
+        {
+          "id": "fr-daily-animals-13",
+          "term": "une abeille",
+          "meaning": "a bee",
+          "example": "[L'abeille] fait du miel.",
+          "translation": "The bee makes honey.",
+          "note": "Feminine. The ending -eille sounds like \"ay\", as in bouteille. A wasp is une guêpe."
+        },
+        {
+          "id": "fr-daily-animals-14",
+          "term": "une araignée",
+          "meaning": "a spider",
+          "example": "J'ai peur, il y a [une araignée] dans mon lit !",
+          "translation": "I'm scared, there's a spider in my bed!",
+          "note": "Feminine, although it ends in the sound é. The gn is the ny of \"canyon\": \"a-reh-nyay\"."
+        },
+        {
+          "id": "fr-daily-animals-15",
+          "term": "un moustique",
+          "meaning": "a mosquito",
+          "example": "[Un moustique] m'a piqué au bras.",
+          "translation": "A mosquito bit me on the arm.",
+          "note": "Masculine. French uses piquer (to sting) for mosquitoes, not mordre (to bite), which needs teeth."
+        }
+      ]
+    },
+    {
+      "id": "daily-bathroom",
+      "title": "In the bathroom",
+      "cards": [
+        {
+          "id": "fr-daily-bathroom-01",
+          "term": "une douche",
+          "meaning": "a shower",
+          "example": "Je prends [une douche] tous les matins.",
+          "translation": "I take a shower every morning.",
+          "note": "Feminine, used with prendre. The sound is \"doosh\", and it is a perfectly polite word in French."
+        },
+        {
+          "id": "fr-daily-bathroom-02",
+          "term": "le savon",
+          "meaning": "soap",
+          "example": "Je me lave les mains avec [du savon].",
+          "translation": "I wash my hands with soap.",
+          "note": "Masculine; use du savon for \"some soap\". The final on is nasal."
+        },
+        {
+          "id": "fr-daily-bathroom-03",
+          "term": "une serviette",
+          "meaning": "a towel",
+          "example": "Après la douche, je prends [une serviette].",
+          "translation": "After the shower, I take a towel.",
+          "note": "Feminine. At the table, une serviette is a napkin; for a bath towel you can say une serviette de bain."
+        },
+        {
+          "id": "fr-daily-bathroom-04",
+          "term": "un miroir",
+          "meaning": "a mirror",
+          "example": "Elle se regarde dans [le miroir].",
+          "translation": "She looks at herself in the mirror.",
+          "note": "Masculine. Note the spelling with -oir, pronounced \"war\"; une glace also means a mirror."
+        },
+        {
+          "id": "fr-daily-bathroom-05",
+          "term": "une brosse à dents",
+          "meaning": "a toothbrush",
+          "example": "J'ai oublié [ma brosse à dents] à l'hôtel.",
+          "translation": "I left my toothbrush at the hotel.",
+          "note": "Feminine. The à shows purpose: a brush for teeth. In the plural only brosse changes: des brosses à dents."
+        },
+        {
+          "id": "fr-daily-bathroom-06",
+          "term": "le dentifrice",
+          "meaning": "toothpaste",
+          "example": "Il n'y a plus [de dentifrice] pour mes dents.",
+          "translation": "There is no more toothpaste for my teeth.",
+          "note": "Masculine. After ne... plus (no more), use de instead of du."
+        },
+        {
+          "id": "fr-daily-bathroom-07",
+          "term": "le shampoing",
+          "meaning": "shampoo",
+          "example": "Je me lave les cheveux avec [du shampoing].",
+          "translation": "I wash my hair with shampoo.",
+          "also": [
+            "du shampooing"
+          ],
+          "note": "Masculine, pronounced \"shahm-pwan\" with a nasal ending. The spelling shampooing is also correct."
+        },
+        {
+          "id": "fr-daily-bathroom-08",
+          "term": "se brosser les dents",
+          "meaning": "to brush your teeth",
+          "example": "Le soir, je [me brosse les dents] avant de dormir.",
+          "translation": "In the evening, I brush my teeth before going to sleep.",
+          "note": "Reflexive, and the teeth take les, not \"my\": do not say je brosse mes dents."
+        },
+        {
+          "id": "fr-daily-bathroom-09",
+          "term": "le papier toilette",
+          "meaning": "toilet paper",
+          "example": "Il n'y a plus de [papier toilette] aux toilettes.",
+          "translation": "There is no more toilet paper in the toilet.",
+          "note": "Masculine. In this phrase toilette is singular, while in France the room is normally plural: les toilettes."
+        },
+        {
+          "id": "fr-daily-bathroom-10",
+          "term": "le lavabo",
+          "meaning": "the bathroom sink",
+          "example": "Je me lave les mains dans [le lavabo].",
+          "translation": "I wash my hands in the sink.",
+          "note": "Masculine, only for the bathroom. The kitchen sink is l'évier (m)."
+        },
+        {
+          "id": "fr-daily-bathroom-11",
+          "term": "une baignoire",
+          "meaning": "a bathtub",
+          "example": "Il prend un bain dans [la baignoire].",
+          "translation": "He is taking a bath in the bathtub.",
+          "note": "Feminine. The tub is la baignoire, but the bath you take is un bain."
+        },
+        {
+          "id": "fr-daily-bathroom-12",
+          "term": "un peigne",
+          "meaning": "a comb",
+          "example": "Il se coiffe avec [un peigne].",
+          "translation": "He does his hair with a comb.",
+          "note": "Masculine, even though it ends in -e. The gn is the ny sound of \"canyon\"."
+        },
+        {
+          "id": "fr-daily-bathroom-13",
+          "term": "une brosse",
+          "meaning": "a brush",
+          "example": "J'ai les cheveux longs, je cherche [une brosse].",
+          "translation": "I have long hair, I'm looking for a brush.",
+          "note": "Feminine. For hair, the full name is une brosse à cheveux; a paintbrush is un pinceau."
+        },
+        {
+          "id": "fr-daily-bathroom-14",
+          "term": "un rasoir",
+          "meaning": "a razor",
+          "example": "Mon père se rase avec [un rasoir].",
+          "translation": "My father shaves with a razor.",
+          "note": "Masculine. The s between vowels sounds like z, and the verb to shave is se raser."
+        },
+        {
+          "id": "fr-daily-bathroom-15",
+          "term": "le robinet",
+          "meaning": "the tap, the faucet",
+          "example": "Ferme [le robinet], l'eau coule !",
+          "translation": "Turn off the tap, the water is running!",
+          "note": "Masculine, and the t is silent. French \"opens\" and \"closes\" a tap: ouvrir and fermer."
+        }
+      ]
+    },
+    {
+      "id": "daily-objects",
+      "title": "In your bag and on your desk",
+      "cards": [
+        {
+          "id": "fr-daily-objects-01",
+          "term": "un sac",
+          "meaning": "a bag",
+          "example": "Mes clés sont dans [mon sac].",
+          "translation": "My keys are in my bag.",
+          "note": "Masculine, and the c is pronounced. A handbag is un sac à main and a backpack is un sac à dos."
+        },
+        {
+          "id": "fr-daily-objects-02",
+          "term": "un téléphone",
+          "meaning": "a phone",
+          "example": "[Mon téléphone] sonne, c'est ma mère.",
+          "translation": "My phone is ringing, it's my mother.",
+          "note": "Masculine. A mobile is un téléphone portable, usually shortened to un portable."
+        },
+        {
+          "id": "fr-daily-objects-03",
+          "term": "un stylo",
+          "meaning": "a pen",
+          "example": "J'écris mon nom avec [un stylo] bleu.",
+          "translation": "I write my name with a blue pen.",
+          "note": "Masculine. A ballpoint is un stylo à bille; in speech people often call it un bic, after the brand."
+        },
+        {
+          "id": "fr-daily-objects-04",
+          "term": "un crayon",
+          "meaning": "a pencil",
+          "example": "Je dessine un chat avec [un crayon].",
+          "translation": "I draw a cat with a pencil.",
+          "note": "False friend: it is a pencil, not a wax crayon. Coloured pencils are des crayons de couleur."
+        },
+        {
+          "id": "fr-daily-objects-05",
+          "term": "une feuille",
+          "meaning": "a sheet of paper",
+          "example": "Prenez [une feuille] et écrivez votre nom.",
+          "translation": "Take a sheet of paper and write your name.",
+          "note": "Feminine. It also means a leaf on a tree; say une feuille de papier if it is not clear."
+        },
+        {
+          "id": "fr-daily-objects-06",
+          "term": "une montre",
+          "meaning": "a watch",
+          "example": "Je regarde l'heure sur [ma montre].",
+          "translation": "I look at the time on my watch.",
+          "note": "Feminine. It looks like je montre (I show), from the verb montrer. A wall clock is une horloge."
+        },
+        {
+          "id": "fr-daily-objects-07",
+          "term": "un portefeuille",
+          "meaning": "a wallet",
+          "example": "Mon argent est dans [mon portefeuille].",
+          "translation": "My money is in my wallet.",
+          "note": "Masculine, although feuille is feminine. A small purse for coins is un porte-monnaie."
+        },
+        {
+          "id": "fr-daily-objects-08",
+          "term": "un parapluie",
+          "meaning": "an umbrella",
+          "example": "Il pleut, prends [un parapluie] !",
+          "translation": "It's raining, take an umbrella!",
+          "note": "Masculine, although la pluie (rain) is feminine. A beach umbrella against the sun is un parasol."
+        },
+        {
+          "id": "fr-daily-objects-09",
+          "term": "une lampe",
+          "meaning": "a lamp",
+          "example": "Il fait noir, allume [la lampe].",
+          "translation": "It's dark, turn on the lamp.",
+          "note": "Feminine. The am is a nasal vowel, so the m is not heard. A flashlight is une lampe de poche."
+        },
+        {
+          "id": "fr-daily-objects-10",
+          "term": "un chargeur",
+          "meaning": "a charger",
+          "example": "Mon téléphone n'a plus de batterie, je cherche [mon chargeur].",
+          "translation": "My phone has no battery left, I'm looking for my charger.",
+          "note": "Masculine, like most tools and machines ending in -eur. The verb is charger or recharger son téléphone."
+        },
+        {
+          "id": "fr-daily-objects-11",
+          "term": "des écouteurs",
+          "meaning": "earphones",
+          "example": "J'écoute de la musique avec [mes écouteurs].",
+          "translation": "I listen to music with my earphones.",
+          "note": "Masculine plural, from écouter (to listen). Big headphones that cover the ears are un casque."
+        },
+        {
+          "id": "fr-daily-objects-12",
+          "term": "un mouchoir",
+          "meaning": "a tissue, a handkerchief",
+          "example": "J'ai un rhume, tu as [un mouchoir] ?",
+          "translation": "I have a cold, do you have a tissue?",
+          "note": "Masculine. It covers both paper tissues and cloth handkerchiefs; the verb is se moucher (to blow your nose)."
+        },
+        {
+          "id": "fr-daily-objects-13",
+          "term": "une gomme",
+          "meaning": "an eraser, a rubber",
+          "example": "J'ai fait une erreur, donne-moi [une gomme].",
+          "translation": "I made a mistake, give me an eraser.",
+          "note": "False friend: it is an eraser, not chewing gum, which is un chewing-gum. It is feminine."
+        },
+        {
+          "id": "fr-daily-objects-14",
+          "term": "des ciseaux",
+          "meaning": "scissors",
+          "example": "Je coupe le papier avec [des ciseaux].",
+          "translation": "I cut the paper with scissors.",
+          "note": "Masculine plural. As in English you use the plural for one pair, or say une paire de ciseaux."
+        },
+        {
+          "id": "fr-daily-objects-15",
+          "term": "une règle",
+          "meaning": "a ruler, a rule",
+          "example": "Je fais une ligne avec [une règle].",
+          "translation": "I draw a line with a ruler.",
+          "note": "Feminine. The same word means both the measuring tool and a rule you must follow."
+        }
+      ]
+    },
+    {
+      "id": "daily-verbs",
+      "title": "Everyday verbs",
+      "cards": [
+        {
+          "id": "fr-daily-verbs-01",
+          "term": "vouloir",
+          "meaning": "to want",
+          "example": "Tu [veux] un café ou un thé ?",
+          "translation": "Do you want a coffee or a tea?",
+          "note": "Irregular: je veux, il veut, nous voulons. To ask politely, use je voudrais instead of je veux."
+        },
+        {
+          "id": "fr-daily-verbs-02",
+          "term": "donner",
+          "meaning": "to give",
+          "example": "Elle [donne] un livre à son ami.",
+          "translation": "She gives a book to her friend.",
+          "note": "Regular -er verb. You give something à someone: donne-moi means \"give me\"."
+        },
+        {
+          "id": "fr-daily-verbs-03",
+          "term": "arriver",
+          "meaning": "to arrive",
+          "example": "Le train [arrive] à dix heures.",
+          "translation": "The train arrives at ten o'clock.",
+          "note": "It uses être in the past: je suis arrivé. J'arrive ! means \"I'm coming!\"."
+        },
+        {
+          "id": "fr-daily-verbs-04",
+          "term": "partir",
+          "meaning": "to leave, to go away",
+          "example": "Je [pars] au travail à huit heures.",
+          "translation": "I leave for work at eight o'clock.",
+          "note": "Irregular: je pars, nous partons, with être in the past. Unlike quitter, it is never followed directly by the place you leave."
+        },
+        {
+          "id": "fr-daily-verbs-05",
+          "term": "ouvrir",
+          "meaning": "to open",
+          "example": "Il fait chaud, [ouvre] la fenêtre !",
+          "translation": "It's hot, open the window!",
+          "note": "It ends in -ir but goes like an -er verb: j'ouvre, tu ouvres. The past participle is ouvert."
+        },
+        {
+          "id": "fr-daily-verbs-06",
+          "term": "fermer",
+          "meaning": "to close",
+          "example": "Le magasin [ferme] à sept heures du soir.",
+          "translation": "The shop closes at seven in the evening.",
+          "note": "Regular -er verb. To lock a door, say fermer à clé; on a sign, fermé means closed."
+        },
+        {
+          "id": "fr-daily-verbs-07",
+          "term": "chercher",
+          "meaning": "to look for",
+          "example": "Je [cherche] mes clés, où sont-elles ?",
+          "translation": "I'm looking for my keys, where are they?",
+          "note": "No preposition: \"for\" is already included, so do not say chercher pour. Aller chercher means to fetch or pick up."
+        },
+        {
+          "id": "fr-daily-verbs-08",
+          "term": "trouver",
+          "meaning": "to find",
+          "example": "Je ne [trouve] pas mon téléphone.",
+          "translation": "I can't find my phone.",
+          "note": "Regular -er verb. Se trouver means to be located: Où se trouve la gare ?"
+        },
+        {
+          "id": "fr-daily-verbs-09",
+          "term": "demander",
+          "meaning": "to ask",
+          "example": "Je [demande] le prix au vendeur.",
+          "translation": "I ask the salesman the price.",
+          "note": "False friend: it is a simple \"ask\", not \"demand\". You ask à someone, but asking a question is poser une question."
+        },
+        {
+          "id": "fr-daily-verbs-10",
+          "term": "penser",
+          "meaning": "to think",
+          "example": "Je [pense] à mes vacances à la mer.",
+          "translation": "I am thinking about my holiday at the seaside.",
+          "note": "Use penser à for what is on your mind and penser de for an opinion: Qu'est-ce que tu en penses ?"
+        },
+        {
+          "id": "fr-daily-verbs-11",
+          "term": "passer",
+          "meaning": "to pass, to spend (time)",
+          "example": "Je [passe] le week-end chez mes parents.",
+          "translation": "I spend the weekend at my parents' house.",
+          "note": "You spend time with passer but money with dépenser. False friend: passer un examen is to take an exam, not to pass it."
+        },
+        {
+          "id": "fr-daily-verbs-12",
+          "term": "marcher",
+          "meaning": "to walk, to work (function)",
+          "example": "Ma télévision ne [marche] plus.",
+          "translation": "My television doesn't work any more.",
+          "note": "It means both \"to walk\" and, for machines, \"to work\". A person who works in a job uses travailler."
+        },
+        {
+          "id": "fr-daily-verbs-13",
+          "term": "montrer",
+          "meaning": "to show",
+          "example": "Elle [montre] ses photos à sa mère.",
+          "translation": "She shows her photos to her mother.",
+          "note": "Regular -er verb: you show something à someone. Do not confuse it with monter (to go up), which has one r."
+        },
+        {
+          "id": "fr-daily-verbs-14",
+          "term": "monter",
+          "meaning": "to go up, to get on",
+          "example": "Nous [montons] dans le train.",
+          "translation": "We get on the train.",
+          "note": "Use monter dans for a train, bus or car. The opposite is descendre, and the past normally takes être."
+        },
+        {
+          "id": "fr-daily-verbs-15",
+          "term": "tomber",
+          "meaning": "to fall",
+          "example": "Attention, tu vas [tomber] de la chaise !",
+          "translation": "Careful, you're going to fall off the chair!",
+          "note": "It takes être in the past: je suis tombé. The b is pronounced, unlike in English \"tomb\". Tomber malade is to fall ill."
+        }
+      ]
+    },
+    {
+      "id": "daily-street",
+      "title": "Out in the street",
+      "cards": [
+        {
+          "id": "fr-daily-street-01",
+          "term": "le métro",
+          "meaning": "the underground, the subway",
+          "example": "À Paris, je prends [le métro] tous les jours.",
+          "translation": "In Paris, I take the metro every day.",
+          "note": "Masculine. Say prendre le métro or en métro (by metro). Note the accent on the é."
+        },
+        {
+          "id": "fr-daily-street-02",
+          "term": "un taxi",
+          "meaning": "a taxi",
+          "example": "Il est tard, je prends [un taxi].",
+          "translation": "It's late, I'm taking a taxi.",
+          "note": "Masculine. To travel by taxi is en taxi, and the driver is un chauffeur de taxi."
+        },
+        {
+          "id": "fr-daily-street-03",
+          "term": "un parc",
+          "meaning": "a park",
+          "example": "Les enfants jouent dans [le parc].",
+          "translation": "The children are playing in the park.",
+          "note": "Masculine, and the final c is pronounced. You are dans le parc or au parc."
+        },
+        {
+          "id": "fr-daily-street-04",
+          "term": "loin",
+          "meaning": "far",
+          "example": "La gare est [loin] d'ici.",
+          "translation": "The station is far from here.",
+          "note": "Followed by de for \"far from\". The ending is nasal, \"lwan\", and the opposite is près."
+        },
+        {
+          "id": "fr-daily-street-05",
+          "term": "tout droit",
+          "meaning": "straight ahead",
+          "example": "Allez [tout droit], puis tournez à gauche.",
+          "translation": "Go straight ahead, then turn left.",
+          "note": "The t of droit is silent. Do not confuse it with à droite (on the right), where the t is heard."
+        },
+        {
+          "id": "fr-daily-street-06",
+          "term": "une banque",
+          "meaning": "a bank",
+          "example": "Je vais à [la banque] pour prendre de l'argent.",
+          "translation": "I am going to the bank to get some money.",
+          "note": "Feminine, for the money kind only. The bank of a river is la rive, and a cash machine is un distributeur."
+        },
+        {
+          "id": "fr-daily-street-07",
+          "term": "un cinéma",
+          "meaning": "a cinema",
+          "example": "Ce soir, on va [au cinéma] voir un film.",
+          "translation": "Tonight we're going to the cinema to see a film.",
+          "also": [
+            "au ciné"
+          ],
+          "note": "Masculine, although it ends in -a. \"To the cinema\" is au cinéma, because à and le combine."
+        },
+        {
+          "id": "fr-daily-street-08",
+          "term": "un arrêt de bus",
+          "meaning": "a bus stop",
+          "example": "J'attends devant [l'arrêt de bus].",
+          "translation": "I am waiting in front of the bus stop.",
+          "note": "Masculine. Arrêt comes from arrêter (to stop); a metro stop is une station and a train stop is une gare."
+        },
+        {
+          "id": "fr-daily-street-09",
+          "term": "traverser",
+          "meaning": "to cross",
+          "example": "Regarde bien avant de [traverser] la rue.",
+          "translation": "Look carefully before crossing the street.",
+          "note": "It takes a direct object: traverser la rue, with no preposition. The noun \"crossing\" by boat is une traversée."
+        },
+        {
+          "id": "fr-daily-street-10",
+          "term": "une place",
+          "meaning": "a square, a seat",
+          "example": "Il y a un marché sur [la place] du village.",
+          "translation": "There is a market on the village square.",
+          "note": "False friend: it is a town square, a seat or a space, not \"a place\", which is un endroit. It is feminine."
+        },
+        {
+          "id": "fr-daily-street-11",
+          "term": "un plan",
+          "meaning": "a map (of a town)",
+          "example": "Je cherche la rue sur [le plan] de la ville.",
+          "translation": "I am looking for the street on the town map.",
+          "note": "Masculine. Use un plan for a town or the metro, and une carte for a country or region."
+        },
+        {
+          "id": "fr-daily-street-12",
+          "term": "une église",
+          "meaning": "a church",
+          "example": "Il y a [une église] du Moyen Âge dans ce village.",
+          "translation": "There is a church from the Middle Ages in this village.",
+          "note": "Feminine. The s between vowels sounds like z, and only the first e has an accent."
+        },
+        {
+          "id": "fr-daily-street-13",
+          "term": "un parking",
+          "meaning": "a car park, a parking lot",
+          "example": "Il laisse sa voiture sur [le parking].",
+          "translation": "He leaves his car in the car park.",
+          "note": "Masculine. False friend: it is the place, not the action; \"no parking\" is stationnement interdit."
+        },
+        {
+          "id": "fr-daily-street-14",
+          "term": "un banc",
+          "meaning": "a bench",
+          "example": "Elle lit un livre sur [un banc] du parc.",
+          "translation": "She is reading a book on a park bench.",
+          "note": "Masculine, and the c is silent. Do not confuse it with une banque (a bank), where the qu is heard as k."
+        },
+        {
+          "id": "fr-daily-street-15",
+          "term": "une poubelle",
+          "meaning": "a bin, a trash can",
+          "example": "Mets ce papier dans [la poubelle].",
+          "translation": "Put this paper in the bin.",
+          "note": "Feminine. It is named after Eugène Poubelle, the Paris official who made bins compulsory in the 1880s."
+        }
+      ]
+    }
+  ]
+}

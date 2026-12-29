@@ -2,62 +2,62 @@
   "id": "fr-connectors",
   "lang": "fr",
   "level": "A2",
-  "title": "Từ nối và câu có si",
-  "summary": "Nói được lý do, kết quả, trái ngược, mục đích và điều kiện trong một câu trọn vẹn.",
+  "title": "Linking words and si clauses",
+  "summary": "Express reason, result, contrast, purpose and condition in one complete sentence.",
   "rules": [
     {
-      "title": "Lý do: parce que và comme",
-      "body": "parce que thường đứng giữa câu, dùng để trả lời pourquoi. comme đứng đầu câu, khi muốn nêu lý do trước. parce que thành parce qu' trước nguyên âm.",
+      "title": "Reason: parce que and comme",
+      "body": "Parce que usually comes in the middle of the sentence and answers the question pourquoi. Comme goes at the beginning, when you want to give the reason first. Parce que becomes parce qu' before a vowel.",
       "examples": [
         {
           "text": "Je reste ici parce que je suis fatigué.",
-          "meaning": "Tôi ở lại đây vì tôi mệt."
+          "meaning": "I'm staying here because I'm tired."
         },
         {
           "text": "Comme il est tard, je rentre.",
-          "meaning": "Vì đã muộn nên tôi về."
+          "meaning": "As it's late, I'm going home."
         }
       ]
     },
     {
-      "title": "Kết quả và trái ngược: donc, mais",
-      "body": "donc nêu kết quả (nên, vì vậy), mais nêu điều trái ngược (nhưng). Tiếng Việt nói \"vì … nên …\", \"tuy … nhưng …\" đủ cặp, tiếng Pháp chỉ dùng một từ nối.",
+      "title": "Result and contrast: donc, mais",
+      "body": "Donc introduces a result (so) and mais introduces a contrast (but). As in English, one linking word is enough: do not use comme and donc together for the same idea.",
       "examples": [
         {
           "text": "Il pleut, donc je prends le bus.",
-          "meaning": "Trời mưa nên tôi đi xe buýt."
+          "meaning": "It's raining, so I'm taking the bus."
         },
         {
           "text": "C'est cher, mais c'est bon.",
-          "meaning": "Đắt nhưng ngon."
+          "meaning": "It's expensive, but it's good."
         }
       ]
     },
     {
-      "title": "Mục đích: pour + nguyên thể",
-      "body": "Dùng khi hai việc có cùng một chủ ngữ, nghĩa là \"để\". Phủ định thì đặt cả ne pas trước nguyên thể: pour ne pas + động từ.",
+      "title": "Purpose: pour + infinitive",
+      "body": "Use pour when both actions have the same subject. It means \"to\" or \"in order to\". In the negative, put the whole of ne pas before the infinitive: pour ne pas + verb.",
       "examples": [
         {
           "text": "Je travaille pour gagner de l'argent.",
-          "meaning": "Tôi làm việc để kiếm tiền."
+          "meaning": "I work to earn money."
         },
         {
           "text": "Il court pour ne pas être en retard.",
-          "meaning": "Anh ấy chạy để không bị muộn."
+          "meaning": "He is running so as not to be late."
         }
       ]
     },
     {
-      "title": "Điều kiện: si + hiện tại",
-      "body": "Nói về điều có thể xảy ra: si + hiện tại, vế kia dùng futur, hiện tại hoặc mệnh lệnh. Không dùng futur ngay sau si nghĩa là \"nếu\", giống if trong tiếng Anh; si + il thành s'il, nhưng si elle giữ nguyên.",
+      "title": "Condition: si + present",
+      "body": "For something that may happen, use si + present, and the future, present or imperative in the other clause. Never use the future right after si meaning \"if\", just as with \"if\" in English. Si + il becomes s'il, but si elle does not change.",
       "examples": [
         {
           "text": "Si tu viens, je serai content.",
-          "meaning": "Nếu em đến, anh sẽ vui."
+          "meaning": "If you come, I'll be happy."
         },
         {
           "text": "S'il fait froid, ferme la fenêtre.",
-          "meaning": "Nếu trời lạnh thì đóng cửa sổ lại."
+          "meaning": "If it's cold, close the window."
         }
       ]
     }
@@ -66,27 +66,27 @@
     {
       "wrong": "Comme je suis malade, donc je reste chez moi.",
       "right": "Comme je suis malade, je reste chez moi.",
-      "why": "\"Vì … nên …\" trong tiếng Pháp chỉ cần một từ nối."
+      "why": "One linking word is enough: comme already gives the reason, so leave out donc."
     },
     {
       "wrong": "Si je serai riche, je voyagerai.",
       "right": "Si je suis riche, je voyagerai.",
-      "why": "Sau si nghĩa là \"nếu\" dùng hiện tại, không dùng futur."
+      "why": "After si meaning \"if\", use the present, not the future."
     },
     {
       "wrong": "J'étudie pour je trouve un travail.",
       "right": "J'étudie pour trouver un travail.",
-      "why": "Cùng chủ ngữ thì sau pour là động từ nguyên thể."
+      "why": "When the subject is the same, pour is followed by an infinitive."
     },
     {
       "wrong": "Je pars tôt pour n'être en retard.",
       "right": "Je pars tôt pour ne pas être en retard.",
-      "why": "Phủ định nguyên thể phải đủ ne pas, đặt liền nhau trước động từ."
+      "why": "To make an infinitive negative, you need both words, ne pas, together before the verb."
     },
     {
       "wrong": "Si il pleut, je reste.",
       "right": "S'il pleut, je reste.",
-      "why": "si rút gọn thành s' trước il và ils."
+      "why": "Si becomes s' before il and ils."
     }
   ],
   "exercises": [
@@ -101,7 +101,7 @@
       "answer": [
         "parce que"
       ],
-      "why": "Bị ốm là lý do của việc ở nhà nên dùng parce que."
+      "why": "Being ill is the reason for staying at home, so use parce que."
     },
     {
       "type": "choice",
@@ -114,7 +114,7 @@
       "answer": [
         "mais"
       ],
-      "why": "Hai ý trái ngược nhau nên dùng mais."
+      "why": "The two ideas contrast, so use mais."
     },
     {
       "type": "choice",
@@ -127,15 +127,15 @@
       "answer": [
         "pour"
       ],
-      "why": "Mục đích, cùng chủ ngữ, phía sau là nguyên thể nên dùng pour."
+      "why": "This is a purpose with the same subject, and an infinitive follows, so use pour."
     },
     {
       "type": "fill",
-      "prompt": "Le magasin est fermé, ___ nous ne pouvons pas acheter de pain. (từ nối chỉ kết quả, bốn chữ cái)",
+      "prompt": "Le magasin est fermé, ___ nous ne pouvons pas acheter de pain. (linking word for a result, four letters)",
       "answer": [
         "donc"
       ],
-      "why": "Vế sau là kết quả của vế trước nên dùng donc."
+      "why": "The second part is the result of the first, so use donc."
     },
     {
       "type": "choice",
@@ -148,7 +148,7 @@
       "answer": [
         "Comme"
       ],
-      "why": "Lý do đứng đầu câu thì dùng comme."
+      "why": "When the reason comes at the beginning of the sentence, use comme."
     },
     {
       "type": "fill",
@@ -156,7 +156,7 @@
       "answer": [
         "as"
       ],
-      "why": "Sau si nói về điều có thể xảy ra thì dùng hiện tại: tu as."
+      "why": "After si, use the present for something that may happen: tu as."
     },
     {
       "type": "choice",
@@ -169,7 +169,7 @@
       "answer": [
         "fait"
       ],
-      "why": "Sau si dùng hiện tại dù nói về ngày mai; futur chỉ nằm ở vế kia."
+      "why": "After si, use the present even when you talk about tomorrow. The future goes only in the other clause."
     },
     {
       "type": "fill",
@@ -177,15 +177,15 @@
       "answer": [
         "arriverez"
       ],
-      "why": "Vế chính của câu si + hiện tại dùng futur; vous có đuôi -ez."
+      "why": "With si + present, the main clause uses the future. The vous ending is -ez."
     },
     {
       "type": "fill",
-      "prompt": "Elle part tôt pour ___ en retard. (để không bị muộn: être ở dạng phủ định, ba từ)",
+      "prompt": "Elle part tôt pour ___ en retard. (in order not to be late: être in the negative, three words)",
       "answer": [
         "ne pas être"
       ],
-      "why": "Sau pour dùng nguyên thể; khi phủ định, ne pas đứng liền nhau trước động từ."
+      "why": "After pour, use an infinitive. In the negative, ne pas goes together before the verb."
     },
     {
       "type": "fix",
@@ -194,7 +194,7 @@
         "Si j'ai de l'argent, j'achèterai une moto.",
         "Quand j'aurai de l'argent, j'achèterai une moto."
       ],
-      "why": "Sau si không dùng futur mà dùng hiện tại."
+      "why": "After si, use the present, not the future."
     },
     {
       "type": "fix",
@@ -204,17 +204,17 @@
         "Je vais au marché et j'achète des fruits.",
         "Je vais au marché acheter des fruits."
       ],
-      "why": "Hai việc cùng chủ ngữ je nên sau pour dùng nguyên thể."
+      "why": "Both actions have the subject je, so pour is followed by an infinitive."
     },
     {
       "type": "rewrite",
       "prompt": "Je prends un parapluie parce qu'il pleut.",
-      "cue": "Nêu lý do trước: bắt đầu bằng Comme",
+      "cue": "Give the reason first: begin with Comme",
       "answer": [
         "Comme il pleut, je prends un parapluie.",
         "Comme il pleut je prends un parapluie."
       ],
-      "why": "comme đứng đầu câu để nêu lý do, vế kia theo sau và không thêm donc."
+      "why": "Comme goes at the beginning to give the reason. The other clause follows, without donc."
     }
   ],
   "placement": [
@@ -229,15 +229,15 @@
       "answer": [
         "pleut"
       ],
-      "why": "Sau si dùng hiện tại, dù nói về ngày mai."
+      "why": "After si, use the present, even when you talk about tomorrow."
     },
     {
       "type": "fill",
-      "prompt": "J'ai faim, ___ je n'ai pas le temps de manger. (từ nối chỉ sự trái ngược, bốn chữ cái)",
+      "prompt": "J'ai faim, ___ je n'ai pas le temps de manger. (linking word for a contrast, four letters)",
       "answer": [
         "mais"
       ],
-      "why": "Hai ý trái ngược nên dùng mais."
+      "why": "The two ideas contrast, so use mais."
     }
   ]
 }

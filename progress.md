@@ -82,3 +82,9 @@
 - Mỗi đề do một agent soạn, một agent khác giải mù: cả bốn đề khớp 40/40. Người kiểm tìm ra câu đoán được không cần nghe (l3 câu 34; l4 câu 10, 31, 32, 40), dữ kiện sai (Erlang 1909, John Gorrie, thí nghiệm của Poot), một câu có hai đáp án (r3 câu 35); đã sửa hết. Dữ kiện chỉ đối chiếu qua kết quả tìm kiếm.
 - Chấm mềm hơn cho mọi đề: số điện thoại cách kiểu nào cũng được; 9.15am, 9:15 a.m., 09:15 am là một.
 - Máy nghe lại băng l3, l4 nhận ra mọi đáp án.
+
+## 29/12/2026: từ Pháp theo chủ đề qua tiếng Anh, thêm tiếng Trung viết chữ
+- Pháp: 250 thẻ mới (đời thường 150, B1 100), tổng 750 thẻ/38 chủ đề; toàn bộ nghĩa, ghi chú, 24 chủ điểm ngữ pháp, 8 bài học, giải thích DELF chuyển sang tiếng Anh. Lời nhờ sửa bài Pháp cũng yêu cầu giải thích bằng tiếng Anh.
+- Trung: `/trung`, 180 từ/15 chủ đề, 4 bài học, ô viết từng nét (hanzi-writer) nhận kéo chuột, giữ Shift hoặc phím cách rồi lướt. Sai 3 lần một nét thì gợi ý và tính chưa nhớ. Giờ học lưu mục từ vựng, ghi chú "Viết chữ Hán". Không cần SQL mới.
+- Kiểm: agent khác soát thẻ Pháp mới và toàn bộ tiếng Trung; máy nghe lại 200 câu Trung, 192 khớp; 178 test và các luồng trình duyệt đạt.
+- Chưa kiểm: trackpad thật trên máy Mac, người bản ngữ nghe/đọc, âm Hán Việt chưa đối chiếu từ điển.

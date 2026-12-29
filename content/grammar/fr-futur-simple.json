@@ -2,84 +2,84 @@
   "id": "fr-futur-simple",
   "lang": "fr",
   "level": "A2",
-  "title": "Futur simple và so với tương lai gần",
-  "summary": "Nói được dự định, dự đoán và lời hứa, biết khi nào dùng futur simple, khi nào dùng aller + nguyên thể.",
+  "title": "Futur simple and the near future",
+  "summary": "Talk about plans, predictions and promises, and know when to use the futur simple or aller + infinitive.",
   "rules": [
     {
-      "title": "Cách chia",
-      "body": "Lấy nguyên thể rồi thêm -ai, -as, -a, -ons, -ez, -ont. Động từ đuôi -re bỏ e trước khi thêm: prendre → je prendrai.",
+      "title": "How to form it",
+      "body": "Take the infinitive and add -ai, -as, -a, -ons, -ez, -ont. Verbs in -re drop the e first: prendre → je prendrai.",
       "examples": [
         {
           "text": "Je parlerai avec lui.",
-          "meaning": "Tôi sẽ nói chuyện với anh ấy."
+          "meaning": "I will speak to him."
         },
         {
           "text": "Nous finirons demain.",
-          "meaning": "Ngày mai chúng tôi sẽ xong."
+          "meaning": "We will finish tomorrow."
         },
         {
           "text": "Ils prendront le train.",
-          "meaning": "Họ sẽ đi tàu."
+          "meaning": "They will take the train."
         }
       ]
     },
     {
-      "title": "Các gốc bất quy tắc",
-      "body": "Đuôi không đổi, chỉ gốc đổi: être ser-, avoir aur-, aller ir-, faire fer-, venir viendr-, voir verr-, pouvoir pourr-, devoir devr-, vouloir voudr-, savoir saur-.",
+      "title": "Irregular stems",
+      "body": "The endings stay the same and only the stem changes: être ser-, avoir aur-, aller ir-, faire fer-, venir viendr-, voir verr-, pouvoir pourr-, devoir devr-, vouloir voudr-, savoir saur-.",
       "examples": [
         {
           "text": "Tu seras content.",
-          "meaning": "Em sẽ hài lòng."
+          "meaning": "You will be happy."
         },
         {
           "text": "Elle ira en France.",
-          "meaning": "Cô ấy sẽ sang Pháp."
+          "meaning": "She will go to France."
         },
         {
           "text": "Vous verrez la mer.",
-          "meaning": "Anh chị sẽ thấy biển."
+          "meaning": "You will see the sea."
         }
       ]
     },
     {
-      "title": "Khi nào dùng futur simple",
-      "body": "Dùng cho dự đoán, lời hứa, kế hoạch xa hoặc chưa chắc, và rất hay gặp khi viết hoặc trong dự báo thời tiết. Tương đương will trong tiếng Anh.",
+      "title": "When to use the futur simple",
+      "body": "Use it for predictions, promises, and plans that are distant or not certain. It is very common in writing and in weather forecasts. It is close to \"will\" in English.",
       "examples": [
         {
           "text": "En 2050, nous vivrons autrement.",
-          "meaning": "Năm 2050, chúng ta sẽ sống khác."
+          "meaning": "In 2050, we will live differently."
         },
         {
           "text": "Je t'écrirai, c'est promis.",
-          "meaning": "Anh sẽ viết cho em, hứa đấy."
+          "meaning": "I'll write to you, I promise."
         }
       ]
     },
     {
-      "title": "Khi nào dùng tương lai gần",
-      "body": "aller + nguyên thể dùng cho việc sắp xảy ra, đã quyết định, hoặc có dấu hiệu trước mắt, giống be going to. Khi nói chuyện, nhiều trường hợp hai cách đều được.",
+      "title": "When to use the near future",
+      "body": "Use aller + infinitive for something about to happen, already decided, or with clear signs now, like \"be going to\". In conversation, both forms are often possible.",
       "examples": [
         {
           "text": "Attention, tu vas tomber !",
-          "meaning": "Cẩn thận, em sắp ngã đấy!"
+          "meaning": "Careful, you're going to fall!"
         },
         {
           "text": "Je vais prendre une douche.",
-          "meaning": "Tôi đi tắm đây."
+          "meaning": "I'm going to have a shower."
         }
       ]
     },
     {
-      "title": "Sau quand và sau si",
-      "body": "Nói về tương lai, sau quand dùng futur simple (khác tiếng Anh: when I arrive). Sau si nghĩa là \"nếu\" thì dùng hiện tại, chỉ vế kia dùng tương lai.",
+      "title": "After quand and after si",
+      "body": "When you talk about the future, use the futur simple after quand, unlike English: \"when I arrive\". After si meaning \"if\", use the present; only the other clause takes the future.",
       "examples": [
         {
           "text": "Quand j'arriverai, je t'appellerai.",
-          "meaning": "Khi nào đến nơi, anh sẽ gọi cho em."
+          "meaning": "When I arrive, I'll call you."
         },
         {
           "text": "S'il pleut, je resterai ici.",
-          "meaning": "Nếu trời mưa, tôi sẽ ở lại đây."
+          "meaning": "If it rains, I'll stay here."
         }
       ]
     }
@@ -88,27 +88,27 @@
     {
       "wrong": "Je prenderai le bus.",
       "right": "Je prendrai le bus.",
-      "why": "Động từ đuôi -re bỏ e trước khi thêm đuôi tương lai."
+      "why": "Verbs in -re drop the e before the future endings."
     },
     {
       "wrong": "Demain, je allerai à Hué.",
       "right": "Demain, j'irai à Hué.",
-      "why": "aller có gốc bất quy tắc ir-."
+      "why": "Aller has the irregular stem ir-."
     },
     {
       "wrong": "Quand je suis à Paris, je te téléphonerai.",
       "right": "Quand je serai à Paris, je te téléphonerai.",
-      "why": "Sau quand nói về tương lai phải dùng futur, không dùng hiện tại như tiếng Anh."
+      "why": "After quand with a future meaning, use the future, not the present as in English."
     },
     {
       "wrong": "Si j'aurai le temps, je viendrai.",
       "right": "Si j'ai le temps, je viendrai.",
-      "why": "Sau si nghĩa là \"nếu\" không dùng futur."
+      "why": "Do not use the future after si meaning \"if\"."
     },
     {
       "wrong": "Je vais viendrai demain.",
       "right": "Je viendrai demain.",
-      "why": "Chọn một trong hai: aller + nguyên thể, hoặc futur simple. Không ghép cả hai."
+      "why": "Choose one: aller + infinitive or the futur simple. Do not combine them."
     }
   ],
   "exercises": [
@@ -123,7 +123,7 @@
       "answer": [
         "finirons"
       ],
-      "why": "Futur simple của nous có đuôi -ons. finiront là dạng của ils, dù đọc giống nhau."
+      "why": "In the futur simple, nous ends in -ons. Finiront is the ils form, although it sounds the same."
     },
     {
       "type": "choice",
@@ -136,7 +136,7 @@
       "answer": [
         "serai"
       ],
-      "why": "être có gốc tương lai ser-; ngôi je thêm -ai."
+      "why": "Être has the future stem ser-. With je, add -ai."
     },
     {
       "type": "choice",
@@ -149,7 +149,7 @@
       "answer": [
         "va pleuvoir"
       ],
-      "why": "Có dấu hiệu trước mắt, sắp xảy ra: dùng aller + nguyên thể."
+      "why": "There are clear signs now and it is about to happen, so use aller + infinitive."
     },
     {
       "type": "fill",
@@ -157,7 +157,7 @@
       "answer": [
         "partira"
       ],
-      "why": "Giữ nguyên thể partir, thêm -a cho ngôi il."
+      "why": "Keep the infinitive partir and add -a for il."
     },
     {
       "type": "fill",
@@ -165,7 +165,7 @@
       "answer": [
         "aurai"
       ],
-      "why": "avoir có gốc tương lai aur-; ngôi je thêm -ai."
+      "why": "Avoir has the future stem aur-. With je, add -ai."
     },
     {
       "type": "choice",
@@ -178,7 +178,7 @@
       "answer": [
         "iras"
       ],
-      "why": "Sau quand nói về tương lai thì dùng futur simple; aller có gốc ir-."
+      "why": "After quand with a future meaning, use the futur simple. Aller has the stem ir-."
     },
     {
       "type": "choice",
@@ -191,7 +191,7 @@
       "answer": [
         "ferons"
       ],
-      "why": "Vế chính sau si + hiện tại dùng futur; faire có gốc fer-, nous thêm -ons."
+      "why": "After si + present, the main clause uses the future. Faire has the stem fer-, and nous adds -ons."
     },
     {
       "type": "fill",
@@ -199,7 +199,7 @@
       "answer": [
         "viendront"
       ],
-      "why": "venir có gốc tương lai viendr-; ngôi ba số nhiều thêm -ont."
+      "why": "Venir has the future stem viendr-. The third person plural adds -ont."
     },
     {
       "type": "fill",
@@ -207,7 +207,7 @@
       "answer": [
         "pourras"
       ],
-      "why": "pouvoir có gốc tương lai pourr- với hai chữ r; tu thêm -as."
+      "why": "Pouvoir has the future stem pourr-, with a double r. Tu adds -as."
     },
     {
       "type": "fix",
@@ -217,7 +217,7 @@
         "Demain, il va prendre le train de huit heures.",
         "Demain, il prend le train de huit heures."
       ],
-      "why": "Động từ đuôi -re bỏ e trước đuôi tương lai: prendr- + a."
+      "why": "Verbs in -re drop the e before the future ending: prendr- + a."
     },
     {
       "type": "fix",
@@ -225,16 +225,16 @@
       "answer": [
         "Quand elle arrivera, nous mangerons ensemble."
       ],
-      "why": "Chủ ngữ nous có đuôi -ons; -ont dành cho ils, elles."
+      "why": "The nous ending is -ons. The ending -ont is for ils and elles."
     },
     {
       "type": "rewrite",
       "prompt": "Nous allons voir un film samedi.",
-      "cue": "Thay tương lai gần bằng futur simple, giữ nguyên các từ còn lại",
+      "cue": "Replace the near future with the futur simple and keep all the other words",
       "answer": [
         "Nous verrons un film samedi."
       ],
-      "why": "voir có gốc tương lai verr-; nous thêm -ons."
+      "why": "Voir has the future stem verr-. Nous adds -ons."
     }
   ],
   "placement": [
@@ -249,15 +249,15 @@
       "answer": [
         "mangeront"
       ],
-      "why": "Dự đoán xa dùng futur simple; les gens là ngôi ba số nhiều nên đuôi -ont."
+      "why": "A distant prediction uses the futur simple. Les gens is third person plural, so the ending is -ont."
     },
     {
       "type": "fill",
-      "prompt": "Dépêchez-vous, sinon (nếu không) vous ___ (être, futur simple) en retard.",
+      "prompt": "Dépêchez-vous, sinon (otherwise) vous ___ (être, futur simple) en retard.",
       "answer": [
         "serez"
       ],
-      "why": "être có gốc tương lai ser-; vous thêm -ez."
+      "why": "Être has the future stem ser-. Vous adds -ez."
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "id": "a1-doc",
-  "title": "Bài ngắn A1: Đọc",
+  "title": "A1 short exercises: Reading",
   "parts": [
     {
       "title": "Le message de Thomas",
-      "topic": "Tin nhắn của bạn",
+      "topic": "A message from a friend",
       "paragraphs": [
         { "text": "Salut Linh !" },
         { "text": "Ça va ? Ton train arrive vendredi à 18 h 10. Moi, je travaille jusqu'à 19 heures, mais ma sœur Julie vient te chercher à la gare. Elle est grande et elle a une petite voiture rouge." },
@@ -47,7 +47,7 @@
     },
     {
       "title": "Une publicité pour des cours",
-      "topic": "Quảng cáo lớp học",
+      "topic": "An advert for classes",
       "paragraphs": [
         { "text": "LA MAISON DES LANGUES. Cours de français pour adultes. Il n'y a pas de cours pour les enfants." },
         { "text": "Cours du matin : lundi et mercredi, de 9 h à 11 h. Niveau : débutant." },
@@ -96,7 +96,7 @@
     },
     {
       "title": "Une invitation",
-      "topic": "Email mời sinh nhật",
+      "topic": "A birthday invitation",
       "paragraphs": [
         { "text": "De : Claire. Objet : Mon anniversaire" },
         { "text": "Chers amis," },

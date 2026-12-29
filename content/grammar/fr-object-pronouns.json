@@ -2,80 +2,80 @@
   "id": "fr-object-pronouns",
   "lang": "fr",
   "level": "A2",
-  "title": "Đại từ bổ ngữ: me, te, le, la, les, lui, leur",
-  "summary": "Tránh lặp danh từ bằng đại từ đúng loại và đặt nó đúng chỗ trong câu.",
+  "title": "Object pronouns: me, te, le, la, les, lui, leur",
+  "summary": "Avoid repeating a noun by choosing the right pronoun and putting it in the right place.",
   "rules": [
     {
-      "title": "le, la, l', les: bổ ngữ trực tiếp",
-      "body": "Dùng khi động từ đi thẳng vào danh từ, không có à: voir, connaître, aimer, acheter, inviter, attendre. Chọn theo giống số của danh từ được thay, kể cả đồ vật; tiếng Việt chỉ cần \"nó\" còn tiếng Pháp phải phân biệt.",
+      "title": "le, la, l', les: direct objects",
+      "body": "Use these when the verb goes directly with the noun, without à: voir, connaître, aimer, acheter, inviter, attendre. The pronoun has the gender and number of the noun it replaces, even for things: \"it\" can be le or la.",
       "examples": [
         {
           "text": "Ce film ? Je le connais.",
-          "meaning": "Phim này à? Tôi biết nó."
+          "meaning": "This film? I know it."
         },
         {
           "text": "Cette robe ? Je la prends.",
-          "meaning": "Cái váy này à? Tôi lấy nó."
+          "meaning": "This dress? I'll take it."
         },
         {
           "text": "Mes clés ? Je les cherche.",
-          "meaning": "Chìa khóa của tôi à? Tôi đang tìm chúng."
+          "meaning": "My keys? I'm looking for them."
         }
       ]
     },
     {
-      "title": "lui, leur: bổ ngữ gián tiếp",
-      "body": "Dùng khi động từ cần à + người: parler à, téléphoner à, demander à, donner à, répondre à. lui dùng cho cả nam lẫn nữ số ít, leur cho số nhiều.",
+      "title": "lui, leur: indirect objects",
+      "body": "Use these when the verb needs à + person: parler à, téléphoner à, demander à, donner à, répondre à. Lui is for one person, male or female, and leur is for more than one.",
       "examples": [
         {
           "text": "Je parle à Marie. Je lui parle.",
-          "meaning": "Tôi nói chuyện với Marie. Tôi nói chuyện với cô ấy."
+          "meaning": "I'm talking to Marie. I'm talking to her."
         },
         {
           "text": "Il téléphone à ses parents. Il leur téléphone.",
-          "meaning": "Anh ấy gọi cho bố mẹ. Anh ấy gọi cho họ."
+          "meaning": "He phones his parents. He phones them."
         }
       ]
     },
     {
-      "title": "me, te, nous, vous: dùng cho cả hai loại",
-      "body": "Bốn đại từ này không phân biệt trực tiếp hay gián tiếp. Trước nguyên âm hoặc h câm, me và te thành m' và t'; le và la cũng thành l'.",
+      "title": "me, te, nous, vous: for both types",
+      "body": "These four pronouns are the same for direct and indirect objects. Before a vowel or a silent h, me and te become m' and t'. Le and la also become l'.",
       "examples": [
         {
           "text": "Elle m'invite.",
-          "meaning": "Cô ấy mời tôi."
+          "meaning": "She's inviting me."
         },
         {
           "text": "Je te réponds demain.",
-          "meaning": "Mai tôi trả lời em."
+          "meaning": "I'll answer you tomorrow."
         }
       ]
     },
     {
-      "title": "Vị trí: ngay trước động từ",
-      "body": "Đại từ đứng trước động từ đã chia, không đứng sau như tiếng Việt và tiếng Anh (trừ mệnh lệnh khẳng định: Prends-le !). Phủ định thì ne đứng trước đại từ; nếu có động từ nguyên thể thì đại từ đứng trước nguyên thể đó.",
+      "title": "Position: just before the verb",
+      "body": "The pronoun goes before the conjugated verb, not after it as in English (except in positive commands: Prends-le !). In the negative, ne goes before the pronoun. If there is an infinitive, the pronoun goes before that infinitive.",
       "examples": [
         {
           "text": "Je ne le vois pas.",
-          "meaning": "Tôi không thấy anh ấy."
+          "meaning": "I can't see him."
         },
         {
           "text": "Je vais lui parler.",
-          "meaning": "Tôi sẽ nói chuyện với cô ấy."
+          "meaning": "I'm going to talk to her."
         }
       ]
     },
     {
-      "title": "Với passé composé",
-      "body": "Đại từ đứng trước avoir. Nếu là le, la, les thì phân từ hợp giống số với nó; với lui, leur thì phân từ không đổi.",
+      "title": "With the passé composé",
+      "body": "The pronoun goes before avoir. With le, la or les, the past participle agrees with the pronoun. With lui or leur, it does not change.",
       "examples": [
         {
           "text": "Ces photos, je les ai prises hier.",
-          "meaning": "Những tấm ảnh này, tôi chụp hôm qua."
+          "meaning": "These photos, I took them yesterday."
         },
         {
           "text": "Je leur ai écrit.",
-          "meaning": "Tôi đã viết cho họ."
+          "meaning": "I wrote to them."
         }
       ]
     }
@@ -84,27 +84,27 @@
     {
       "wrong": "Je vois le.",
       "right": "Je le vois.",
-      "why": "Đại từ đứng trước động từ, ngược với tiếng Việt \"tôi thấy nó\"."
+      "why": "The pronoun goes before the verb, unlike \"I see him\" in English."
     },
     {
       "wrong": "Je le téléphone.",
       "right": "Je lui téléphone.",
-      "why": "Nói téléphoner à quelqu'un nên phải dùng lui."
+      "why": "You say téléphoner à quelqu'un, so you need lui."
     },
     {
       "wrong": "Je lui attends.",
       "right": "Je l'attends.",
-      "why": "attendre đi thẳng với người, không có à, nên dùng le, la."
+      "why": "Attendre goes directly with the person, without à, so use le or la. In English you wait \"for\" someone, but French has no preposition here."
     },
     {
       "wrong": "Je leurs parle.",
       "right": "Je leur parle.",
-      "why": "Đại từ leur không bao giờ thêm -s. leurs là tính từ sở hữu, đứng trước danh từ."
+      "why": "The pronoun leur never adds -s. Leurs is a possessive adjective and goes before a noun."
     },
     {
       "wrong": "Je le veux acheter.",
       "right": "Je veux l'acheter.",
-      "why": "Đại từ đứng trước động từ nguyên thể mà nó làm bổ ngữ."
+      "why": "The pronoun goes before the infinitive it belongs to."
     }
   ],
   "exercises": [
@@ -120,7 +120,7 @@
       "answer": [
         "la"
       ],
-      "why": "connaître đi thẳng với người (không có à); Marie là nữ số ít nên dùng la."
+      "why": "Connaître goes directly with the person (no à). Marie is feminine singular, so use la."
     },
     {
       "type": "choice",
@@ -133,7 +133,7 @@
       "answer": [
         "les"
       ],
-      "why": "acheter đi thẳng với đồ vật; chaussures là số nhiều nên dùng les."
+      "why": "Acheter goes directly with the thing. Chaussures is plural, so use les."
     },
     {
       "type": "choice",
@@ -146,15 +146,15 @@
       "answer": [
         "lui"
       ],
-      "why": "téléphoner à + một người nên dùng lui."
+      "why": "Use lui for téléphoner à + one person."
     },
     {
       "type": "fill",
-      "prompt": "Où est mon téléphone ? Je ne ___ trouve pas. (một đại từ)",
+      "prompt": "Où est mon téléphone ? Je ne ___ trouve pas. (one pronoun)",
       "answer": [
         "le"
       ],
-      "why": "trouver đi thẳng với đồ vật; téléphone là giống đực số ít nên dùng le."
+      "why": "Trouver goes directly with the thing. Téléphone is masculine singular, so use le."
     },
     {
       "type": "choice",
@@ -168,23 +168,23 @@
       "answer": [
         "leur"
       ],
-      "why": "parler à + nhiều người nên dùng leur, không có -s."
+      "why": "Use leur, without -s, for parler à + more than one person."
     },
     {
       "type": "fill",
-      "prompt": "J'écris à ma grand-mère. Je ___ envoie une carte postale (bưu thiếp). (một đại từ, thay à ma grand-mère)",
+      "prompt": "J'écris à ma grand-mère. Je ___ envoie une carte postale (postcard). (one pronoun, replacing à ma grand-mère)",
       "answer": [
         "lui"
       ],
-      "why": "envoyer à + một người nên dùng lui, cả với nữ."
+      "why": "Use lui for envoyer à + one person, for a woman too."
     },
     {
       "type": "fill",
-      "prompt": "Tu as mon numéro, alors tu peux ___ téléphoner ce soir. (một đại từ, thay à moi)",
+      "prompt": "Tu as mon numéro, alors tu peux ___ téléphoner ce soir. (one pronoun, replacing à moi)",
       "answer": [
         "me"
       ],
-      "why": "Ngôi thứ nhất dùng me, đứng trước động từ nguyên thể téléphoner."
+      "why": "For the first person, use me. It goes before the infinitive téléphoner."
     },
     {
       "type": "choice",
@@ -197,7 +197,7 @@
       "answer": [
         "le regarder"
       ],
-      "why": "regarder đi thẳng với đồ vật nên dùng le, đặt trước động từ nguyên thể."
+      "why": "Regarder goes directly with the thing, so use le, before the infinitive."
     },
     {
       "type": "fix",
@@ -205,7 +205,7 @@
       "answer": [
         "Je le vois souvent au bureau."
       ],
-      "why": "Đại từ đứng ngay trước động từ đã chia."
+      "why": "The pronoun goes just before the conjugated verb."
     },
     {
       "type": "fix",
@@ -213,24 +213,24 @@
       "answer": [
         "Paul est sympa. Je l'invite ce soir."
       ],
-      "why": "inviter đi thẳng với người nên dùng le, thành l' trước nguyên âm."
+      "why": "Inviter goes directly with the person, so use le, which becomes l' before a vowel."
     },
     {
       "type": "rewrite",
       "prompt": "Elle ne donne pas son adresse à ses collègues.",
-      "cue": "Thay à ses collègues bằng một đại từ, giữ nguyên các từ còn lại",
+      "cue": "Replace à ses collègues with one pronoun and keep all the other words",
       "answer": [
         "Elle ne leur donne pas son adresse."
       ],
-      "why": "à + nhiều người thay bằng leur; khi phủ định, đại từ nằm giữa ne và động từ."
+      "why": "À + more than one person becomes leur. In the negative, the pronoun goes between ne and the verb."
     },
     {
       "type": "fill",
-      "prompt": "J'ai trouvé tes clés (giống cái, số nhiều). Je les ai ___ (laisser, participe passé) sur la table.",
+      "prompt": "J'ai trouvé tes clés (feminine plural). Je les ai ___ (laisser, participe passé) sur la table.",
       "answer": [
         "laissées"
       ],
-      "why": "les đứng trước avoir và thay clés nên phân từ hợp theo giống cái số nhiều: -ées."
+      "why": "Les goes before avoir and replaces clés, so the participle takes the feminine plural ending: -ées."
     }
   ],
   "placement": [
@@ -245,15 +245,15 @@
       "answer": [
         "leur"
       ],
-      "why": "téléphoner à + nhiều người nên dùng leur."
+      "why": "Use leur for téléphoner à + more than one person."
     },
     {
       "type": "fill",
-      "prompt": "Cette veste est jolie. Je vais ___ prendre. (một đại từ)",
+      "prompt": "Cette veste est jolie. Je vais ___ prendre. (one pronoun)",
       "answer": [
         "la"
       ],
-      "why": "prendre đi thẳng với đồ vật; veste là giống cái số ít nên dùng la, đặt trước nguyên thể."
+      "why": "Prendre goes directly with the thing. Veste is feminine singular, so use la, before the infinitive."
     }
   ]
 }

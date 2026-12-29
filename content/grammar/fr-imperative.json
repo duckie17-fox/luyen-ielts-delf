@@ -2,84 +2,84 @@
   "id": "fr-imperative",
   "lang": "fr",
   "level": "A2",
-  "title": "Mệnh lệnh và lời khuyên",
-  "summary": "Nhờ, chỉ dẫn, cấm và khuyên người khác bằng mệnh lệnh, il faut và tu devrais.",
+  "title": "Commands and advice",
+  "summary": "Ask, direct, forbid and advise people with the imperative, il faut and tu devrais.",
   "rules": [
     {
-      "title": "Cách tạo mệnh lệnh",
-      "body": "Dùng để ra lệnh, chỉ đường, mời hoặc rủ. Lấy dạng tu, nous, vous ở hiện tại rồi bỏ chủ ngữ; động từ đuôi -er và aller bỏ -s ở dạng tu (trừ trước y, en: vas-y). Dạng nous nghĩa là \"chúng ta hãy\".",
+      "title": "How to form the imperative",
+      "body": "Use it to give orders, directions or invitations. Take the tu, nous or vous form of the present and drop the subject. Verbs in -er and aller lose the -s in the tu form (except before y and en: vas-y). The nous form means \"let's\".",
       "examples": [
         {
           "text": "Tourne à gauche.",
-          "meaning": "Rẽ trái đi."
+          "meaning": "Turn left."
         },
         {
           "text": "Prenez le métro.",
-          "meaning": "Anh chị hãy đi tàu điện ngầm."
+          "meaning": "Take the metro."
         },
         {
           "text": "Allons au cinéma !",
-          "meaning": "Mình đi xem phim đi!"
+          "meaning": "Let's go to the cinema!"
         }
       ]
     },
     {
-      "title": "être và avoir",
-      "body": "Hai động từ này có dạng riêng. être: sois, soyons, soyez; avoir: aie, ayons, ayez.",
+      "title": "être and avoir",
+      "body": "These two verbs have special forms. Être: sois, soyons, soyez. Avoir: aie, ayons, ayez.",
       "examples": [
         {
           "text": "Sois prudent.",
-          "meaning": "Hãy cẩn thận."
+          "meaning": "Be careful."
         },
         {
           "text": "N'ayez pas peur.",
-          "meaning": "Đừng sợ."
+          "meaning": "Don't be afraid."
         }
       ]
     },
     {
-      "title": "Đại từ trong mệnh lệnh",
-      "body": "Câu khẳng định đặt đại từ sau động từ, có gạch nối, me thành moi. Câu phủ định đặt đại từ trước động từ như bình thường.",
+      "title": "Pronouns with the imperative",
+      "body": "In a positive command, the pronoun goes after the verb with a hyphen, and me becomes moi. In a negative command, the pronoun goes before the verb as usual.",
       "examples": [
         {
           "text": "Donne-moi ton sac.",
-          "meaning": "Đưa túi của em cho anh."
+          "meaning": "Give me your bag."
         },
         {
           "text": "Prends-le.",
-          "meaning": "Lấy nó đi."
+          "meaning": "Take it."
         },
         {
           "text": "Ne le prends pas.",
-          "meaning": "Đừng lấy nó."
+          "meaning": "Don't take it."
         }
       ]
     },
     {
-      "title": "il faut + nguyên thể",
-      "body": "Dùng cho điều cần làm nói chung, không chỉ rõ ai. il ne faut pas nghĩa là \"không được\", không phải \"không cần\".",
+      "title": "il faut + infinitive",
+      "body": "Use it for something that is necessary in general, without saying who must do it. Il ne faut pas means \"you must not\", not \"you don't have to\".",
       "examples": [
         {
           "text": "Il faut réserver.",
-          "meaning": "Phải đặt chỗ trước."
+          "meaning": "You have to book."
         },
         {
           "text": "Il ne faut pas fumer ici.",
-          "meaning": "Không được hút thuốc ở đây."
+          "meaning": "You must not smoke here."
         }
       ]
     },
     {
-      "title": "tu devrais, vous devriez + nguyên thể",
-      "body": "Dùng để khuyên nhẹ nhàng, giống you should. Lịch sự hơn mệnh lệnh, hợp khi khuyên bạn bè hoặc viết thư trong bài thi.",
+      "title": "tu devrais, vous devriez + infinitive",
+      "body": "Use it to give gentle advice, like \"you should\". It is more polite than the imperative, so it is good for advising friends or for letters in the exam.",
       "examples": [
         {
           "text": "Tu devrais dormir plus.",
-          "meaning": "Em nên ngủ nhiều hơn."
+          "meaning": "You should sleep more."
         },
         {
           "text": "Vous devriez voir un médecin.",
-          "meaning": "Anh nên đi khám bác sĩ."
+          "meaning": "You should see a doctor."
         }
       ]
     }
@@ -88,27 +88,27 @@
     {
       "wrong": "Manges ta soupe !",
       "right": "Mange ta soupe !",
-      "why": "Mệnh lệnh ngôi tu của động từ đuôi -er bỏ -s."
+      "why": "In the tu form of the imperative, -er verbs lose the -s."
     },
     {
       "wrong": "Il faut tu travailles.",
       "right": "Il faut travailler.",
-      "why": "Ở mức này, sau il faut dùng thẳng động từ nguyên thể."
+      "why": "At this level, use an infinitive straight after il faut."
     },
     {
       "wrong": "Donne-me le livre.",
       "right": "Donne-moi le livre.",
-      "why": "Trong mệnh lệnh khẳng định, me đổi thành moi."
+      "why": "In a positive command, me becomes moi."
     },
     {
       "wrong": "Tu devrais de partir.",
       "right": "Tu devrais partir.",
-      "why": "devoir đi thẳng với nguyên thể, không có de."
+      "why": "Devoir is followed directly by an infinitive, without de."
     },
     {
       "wrong": "Êtes calmes !",
       "right": "Soyez calmes !",
-      "why": "être có dạng mệnh lệnh riêng là soyez."
+      "why": "Être has a special imperative form: soyez."
     }
   ],
   "exercises": [
@@ -123,7 +123,7 @@
       "answer": [
         "reste"
       ],
-      "why": "Mệnh lệnh ngôi tu của động từ đuôi -er bỏ -s."
+      "why": "In the tu form of the imperative, -er verbs lose the -s."
     },
     {
       "type": "choice",
@@ -136,19 +136,19 @@
       "answer": [
         "boire"
       ],
-      "why": "Sau il faut dùng động từ nguyên thể."
+      "why": "After il faut, use an infinitive."
     },
     {
       "type": "fill",
-      "prompt": "Paul, ___ (fermer, mệnh lệnh với tu) la porte, s'il te plaît.",
+      "prompt": "Paul, ___ (fermer, imperative with tu) la porte, s'il te plaît.",
       "answer": [
         "ferme"
       ],
-      "why": "Bỏ chủ ngữ tu và bỏ -s vì fermer có đuôi -er."
+      "why": "Drop the subject tu, and drop the -s because fermer is an -er verb."
     },
     {
       "type": "choice",
-      "prompt": "Les enfants, ___ sages (ngoan) !",
+      "prompt": "Les enfants, ___ sages (good, well-behaved) !",
       "options": [
         "soyez",
         "êtes",
@@ -157,7 +157,7 @@
       "answer": [
         "soyez"
       ],
-      "why": "être có mệnh lệnh riêng; nói với nhiều người nên dùng soyez."
+      "why": "Être has a special imperative. You are speaking to several people, so use soyez."
     },
     {
       "type": "choice",
@@ -170,31 +170,31 @@
       "answer": [
         "devrais"
       ],
-      "why": "Lời khuyên nhẹ với tu dùng tu devrais + nguyên thể."
+      "why": "For gentle advice with tu, use tu devrais + infinitive."
     },
     {
       "type": "fill",
-      "prompt": "Nous sommes en retard, les amis ! ___ (prendre, mệnh lệnh với nous) un taxi.",
+      "prompt": "Nous sommes en retard, les amis ! ___ (prendre, imperative with nous) un taxi.",
       "answer": [
         "Prenons"
       ],
-      "why": "Rủ cả nhóm: lấy dạng nous prenons rồi bỏ chủ ngữ."
+      "why": "You are making a suggestion to the group: take nous prenons and drop the subject."
     },
     {
       "type": "fill",
-      "prompt": "Marie, n'___ (avoir, mệnh lệnh với tu) pas peur.",
+      "prompt": "Marie, n'___ (avoir, imperative with tu) pas peur.",
       "answer": [
         "aie"
       ],
-      "why": "avoir có dạng mệnh lệnh riêng với tu là aie, không có -s."
+      "why": "Avoir has a special imperative form with tu: aie, without -s."
     },
     {
       "type": "fill",
-      "prompt": "Vous êtes fatigué, monsieur. Vous ___ (devoir, conditionnel, để khuyên nhẹ) dormir plus.",
+      "prompt": "Vous êtes fatigué, monsieur. Vous ___ (devoir, conditionnel, for gentle advice) dormir plus.",
       "answer": [
         "devriez"
       ],
-      "why": "Lời khuyên nhẹ với vous là vous devriez + nguyên thể."
+      "why": "For gentle advice with vous, use vous devriez + infinitive."
     },
     {
       "type": "choice",
@@ -207,7 +207,7 @@
       "answer": [
         "les mange"
       ],
-      "why": "Mệnh lệnh phủ định đặt đại từ trước động từ; ngôi tu của manger bỏ -s."
+      "why": "In a negative command, the pronoun goes before the verb. The tu form of manger loses its -s."
     },
     {
       "type": "fix",
@@ -215,7 +215,7 @@
       "answer": [
         "Marc, ferme ton livre et écoute bien."
       ],
-      "why": "Mệnh lệnh ngôi tu của động từ đuôi -er bỏ -s."
+      "why": "In the tu form of the imperative, -er verbs lose the -s."
     },
     {
       "type": "fix",
@@ -224,18 +224,18 @@
         "Il ne faut pas parler fort ici.",
         "Il ne faut pas que tu parles fort ici."
       ],
-      "why": "Sau il faut, il ne faut pas dùng động từ nguyên thể."
+      "why": "After il faut and il ne faut pas, use an infinitive."
     },
     {
       "type": "rewrite",
       "prompt": "Vous me donnez votre adresse.",
-      "cue": "Chuyển thành mệnh lệnh khẳng định, vẫn nói với vous",
+      "cue": "Turn it into a positive command, still speaking to vous",
       "answer": [
         "Donnez-moi votre adresse.",
         "Donnez-moi votre adresse !",
         "Donnez-moi votre adresse!"
       ],
-      "why": "Bỏ chủ ngữ, đại từ chuyển ra sau động từ có gạch nối, me thành moi."
+      "why": "Drop the subject. The pronoun moves after the verb with a hyphen, and me becomes moi."
     }
   ],
   "placement": [
@@ -250,15 +250,15 @@
       "answer": [
         "Tournez"
       ],
-      "why": "Nói với monsieur và có continuez phía sau nên dùng dạng vous."
+      "why": "You are speaking to monsieur and continuez follows, so use the vous form."
     },
     {
       "type": "fill",
-      "prompt": "Paul, ne ___ (parler, mệnh lệnh với tu) pas si fort.",
+      "prompt": "Paul, ne ___ (parler, imperative with tu) pas si fort.",
       "answer": [
         "parle"
       ],
-      "why": "Mệnh lệnh ngôi tu của động từ đuôi -er bỏ -s, phủ định cũng vậy."
+      "why": "In the tu form of the imperative, -er verbs lose the -s, in the negative too."
     }
   ]
 }

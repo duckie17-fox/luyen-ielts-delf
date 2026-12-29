@@ -2,72 +2,72 @@
   "id": "fr-relatives",
   "lang": "fr",
   "level": "A2",
-  "title": "Mệnh đề quan hệ: qui, que, où",
-  "summary": "Nối được hai câu ngắn thành một câu để tả người, vật, nơi chốn.",
+  "title": "Relative clauses: qui, que, où",
+  "summary": "Join two short sentences into one to describe people, things and places.",
   "rules": [
     {
-      "title": "qui: làm chủ ngữ",
-      "body": "Dùng qui khi từ được nói tới là người hoặc vật thực hiện động từ phía sau. Mẹo: ngay sau qui là động từ (có thể có ne hoặc đại từ xen giữa).",
+      "title": "qui: the subject",
+      "body": "Use qui when the person or thing you are describing does the action of the next verb. Tip: a verb comes straight after qui (sometimes with ne or a pronoun in between).",
       "examples": [
         {
           "text": "J'ai un ami qui parle chinois.",
-          "meaning": "Tôi có một người bạn nói tiếng Trung."
+          "meaning": "I have a friend who speaks Chinese."
         },
         {
           "text": "C'est un bus qui va à la gare.",
-          "meaning": "Đó là xe buýt đi ra ga."
+          "meaning": "It's a bus that goes to the station."
         }
       ]
     },
     {
-      "title": "que: làm bổ ngữ",
-      "body": "Dùng que khi từ được nói tới chịu tác động của động từ phía sau. Mẹo: ngay sau que thường là một chủ ngữ mới (je, tu, Paul, mes parents).",
+      "title": "que: the object",
+      "body": "Use que when the person or thing you are describing is the object of the next verb. Tip: que is usually followed by a new subject (je, tu, Paul, mes parents).",
       "examples": [
         {
           "text": "Le livre que je lis est long.",
-          "meaning": "Quyển sách tôi đang đọc dài."
+          "meaning": "The book I'm reading is long."
         },
         {
           "text": "C'est un chanteur que mes parents adorent.",
-          "meaning": "Đó là ca sĩ mà bố mẹ tôi rất thích."
+          "meaning": "He's a singer my parents love."
         }
       ]
     },
     {
-      "title": "où: nơi chốn và thời gian",
-      "body": "Dùng où cho nơi việc xảy ra, và cả cho thời điểm: le jour où, l'année où. Tiếng Anh tách where và when, tiếng Pháp dùng chung một từ.",
+      "title": "où: place and time",
+      "body": "Use où for the place where something happens, and also for a time: le jour où, l'année où. English has both \"where\" and \"when\", but French uses one word.",
       "examples": [
         {
           "text": "La ville où j'habite est calme.",
-          "meaning": "Thành phố nơi tôi ở yên tĩnh."
+          "meaning": "The city where I live is quiet."
         },
         {
           "text": "Le jour où je suis arrivé, il pleuvait.",
-          "meaning": "Ngày tôi đến, trời mưa."
+          "meaning": "The day I arrived, it was raining."
         }
       ]
     },
     {
-      "title": "Không chọn theo người hay vật, không được bỏ",
-      "body": "qui dùng cho cả vật, que dùng cho cả người, khác với who và which. Tiếng Anh và tiếng Việt hay bỏ từ nối này, tiếng Pháp luôn phải có.",
+      "title": "It is not about people or things, and you cannot leave it out",
+      "body": "Qui can also describe things, and que can also describe people, unlike \"who\" and \"which\". English often drops the relative word, as in \"the man I saw\", but French always needs it.",
       "examples": [
         {
           "text": "La femme que tu vois est ma tante.",
-          "meaning": "Người phụ nữ em thấy là dì tôi."
+          "meaning": "The woman you can see is my aunt."
         }
       ]
     },
     {
-      "title": "Rút gọn và hợp phân từ",
-      "body": "Trước nguyên âm hoặc h câm, que thành qu', còn qui không bao giờ rút gọn. Với passé composé dùng avoir, phân từ hợp với danh từ đứng trước que.",
+      "title": "Short forms and participle agreement",
+      "body": "Before a vowel or a silent h, que becomes qu', but qui never changes. In the passé composé with avoir, the participle agrees with the noun before que.",
       "examples": [
         {
           "text": "C'est le film qu'il préfère.",
-          "meaning": "Đó là phim anh ấy thích nhất."
+          "meaning": "It's the film he likes best."
         },
         {
           "text": "La robe que j'ai achetée est bleue.",
-          "meaning": "Cái váy tôi mua màu xanh."
+          "meaning": "The dress I bought is blue."
         }
       ]
     }
@@ -76,27 +76,27 @@
     {
       "wrong": "Le livre je lis est intéressant.",
       "right": "Le livre que je lis est intéressant.",
-      "why": "Tiếng Việt nói \"quyển sách tôi đọc\" không cần từ nối, tiếng Pháp bắt buộc có que."
+      "why": "English can say \"the book I'm reading\" without a relative word, but French must have que."
     },
     {
       "wrong": "La femme que parle est ma mère.",
       "right": "La femme qui parle est ma mère.",
-      "why": "Người phụ nữ là chủ ngữ của parle nên dùng qui."
+      "why": "The woman is the subject of parle, so use qui."
     },
     {
       "wrong": "Les gens qu'habitent ici sont gentils.",
       "right": "Les gens qui habitent ici sont gentils.",
-      "why": "qui không rút gọn trước nguyên âm."
+      "why": "Qui does not become shorter before a vowel."
     },
     {
       "wrong": "La ville que je travaille est loin.",
       "right": "La ville où je travaille est loin.",
-      "why": "Ý là \"nơi tôi làm việc\" nên dùng où."
+      "why": "The meaning is \"where I work\", so use où."
     },
     {
       "wrong": "Le jour quand il est parti, j'ai pleuré.",
       "right": "Le jour où il est parti, j'ai pleuré.",
-      "why": "Sau danh từ chỉ thời gian dùng où, không dịch từ when."
+      "why": "After a noun of time, use où. Do not translate \"when\"."
     }
   ],
   "exercises": [
@@ -111,7 +111,7 @@
       "answer": [
         "qui"
       ],
-      "why": "Người bạn là chủ ngữ của habite, sau chỗ trống là động từ nên dùng qui."
+      "why": "The friend is the subject of habite, and a verb follows the gap, so use qui."
     },
     {
       "type": "choice",
@@ -124,7 +124,7 @@
       "answer": [
         "que"
       ],
-      "why": "Quyển sách là bổ ngữ của lis, sau chỗ trống là chủ ngữ je nên dùng que."
+      "why": "The book is the object of lis, and the subject je follows the gap, so use que."
     },
     {
       "type": "choice",
@@ -137,23 +137,23 @@
       "answer": [
         "où"
       ],
-      "why": "Nói về nơi việc xảy ra (sinh ra ở đó) nên dùng où."
+      "why": "This is the place where something happened (the birth), so use où."
     },
     {
       "type": "fill",
-      "prompt": "J'ai une voisine ___ parle trois langues. (qui, que hoặc où)",
+      "prompt": "J'ai une voisine ___ parle trois langues. (qui, que or où)",
       "answer": [
         "qui"
       ],
-      "why": "Người hàng xóm là chủ ngữ của parle nên dùng qui."
+      "why": "The neighbour is the subject of parle, so use qui."
     },
     {
       "type": "fill",
-      "prompt": "Le restaurant ___ nous dînons ce soir est italien. (qui, que hoặc où)",
+      "prompt": "Le restaurant ___ nous dînons ce soir est italien. (qui, que or où)",
       "answer": [
         "où"
       ],
-      "why": "Ăn tối ở nhà hàng: đây là nơi chốn nên dùng où."
+      "why": "You have dinner at the restaurant: it is a place, so use où."
     },
     {
       "type": "choice",
@@ -166,11 +166,11 @@
       "answer": [
         "qu'"
       ],
-      "why": "Diễn viên là bổ ngữ của adore nên dùng que, thành qu' trước il."
+      "why": "The actress is the object of adore, so use que, which becomes qu' before il."
     },
     {
       "type": "choice",
-      "prompt": "Je me souviens du jour ___ nous avons déménagé (chuyển nhà).",
+      "prompt": "Je me souviens du jour ___ nous avons déménagé (moved house).",
       "options": [
         "où",
         "qui",
@@ -179,23 +179,23 @@
       "answer": [
         "où"
       ],
-      "why": "Sau danh từ chỉ thời gian như le jour thì dùng où, không dùng quand."
+      "why": "After a noun of time such as le jour, use où, not quand."
     },
     {
       "type": "fill",
-      "prompt": "Les photos ___ tu as prises sont belles. (qui, que hoặc où)",
+      "prompt": "Les photos ___ tu as prises sont belles. (qui, que or où)",
       "answer": [
         "que"
       ],
-      "why": "Những tấm ảnh là bổ ngữ của as prises, sau chỗ trống là chủ ngữ tu nên dùng que."
+      "why": "The photos are the object of as prises, and the subject tu follows the gap, so use que."
     },
     {
       "type": "fill",
-      "prompt": "Comment s'appelle le garçon ___ t'a téléphoné hier ? (qui, que hoặc où)",
+      "prompt": "Comment s'appelle le garçon ___ t'a téléphoné hier ? (qui, que or où)",
       "answer": [
         "qui"
       ],
-      "why": "Cậu bé là chủ ngữ của a téléphoné; t' chỉ là đại từ bổ ngữ xen giữa."
+      "why": "The boy is the subject of a téléphoné. T' is only an object pronoun in between."
     },
     {
       "type": "fix",
@@ -203,7 +203,7 @@
       "answer": [
         "Le film qui passe ce soir est français."
       ],
-      "why": "Bộ phim là chủ ngữ của passe (được chiếu) nên dùng qui."
+      "why": "The film is the subject of passe (is on), so use qui."
     },
     {
       "type": "fix",
@@ -214,17 +214,17 @@
         "C'est dans le parc que je cours le matin.",
         "C'est au parc que je cours le matin."
       ],
-      "why": "Chạy ở trong công viên: nơi chốn nên dùng où."
+      "why": "You run in the park: it is a place, so use où."
     },
     {
       "type": "rewrite",
       "prompt": "J'ai acheté une veste. Cette veste est trop grande.",
-      "cue": "Nối thành một câu bằng từ quan hệ, bắt đầu bằng J'ai acheté",
+      "cue": "Join the sentences with a relative word: begin with J'ai acheté",
       "answer": [
         "J'ai acheté une veste qui est trop grande.",
         "J'ai acheté une veste, qui est trop grande."
       ],
-      "why": "Cái áo là chủ ngữ của est nên dùng qui thay cho cette veste."
+      "why": "The jacket is the subject of est, so qui replaces cette veste."
     }
   ],
   "placement": [
@@ -239,15 +239,15 @@
       "answer": [
         "qui"
       ],
-      "why": "Les gens là chủ ngữ của travaillent nên dùng qui."
+      "why": "Les gens is the subject of travaillent, so use qui."
     },
     {
       "type": "fill",
-      "prompt": "Le gâteau ___ tu as fait est délicieux. (qui, que hoặc où)",
+      "prompt": "Le gâteau ___ tu as fait est délicieux. (qui, que or où)",
       "answer": [
         "que"
       ],
-      "why": "Cái bánh là bổ ngữ của as fait, sau chỗ trống là chủ ngữ tu nên dùng que."
+      "why": "The cake is the object of as fait, and the subject tu follows the gap, so use que."
     }
   ]
 }

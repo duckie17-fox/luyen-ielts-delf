@@ -1,10 +1,10 @@
 {
   "id": "a2-ce",
-  "title": "Đề DELF A2: Compréhension des écrits",
+  "title": "A2 practice test: Reading",
   "parts": [
     {
       "title": "Lire pour choisir une activité",
-      "topic": "Thông báo hoạt động",
+      "topic": "Activity notices",
       "paragraphs": [
         { "label": "A", "text": "Club de lecture. Nous nous retrouvons un jeudi soir par mois au café Voltaire. Chaque participant parle d'un roman qu'il a aimé. C'est gratuit !" },
         { "label": "B", "text": "Cours de natation pour adultes. Vous débutez ? Il n'est jamais trop tard ! Nos groupes sont petits et le professeur est patient. Le samedi matin, à la piscine municipale." },
@@ -35,7 +35,7 @@
     },
     {
       "title": "Lire une lettre",
-      "topic": "Thư cá nhân",
+      "topic": "A personal letter",
       "paragraphs": [
         { "text": "Montpellier, le 12 octobre" },
         { "text": "Chère Émilie," },
@@ -134,7 +134,7 @@
     },
     {
       "title": "Lire des instructions",
-      "topic": "Hướng dẫn sử dụng",
+      "topic": "Instructions for use",
       "paragraphs": [
         { "text": "Casiers à bagages de la gare : mode d'emploi" },
         { "text": "Les casiers se trouvent au sous-sol, à côté des toilettes. Vous pouvez y aller tous les jours, de 6 heures à 23 heures." },
@@ -212,7 +212,7 @@
     },
     {
       "title": "Lire pour s'informer",
-      "topic": "Bài báo ngắn",
+      "topic": "A short article",
       "paragraphs": [
         { "text": "Une épicerie sur quatre roues" },
         { "text": "Depuis le mois de mars, un bus jaune roule dans la campagne autour de Cahors. Mais ce n'est pas un bus comme les autres : à l'intérieur, on achète des fruits, du pain, du fromage et même des journaux." },

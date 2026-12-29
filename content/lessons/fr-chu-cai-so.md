@@ -1,54 +1,54 @@
-Giám khảo DELF A1 thường yêu cầu đánh vần tên, và bài nghe nào cũng có số, giờ hoặc giá. Học xong bài này, anh đánh vần được tên mình và nghe ra số tới 100.
+DELF A1 examiners often ask you to spell your name, and every listening test has numbers, times or prices. After this lesson, you will be able to spell your name and recognise numbers up to 100.
 
-## Bảng chữ cái
-| Nhóm | Nghe |
+## The alphabet
+| Group | Listen |
 |---|---|
-| Có âm "a" | {fr:A} {fr:H} {fr:K} |
-| Có âm "ê" | {fr:B} {fr:C} {fr:D} {fr:G} {fr:P} {fr:T} {fr:V} |
-| Có âm "e" | {fr:F} {fr:L} {fr:M} {fr:N} {fr:R} {fr:S} {fr:Z} |
-| Có âm "i" | {fr:I} {fr:J} {fr:X} |
-| Có âm **u** tiếng Pháp | {fr:Q} {fr:U} |
-| Đọc riêng | {fr:E} (gần "ơ") {fr:O} (gần "ô") |
+| With an "ah" sound | {fr:A} {fr:H} {fr:K} |
+| With an "ay" sound, without sliding towards "ee" | {fr:B} {fr:C} {fr:D} {fr:G} {fr:P} {fr:T} {fr:V} |
+| With the "e" sound in *bed* | {fr:F} {fr:L} {fr:M} {fr:N} {fr:R} {fr:S} {fr:Z} |
+| With an "ee" sound | {fr:I} {fr:J} {fr:X} |
+| With the French **u** sound | {fr:Q} {fr:U} |
+| On their own | {fr:E} (like "a" in *about*, with rounded lips) {fr:O} (like "aw" in *law*, but shorter, with tighter lips) |
 
-Hai chữ có tên dài: **W** là {fr:double vé}, **Y** là {fr:i grec}.
+Two letters have long names: **W** is {fr:double vé} and **Y** is {fr:i grec}.
 
-**Ba cặp dễ lẫn:**
-- {fr:G} gần "giê", {fr:J} gần "gi". Ngược với thói quen đọc tiếng Anh.
-- {fr:E} gần "ơ", {fr:I} mới là "i".
-- {fr:B} rung cổ họng, {fr:P} không rung và không bật hơi mạnh.
+**Three pairs that are easy to mix up:**
+- {fr:G} sounds like "zhay" and {fr:J} like "zhee", where "zh" is the "s" in *measure*. The vowels are the opposite of the English letter names.
+- {fr:E} is the sound with rounded lips from the table. It is {fr:I} that sounds like the English name of the letter E.
+- For {fr:B} your throat vibrates; for {fr:P} it does not. Say the French P without the puff of air you hear in the English word *pay*.
 
-## Đánh vần tên
-Hai chữ giống nhau thì nói *deux*: {fr:Anne, A, deux N, E}
+## Spelling your name
+For a double letter, say *deux*: {fr:Anne, A, deux N, E}
 
-Chữ có dấu thì đọc tên chữ rồi tên dấu: **é** là {fr:E accent aigu}, **è** là {fr:E accent grave}, **ê** là {fr:E accent circonflexe}, **ç** là {fr:C cédille}. Dấu nối trong email là {fr:tiret}, dấu chấm là {fr:point}, @ là {fr:arobase}.
+For a letter with an accent, say the letter and then the accent: **é** is {fr:E accent aigu}, **è** is {fr:E accent grave}, **ê** is {fr:E accent circonflexe} and **ç** is {fr:C cédille}. In an email address, a hyphen is {fr:tiret}, a dot is {fr:point} and @ is {fr:arobase}.
 
-- {fr:Vous pouvez épeler, s'il vous plaît ?} Anh đánh vần giúp được không?
-- {fr:Je m'appelle Tran, T, R, A, N.} Tên tiếng Việt thì bỏ dấu khi đánh vần.
+- {fr:Vous pouvez épeler, s'il vous plaît ?} Could you spell that, please?
+- {fr:Je m'appelle Tran, T, R, A, N.} My name is Tran, T, R, A, N. If your name has marks that French does not use, leave them out when you spell it.
 
-## Số 0 đến 20
+## Numbers 0 to 20
 {fr:zéro} · {fr:un} · {fr:deux} · {fr:trois} · {fr:quatre} · {fr:cinq} · {fr:six} · {fr:sept} · {fr:huit} · {fr:neuf} · {fr:dix}
 
 {fr:onze} · {fr:douze} · {fr:treize} · {fr:quatorze} · {fr:quinze} · {fr:seize} · {fr:dix-sept} · {fr:dix-huit} · {fr:dix-neuf} · {fr:vingt}
 
-## Số 21 đến 100
-| Số | Cách ghép | Nghe |
+## Numbers 21 to 100
+| Number | How it is built | Listen |
 |---|---|---|
-| 20, 30, 40, 50, 60 | học thuộc | {fr:vingt} {fr:trente} {fr:quarante} {fr:cinquante} {fr:soixante} |
-| 21, 31, 41, 51, 61 | thêm *et un* | {fr:vingt et un} {fr:trente et un} |
-| 22, 35, 48 | ghép thẳng | {fr:vingt-deux} {fr:trente-cinq} {fr:quarante-huit} |
-| 70 đến 79 | 60 cộng 10 đến 19 | {fr:soixante-dix} {fr:soixante et onze} {fr:soixante-quinze} |
-| 80 đến 89 | 4 lần 20, cộng 1 đến 9 | {fr:quatre-vingts} {fr:quatre-vingt-un} {fr:quatre-vingt-cinq} |
-| 90 đến 99 | 4 lần 20, cộng 10 đến 19 | {fr:quatre-vingt-dix} {fr:quatre-vingt-onze} {fr:quatre-vingt-dix-neuf} |
-| 100 | một từ | {fr:cent} |
+| 20, 30, 40, 50, 60 | learn by heart | {fr:vingt} {fr:trente} {fr:quarante} {fr:cinquante} {fr:soixante} |
+| 21, 31, 41, 51, 61 | add *et un* | {fr:vingt et un} {fr:trente et un} |
+| 22, 35, 48 | join the two numbers | {fr:vingt-deux} {fr:trente-cinq} {fr:quarante-huit} |
+| 70 to 79 | 60 plus 10 to 19 | {fr:soixante-dix} {fr:soixante et onze} {fr:soixante-quinze} |
+| 80 to 89 | 4 times 20, plus 1 to 9 | {fr:quatre-vingts} {fr:quatre-vingt-un} {fr:quatre-vingt-cinq} |
+| 90 to 99 | 4 times 20, plus 10 to 19 | {fr:quatre-vingt-dix} {fr:quatre-vingt-onze} {fr:quatre-vingt-dix-neuf} |
+| 100 | one word | {fr:cent} |
 
-- 81 và 91 không có *et*. Chữ **s** của *quatre-vingts* mất đi khi có số theo sau.
-- Nghe {fr:soixante} hoặc {fr:quatre-vingt} thì khoan viết, chờ hết số: {fr:soixante-douze} là 72, không phải 60 rồi 12.
-- Số điện thoại đọc từng cặp: {fr:zéro six, trente-neuf, quatre-vingt-dix-huit, douze, soixante-dix} là 06 39 98 12 70.
+- There is no *et* in 81 and 91. *Quatre-vingts* loses its **s** when another number follows.
+- When you hear {fr:soixante} or {fr:quatre-vingt}, do not write yet. Wait for the whole number: {fr:soixante-douze} is 72, not 60 and then 12.
+- Phone numbers are read in pairs: {fr:zéro six, trente-neuf, quatre-vingt-dix-huit, douze, soixante-dix} is 06 39 98 12 70.
 
-## Giờ
-Hỏi: {fr:Il est quelle heure ?}
+## Telling the time
+To ask the time, say {fr:Il est quelle heure ?}
 
-| Giờ | Nói hằng ngày | Ở ga, trên đài |
+| Time | Everyday French | At stations, on the radio |
 |---|---|---|
 | 8 h 00 | {fr:huit heures} | {fr:huit heures} |
 | 8 h 15 | {fr:huit heures et quart} | {fr:huit heures quinze} |
@@ -57,22 +57,22 @@ Hỏi: {fr:Il est quelle heure ?}
 | 12 h 00 | {fr:midi} | {fr:douze heures} |
 | 20 h 30 | {fr:huit heures et demie du soir} | {fr:vingt heures trente} |
 
-Một giờ là {fr:une heure}, 21 giờ là {fr:vingt et une heures}, vì *heure* là giống cái. Trong *neuf heures*, chữ **f** đọc thành "v": {fr:neuf heures}
+One o'clock is {fr:une heure} and 9 p.m. is {fr:vingt et une heures}, because *heure* is feminine. In *neuf heures*, the **f** sounds like "v": {fr:neuf heures}
 
-## Giá tiền
-Nói số euro, rồi số xu, bỏ chữ *centimes*: {fr:trois euros cinquante} là 3,50 €. Tiếng Pháp viết dấu phẩy, không viết dấu chấm.
+## Prices
+Say the number of euros, then the number of cents, without the word *centimes*: {fr:trois euros cinquante} is 3,50 €. French uses a comma here, not a decimal point.
 
-- {fr:C'est combien ?} Bao nhiêu tiền?
-- {fr:Ça fait douze euros quatre-vingts.} Hết 12,80 €.
-- Có âm "z" nối trước *euros*: {fr:deux euros} {fr:trois euros} {fr:dix euros}
+- {fr:C'est combien ?} How much is it?
+- {fr:Ça fait douze euros quatre-vingts.} That's €12.80.
+- You hear a linking "z" before *euros*: {fr:deux euros} {fr:trois euros} {fr:dix euros}
 
-## Tự luyện, khoảng 10 phút
-1. **2 phút.** Đánh vần họ tên, tên đường và email của mình, không nhìn bảng.
-2. **3 phút.** Đếm {fr:soixante-neuf} tới {fr:quatre-vingt-un}, rồi {fr:quatre-vingt-neuf} tới {fr:cent}. Vấp ở đâu thì quay lại ba số trước đó.
-3. **3 phút.** Che cột bên phải, đọc to bằng tiếng Pháp, rồi bấm nghe để so.
-4. **2 phút.** Nhìn đồng hồ, nói giờ theo hai cách: hằng ngày và như ở ga.
+## Practice, about 10 minutes
+1. **2 minutes.** Spell your full name, your street and your email address without looking at the table.
+2. **3 minutes.** Count from {fr:soixante-neuf} to {fr:quatre-vingt-un}, then from {fr:quatre-vingt-neuf} to {fr:cent}. If you get stuck, go back three numbers.
+3. **3 minutes.** Cover the right-hand column, say each one aloud in French, then click to listen and compare.
+4. **2 minutes.** Look at a clock and say the time in both ways: everyday French and station style.
 
-| Đọc to | So lại |
+| Say aloud | Compare |
 |---|---|
 | 17 | {fr:dix-sept} |
 | 71 | {fr:soixante et onze} |
@@ -83,5 +83,5 @@ Nói số euro, rồi số xu, bỏ chữ *centimes*: {fr:trois euros cinquante}
 | 4,20 € | {fr:quatre euros vingt} |
 | 76,90 € | {fr:soixante-seize euros quatre-vingt-dix} |
 
-## Mẹo kiểm
-Nhờ ai đó bấm ngẫu nhiên năm ô ở cột bên phải, còn anh viết số mà không nhìn màn hình. Đúng cả năm thì sang bài khác. Sai nhiều ở 70 đến 99 thì mỗi ngày nghe riêng nhóm đó.
+## Quick check
+Ask someone to click five random boxes in the right-hand column while you write down the numbers without looking at the screen. If you get all five right, move on to another lesson. If you make a lot of mistakes between 70 and 99, listen to that group on its own every day.

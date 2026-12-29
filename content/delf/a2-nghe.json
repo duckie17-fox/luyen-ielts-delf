@@ -1,10 +1,10 @@
 {
   "id": "a2-nghe",
-  "title": "Bài ngắn A2: Nghe",
+  "title": "A2 short exercises: Listening",
   "parts": [
     {
       "title": "Demander son chemin",
-      "topic": "Hỏi đường",
+      "topic": "Asking for directions",
       "paragraphs": [],
       "groups": [
         {
@@ -51,7 +51,7 @@
     },
     {
       "title": "Prendre rendez-vous chez le médecin",
-      "topic": "Hẹn bác sĩ",
+      "topic": "A doctor's appointment",
       "paragraphs": [],
       "groups": [
         {
@@ -117,7 +117,7 @@
     },
     {
       "title": "La météo du samedi",
-      "topic": "Dự báo thời tiết",
+      "topic": "The weather forecast",
       "paragraphs": [],
       "groups": [
         {
@@ -156,7 +156,7 @@
     },
     {
       "title": "Une passion : la poterie",
-      "topic": "Sở thích",
+      "topic": "A hobby",
       "paragraphs": [],
       "groups": [
         {
@@ -214,7 +214,7 @@
     },
     {
       "title": "Un message de Thomas",
-      "topic": "Tin nhắn công việc",
+      "topic": "A message from work",
       "paragraphs": [],
       "groups": [
         {
@@ -274,7 +274,7 @@
     },
     {
       "title": "On part où cet été ?",
-      "topic": "Bàn kỳ nghỉ",
+      "topic": "Planning a holiday",
       "paragraphs": [],
       "groups": [
         {

@@ -5,6 +5,7 @@ import { requireSession } from "@/lib/auth";
 import { todayInVietnam } from "@/lib/dates";
 import { nextReview } from "@/lib/review";
 import type { Lang } from "@/lib/vocab/cards";
+import { HANZI_NOTE } from "@/lib/skills";
 import { isCard } from "@/lib/vocab/deck";
 
 /** box là bậc TRƯỚC lượt ôn này, nên đổi ý "câu của anh cũng đúng" chỉ ghi đè, không cộng hai lần. */
@@ -27,7 +28,7 @@ export async function logVocab(lang: Lang, minutes: number, cards: number): Prom
   if (whole >= 1) {
     const { error } = await supabase.from("study_log").insert({
       skill: lang === "fr" ? "french" : "vocabulary", minutes: whole, studied_on: todayInVietnam(),
-      note: `Thẻ từ vựng, ${Math.min(999, Math.max(0, Math.round(Number(cards) || 0)))} thẻ`,
+      note: `${lang === "zh" ? HANZI_NOTE : "Thẻ từ vựng"}, ${Math.min(999, Math.max(0, Math.round(Number(cards) || 0)))} thẻ`,
     });
     if (error) {
       console.error("logVocab", error.message);

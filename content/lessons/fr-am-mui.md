@@ -1,34 +1,34 @@
-Âm mũi là nguyên âm cho hơi thoát ra cả miệng lẫn mũi. **Không khép lại thành "n" hay "ng" ở cuối**, đây là chỗ người Việt hay sai.
+A nasal vowel lets air out through your mouth and your nose at the same time. **Do not close it with an "n", "m" or "ng" at the end.** This is the most common beginner's mistake, because an English word such as *song* does end with that closing movement.
 
-| Chữ viết | Mẹo | Nghe |
+| Spelling | Tip | Listen |
 |---|---|---|
-| an, am, en, em | miệng mở rộng | {fr:enfant} {fr:temps} {fr:grand} |
-| on, om | môi tròn, nhỏ | {fr:bon} {fr:maison} {fr:nom} |
-| in, im, ain, ein, un | miệng hơi bè | {fr:vin} {fr:pain} {fr:un} |
+| an, am, en, em | mouth wide open, as for "ah" in *father* | {fr:enfant} {fr:temps} {fr:grand} |
+| on, om | lips in a small, round shape | {fr:bon} {fr:maison} {fr:nom} |
+| in, im, ain, ein, un | lips slightly spread, close to the "a" in *cat* | {fr:vin} {fr:pain} {fr:un} |
 
-Riêng đuôi *-ien* đọc theo nhóm *in*: {fr:bien} {fr:combien} {fr:italien}
+The ending *-ien* belongs to the *in* group: {fr:bien} {fr:combien} {fr:italien}
 
-Nhiều người Pháp nay đọc *un* giống *in*. Đọc như vậy vẫn được hiểu.
+Many French people now pronounce *un* like *in*. People will understand you if you do the same.
 
-## Khi nào không phải âm mũi
-Sau **n** hoặc **m** có nguyên âm, hoặc nhân đôi **nn**, **mm**, thì đọc thành phụ âm như thường:
+## When the vowel is not nasal
+If a vowel follows the **n** or **m**, or if the letter is doubled (**nn**, **mm**), you pronounce a normal vowel and then a normal consonant:
 
-| Âm mũi | Không mũi |
+| Nasal | Not nasal |
 |---|---|
-| {fr:bon} (tốt, giống đực) | {fr:bonne} (tốt, giống cái) |
-| {fr:un} (một, giống đực) | {fr:une} (một, giống cái) |
+| {fr:bon} (good, masculine) | {fr:bonne} (good, feminine) |
+| {fr:un} (a or one, masculine) | {fr:une} (a or one, feminine) |
 | {fr:italien} | {fr:italienne} |
 
-## Ba âm cạnh nhau
-{fr:vent} (gió) · {fr:vont} (họ đi) · {fr:vin} (rượu vang)
+## The three sounds side by side
+{fr:vent} (wind) · {fr:vont} (they go) · {fr:vin} (wine)
 
-## Trong câu
-- {fr:Un bon vin blanc.} Một loại vang trắng ngon.
-- {fr:Mon enfant a onze ans.} Con tôi mười một tuổi. Nghe có "n" giữa *mon* và *enfant* vì hai từ nối nhau; "n" đó thuộc đầu từ sau.
+## In sentences
+- {fr:Un bon vin blanc.} A good white wine.
+- {fr:Mon enfant a onze ans.} My child is eleven. You hear an "n" between *mon* and *enfant* because the two words are linked; that "n" belongs to the start of the second word.
 
-## Mẹo kiểm
-Đọc xong *bon*, miệng vẫn mở và hơi vẫn ra được qua miệng.
-- Đầu lưỡi chạm vòm miệng là thành "n".
-- Môi khép hoặc cuống lưỡi chạm phía sau là thành "bông".
+## Quick check
+At the end of *bon*, your mouth should still be open and air should still be coming out of it.
+- If the tip of your tongue touches the roof of your mouth, you have added an "n".
+- If your lips close, or the back of your tongue rises and blocks the air, it sounds like the English word *bong*.
 
-Thử kéo dài âm 3 giây: nếu hơi chỉ còn ra đường mũi là đã khép.
+Try holding the vowel for 3 seconds. If air is coming out only through your nose, you have closed it.

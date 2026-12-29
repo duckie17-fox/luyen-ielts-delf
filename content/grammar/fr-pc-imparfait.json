@@ -2,62 +2,62 @@
   "id": "fr-pc-imparfait",
   "lang": "fr",
   "level": "A2",
-  "title": "Chọn passé composé hay imparfait",
-  "summary": "Kể được một câu chuyện quá khứ, phân biệt việc xảy ra với bối cảnh xung quanh.",
+  "title": "Passé composé or imparfait?",
+  "summary": "Tell a story in the past and separate the events from the background.",
   "rules": [
     {
-      "title": "Passé composé: việc đã xảy ra",
-      "body": "Dùng cho hành động xảy ra và kết thúc, hoặc một chuỗi việc nối nhau làm câu chuyện tiến lên. Dấu hiệu hay gặp: hier, samedi dernier, soudain, puis, une fois.",
+      "title": "Passé composé: what happened",
+      "body": "Use it for an action that happened and finished, or for a series of events that move the story forward. Common clues: hier, samedi dernier, soudain, puis, une fois.",
       "examples": [
         {
           "text": "Hier, j'ai perdu mes clés.",
-          "meaning": "Hôm qua tôi đã làm mất chìa khóa."
+          "meaning": "I lost my keys yesterday."
         },
         {
           "text": "Il est entré, puis il a fermé la porte.",
-          "meaning": "Anh ấy bước vào rồi đóng cửa."
+          "meaning": "He came in, then he closed the door."
         }
       ]
     },
     {
-      "title": "Imparfait: khung cảnh và thói quen",
-      "body": "Dùng để tả lúc đó thế nào (thời tiết, giờ, tâm trạng) hoặc việc ngày xưa thường làm. Câu chuyện dừng lại để người nghe nhìn xung quanh.",
+      "title": "Imparfait: background and habits",
+      "body": "Use it to describe what things were like (weather, time, mood) or what people used to do. The story pauses so that you can look around.",
       "examples": [
         {
           "text": "Il était tard et j'étais fatigué.",
-          "meaning": "Lúc đó đã muộn và tôi mệt."
+          "meaning": "It was late and I was tired."
         },
         {
           "text": "Avant, je prenais le bus tous les jours.",
-          "meaning": "Trước đây ngày nào tôi cũng đi xe buýt."
+          "meaning": "I used to take the bus every day."
         }
       ]
     },
     {
-      "title": "Đang … thì …",
-      "body": "Việc đang diễn ra dùng imparfait, việc bất ngờ xen vào dùng passé composé. Giống tiếng Anh: I was sleeping when the phone rang.",
+      "title": "Something was happening when ...",
+      "body": "Use the imparfait for the action in progress and the passé composé for the event that interrupts it. English makes the same difference: \"I was sleeping when the phone rang\".",
       "examples": [
         {
           "text": "Je dormais quand le téléphone a sonné.",
-          "meaning": "Tôi đang ngủ thì điện thoại reo."
+          "meaning": "I was sleeping when the phone rang."
         },
         {
           "text": "Pendant qu'il cuisinait, Léa est arrivée.",
-          "meaning": "Trong lúc anh ấy đang nấu ăn thì Léa đến."
+          "meaning": "While he was cooking, Léa arrived."
         }
       ]
     },
     {
-      "title": "Có giới hạn rõ thì dùng passé composé",
-      "body": "Việc kéo dài bao lâu không quan trọng. Khi câu nói rõ khoảng thời gian đã đóng lại (pendant trois ans, de 2010 à 2015) hoặc tổng số lần (deux fois), dùng passé composé. Còn deux fois par semaine là thói quen nên vẫn dùng imparfait.",
+      "title": "With clear limits, use the passé composé",
+      "body": "It does not matter how long the action lasted. If the sentence gives a closed period (pendant trois ans, de 2010 à 2015) or a total number of times (deux fois), use the passé composé. But deux fois par semaine is a habit, so it takes the imparfait.",
       "examples": [
         {
           "text": "J'ai vécu à Hué pendant dix ans.",
-          "meaning": "Tôi đã sống ở Huế mười năm."
+          "meaning": "I lived in Hue for ten years."
         },
         {
           "text": "Nous avons vu ce film deux fois.",
-          "meaning": "Chúng tôi đã xem phim này hai lần."
+          "meaning": "We have seen this film twice."
         }
       ]
     }
@@ -66,33 +66,33 @@
     {
       "wrong": "Hier, je mangeais une pizza, puis je rentrais.",
       "right": "Hier, j'ai mangé une pizza, puis je suis rentré.",
-      "why": "Hai việc nối nhau, đã xong thì dùng passé composé."
+      "why": "These are two finished actions, one after the other, so use the passé composé."
     },
     {
       "wrong": "D'habitude, quand j'étais petit, j'ai joué au foot après l'école.",
       "right": "D'habitude, quand j'étais petit, je jouais au foot après l'école.",
-      "why": "Việc ngày xưa thường làm (d'habitude) là thói quen nên dùng imparfait."
+      "why": "D'habitude shows that this was a past habit, so use the imparfait."
     },
     {
       "wrong": "J'ai dormi quand tu as téléphoné.",
       "right": "Je dormais quand tu as téléphoné.",
-      "why": "Muốn nói \"đang ngủ thì\" phải dùng imparfait cho việc đang diễn ra."
+      "why": "To say you were sleeping at that moment, use the imparfait for the action in progress."
     },
     {
       "wrong": "J'habitais à Paris pendant deux ans.",
       "right": "J'ai habité à Paris pendant deux ans.",
-      "why": "pendant + khoảng thời gian đã kết thúc thì dùng passé composé, dù việc kéo dài."
+      "why": "With pendant + a finished period, use the passé composé, even if the action lasted a long time."
     },
     {
       "wrong": "Il a été huit heures quand je suis parti.",
       "right": "Il était huit heures quand je suis parti.",
-      "why": "Giờ giấc là bối cảnh, luôn dùng imparfait."
+      "why": "The time on the clock is background, so it always takes the imparfait."
     }
   ],
   "exercises": [
     {
       "type": "choice",
-      "prompt": "Cette nuit, je dormais quand, soudain (bỗng nhiên), le téléphone ___.",
+      "prompt": "Cette nuit, je dormais quand, soudain (suddenly), le téléphone ___.",
       "options": [
         "sonnait",
         "a sonné",
@@ -101,11 +101,11 @@
       "answer": [
         "a sonné"
       ],
-      "why": "soudain báo một việc bất ngờ xen vào nên dùng passé composé."
+      "why": "Soudain signals a sudden event that interrupts, so use the passé composé."
     },
     {
       "type": "choice",
-      "prompt": "D'habitude (thường lệ), quand elle était petite, Lan ___ ses vacances chez sa grand-mère.",
+      "prompt": "D'habitude (usually), quand elle était petite, Lan ___ ses vacances chez sa grand-mère.",
       "options": [
         "a passé",
         "passait",
@@ -114,11 +114,11 @@
       "answer": [
         "passait"
       ],
-      "why": "d'habitude báo thói quen, ở đây là thói quen hồi nhỏ nên dùng imparfait."
+      "why": "D'habitude signals a habit, here a childhood habit, so use the imparfait."
     },
     {
       "type": "choice",
-      "prompt": "Quand je suis sorti ce matin, il ___ encore nuit (trời tối).",
+      "prompt": "Quand je suis sorti ce matin, il ___ encore nuit (dark).",
       "options": [
         "faisait",
         "a fait",
@@ -127,23 +127,23 @@
       "answer": [
         "faisait"
       ],
-      "why": "Trời còn tối là bối cảnh lúc việc xảy ra nên dùng imparfait."
+      "why": "The darkness is the background to the event, so use the imparfait."
     },
     {
       "type": "fill",
-      "prompt": "Samedi dernier, Thomas ___ (acheter, passé composé hoặc imparfait) un vélo neuf.",
+      "prompt": "Samedi dernier, Thomas ___ (acheter, passé composé or imparfait) un vélo neuf.",
       "answer": [
         "a acheté"
       ],
-      "why": "Một việc xảy ra một lần, đã xong, có thời điểm rõ: dùng passé composé."
+      "why": "It happened once, it is finished and the time is clear, so use the passé composé."
     },
     {
       "type": "fill",
-      "prompt": "Il ___ (être, passé composé hoặc imparfait) huit heures quand le train est parti.",
+      "prompt": "Il ___ (être, passé composé or imparfait) huit heures quand le train est parti.",
       "answer": [
         "était"
       ],
-      "why": "Giờ giấc là bối cảnh của câu chuyện nên dùng imparfait."
+      "why": "The time is the background to the story, so use the imparfait."
     },
     {
       "type": "choice",
@@ -156,7 +156,7 @@
       "answer": [
         "avons habité"
       ],
-      "why": "pendant trois ans là khoảng thời gian đã đóng lại nên dùng passé composé."
+      "why": "Pendant trois ans is a closed period, so use the passé composé."
     },
     {
       "type": "choice",
@@ -169,23 +169,23 @@
       "answer": [
         "faisait"
       ],
-      "why": "Việc đang diễn ra sau pendant que dùng imparfait; việc xen vào (a cassé) dùng passé composé."
+      "why": "The action in progress after pendant que takes the imparfait. The interrupting event (a cassé) takes the passé composé."
     },
     {
       "type": "fill",
-      "prompt": "Quand ma mère était étudiante, elle ___ (prendre, passé composé hoặc imparfait) le bus tous les matins.",
+      "prompt": "Quand ma mère était étudiante, elle ___ (prendre, passé composé or imparfait) le bus tous les matins.",
       "answer": [
         "prenait"
       ],
-      "why": "tous les matins là thói quen ngày xưa nên dùng imparfait, gốc pren-."
+      "why": "Tous les matins shows a past habit, so use the imparfait, with the stem pren-."
     },
     {
       "type": "fill",
-      "prompt": "Elle regardait la télé quand, tout à coup (đột nhiên), quelqu'un ___ (frapper, passé composé hoặc imparfait) à la porte.",
+      "prompt": "Elle regardait la télé quand, tout à coup (all of a sudden), quelqu'un ___ (frapper, passé composé or imparfait) à la porte.",
       "answer": [
         "a frappé"
       ],
-      "why": "tout à coup báo việc bất ngờ xen vào nên dùng passé composé."
+      "why": "Tout à coup signals a sudden event that interrupts, so use the passé composé."
     },
     {
       "type": "fix",
@@ -194,7 +194,7 @@
         "L'année dernière, j'ai visité Hanoï trois fois.",
         "L'année dernière, j'ai visité trois fois Hanoï."
       ],
-      "why": "trois fois là số lần đếm được nên dùng passé composé."
+      "why": "Trois fois is a definite number of times, so use the passé composé."
     },
     {
       "type": "fix",
@@ -202,18 +202,18 @@
       "answer": [
         "Quand elle était enfant, elle jouait du piano tous les jours."
       ],
-      "why": "Tuổi tác, tình trạng hồi đó là bối cảnh nên dùng imparfait: elle était enfant."
+      "why": "Age and situation at that time are background, so use the imparfait: elle était enfant."
     },
     {
       "type": "rewrite",
       "prompt": "Je lis. Soudain, Paul entre.",
-      "cue": "Kể lại trong quá khứ thành một câu: bắt đầu bằng Je, nối bằng quand, bỏ Soudain",
+      "cue": "Retell this in the past as one sentence: begin with Je, join the parts with quand and leave out Soudain",
       "answer": [
         "Je lisais quand Paul est entré.",
         "Je lisais, quand Paul est entré.",
         "J'étais en train de lire quand Paul est entré."
       ],
-      "why": "Việc đang diễn ra (lire) dùng imparfait, việc xen vào (entrer) dùng passé composé với être."
+      "why": "The action in progress (lire) takes the imparfait. The interrupting event (entrer) takes the passé composé with être."
     }
   ],
   "placement": [
@@ -228,15 +228,15 @@
       "answer": [
         "a oublié"
       ],
-      "why": "Hai việc nối nhau bằng puis, đã xong: dùng passé composé."
+      "why": "Two finished actions are joined by puis, so use the passé composé."
     },
     {
       "type": "fill",
-      "prompt": "Quand je suis arrivé à la gare, beaucoup de gens ___ (attendre, passé composé hoặc imparfait) déjà le train.",
+      "prompt": "Quand je suis arrivé à la gare, beaucoup de gens ___ (attendre, passé composé or imparfait) déjà le train.",
       "answer": [
         "attendaient"
       ],
-      "why": "Việc đang diễn ra khi tôi đến là bối cảnh nên dùng imparfait; gens là số nhiều nên đuôi -aient."
+      "why": "The action in progress when I arrived is background, so use the imparfait. Gens is plural, so the ending is -aient."
     }
   ]
 }

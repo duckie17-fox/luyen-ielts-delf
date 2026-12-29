@@ -51,7 +51,7 @@ export default async function FrenchSkillPage({ params }: { params: Promise<{ sk
     const test = quiz ? findQuiz(`${level.toLowerCase()}-${skill}`)! : null;
     return test ? test.parts.map((_, i) => ({ id: test.id, part: i + 1 })) : [];
   }).find(({ id, part }) => !attempts.some((a) => a.test_id === id && (a.part === null || a.part === part)));
-  const sounds = levelSteps("A1", allAttempts, [], marks).lessons.filter((lesson) => lesson.title.startsWith("Phát âm"));
+  const sounds = levelSteps("A1", allAttempts, [], marks).lessons.filter((lesson) => lesson.title.startsWith("Pronunciation"));
 
   return (
     <>

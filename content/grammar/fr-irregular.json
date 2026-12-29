@@ -2,72 +2,72 @@
   "id": "fr-irregular",
   "lang": "fr",
   "level": "A1",
-  "title": "Động từ bất quy tắc hay gặp",
-  "summary": "Dùng được faire, prendre, pouvoir, vouloir, devoir, venir, finir ở hiện tại.",
+  "title": "Common irregular verbs",
+  "summary": "Use faire, prendre, pouvoir, vouloir, devoir, venir and finir in the present.",
   "rules": [
     {
-      "title": "faire: làm",
-      "body": "Je fais, tu fais, il/elle/on fait, nous faisons, vous faites, ils/elles font. Hai dạng dễ sai nhất là vous faites và ils font.",
+      "title": "faire: to do, to make",
+      "body": "Je fais, tu fais, il/elle/on fait, nous faisons, vous faites, ils/elles font. The two forms people most often get wrong are vous faites and ils font.",
       "examples": [
         {
           "text": "Qu'est-ce que vous faites ?",
-          "meaning": "Anh làm gì?"
+          "meaning": "What are you doing?"
         },
         {
           "text": "Ils font du sport.",
-          "meaning": "Họ chơi thể thao."
+          "meaning": "They do sport."
         }
       ]
     },
     {
-      "title": "prendre: cầm, đi (xe), ăn uống",
-      "body": "Je prends, tu prends, il/elle/on prend, nous prenons, vous prenez, ils/elles prennent. Apprendre (học) và comprendre (hiểu) chia y hệt.",
+      "title": "prendre: to take, to have (food, drink)",
+      "body": "Je prends, tu prends, il/elle/on prend, nous prenons, vous prenez, ils/elles prennent. Apprendre (to learn) and comprendre (to understand) follow exactly the same pattern.",
       "examples": [
         {
           "text": "Je prends le bus.",
-          "meaning": "Tôi đi xe buýt."
+          "meaning": "I take the bus."
         },
         {
           "text": "Ils apprennent le français.",
-          "meaning": "Họ học tiếng Pháp."
+          "meaning": "They are learning French."
         }
       ]
     },
     {
-      "title": "pouvoir, vouloir, devoir + nguyên mẫu",
-      "body": "Có thể: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent. Muốn: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent. Phải: je dois, tu dois, il doit, nous devons, vous devez, ils doivent. Động từ theo sau giữ nguyên mẫu.",
+      "title": "pouvoir, vouloir, devoir + infinitive",
+      "body": "Can: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent. Want: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent. Must: je dois, tu dois, il doit, nous devons, vous devez, ils doivent. The next verb stays in the infinitive.",
       "examples": [
         {
           "text": "Je peux venir demain.",
-          "meaning": "Ngày mai tôi có thể tới."
+          "meaning": "I can come tomorrow."
         },
         {
           "text": "Elle doit travailler.",
-          "meaning": "Cô ấy phải làm việc."
+          "meaning": "She has to work."
         }
       ]
     },
     {
-      "title": "venir: đến",
-      "body": "Je viens, tu viens, il/elle/on vient, nous venons, vous venez, ils/elles viennent. Venir de + nơi chốn nghĩa là đến từ.",
+      "title": "venir: to come",
+      "body": "Je viens, tu viens, il/elle/on vient, nous venons, vous venez, ils/elles viennent. Venir de + place means \"to come from\".",
       "examples": [
         {
           "text": "Je viens de Hanoï.",
-          "meaning": "Tôi đến từ Hà Nội."
+          "meaning": "I come from Hanoi."
         }
       ]
     },
     {
-      "title": "finir: xong, kết thúc",
-      "body": "Je finis, tu finis, il/elle/on finit, nous finissons, vous finissez, ils/elles finissent. Đây là nhóm -ir có quy tắc, choisir (chọn) chia giống vậy. Ba dạng số nhiều đều có -iss-.",
+      "title": "finir: to finish",
+      "body": "Je finis, tu finis, il/elle/on finit, nous finissons, vous finissez, ils/elles finissent. This is the regular -ir group, and choisir (to choose) works the same way. All three plural forms have -iss-.",
       "examples": [
         {
           "text": "Le cours finit à midi.",
-          "meaning": "Lớp học kết thúc lúc 12 giờ trưa."
+          "meaning": "The class finishes at noon."
         },
         {
           "text": "Nous finissons à dix-huit heures.",
-          "meaning": "Chúng tôi xong lúc 18 giờ."
+          "meaning": "We finish at 6 p.m."
         }
       ]
     }
@@ -76,32 +76,32 @@
     {
       "wrong": "Vous faisez du sport ?",
       "right": "Vous faites du sport ?",
-      "why": "Với vous, faire chia là faites, không theo đuôi -ez."
+      "why": "With vous, faire is faites. It does not take the usual -ez."
     },
     {
       "wrong": "Ils prendent le train.",
       "right": "Ils prennent le train.",
-      "why": "Với ils, chữ d mất đi và n viết đôi: prennent."
+      "why": "With ils, the d disappears and the n is doubled: prennent."
     },
     {
       "wrong": "Je peux parle français.",
       "right": "Je peux parler français.",
-      "why": "Sau pouvoir, vouloir, devoir là động từ nguyên mẫu."
+      "why": "After pouvoir, vouloir and devoir, use an infinitive."
     },
     {
       "wrong": "Elle dois partir.",
       "right": "Elle doit partir.",
-      "why": "Với il, elle, đuôi là -t. Dois dùng với je và tu."
+      "why": "With il and elle, the ending is -t. Dois goes with je and tu."
     },
     {
       "wrong": "Nous finons à midi.",
       "right": "Nous finissons à midi.",
-      "why": "Finir có thêm -iss- ở số nhiều."
+      "why": "Finir adds -iss- in the plural."
     },
     {
       "wrong": "Je veux à dormir.",
       "right": "Je veux dormir.",
-      "why": "Đừng dịch chữ to của want to. Động từ nguyên mẫu theo ngay sau vouloir."
+      "why": "Do not translate the \"to\" in \"want to\". The infinitive comes straight after vouloir."
     }
   ],
   "exercises": [
@@ -117,7 +117,7 @@
       "answer": [
         "faites"
       ],
-      "why": "Với vous, faire chia đặc biệt: faites."
+      "why": "With vous, faire has a special form: faites."
     },
     {
       "type": "fill",
@@ -125,7 +125,7 @@
       "answer": [
         "prends"
       ],
-      "why": "Với je, prendre chia là prends, giữ d và thêm s."
+      "why": "With je, prendre is prends: keep the d and add s."
     },
     {
       "type": "choice",
@@ -139,15 +139,15 @@
       "answer": [
         "veux"
       ],
-      "why": "Với tu, vouloir chia là veux, đuôi -x."
+      "why": "With tu, vouloir is veux, ending in -x."
     },
     {
       "type": "fill",
-      "prompt": "Elle ___ (devoir, thì hiện tại) travailler demain.",
+      "prompt": "Elle ___ (devoir, present) travailler demain.",
       "answer": [
         "doit"
       ],
-      "why": "Với elle, devoir chia là doit."
+      "why": "With elle, devoir is doit."
     },
     {
       "type": "choice",
@@ -161,7 +161,7 @@
       "answer": [
         "pouvons"
       ],
-      "why": "Với nous, pouvoir chia là pouvons."
+      "why": "With nous, pouvoir is pouvons."
     },
     {
       "type": "choice",
@@ -175,7 +175,7 @@
       "answer": [
         "parler"
       ],
-      "why": "Sau pouvoir là động từ nguyên mẫu, không thêm à."
+      "why": "After pouvoir, use an infinitive, without à."
     },
     {
       "type": "fill",
@@ -183,7 +183,7 @@
       "answer": [
         "apprennent"
       ],
-      "why": "Apprendre chia như prendre. Với ils là apprennent, viết hai chữ n."
+      "why": "Apprendre works like prendre. With ils it is apprennent, with a double n."
     },
     {
       "type": "choice",
@@ -197,7 +197,7 @@
       "answer": [
         "viennent"
       ],
-      "why": "Mes amis tương đương ils nên venir chia là viennent."
+      "why": "Mes amis is the same as ils, so venir is viennent."
     },
     {
       "type": "fill",
@@ -205,7 +205,7 @@
       "answer": [
         "finissons"
       ],
-      "why": "Finir có -iss- ở số nhiều: nous finissons."
+      "why": "Finir has -iss- in the plural: nous finissons."
     },
     {
       "type": "fix",
@@ -213,7 +213,7 @@
       "answer": [
         "Ils font du sport."
       ],
-      "why": "Với ils, faire chia đặc biệt: font."
+      "why": "With ils, faire has a special form: font."
     },
     {
       "type": "fix",
@@ -221,26 +221,26 @@
       "answer": [
         "Je dois partir maintenant."
       ],
-      "why": "Sau devoir là động từ nguyên mẫu ngay, không có de."
+      "why": "After devoir, the infinitive comes straight away, without de."
     },
     {
       "type": "rewrite",
       "prompt": "Je veux apprendre le français.",
-      "cue": "Đổi chủ ngữ thành Ils",
+      "cue": "Change the subject to Ils",
       "answer": [
         "Ils veulent apprendre le français."
       ],
-      "why": "Với ils, vouloir chia là veulent. Apprendre giữ nguyên mẫu."
+      "why": "With ils, vouloir is veulent. Apprendre stays in the infinitive."
     }
   ],
   "placement": [
     {
       "type": "fill",
-      "prompt": "Nous ___ (prendre, thì hiện tại) le train.",
+      "prompt": "Nous ___ (prendre, present) le train.",
       "answer": [
         "prenons"
       ],
-      "why": "Với nous, prendre mất chữ d: prenons."
+      "why": "With nous, prendre loses the d: prenons."
     },
     {
       "type": "choice",
@@ -254,7 +254,7 @@
       "answer": [
         "veulent"
       ],
-      "why": "Với ils, vouloir chia là veulent."
+      "why": "With ils, vouloir is veulent."
     }
   ]
 }

@@ -6,20 +6,20 @@
       "minutes": 10,
       "minWords": 10,
       "instruction": "Vous habitez en France. Vous voulez prendre des livres à la bibliothèque de votre ville. Complétez la fiche d'inscription.\n1. Nom\n2. Prénom\n3. Date de naissance\n4. Nationalité\n5. Adresse (numéro et rue)\n6. Code postal et ville\n7. Téléphone\n8. Adresse e-mail\n9. Profession\n10. Langues parlées",
-      "help": "Anh đang sống ở Pháp và muốn làm thẻ mượn sách ở thư viện thành phố. Điền phiếu đăng ký gồm 10 mục: họ, tên, ngày sinh, quốc tịch, số nhà và tên đường, mã bưu điện và thành phố, điện thoại, email, nghề nghiệp, các ngôn ngữ nói được. Có thể bịa thông tin.",
+      "help": "You live in France and want a card so that you can borrow books from your town library. Fill in the form with 10 items: surname, first name, date of birth, nationality, house number and street, postcode and town, phone, email, job and the languages you speak. You can invent the details.",
       "sample": "1. Nguyen\n2. Minh\n3. 12/05/1994\n4. vietnamienne\n5. 25, rue Pasteur\n6. 69007 Lyon\n7. 06.39.98.12.45\n8. minh.nguyen@example.com\n9. professeur\n10. vietnamien, anglais, français",
       "notes": [
-        "Nom là họ, prénom là tên. Người Việt hay điền ngược hai ô này.",
-        "Nationalité là danh từ giống cái nên ghi vietnamienne, kể cả khi người điền là nam. Tên ngôn ngữ thì ở giống đực: vietnamien, anglais, français.",
-        "Ngày sinh ghi theo thứ tự ngày/tháng/năm. Mã bưu điện của Pháp có 5 chữ số và đứng trước tên thành phố.",
-        "Tên ngôn ngữ, quốc tịch và nghề nghiệp ở đây không cần mạo từ. Tên ngôn ngữ không viết hoa."
+        "Nom is your surname and prénom is your first name. The two boxes are easy to mix up, because nom looks like “name”.",
+        "Nationalité is a feminine noun, so write vietnamienne even if you are a man. Names of languages are masculine: vietnamien, anglais, français.",
+        "Write your date of birth as day/month/year. A French postcode has 5 digits and goes before the name of the town.",
+        "On this form, languages, nationality and job need no article. Names of languages do not take a capital letter, unlike in English."
       ],
       "checklist": [
-        "Đã điền đủ 10 mục, không bỏ trống ô nào.",
-        "Họ ở ô Nom, tên ở ô Prénom.",
-        "Quốc tịch viết ở giống cái.",
-        "Ngày sinh ghi ngày trước, tháng sau.",
-        "Tên người, tên đường và tên thành phố viết hoa chữ đầu."
+        "I have filled in all 10 items and left no box empty.",
+        "My surname is in the Nom box and my first name is in the Prénom box.",
+        "My nationality is in the feminine form.",
+        "In my date of birth, the day comes before the month.",
+        "Names of people, streets and towns start with a capital letter."
       ]
     },
     {
@@ -27,20 +27,20 @@
       "minutes": 20,
       "minWords": 40,
       "instruction": "Votre amie française Sarah est en vacances au Vietnam. Vous l'invitez à passer un week-end dans votre ville. Écrivez-lui un message. Vous donnez la date, vous parlez de votre ville et du temps, et vous proposez deux activités. (40 mots minimum)",
-      "help": "Cô bạn người Pháp tên Sarah đang đi nghỉ ở Việt Nam. Anh viết tin nhắn mời Sarah tới chơi cuối tuần ở thành phố của anh: cho biết ngày, nói về thành phố và thời tiết, gợi ý hai việc sẽ làm cùng nhau. Tối thiểu 40 từ.",
+      "help": "Your French friend Sarah is on holiday in Vietnam. Write her a message inviting her to spend a weekend in your town: give the date, say something about your town and the weather, and suggest two things to do together. Write at least 40 words.",
       "sample": "Salut Sarah,\nTu es libre le week-end du 12 mai ? Je t'invite chez moi, à Hué. C'est une belle ville et il fait chaud en mai. Samedi, on visite la ville à vélo. Dimanche, on mange au marché avec ma sœur. Tu peux prendre le train. Réponds-moi vite !\nBises,\nMinh",
       "notes": [
-        "Viết cho bạn thì dùng tu từ đầu tới cuối: tu es, je t'invite, réponds-moi. Không trộn với vous.",
-        "“À” đứng trước tên thành phố: à Hué. “En” đứng trước tên tháng: en mai.",
-        "“On” trong lời nói hằng ngày nghĩa là chúng ta, nhưng động từ chia như il: on visite, on mange.",
-        "Thì hiện tại đi với samedi, dimanche đủ để nói việc sắp làm, chưa cần thì tương lai."
+        "When you write to a friend, use tu from beginning to end: tu es, je t'invite, réponds-moi. Do not mix it with vous.",
+        "Use “à” before the name of a town: à Hué. Use “en” before the name of a month: en mai.",
+        "In everyday French, “on” means we, but the verb takes the same form as with il: on visite, on mange.",
+        "The present tense with samedi or dimanche is enough to talk about plans. You do not need the future tense yet."
       ],
       "checklist": [
-        "Có lời chào đầu và lời kết kèm tên người viết.",
-        "Có ngày, có lời tả thành phố, có thời tiết.",
-        "Có đúng hai hoạt động gợi ý.",
-        "Mọi động từ hợp với chủ ngữ; on chia như il.",
-        "Đếm được từ 40 từ trở lên."
+        "I have an opening greeting, a closing phrase and my name.",
+        "I give the date, describe the town and mention the weather.",
+        "I suggest exactly two activities.",
+        "Every verb agrees with its subject, and on takes the same form as il.",
+        "I have written at least 40 words."
       ]
     }
   ],
@@ -49,7 +49,7 @@
       "title": "Partie 1 : entretien dirigé",
       "minutes": 2,
       "instruction": "Présentez-vous. Répondez aux questions de l'examinateur sur vous, votre famille, votre travail et ce que vous aimez.",
-      "help": "Anh tự giới thiệu, rồi trả lời các câu giám khảo hỏi về bản thân, gia đình, công việc và sở thích. Phần này kéo dài khoảng 1 đến 2 phút, không có giờ chuẩn bị.",
+      "help": "Introduce yourself, then answer the examiner's questions about you, your family, your work and what you like. This part lasts about 1 to 2 minutes, with no preparation time.",
       "prompts": [
         "Bonjour ! Comment vous appelez-vous ?",
         "Vous pouvez épeler votre nom, s'il vous plaît ?",
@@ -76,24 +76,24 @@
         { "who": "Examinateur", "text": "Merci. Passons à la deuxième partie." }
       ],
       "notes": [
-        "Nói nghề nghiệp sau être thì không dùng mạo từ: je suis professeur.",
-        "“Le samedi”, “le dimanche” có mạo từ nghĩa là thứ Bảy, Chủ nhật hằng tuần.",
-        "Nói thích hay không thích một thứ nói chung thì sau aimer dùng le, la, les, kể cả ở câu phủ định: j'aime le poisson, je n'aime pas le fromage.",
-        "Không hiểu câu hỏi thì nói: Vous pouvez répéter, s'il vous plaît ? Hỏi lại không bị coi là bỏ câu."
+        "To say what your job is, use être with no article: je suis professeur. English needs “a” here, but French does not.",
+        "“Le samedi” and “le dimanche”, with the article, mean every Saturday and every Sunday.",
+        "To say what you like or dislike in general, use le, la or les after aimer, even in a negative sentence: j'aime le poisson, je n'aime pas le fromage.",
+        "If you do not understand a question, say: Vous pouvez répéter, s'il vous plaît ? Asking again does not count as failing to answer."
       ],
       "checklist": [
-        "Chào giám khảo và dùng vous.",
-        "Đánh vần được họ tên của mình.",
-        "Mỗi câu trả lời là một câu đủ chủ ngữ và động từ.",
-        "Thêm được ít nhất một chi tiết sau câu trả lời ngắn.",
-        "Nói đủ to và nhìn giám khảo."
+        "I greet the examiner and use vous.",
+        "I can spell my full name.",
+        "Every answer is a full sentence with a subject and a verb.",
+        "I add at least one detail after a short answer.",
+        "I speak loudly enough and look at the examiner."
       ]
     },
     {
       "title": "Partie 2 : échange d'informations",
       "minutes": 2,
       "instruction": "Vous avez six cartes avec un mot. Posez une question à l'examinateur avec chaque mot. Vous n'êtes pas obligé d'utiliser le mot exact.",
-      "help": "Anh có sáu thẻ, mỗi thẻ ghi một từ. Với mỗi thẻ, anh đặt một câu hỏi cho giám khảo; không bắt buộc dùng đúng từ trên thẻ, miễn là hỏi về ý đó. Trước phần 2 và phần 3, thí sinh có 10 phút chuẩn bị chung.",
+      "help": "You have six cards, each with one word on it. For each card, ask the examiner a question. You do not have to use the exact word, as long as your question is about that idea. Before parts 2 and 3, you get 10 minutes in total to prepare for both.",
       "prompts": ["Sport ?", "Famille ?", "Vacances ?", "Café ?", "Travail ?", "Maison ?"],
       "sample": [
         { "who": "Candidat", "text": "Est-ce que vous faites du sport ?" },
@@ -110,24 +110,24 @@
         { "who": "Examinateur", "text": "J'habite dans un appartement, au troisième étage." }
       ],
       "notes": [
-        "Hai cách hỏi dễ nhất: thêm est-ce que vào đầu câu, hoặc giữ nguyên câu kể và lên giọng ở cuối.",
-        "Từ để hỏi đứng trước est-ce que: Où est-ce que vous allez… ?",
-        "Du sport, du café: dùng du cho danh từ giống đực khi nói một lượng không đếm. Tên môn thể thao cũng vậy: faire du vélo.",
-        "Có thể hỏi về ý liên quan, không cần nhắc lại từ trên thẻ: thẻ Famille, hỏi Vous avez des enfants ?"
+        "The two easiest ways to ask a question are to put est-ce que at the start, or to keep the sentence as it is and raise your voice at the end.",
+        "Question words go before est-ce que: Où est-ce que vous allez… ?",
+        "Du sport, du café: use du with a masculine noun for an amount you do not count. It also works with sports: faire du vélo.",
+        "You can ask about a related idea without repeating the word on the card. For Famille, ask Vous avez des enfants ?"
       ],
       "checklist": [
-        "Đặt đủ sáu câu hỏi, mỗi thẻ một câu.",
-        "Mọi câu đều là câu hỏi, không phải câu kể về mình.",
-        "Dùng vous với giám khảo, động từ đuôi -ez.",
-        "Lên giọng ở cuối câu hỏi không có từ để hỏi.",
-        "Có ít nhất hai kiểu hỏi khác nhau."
+        "I ask six questions, one for each card.",
+        "Every sentence is a question, not a statement about myself.",
+        "I use vous with the examiner, usually with a verb ending in -ez.",
+        "I raise my voice at the end of questions that have no question word.",
+        "I use at least two different ways of asking questions."
       ]
     },
     {
       "title": "Partie 3 : dialogue simulé",
       "minutes": 2,
       "instruction": "Vous êtes au marché, en France. Vous voulez préparer un repas pour des amis. Vous demandez les prix, vous choisissez trois produits et vous payez. L'examinateur joue le rôle du vendeur.",
-      "help": "Anh đang ở chợ tại Pháp, cần mua đồ nấu một bữa mời bạn. Anh hỏi giá, chọn ba món rồi trả tiền. Giám khảo đóng vai người bán. Trong phòng thi thường có hình món hàng và hình tờ tiền để dùng.",
+      "help": "You are at a market in France, buying food to cook a meal for friends. Ask about prices, choose three items and pay. The examiner plays the seller. In the exam, you usually get pictures of the items and of banknotes to use.",
       "prompts": ["Tomates : 3 € le kilo", "Pommes : 2 € le kilo", "Poulet : 9 €", "Fromage : 5 €", "Pain : 1 €", "Vous avez un billet de 20 €."],
       "sample": [
         { "who": "Examinateur", "text": "Bonjour monsieur ! Vous désirez ?" },
@@ -145,17 +145,17 @@
         { "who": "Examinateur", "text": "Au revoir, monsieur !" }
       ],
       "notes": [
-        "Mua hàng thì nói je voudrais, lịch sự hơn je veux, kèm s'il vous plaît.",
-        "Hỏi giá một món: Il coûte combien ? hoặc C'est combien ? Hỏi tổng tiền: Ça fait combien ?",
-        "Sau un kilo chỉ dùng de, không dùng des: un kilo de tomates.",
-        "“Je prends…” là câu chốt mua. “Je le prends” là tôi lấy cái đó, khi món hàng vừa được nhắc tới."
+        "When you are shopping, say je voudrais, which is more polite than je veux, and add s'il vous plaît.",
+        "To ask the price of one item, say Il coûte combien ? or C'est combien ? To ask for the total, say Ça fait combien ?",
+        "After un kilo, use only de, never des: un kilo de tomates.",
+        "“Je prends…” is how you say that you will buy something. “Je le prends” means I'll take it, when the item has just been mentioned."
       ],
       "checklist": [
-        "Chào lúc đầu, cảm ơn và chào tạm biệt lúc cuối.",
-        "Hỏi giá ít nhất hai lần.",
-        "Mua đủ ba món.",
-        "Hỏi tổng tiền và trả tiền, nói rõ số.",
-        "Dùng je voudrais và s'il vous plaît."
+        "I say hello at the start, and thank you and goodbye at the end.",
+        "I ask about prices at least twice.",
+        "I buy three items.",
+        "I ask for the total and pay, saying the amount clearly.",
+        "I use je voudrais and s'il vous plaît."
       ]
     }
   ]

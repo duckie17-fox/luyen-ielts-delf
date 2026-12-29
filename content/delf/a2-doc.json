@@ -1,10 +1,10 @@
 {
   "id": "a2-doc",
-  "title": "Bài ngắn A2: Đọc",
+  "title": "A2 short exercises: Reading",
   "parts": [
     {
       "title": "Un courriel de Manon",
-      "topic": "Email hẹn gặp",
+      "topic": "An email about meeting up",
       "paragraphs": [
         { "text": "De : Manon. À : Lucas. Objet : notre samedi" },
         { "text": "Salut Lucas," },
@@ -78,7 +78,7 @@
     },
     {
       "title": "Le règlement de l'immeuble",
-      "topic": "Quy định tòa nhà",
+      "topic": "Building rules",
       "paragraphs": [
         { "text": "Résidence Les Tilleuls. Chers habitants, pour bien vivre ensemble, merci de respecter ces règles." },
         { "text": "Bruit : ne faites pas de bruit entre 22 heures et 7 heures. Si vous organisez une fête, prévenez vos voisins quelques jours avant. Les travaux sont interdits le dimanche." },
@@ -149,7 +149,7 @@
     },
     {
       "title": "Une offre d'emploi",
-      "topic": "Quảng cáo việc làm",
+      "topic": "A job advert",
       "paragraphs": [
         { "text": "La boulangerie Au Bon Grain, à Nantes, cherche un vendeur ou une vendeuse pour son nouveau magasin du centre-ville." },
         { "text": "Votre travail : vous accueillez les clients, vous préparez les sandwichs et vous tenez la caisse. Vous ne faites pas le pain : nos deux boulangers s'en occupent !" },
@@ -219,7 +219,7 @@
     },
     {
       "title": "Le blog de Nora",
-      "topic": "Blog du lịch",
+      "topic": "A travel blog",
       "paragraphs": [
         { "text": "Le mois dernier, j'ai passé trois jours à Saint-Malo, en Bretagne, avec mon amie Clara. Nous sommes parties de Paris en train, un vendredi matin." },
         { "text": "Notre hôtel était un peu loin du centre, mais la chambre était propre et calme. Le propriétaire nous a prêté deux vélos, c'était très pratique !" },
@@ -279,7 +279,7 @@
     },
     {
       "title": "La tarte aux tomates de Jeanne",
-      "topic": "Công thức nấu ăn",
+      "topic": "A recipe",
       "paragraphs": [
         { "text": "Pour six personnes. Préparation : 20 minutes. Cuisson : 35 minutes." },
         { "text": "Ingrédients : une pâte à tarte, cinq tomates, deux cuillères de moutarde, 150 grammes de fromage râpé, un peu d'huile d'olive, du sel et du poivre." },
@@ -346,7 +346,7 @@
     },
     {
       "title": "La Deuxième Roue",
-      "topic": "Hiệp hội",
+      "topic": "An association",
       "paragraphs": [
         { "text": "Créée il y a cinq ans par trois voisins, l'association La Deuxième Roue s'occupe de vieux vélos dans un ancien garage de Dijon. Aujourd'hui, elle compte quatre-vingts bénévoles." },
         { "text": "« Les gens nous donnent des vélos cassés. Nous les réparons, puis nous les vendons entre 30 et 60 euros », explique Malika Haddad, la présidente. L'argent sert à payer le loyer et à acheter des outils." },

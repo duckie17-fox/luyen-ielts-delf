@@ -2,72 +2,72 @@
   "id": "fr-questions",
   "lang": "fr",
   "level": "A1",
-  "title": "Đặt câu hỏi",
-  "summary": "Hỏi được có hay không, cái gì, ở đâu, khi nào, thế nào và bao nhiêu.",
+  "title": "Asking questions",
+  "summary": "Ask yes/no questions and ask what, where, when, how and how much.",
   "rules": [
     {
-      "title": "Hỏi có hay không: est-ce que",
-      "body": "Thêm Est-ce que vào đầu câu kể, giữ nguyên trật tự từ. Trước nguyên âm viết est-ce qu'. Khi nói thân mật, chỉ cần lên giọng ở cuối câu.",
+      "title": "Yes/no questions: est-ce que",
+      "body": "Put Est-ce que in front of a statement and keep the same word order. It does the job of \"do\" or \"does\" in English. Before a vowel, write est-ce qu'. In informal speech, you can just raise your voice at the end.",
       "examples": [
         {
           "text": "Est-ce que tu parles français ?",
-          "meaning": "Bạn có nói tiếng Pháp không?"
+          "meaning": "Do you speak French?"
         },
         {
           "text": "Est-ce qu'il travaille ici ?",
-          "meaning": "Anh ấy có làm ở đây không?"
+          "meaning": "Does he work here?"
         }
       ]
     },
     {
-      "title": "Hỏi cái gì: qu'est-ce que",
-      "body": "Dùng khi câu trả lời là một vật hoặc một việc, không phải có hay không.",
+      "title": "Asking \"what\": qu'est-ce que",
+      "body": "Use it when the answer is a thing or an action, not yes or no.",
       "examples": [
         {
           "text": "Qu'est-ce que tu manges ?",
-          "meaning": "Bạn ăn gì?"
+          "meaning": "What are you eating?"
         },
         {
           "text": "Qu'est-ce que vous faites ?",
-          "meaning": "Anh làm gì?"
+          "meaning": "What are you doing?"
         }
       ]
     },
     {
-      "title": "Từ hỏi + est-ce que",
-      "body": "Où (ở đâu), quand (khi nào), comment (thế nào), combien (bao nhiêu), pourquoi (tại sao) đứng đầu, rồi tới est-ce que và câu thường. Trước danh từ dùng combien de.",
+      "title": "Question word + est-ce que",
+      "body": "Où (where), quand (when), comment (how), combien (how much, how many) and pourquoi (why) go first, followed by est-ce que and normal word order. Before a noun, use combien de.",
       "examples": [
         {
           "text": "Où est-ce que vous habitez ?",
-          "meaning": "Anh sống ở đâu?"
+          "meaning": "Where do you live?"
         },
         {
           "text": "Combien de frères est-ce que tu as ?",
-          "meaning": "Bạn có mấy anh em trai?"
+          "meaning": "How many brothers do you have?"
         }
       ]
     },
     {
-      "title": "quel: nào, gì, đi với danh từ",
-      "body": "Quel đổi theo danh từ: quel (đực), quelle (cái), quels (đực, số nhiều), quelles (cái, số nhiều). Có thể đứng ngay trước danh từ hoặc trước être.",
+      "title": "quel: which or what, with a noun",
+      "body": "Quel changes with the noun: quel (masculine), quelle (feminine), quels (masculine plural), quelles (feminine plural). It can go just before the noun or before être.",
       "examples": [
         {
           "text": "Quelle heure est-il ?",
-          "meaning": "Mấy giờ rồi?"
+          "meaning": "What time is it?"
         },
         {
           "text": "Quel est votre nom ?",
-          "meaning": "Tên anh là gì?"
+          "meaning": "What is your name?"
         }
       ]
     },
     {
-      "title": "Đảo động từ: nghe trang trọng hơn",
-      "body": "Trong đề thi và khi nói lịch sự, anh hay gặp động từ đứng trước chủ ngữ, có gạch nối. Đã đảo thì không dùng est-ce que nữa.",
+      "title": "Inversion: more formal",
+      "body": "In exams and polite speech, you will often see the verb before the subject, joined by a hyphen. If you invert, do not use est-ce que.",
       "examples": [
         {
           "text": "Où habitez-vous ?",
-          "meaning": "Anh sống ở đâu?"
+          "meaning": "Where do you live?"
         }
       ]
     }
@@ -76,32 +76,32 @@
     {
       "wrong": "Est-ce que habites-tu ici ?",
       "right": "Est-ce que tu habites ici ?",
-      "why": "Đã có est-ce que thì giữ trật tự câu thường, không đảo."
+      "why": "After est-ce que, keep normal word order. Do not invert."
     },
     {
       "wrong": "Qu'est-ce que tu habites ?",
       "right": "Où est-ce que tu habites ?",
-      "why": "Qu'est-ce que chỉ hỏi cái gì. Hỏi nơi chốn dùng où."
+      "why": "Qu'est-ce que only asks \"what\". To ask about a place, use où."
     },
     {
       "wrong": "Quel âge es-tu ?",
       "right": "Quel âge as-tu ?",
-      "why": "Hỏi tuổi dùng avoir, không dùng être như how old are you."
+      "why": "To ask about age, use avoir, not être as in \"How old are you?\"."
     },
     {
       "wrong": "Quel heure est-il ?",
       "right": "Quelle heure est-il ?",
-      "why": "Heure là giống cái nên dùng quelle."
+      "why": "Heure is feminine, so use quelle."
     },
     {
       "wrong": "Combien frères as-tu ?",
       "right": "Combien de frères as-tu ?",
-      "why": "Trước danh từ, combien cần có de."
+      "why": "Before a noun, combien needs de."
     },
     {
       "wrong": "Est-ce que elle travaille ?",
       "right": "Est-ce qu'elle travaille ?",
-      "why": "Trước nguyên âm, que rút thành qu'."
+      "why": "Before a vowel, que becomes qu'."
     }
   ],
   "exercises": [
@@ -116,7 +116,7 @@
       "answer": [
         "Est-ce que"
       ],
-      "why": "Câu trả lời là oui nên đây là câu hỏi có hay không: est-ce que."
+      "why": "The answer is oui, so this is a yes/no question: est-ce que."
     },
     {
       "type": "choice",
@@ -130,7 +130,7 @@
       "answer": [
         "Qu'est-ce que"
       ],
-      "why": "Câu trả lời là một món ăn nên hỏi cái gì: qu'est-ce que."
+      "why": "The answer is a food, so ask \"what\": qu'est-ce que."
     },
     {
       "type": "choice",
@@ -144,31 +144,31 @@
       "answer": [
         "Où"
       ],
-      "why": "Câu trả lời chỉ vị trí nên hỏi bằng où. Nhớ dấu huyền trên ù."
+      "why": "The answer gives a position, so ask with où. Remember the grave accent on ù."
     },
     {
       "type": "fill",
-      "prompt": "___ ça coûte ? – Dix euros. (một từ hỏi)",
+      "prompt": "___ ça coûte ? – Dix euros. (one question word)",
       "answer": [
         "Combien"
       ],
-      "why": "Hỏi giá tiền dùng combien."
+      "why": "To ask about a price, use combien."
     },
     {
       "type": "fill",
-      "prompt": "___ est-ce que vous partez ? – Demain matin. (một từ hỏi)",
+      "prompt": "___ est-ce que vous partez ? – Demain matin. (one question word)",
       "answer": [
         "Quand"
       ],
-      "why": "Câu trả lời là thời gian nên hỏi bằng quand."
+      "why": "The answer is a time, so ask with quand."
     },
     {
       "type": "fill",
-      "prompt": "___ tu t'appelles ? – Je m'appelle Nam. (một từ hỏi)",
+      "prompt": "___ tu t'appelles ? – Je m'appelle Nam. (one question word)",
       "answer": [
         "Comment"
       ],
-      "why": "Hỏi tên dùng comment, nghĩa đen là anh tự gọi mình thế nào."
+      "why": "To ask someone's name, use comment. Literally, it means \"How do you call yourself?\"."
     },
     {
       "type": "choice",
@@ -182,11 +182,11 @@
       "answer": [
         "Quelle"
       ],
-      "why": "Adresse là giống cái, số ít nên dùng quelle."
+      "why": "Adresse is feminine singular, so use quelle."
     },
     {
       "type": "choice",
-      "prompt": "___ est-ce que tu es triste ? – Parce que je suis malade. (parce que: bởi vì)",
+      "prompt": "___ est-ce que tu es triste ? – Parce que je suis malade. (parce que: because)",
       "options": [
         "Où",
         "Pourquoi",
@@ -196,15 +196,15 @@
       "answer": [
         "Pourquoi"
       ],
-      "why": "Câu trả lời bắt đầu bằng parce que nên hỏi bằng pourquoi."
+      "why": "The answer starts with parce que, so ask with pourquoi."
     },
     {
       "type": "fill",
-      "prompt": "___ langues est-ce que tu parles ? (dạng đúng của quel; langue: ngôn ngữ, giống cái)",
+      "prompt": "___ langues est-ce que tu parles ? (correct form of quel; langue: language, feminine)",
       "answer": [
         "Quelles"
       ],
-      "why": "Langues là giống cái, số nhiều nên dùng quelles."
+      "why": "Langues is feminine plural, so use quelles."
     },
     {
       "type": "fix",
@@ -214,7 +214,7 @@
         "Est-ce qu'il travaille ici?",
         "Est-ce qu'il travaille ici"
       ],
-      "why": "Trước nguyên âm, est-ce que viết thành est-ce qu'."
+      "why": "Before a vowel, est-ce que becomes est-ce qu'."
     },
     {
       "type": "fix",
@@ -227,18 +227,18 @@
         "Combien est-ce que tu as de frères?",
         "Combien est-ce que tu as de frères"
       ],
-      "why": "Trước danh từ, combien phải có de."
+      "why": "Before a noun, combien must have de."
     },
     {
       "type": "rewrite",
       "prompt": "Tu habites à Paris.",
-      "cue": "Hỏi về phần à Paris, bắt đầu bằng Où est-ce que",
+      "cue": "Ask about à Paris: begin with Où est-ce que",
       "answer": [
         "Où est-ce que tu habites ?",
         "Où est-ce que tu habites?",
         "Où est-ce que tu habites"
       ],
-      "why": "Sau où est-ce que giữ trật tự câu thường: tu habites. Bỏ à Paris vì đó là phần đang hỏi."
+      "why": "After où est-ce que, keep normal word order: tu habites. Leave out à Paris because that is what you are asking about."
     }
   ],
   "placement": [
@@ -254,15 +254,15 @@
       "answer": [
         "Qu'est-ce que"
       ],
-      "why": "Câu trả lời là một việc nên hỏi cái gì: qu'est-ce que."
+      "why": "The answer is an action, so ask \"what\": qu'est-ce que."
     },
     {
       "type": "fill",
-      "prompt": "___ est-ce que tu habites ? – À Hanoï. (một từ hỏi)",
+      "prompt": "___ est-ce que tu habites ? – À Hanoï. (one question word)",
       "answer": [
         "Où"
       ],
-      "why": "Câu trả lời là nơi chốn nên hỏi bằng où, có dấu huyền."
+      "why": "The answer is a place, so ask with où, with a grave accent."
     }
   ]
 }

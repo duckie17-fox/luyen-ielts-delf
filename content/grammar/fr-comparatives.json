@@ -2,66 +2,66 @@
   "id": "fr-comparatives",
   "lang": "fr",
   "level": "A2",
-  "title": "So sánh hơn, bằng, kém và nhất",
-  "summary": "So sánh được người, đồ vật, cách làm và số lượng, dùng đúng meilleur và mieux.",
+  "title": "Comparatives and superlatives",
+  "summary": "Compare people, things, actions and quantities, and use meilleur and mieux correctly.",
   "rules": [
     {
-      "title": "Với tính từ và trạng từ",
-      "body": "plus (hơn), moins (kém), aussi (bằng) + tính từ hoặc trạng từ + que. Tính từ vẫn hợp với danh từ; sau que dùng moi, toi, lui, elle, eux.",
+      "title": "With adjectives and adverbs",
+      "body": "Use plus (more), moins (less) or aussi (as) + adjective or adverb + que. The adjective still agrees with the noun. After que, use moi, toi, lui, elle, eux.",
       "examples": [
         {
           "text": "Léa est plus grande que moi.",
-          "meaning": "Léa cao hơn tôi."
+          "meaning": "Léa is taller than me."
         },
         {
           "text": "Le bus est moins cher que le taxi.",
-          "meaning": "Xe buýt rẻ hơn taxi."
+          "meaning": "The bus is cheaper than a taxi."
         },
         {
           "text": "Il court aussi vite que toi.",
-          "meaning": "Anh ấy chạy nhanh bằng em."
+          "meaning": "He runs as fast as you."
         }
       ]
     },
     {
-      "title": "Với danh từ và động từ",
-      "body": "Với danh từ, dùng plus de, moins de, autant de (nhiều bằng) + danh từ + que. Với động từ, đặt plus que, moins que, autant que sau động từ.",
+      "title": "With nouns and verbs",
+      "body": "With nouns, use plus de, moins de or autant de (as much, as many) + noun + que. With verbs, put plus que, moins que or autant que after the verb.",
       "examples": [
         {
           "text": "J'ai autant de travail que toi.",
-          "meaning": "Tôi có nhiều việc bằng em."
+          "meaning": "I have as much work as you."
         },
         {
           "text": "Il dort moins que moi.",
-          "meaning": "Anh ấy ngủ ít hơn tôi."
+          "meaning": "He sleeps less than me."
         }
       ]
     },
     {
-      "title": "bon thành meilleur, bien thành mieux",
-      "body": "Tiếng Anh chỉ có better, tiếng Pháp có hai từ. meilleur là tính từ, tả danh từ và đổi giống số (meilleure, meilleurs, meilleures); mieux là trạng từ, đi với động từ và không đổi.",
+      "title": "bon becomes meilleur, bien becomes mieux",
+      "body": "English has only \"better\", but French has two words. Meilleur is an adjective: it describes a noun and agrees with it (meilleure, meilleurs, meilleures). Mieux is an adverb: it goes with a verb and never changes.",
       "examples": [
         {
           "text": "Cette pizza est meilleure que l'autre.",
-          "meaning": "Pizza này ngon hơn cái kia."
+          "meaning": "This pizza is better than the other one."
         },
         {
           "text": "Tu parles mieux que moi.",
-          "meaning": "Em nói tốt hơn tôi."
+          "meaning": "You speak better than me."
         }
       ]
     },
     {
-      "title": "So sánh nhất",
-      "body": "Dùng le, la, les + plus hoặc moins + tính từ; phạm vi so sánh đi với de, không dùng dans như tiếng Anh in. Nhất của bon là le meilleur, của bien là le mieux.",
+      "title": "Superlatives",
+      "body": "Use le, la, les + plus or moins + adjective. The group you compare with follows de, where English uses \"in\": do not use dans. The superlative of bon is le meilleur, and that of bien is le mieux.",
       "examples": [
         {
           "text": "C'est la plus grande ville du pays.",
-          "meaning": "Đó là thành phố lớn nhất nước."
+          "meaning": "It is the biggest city in the country."
         },
         {
           "text": "C'est Paul qui chante le mieux.",
-          "meaning": "Paul là người hát hay nhất."
+          "meaning": "Paul is the one who sings best."
         }
       ]
     }
@@ -70,32 +70,32 @@
     {
       "wrong": "Il est plus grand de moi.",
       "right": "Il est plus grand que moi.",
-      "why": "\"Hơn\" trong tiếng Pháp cần que, không dùng de."
+      "why": "\"Than\" in a French comparison is que, not de."
     },
     {
       "wrong": "Ce café est plus bon.",
       "right": "Ce café est meilleur.",
-      "why": "Không nói plus bon; so sánh hơn của bon là meilleur."
+      "why": "Do not say plus bon. The comparative of bon is meilleur."
     },
     {
       "wrong": "Elle chante meilleur que moi.",
       "right": "Elle chante mieux que moi.",
-      "why": "Bổ nghĩa cho động từ chanter thì dùng mieux."
+      "why": "The word describes the verb chanter, so use mieux."
     },
     {
       "wrong": "J'ai plus livres que toi.",
       "right": "J'ai plus de livres que toi.",
-      "why": "Trước danh từ phải có de."
+      "why": "You need de before a noun."
     },
     {
       "wrong": "Il est aussi grand comme son père.",
       "right": "Il est aussi grand que son père.",
-      "why": "aussi luôn đi với que, không dịch từ \"như\" thành comme."
+      "why": "Aussi always goes with que. Do not translate the second \"as\" with comme."
     },
     {
       "wrong": "C'est le plus belle ville.",
       "right": "C'est la plus belle ville.",
-      "why": "Mạo từ cũng phải hợp với danh từ: ville là giống cái."
+      "why": "The article must also agree with the noun: ville is feminine."
     }
   ],
   "exercises": [
@@ -110,7 +110,7 @@
       "answer": [
         "que"
       ],
-      "why": "So sánh hơn luôn có dạng plus + tính từ + que."
+      "why": "This comparison always has the form plus + adjective + que."
     },
     {
       "type": "choice",
@@ -123,15 +123,15 @@
       "answer": [
         "moins"
       ],
-      "why": "Tàu chậm hơn máy bay nên dùng moins + tính từ. autant không đứng trước tính từ."
+      "why": "A train is slower than a plane, so use moins + adjective. Autant cannot go before an adjective."
     },
     {
       "type": "fill",
-      "prompt": "Linh a vingt ans et Nam a vingt ans : Linh est ___ âgée que Nam. (so sánh bằng, một từ)",
+      "prompt": "Linh a vingt ans et Nam a vingt ans : Linh est ___ âgée que Nam. (the same age: one word)",
       "answer": [
         "aussi"
       ],
-      "why": "So sánh bằng với tính từ dùng aussi + tính từ + que."
+      "why": "For equality with an adjective, use aussi + adjective + que."
     },
     {
       "type": "choice",
@@ -144,7 +144,7 @@
       "answer": [
         "meilleure"
       ],
-      "why": "So sánh hơn của bonne là meilleure; soupe là giống cái nên có -e."
+      "why": "The comparative of bonne is meilleure. Soupe is feminine, so it ends in -e."
     },
     {
       "type": "choice",
@@ -157,15 +157,15 @@
       "answer": [
         "mieux"
       ],
-      "why": "Bổ nghĩa cho động từ chanter thì dùng trạng từ mieux."
+      "why": "The word describes the verb chanter, so use the adverb mieux."
     },
     {
       "type": "fill",
-      "prompt": "C'est la rue la ___ longue de Paris. (con phố dài nhất, một từ)",
+      "prompt": "C'est la rue la ___ longue de Paris. (the longest street, one word)",
       "answer": [
         "plus"
       ],
-      "why": "So sánh nhất: la rue la plus + tính từ + de."
+      "why": "This is a superlative: la rue la plus + adjective + de."
     },
     {
       "type": "choice",
@@ -178,23 +178,23 @@
       "answer": [
         "le meilleur"
       ],
-      "why": "Trước danh từ dùng tính từ meilleur; restaurant là giống đực nên le meilleur."
+      "why": "Before a noun, use the adjective meilleur. Restaurant is masculine, so it is le meilleur."
     },
     {
       "type": "fill",
-      "prompt": "Il y a cinq chaises ici et dix là-bas : il y a ___ chaises ici que là-bas. (so sánh kém, hai từ)",
+      "prompt": "Il y a cinq chaises ici et dix là-bas : il y a ___ chaises ici que là-bas. (a smaller number: two words)",
       "answer": [
         "moins de"
       ],
-      "why": "Ít hơn, đi với danh từ: moins de + danh từ + que."
+      "why": "For a smaller number with a noun, use moins de + noun + que."
     },
     {
       "type": "fill",
-      "prompt": "Ces pommes sont bonnes, mais les pommes de mon jardin sont ___. (so sánh hơn của bon, một từ)",
+      "prompt": "Ces pommes sont bonnes, mais les pommes de mon jardin sont ___. (\"better\", comparative of bon: one word)",
       "answer": [
         "meilleures"
       ],
-      "why": "So sánh hơn của bon là meilleur; pommes là giống cái số nhiều nên meilleures."
+      "why": "The comparative of bon is meilleur. Pommes is feminine plural, so it is meilleures."
     },
     {
       "type": "fix",
@@ -202,7 +202,7 @@
       "answer": [
         "Ma valise est plus lourde que ta valise."
       ],
-      "why": "So sánh hơn dùng que, không dùng de."
+      "why": "Comparisons use que, not de."
     },
     {
       "type": "fix",
@@ -210,17 +210,17 @@
       "answer": [
         "Aujourd'hui, je vais mieux qu'hier."
       ],
-      "why": "So sánh hơn của bien là mieux, không nói plus bien."
+      "why": "The comparative of bien is mieux. Do not say plus bien."
     },
     {
       "type": "rewrite",
       "prompt": "Le thé coûte deux euros. Le café coûte trois euros.",
-      "cue": "So sánh hai thứ trong một câu, bắt đầu bằng Le café, dùng plus và cher",
+      "cue": "Compare the two prices in one sentence: begin with Le café and use plus and cher",
       "answer": [
         "Le café est plus cher que le thé.",
         "Le café coûte plus cher que le thé."
       ],
-      "why": "Cấu trúc plus + cher + que. café là giống đực nên cher không thêm -e."
+      "why": "The structure is plus + cher + que. Café is masculine, so cher does not add -e."
     }
   ],
   "placement": [
@@ -235,15 +235,15 @@
       "answer": [
         "mieux"
       ],
-      "why": "Bổ nghĩa cho động từ cuisiner thì dùng trạng từ mieux."
+      "why": "The word describes the verb cuisiner, so use the adverb mieux."
     },
     {
       "type": "fill",
-      "prompt": "Lan a trois chats et Nam a trois chats : Lan a ___ chats que Nam. (so sánh bằng, hai từ)",
+      "prompt": "Lan a trois chats et Nam a trois chats : Lan a ___ chats que Nam. (the same number: two words)",
       "answer": [
         "autant de"
       ],
-      "why": "So sánh bằng với danh từ dùng autant de + danh từ + que."
+      "why": "For equality with a noun, use autant de + noun + que."
     }
   ]
 }

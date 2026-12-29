@@ -1,59 +1,59 @@
-Bài này có hai phần: ba cụm nguyên âm **eu**, **oi**, **ui**, rồi cách lên xuống giọng cả câu. Tiếng Pháp không có thanh điệu, nên **đừng gắn dấu sắc, dấu nặng cho từng từ**, đây là chỗ người Việt hay sai.
+This lesson has two parts: the vowel groups **eu**, **oi** and **ui**, and then the rhythm and melody of a whole sentence. English gives each longer word one strong syllable and weakens the others. French does not, so **do not stress each word separately or swallow the other vowels**.
 
-## eu và œu
-Cùng một cách viết nhưng có hai âm. Cả hai đều phải tròn môi.
+## eu and œu
+The spelling is the same but there are two sounds. You need rounded lips for both.
 
-| Âm | Mẹo | Nghe |
+| Sound | Tip | Listen |
 |---|---|---|
-| eu đóng | lưỡi như nói "ê", môi tròn và nhỏ | {fr:deux} {fr:bleu} {fr:un peu} |
-| eu mở | lưỡi như nói "e", môi tròn nhưng mở hơn | {fr:neuf} {fr:sœur} {fr:heure} |
+| closed eu | tongue as at the start of "ay" in *say*, lips small and round | {fr:deux} {fr:bleu} {fr:un peu} |
+| open eu | tongue as for "e" in *bed*, lips round but more open; close to the British "ur" in *fur* | {fr:neuf} {fr:sœur} {fr:heure} |
 
-Cách đoán khi **eu** nằm ở âm tiết cuối của từ, đúng với phần lớn từ hay gặp:
-- Sau **eu** không còn phụ âm nào được đọc thì đọc đóng: {fr:deux} {fr:monsieur}
-- Sau **eu** là âm "z" cũng đọc đóng: {fr:vendeuse}
-- Sau **eu** là phụ âm khác được đọc thì đọc mở: {fr:jeune} {fr:professeur} {fr:beurre}
+When **eu** is in the last syllable of a word, these rules work for most common words:
+- If no consonant is pronounced after **eu**, it is closed: {fr:deux} {fr:monsieur}
+- If a "z" sound follows **eu**, it is also closed: {fr:vendeuse}
+- If any other consonant is pronounced after **eu**, it is usually open: {fr:jeune} {fr:professeur} {fr:beurre}
 
-Khi **eu** nằm ở đầu hoặc giữa từ thì đừng áp dụng cách đoán này. Ví dụ {fr:jeudi} đọc đóng, dù sau **eu** có **d**.
+Do not use these rules when **eu** is at the start or in the middle of a word. For example, {fr:jeudi} is closed, even though a **d** follows **eu**.
 
-So sánh {fr:un œuf} (một quả trứng) với {fr:des œufs} (những quả trứng). Số ít có đọc **f** nên mở. Số nhiều **f** câm nên đóng.
+Compare {fr:un œuf} (an egg) with {fr:des œufs} (eggs). In the singular you pronounce the **f**, so the vowel is open. In the plural the **f** is silent, so the vowel is closed.
 
-## oi, ui và oui
-| Chữ | Mẹo | Nghe |
+## oi, ui and oui
+| Letters | Tip | Listen |
 |---|---|---|
-| oi | gần "oa" | {fr:moi} {fr:trois} {fr:boire} |
-| oui | bắt đầu bằng "u" tiếng Việt, lướt nhanh sang "i" | {fr:oui} {fr:Louis} |
-| ui | bắt đầu bằng **u** tiếng Pháp như trong *tu*, lướt nhanh sang "i" | {fr:huit} {fr:nuit} {fr:lui} |
+| oi | like "wa", with a short "ah" | {fr:moi} {fr:trois} {fr:boire} |
+| oui | like the English word *we*, but shorter | {fr:oui} {fr:Louis} |
+| ui | start with the French **u** of *tu*, then slide quickly to "ee" | {fr:huit} {fr:nuit} {fr:lui} |
 
-Nghe hai từ cạnh nhau: {fr:Louis} (tên người) · {fr:lui} (anh ấy). Với *lui*, lưỡi ở vị trí "i" ngay từ đầu, chỉ có môi thay đổi.
+Listen to these two words side by side: {fr:Louis} (a man's name) · {fr:lui} (him). For *lui*, your tongue is in the "ee" position from the start, and only your lips move.
 
-## Nhịp câu
-Người Pháp nói theo **nhóm từ**, không theo từng từ. Các âm tiết đều nhau, chỉ âm tiết cuối nhóm dài và rõ hơn. Chữ đậm là chỗ nhấn:
+## Sentence rhythm
+French people speak in **groups of words**, not word by word. All the syllables are even, and only the last one in the group is longer and clearer. Bold shows the stress:
 
 - {fr:Demain} : de**main**
 - {fr:Demain matin} : demain ma**tin**
 - {fr:Demain matin, je travaille.} : demain ma**tin**, je tra**vaille**
 
-Thêm từ vào nhóm thì chỗ nhấn dời ra cuối nhóm mới.
+When you add words to a group, the stress moves to the new end of the group.
 
-## Lên giọng, xuống giọng
-| Kiểu câu | Giọng cuối câu | Nghe |
+## Voice up, voice down
+| Type of sentence | Voice at the end | Listen |
 |---|---|---|
-| Câu kể | xuống | {fr:Vous habitez à Lyon.} |
-| Câu hỏi có hoặc không | lên | {fr:Vous habitez à Lyon ?} |
-| Câu có từ để hỏi | thường xuống | {fr:Où est la gare ?} |
+| Statement | goes down | {fr:Vous habitez à Lyon.} |
+| Yes or no question | goes up | {fr:Vous habitez à Lyon ?} |
+| Question with a question word | usually goes down | {fr:Où est la gare ?} |
 
-Hai câu đầu giống hệt từng chữ, chỉ khác giọng. Câu kể dài thì giọng hơi lên ở cuối mỗi nhóm giữa câu, tới cuối câu mới xuống.
+The first two sentences have exactly the same words; only the melody is different. In a long statement, your voice goes up a little at the end of each group and comes down only at the end of the sentence.
 
-## Trong câu
-- {fr:Ma sœur a deux enfants.} Chị tôi có hai con.
-- {fr:Il est huit heures.} Bây giờ là tám giờ.
-- {fr:Le soir, je bois un peu d'eau.} Buổi tối tôi uống một chút nước.
+## In sentences
+- {fr:Ma sœur a deux enfants.} My sister has two children.
+- {fr:Il est huit heures.} It is eight o'clock.
+- {fr:Le soir, je bois un peu d'eau.} In the evening, I drink a little water.
 
-## Tự luyện, khoảng 8 phút
-1. **2 phút.** Nói "ê" thật dài, giữ nguyên lưỡi rồi tròn môi: ra **eu** đóng. Hạ hàm xuống một chút: ra **eu** mở. Đọc nối {fr:deux} {fr:neuf} năm lần.
-2. **2 phút.** Bấm nghe {fr:Louis} và {fr:lui}, nhắc lại mỗi từ năm lần, rồi đọc {fr:Lui, c'est Louis.}
-3. **2 phút.** Đọc dài dần, mỗi lần chỉ nhấn ở cuối: {fr:un café} {fr:un café au lait} {fr:Je voudrais un café au lait.}
-4. **2 phút.** Đọc mỗi câu hai lần, lần đầu kể, lần sau hỏi: {fr:Tu aimes le poisson.} {fr:Elle travaille demain.}
+## Practice, about 8 minutes
+1. **2 minutes.** Say the first part of "ay" and hold it without sliding towards "ee". Keep your tongue still and round your lips: this is closed **eu**. Lower your jaw a little: this is open **eu**. Say {fr:deux} {fr:neuf} together five times.
+2. **2 minutes.** Listen to {fr:Louis} and {fr:lui}, repeat each word five times, then say {fr:Lui, c'est Louis.}
+3. **2 minutes.** Say these longer and longer groups, with the stress only at the end: {fr:un café} {fr:un café au lait} {fr:Je voudrais un café au lait.}
+4. **2 minutes.** Say each sentence twice, first as a statement and then as a question: {fr:Tu aimes le poisson.} {fr:Elle travaille demain.}
 
-## Mẹo kiểm
-Ghi âm bước 4 rồi nghe lại. Nếu không nhìn chữ mà vẫn phân biệt được câu kể với câu hỏi là đạt. Nếu từ nào cũng nghe mạnh như nhau thì đọc lại và nối cả nhóm trong một hơi.
+## Quick check
+Record step 4 and listen to it. If you can tell the statements from the questions without looking at the text, you have got it. If every word sounds equally strong, try again and say each group in one breath.

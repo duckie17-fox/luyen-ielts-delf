@@ -1,10 +1,10 @@
 {
   "id": "a1-nghe",
-  "title": "Bài ngắn A1: Nghe",
+  "title": "A1 short exercises: Listening",
   "parts": [
     {
       "title": "À la boulangerie",
-      "topic": "Ở tiệm bánh",
+      "topic": "At the bakery",
       "paragraphs": [],
       "groups": [
         {
@@ -40,7 +40,7 @@
     },
     {
       "title": "Le message de Sophie",
-      "topic": "Tin nhắn hẹn gặp",
+      "topic": "Arranging to meet",
       "paragraphs": [],
       "groups": [
         {
@@ -92,7 +92,7 @@
     },
     {
       "title": "Une annonce à la gare",
-      "topic": "Thông báo ở ga",
+      "topic": "A station announcement",
       "paragraphs": [],
       "groups": [
         {

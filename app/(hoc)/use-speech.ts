@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { clipUrl } from "@/lib/clips";
 
-const LOCALES = { fr: "fr-FR", en: "en-GB" } as const;
-const NAMES = { fr: "tiếng Pháp", en: "tiếng Anh" } as const;
+const LOCALES = { fr: "fr-FR", en: "en-GB", zh: "zh-CN" } as const;
+const NAMES = { fr: "tiếng Pháp", en: "tiếng Anh", zh: "tiếng Trung" } as const;
 export type SpeechLang = keyof typeof LOCALES;
 
 /** Giọng đọc có sẵn của trình duyệt. Chrome có giọng Google, nghe tự nhiên hơn giọng của máy. */

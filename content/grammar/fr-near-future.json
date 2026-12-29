@@ -2,58 +2,58 @@
   "id": "fr-near-future",
   "lang": "fr",
   "level": "A1",
-  "title": "Sắp làm và vừa làm: aller, venir de",
-  "summary": "Nói được việc sắp làm và việc vừa mới xong.",
+  "title": "About to do and just done: aller, venir de",
+  "summary": "Say what you are going to do and what you have just done.",
   "rules": [
     {
-      "title": "aller: đi",
-      "body": "Chia riêng, không theo nhóm -er: je vais, tu vas, il/elle/on va, nous allons, vous allez, ils/elles vont.",
+      "title": "aller: to go",
+      "body": "It has its own forms and does not follow the -er pattern: je vais, tu vas, il/elle/on va, nous allons, vous allez, ils/elles vont.",
       "examples": [
         {
           "text": "Je vais au marché.",
-          "meaning": "Tôi đi chợ."
+          "meaning": "I'm going to the market."
         },
         {
           "text": "Ils vont à Paris.",
-          "meaning": "Họ đi Paris."
+          "meaning": "They are going to Paris."
         }
       ]
     },
     {
-      "title": "Tương lai gần: aller + động từ nguyên mẫu",
-      "body": "Dùng cho việc sắp làm hoặc đã định làm, giống going to trong tiếng Anh. Chỉ chia aller, động từ sau giữ nguyên mẫu và không thêm à.",
+      "title": "Near future: aller + infinitive",
+      "body": "Use it for something you are about to do or have decided to do, like \"going to\" in English. Conjugate only aller. The next verb stays in the infinitive, without à.",
       "examples": [
         {
           "text": "Je vais travailler demain.",
-          "meaning": "Ngày mai tôi sẽ làm việc."
+          "meaning": "I'm going to work tomorrow."
         },
         {
           "text": "Nous allons manger.",
-          "meaning": "Chúng tôi sắp ăn."
+          "meaning": "We're going to eat."
         }
       ]
     },
     {
-      "title": "Phủ định ôm lấy aller",
-      "body": "Ne và pas đứng hai bên động từ đã chia là aller, không ôm động từ nguyên mẫu.",
+      "title": "The negative goes around aller",
+      "body": "Ne and pas go on each side of the conjugated verb, aller. They do not go around the infinitive.",
       "examples": [
         {
           "text": "Je ne vais pas sortir ce soir.",
-          "meaning": "Tối nay tôi sẽ không đi chơi."
+          "meaning": "I'm not going to go out tonight."
         }
       ]
     },
     {
-      "title": "Vừa mới: venir de + động từ nguyên mẫu",
-      "body": "Dùng cho việc vừa xong. Chia venir: je viens, tu viens, il/elle/on vient, nous venons, vous venez, ils/elles viennent. Trước nguyên âm, de thành d'.",
+      "title": "To have just done: venir de + infinitive",
+      "body": "Use it for something that finished a moment ago. English uses \"have just\", but French uses the present of venir: je viens, tu viens, il/elle/on vient, nous venons, vous venez, ils/elles viennent. Before a vowel, de becomes d'.",
       "examples": [
         {
           "text": "Je viens de manger.",
-          "meaning": "Tôi vừa ăn xong."
+          "meaning": "I have just eaten."
         },
         {
           "text": "Le train vient d'arriver.",
-          "meaning": "Tàu vừa tới."
+          "meaning": "The train has just arrived."
         }
       ]
     }
@@ -62,32 +62,32 @@
     {
       "wrong": "Je vais mange au restaurant.",
       "right": "Je vais manger au restaurant.",
-      "why": "Sau aller, động từ giữ nguyên mẫu, không chia."
+      "why": "After aller, the verb stays in the infinitive. Do not conjugate it."
     },
     {
       "wrong": "Je vais à manger.",
       "right": "Je vais manger.",
-      "why": "Đừng dịch chữ to của going to thành à."
+      "why": "Do not translate the \"to\" in \"going to\" with à."
     },
     {
       "wrong": "Je va travailler.",
       "right": "Je vais travailler.",
-      "why": "Với je là vais. Va dùng với il, elle, on."
+      "why": "With je, use vais. Va goes with il, elle and on."
     },
     {
       "wrong": "Je ne vais sortir pas.",
       "right": "Je ne vais pas sortir.",
-      "why": "Pas đứng ngay sau động từ đã chia là vais, trước động từ nguyên mẫu."
+      "why": "Pas comes straight after the conjugated verb vais, before the infinitive."
     },
     {
       "wrong": "Je viens mangé.",
       "right": "Je viens de manger.",
-      "why": "Vừa mới là venir de, theo sau là động từ nguyên mẫu."
+      "why": "\"Have just done\" is venir de, followed by an infinitive."
     },
     {
       "wrong": "Il vient de arriver.",
       "right": "Il vient d'arriver.",
-      "why": "Trước nguyên âm, de thành d'."
+      "why": "Before a vowel, de becomes d'."
     }
   ],
   "exercises": [
@@ -103,15 +103,15 @@
       "answer": [
         "vais"
       ],
-      "why": "Với je, aller chia là vais."
+      "why": "With je, aller is vais."
     },
     {
       "type": "fill",
-      "prompt": "Nous ___ (aller, thì hiện tại) au restaurant ce soir.",
+      "prompt": "Nous ___ (aller, present) au restaurant ce soir.",
       "answer": [
         "allons"
       ],
-      "why": "Với nous, aller chia là allons."
+      "why": "With nous, aller is allons."
     },
     {
       "type": "choice",
@@ -125,7 +125,7 @@
       "answer": [
         "téléphoner"
       ],
-      "why": "Sau aller là động từ nguyên mẫu, không chia và không thêm à."
+      "why": "After aller, use an infinitive. Do not conjugate it or add à."
     },
     {
       "type": "fill",
@@ -133,7 +133,7 @@
       "answer": [
         "vont"
       ],
-      "why": "Với ils, aller chia là vont."
+      "why": "With ils, aller is vont."
     },
     {
       "type": "fill",
@@ -141,11 +141,11 @@
       "answer": [
         "faire"
       ],
-      "why": "Sau aller, động từ giữ nguyên mẫu: faire."
+      "why": "After aller, the verb stays in the infinitive: faire."
     },
     {
       "type": "choice",
-      "prompt": "Elle ___ sortir ce soir. (cô ấy sẽ không đi chơi)",
+      "prompt": "Elle ___ sortir ce soir. (she is not going to go out)",
       "options": [
         "pas va",
         "ne pas va",
@@ -155,11 +155,11 @@
       "answer": [
         "ne va pas"
       ],
-      "why": "Ne và pas ôm động từ đã chia. Với elle, aller chia là va."
+      "why": "Ne and pas go around the conjugated verb. With elle, aller is va."
     },
     {
       "type": "choice",
-      "prompt": "Je n'ai pas faim, je viens ___ manger. (tôi vừa ăn xong)",
+      "prompt": "Je n'ai pas faim, je viens ___ manger. (I have just eaten)",
       "options": [
         "à",
         "du",
@@ -169,11 +169,11 @@
       "answer": [
         "de"
       ],
-      "why": "Vừa mới làm gì là venir de + động từ nguyên mẫu."
+      "why": "\"To have just done\" is venir de + infinitive."
     },
     {
       "type": "choice",
-      "prompt": "Le train vient ___. (tàu vừa tới)",
+      "prompt": "Le train vient ___. (the train has just arrived)",
       "options": [
         "de arriver",
         "arriver",
@@ -183,7 +183,7 @@
       "answer": [
         "d'arriver"
       ],
-      "why": "Venir de + nguyên mẫu, và de thành d' trước nguyên âm."
+      "why": "Use venir de + infinitive, and de becomes d' before a vowel."
     },
     {
       "type": "fill",
@@ -191,7 +191,7 @@
       "answer": [
         "venons"
       ],
-      "why": "Với nous, venir chia là venons."
+      "why": "With nous, venir is venons."
     },
     {
       "type": "fix",
@@ -200,7 +200,7 @@
         "Demain, je vais travailler.",
         "Demain je vais travailler."
       ],
-      "why": "Với je là vais. Vas dùng với tu."
+      "why": "With je, use vais. Vas goes with tu."
     },
     {
       "type": "fix",
@@ -208,16 +208,16 @@
       "answer": [
         "Je vais acheter du pain."
       ],
-      "why": "Giữa aller và động từ nguyên mẫu không có à."
+      "why": "There is no à between aller and the infinitive."
     },
     {
       "type": "rewrite",
       "prompt": "Il prend le bus.",
-      "cue": "Nói anh ấy vừa mới làm việc này, dùng venir de",
+      "cue": "Say that he has just done this, using venir de",
       "answer": [
         "Il vient de prendre le bus."
       ],
-      "why": "Chia venir với il là vient, rồi de và động từ nguyên mẫu prendre."
+      "why": "With il, venir is vient. Then add de and the infinitive prendre."
     }
   ],
   "placement": [
@@ -233,15 +233,15 @@
       "answer": [
         "prendre"
       ],
-      "why": "Sau aller là động từ nguyên mẫu."
+      "why": "After aller, use an infinitive."
     },
     {
       "type": "fill",
-      "prompt": "Il ___ (venir) de rentrer. (anh ấy vừa về nhà)",
+      "prompt": "Il ___ (venir) de rentrer. (he has just come home)",
       "answer": [
         "vient"
       ],
-      "why": "Với il, venir chia là vient."
+      "why": "With il, venir is vient."
     }
   ]
 }

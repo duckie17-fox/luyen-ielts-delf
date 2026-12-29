@@ -2,72 +2,72 @@
   "id": "fr-negation",
   "lang": "fr",
   "level": "A1",
-  "title": "Phủ định: ne ... pas, jamais, plus",
-  "summary": "Nói được không, không bao giờ và không còn nữa.",
+  "title": "Negatives: ne ... pas, jamais, plus",
+  "summary": "Say \"not\", \"never\" and \"no longer\".",
   "rules": [
     {
-      "title": "ne + động từ + pas",
-      "body": "Hai từ ôm lấy động từ đã chia. Tiếng Việt chỉ cần một chữ \"không\" trước động từ, tiếng Pháp cần cả hai.",
+      "title": "ne + verb + pas",
+      "body": "These two words go around the conjugated verb. English needs only \"not\", but French needs both parts. There is no word for \"do\" or \"does\".",
       "examples": [
         {
           "text": "Je ne parle pas anglais.",
-          "meaning": "Tôi không nói tiếng Anh."
+          "meaning": "I don't speak English."
         },
         {
           "text": "Nous ne travaillons pas le dimanche.",
-          "meaning": "Chủ nhật chúng tôi không làm việc."
+          "meaning": "We don't work on Sundays."
         }
       ]
     },
     {
-      "title": "ne thành n' trước nguyên âm",
-      "body": "Động từ bắt đầu bằng nguyên âm hoặc h câm thì viết n'. Hay gặp nhất là n'ai, n'est, n'aime, n'habite.",
+      "title": "ne becomes n' before a vowel",
+      "body": "When the verb starts with a vowel or a silent h, write n'. The most common cases are n'ai, n'est, n'aime, n'habite.",
       "examples": [
         {
           "text": "Elle n'est pas malade.",
-          "meaning": "Cô ấy không ốm."
+          "meaning": "She isn't ill."
         },
         {
           "text": "Il n'habite pas ici.",
-          "meaning": "Anh ấy không sống ở đây."
+          "meaning": "He doesn't live here."
         }
       ]
     },
     {
-      "title": "jamais và plus thay chỗ pas",
-      "body": "Ne ... jamais là không bao giờ. Ne ... plus là không còn nữa: trước có, giờ hết. Đã có jamais hoặc plus thì bỏ pas.",
+      "title": "jamais and plus replace pas",
+      "body": "Ne ... jamais means \"never\". Ne ... plus means \"no longer\" or \"not any more\": it was true before, but not now. When you use jamais or plus, leave out pas.",
       "examples": [
         {
           "text": "Je ne fume jamais.",
-          "meaning": "Tôi không bao giờ hút thuốc."
+          "meaning": "I never smoke."
         },
         {
           "text": "Il n'habite plus à Paris.",
-          "meaning": "Anh ấy không còn sống ở Paris nữa."
+          "meaning": "He doesn't live in Paris any more."
         }
       ]
     },
     {
-      "title": "Có hai động từ: ôm động từ đầu",
-      "body": "Khi có hai động từ liền nhau, ne và pas ôm động từ đã chia. Động từ nguyên mẫu đứng sau pas.",
+      "title": "Two verbs: go around the first one",
+      "body": "When two verbs come together, ne and pas go around the conjugated verb. The infinitive comes after pas.",
       "examples": [
         {
           "text": "Je n'aime pas danser.",
-          "meaning": "Tôi không thích nhảy."
+          "meaning": "I don't like dancing."
         }
       ]
     },
     {
-      "title": "Sau phủ định, un và du thành de",
-      "body": "Un, une, des, du, de la, de l' đổi thành de, hoặc d' trước nguyên âm (trừ khi động từ là être). Khi nói nhanh, người Pháp hay bỏ ne, nhưng viết bài thi thì anh phải giữ.",
+      "title": "After a negative, un and du become de",
+      "body": "Un, une, des, du, de la and de l' become de, or d' before a vowel (unless the verb is être). In fast speech, French people often drop ne, but you must keep it in the written exam.",
       "examples": [
         {
           "text": "Je n'ai pas de frère.",
-          "meaning": "Tôi không có anh em trai."
+          "meaning": "I don't have any brothers."
         },
         {
           "text": "Il n'y a plus de pain.",
-          "meaning": "Hết bánh mì rồi."
+          "meaning": "There's no bread left."
         }
       ]
     }
@@ -76,32 +76,32 @@
     {
       "wrong": "Je ne suis fatigué.",
       "right": "Je ne suis pas fatigué.",
-      "why": "Thiếu pas. Khi viết, phủ định cần đủ cả hai phần."
+      "why": "Pas is missing. In writing, the negative needs both parts."
     },
     {
       "wrong": "Je pas parle anglais.",
       "right": "Je ne parle pas anglais.",
-      "why": "Pas đứng sau động từ, không đứng trước như \"không\" trong tiếng Việt."
+      "why": "Pas goes after the verb, and ne goes before it."
     },
     {
       "wrong": "Il ne habite pas ici.",
       "right": "Il n'habite pas ici.",
-      "why": "Trước nguyên âm hoặc h câm, ne thành n'."
+      "why": "Before a vowel or a silent h, ne becomes n'."
     },
     {
       "wrong": "Je ne fume pas jamais.",
       "right": "Je ne fume jamais.",
-      "why": "Jamais đã thay cho pas nên không dùng cả hai."
+      "why": "Jamais already replaces pas, so do not use both."
     },
     {
       "wrong": "Je n'ai pas des amis ici.",
       "right": "Je n'ai pas d'amis ici.",
-      "why": "Sau phủ định, des đổi thành de hoặc d'."
+      "why": "After a negative, des becomes de or d'."
     },
     {
       "wrong": "Je n'aime danser pas.",
       "right": "Je n'aime pas danser.",
-      "why": "Pas đứng ngay sau động từ đã chia."
+      "why": "Pas comes straight after the conjugated verb."
     }
   ],
   "exercises": [
@@ -116,7 +116,7 @@
       "answer": [
         "pas"
       ],
-      "why": "Phủ định thường gồm ne trước động từ và pas sau động từ."
+      "why": "The negative usually has ne before the verb and pas after it."
     },
     {
       "type": "choice",
@@ -129,19 +129,19 @@
       "answer": [
         "n'"
       ],
-      "why": "Est bắt đầu bằng nguyên âm nên ne thành n'."
+      "why": "Est starts with a vowel, so ne becomes n'."
     },
     {
       "type": "fill",
-      "prompt": "Il ___ travaille pas le dimanche. (điền phần còn thiếu của phủ định)",
+      "prompt": "Il ___ travaille pas le dimanche. (add the missing part of the negative)",
       "answer": [
         "ne"
       ],
-      "why": "Khi viết phải đủ ne và pas. Trước phụ âm t thì giữ nguyên ne."
+      "why": "In writing you need both ne and pas. Before the consonant t, ne does not change."
     },
     {
       "type": "choice",
-      "prompt": "Je ___. (tôi không thích nhảy)",
+      "prompt": "Je ___. (I don't like dancing)",
       "options": [
         "n'aime danser pas",
         "ne aime pas danser",
@@ -151,19 +151,19 @@
       "answer": [
         "n'aime pas danser"
       ],
-      "why": "Ne và pas ôm động từ đã chia là aime. Ne thành n' trước nguyên âm."
+      "why": "Ne and pas go around the conjugated verb, aime. Ne becomes n' before a vowel."
     },
     {
       "type": "fill",
-      "prompt": "Je suis végétarien : je ne mange ___ de viande. (không bao giờ)",
+      "prompt": "Je suis végétarien : je ne mange ___ de viande. (never)",
       "answer": [
         "jamais"
       ],
-      "why": "Không bao giờ là ne ... jamais. Jamais đứng vào chỗ của pas."
+      "why": "\"Never\" is ne ... jamais. Jamais takes the place of pas."
     },
     {
       "type": "choice",
-      "prompt": "C'est fini : elle ne fume ___. (trước đây có hút thuốc, nay đã thôi)",
+      "prompt": "C'est fini : elle ne fume ___. (she used to smoke, but she has stopped)",
       "options": [
         "encore",
         "plus",
@@ -172,27 +172,27 @@
       "answer": [
         "plus"
       ],
-      "why": "Trước có, giờ không còn nữa thì dùng ne ... plus. Encore nghĩa ngược lại: vẫn còn."
+      "why": "For something that was true but has stopped, use ne ... plus. Encore means the opposite: \"still\"."
     },
     {
       "type": "fill",
-      "prompt": "Nous n'avons pas ___ voiture. (không có chiếc nào)",
+      "prompt": "Nous n'avons pas ___ voiture. (we do not have one)",
       "answer": [
         "de"
       ],
-      "why": "Sau phủ định, une đổi thành de."
+      "why": "After a negative, une becomes de."
     },
     {
       "type": "fill",
-      "prompt": "Tu habites encore à Paris ? – Non, je n'habite ___ à Paris. (không còn nữa)",
+      "prompt": "Tu habites encore à Paris ? – Non, je n'habite ___ à Paris. (not any more)",
       "answer": [
         "plus"
       ],
-      "why": "Trái với encore (vẫn còn) là ne ... plus."
+      "why": "The opposite of encore (still) is ne ... plus."
     },
     {
       "type": "choice",
-      "prompt": "Il n'y a ___ lait. (hết sữa rồi)",
+      "prompt": "Il n'y a ___ lait. (the milk has run out)",
       "options": [
         "plus du",
         "plus de",
@@ -202,7 +202,7 @@
       "answer": [
         "plus de"
       ],
-      "why": "Không còn nữa là ne ... plus, và du đổi thành de sau phủ định."
+      "why": "\"No more\" is ne ... plus, and du becomes de after a negative."
     },
     {
       "type": "fix",
@@ -210,7 +210,7 @@
       "answer": [
         "Il n'habite pas à Paris."
       ],
-      "why": "Habiter bắt đầu bằng h câm nên ne thành n'."
+      "why": "Habiter starts with a silent h, so ne becomes n'."
     },
     {
       "type": "fix",
@@ -218,16 +218,16 @@
       "answer": [
         "Je ne mange jamais de poisson."
       ],
-      "why": "Jamais đứng sau động từ đã chia, không đứng trước như never trong tiếng Anh."
+      "why": "Jamais goes after the conjugated verb, not before it like \"never\" in English."
     },
     {
       "type": "rewrite",
       "prompt": "J'ai un ordinateur.",
-      "cue": "Chuyển sang phủ định với ne ... pas",
+      "cue": "Make it negative with ne ... pas",
       "answer": [
         "Je n'ai pas d'ordinateur."
       ],
-      "why": "Je n'ai pas, rồi un đổi thành de và rút thành d' trước nguyên âm."
+      "why": "Use je n'ai pas. Then un becomes de, and d' before a vowel."
     }
   ],
   "placement": [
@@ -243,15 +243,15 @@
       "answer": [
         "ne parlent pas"
       ],
-      "why": "Ne đứng trước, pas đứng sau động từ đã chia."
+      "why": "Ne goes before the conjugated verb and pas goes after it."
     },
     {
       "type": "fill",
-      "prompt": "Je ne bois ___ de café. (không bao giờ)",
+      "prompt": "Je ne bois ___ de café. (never)",
       "answer": [
         "jamais"
       ],
-      "why": "Không bao giờ là ne ... jamais."
+      "why": "\"Never\" is ne ... jamais."
     }
   ]
 }

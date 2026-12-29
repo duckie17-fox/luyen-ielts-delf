@@ -1,12 +1,13 @@
 import { expect, test } from "vitest";
 import { hint, sameButMarks, splitExample, type Card } from "@/lib/vocab/cards";
-import { DECKS, planSession, type Progress } from "@/lib/vocab/deck";
+import { existsSync, readFileSync } from "node:fs";
+import { DECKS, HANZI_TOPICS, levelOf, planSession, type Progress } from "@/lib/vocab/deck";
 import { sameAnswer } from "@/lib/writing/text";
 
 // Mười chủ đề IELTS đầu có 20 thẻ, bảy chủ đề thêm ở Đợt 7 có 18 thẻ.
-const TOPIC_COUNT = { en: 17, fr: 24 };
+const TOPIC_COUNT = { en: 17, fr: 38 };
 const sizeOf = (lang: "en" | "fr", id: string, index: number) =>
-  (lang === "en" ? (index < 10 ? 20 : 18) : id.startsWith("a2-") ? 25 : 15);
+  (lang === "en" ? (index < 10 ? 20 : 18) : /^(a2|b1)-/.test(id) ? 25 : 15);
 
 for (const lang of ["en", "fr"] as const) {
   const cards = DECKS[lang].flatMap((topic) => topic.cards.map((card) => ({ ...card, topic: topic.id })));
@@ -63,4 +64,27 @@ test("một lượt: thẻ tới hạn trước, thẻ mới không quá hạn m
   expect(plan.cards.filter((card) => card.fresh)).toHaveLength(7);
   const more = planSession(DECKS.en, progress, today, "en", { topic: second, extra: true });
   expect(more.cards.filter((card) => card.fresh).map((card) => card.id)).toEqual(second.cards.slice(0, 8).map((card) => card.id));
+});
+
+test("tiếng Pháp: chủ đề đi từ đời thường tới B1, giải thích bằng tiếng Anh", () => {
+  expect([...new Set(DECKS.fr.map(levelOf))]).toEqual(["Everyday basics", "A1", "A2", "B1"]);
+  for (const topic of DECKS.fr) for (const card of topic.cards)
+    expect([topic.title, card.meaning, card.translation, card.note].join(" "), card.id).not.toMatch(/[ăđơưĂĐƠƯ\u1EA0-\u1EF9]/);
+});
+
+test("tiếng Trung: đủ âm đọc cho từng chữ, có dữ liệu nét, từ không trùng", () => {
+  const cards = HANZI_TOPICS.flatMap((topic) => topic.cards);
+  expect(cards.length).toBe(180);
+  expect(new Set(cards.map((card) => card.id)).size).toBe(180);
+  expect(new Set(cards.map((card) => card.term)).size).toBe(180);
+  for (const card of cards) {
+    const size = [...card.term].length;
+    expect([card.pinyin.split(" ").length, card.hanviet.split(" ").length], card.id).toEqual([size, size]);
+    expect(splitExample(card.example).answer, card.id).toBe(card.term);
+    for (const char of card.term) {
+      const file = `public/hanzi/${char.codePointAt(0)!.toString(16)}.json`;
+      expect(existsSync(file), char).toBe(true);
+      expect(JSON.parse(readFileSync(file, "utf8")).strokes.length, char).toBeGreaterThan(0);
+    }
+  }
 });

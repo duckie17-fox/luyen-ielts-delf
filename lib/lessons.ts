@@ -17,6 +17,6 @@ export async function lessonHtml(slug: string): Promise<string> {
 
 export const renderLesson = (markdown: string) =>
   marked.parse(
-    markdown.replace(/\{(fr|en):([^}]+)\}/g, '<button type="button" class="say" lang="$1">$2</button>'),
+    markdown.replace(/\{(fr|en|zh):([^}]+)\}/g, '<button type="button" class="say" lang="$1">$2</button>'),
     { async: false },
   ).replaceAll("<table>", '<div class="scroll"><table>').replaceAll("</table>", "</table></div>");

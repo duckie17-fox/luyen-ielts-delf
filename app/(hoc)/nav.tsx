@@ -2,7 +2,7 @@
 
 import {
   BookOpenText, CalendarCheck, ChartLine, GraduationCap, Headphones, Layers, Library, LogOut, Menu, Mic, NotebookPen,
-  PanelLeftClose, PanelLeftOpen, PenLine, Route, Settings, SpellCheck, type LucideIcon,
+  PanelLeftClose, PanelLeftOpen, PenLine, PencilLine, Route, Settings, SpellCheck, type LucideIcon,
 } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
@@ -41,7 +41,11 @@ const GROUPS: { title?: string; short?: string; items: Item[] }[] = [
     ],
   },
   {
-    title: "Ôn hai tiếng", short: "Ôn",
+    title: "Tiếng Trung", short: "Trung",
+    items: [{ href: "/trung", label: "Viết chữ", icon: PencilLine, more: "tiếng Trung" }],
+  },
+  {
+    title: "Ôn tập", short: "Ôn",
     items: [VOCAB, ERRORS, { href: "/ngu-phap", label: "Ngữ pháp", icon: SpellCheck }, { href: "/thu-vien", label: "Thư viện", icon: Library }],
   },
 ];
@@ -52,8 +56,8 @@ const HREFS = [...GROUPS.flatMap(({ items }) => items), SETTINGS].map(({ href })
 export function Nav({ due, week, compact: initial }: {
   due: Record<string, number>; week: { done: number; goal: number; text: string }; compact: boolean;
 }) {
-  // Bài học tiếng Pháp mở từ trang Tiếng Pháp nên thuộc về mục đó.
-  const path = usePathname().replace(/^\/bai-hoc\/fr-/, "/delf/bai-");
+  // Bài học tiếng Pháp, tiếng Trung mở từ trang của tiếng đó nên thuộc về mục đó.
+  const path = usePathname().replace(/^\/bai-hoc\/fr-/, "/delf/bai-").replace(/^\/bai-hoc\/zh-/, "/trung/bai-");
   const task = useSearchParams().get("phan");
   const pathname = path === "/delf/bai-tap" ? `/delf/${task}` : path;
   // Mục khớp dài nhất thắng, để /delf/nghe không làm sáng cả Lộ trình.

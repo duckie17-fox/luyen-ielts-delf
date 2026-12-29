@@ -10,40 +10,46 @@ const task = (name: string) => ({ title: name, href: `/${name}`, minutes: 30 });
 const next = Object.fromEntries(["listening", "reading", "writing", "speaking", "grammar"]
   .map((main) => [main, { part: task(main), whole: { ...task(`${main}-ca-de`), minutes: 75 } }])) as Record<Main, { part: ReturnType<typeof task>; whole: ReturnType<typeof task> }>;
 const base: TodayInput = {
-  today: "2027-01-12", examDate: "2027-04-03", dueErrors: 0, dueCards: 0, minutesLeft: 300, points: [], tested: true,
+  today: "2027-01-12", examDate: "2027-04-03", dueErrors: 0, dueCards: 0, dueFrench: 0, dueHanzi: 0, minutesLeft: 300, points: [], tested: true,
   lastDone: {}, next, french: task("fr"),
 };
 const hrefs = (patch: Partial<TodayInput>) => planToday({ ...base, ...patch }).map((t) => t.href);
 const point = (skill: Point["skill"], band: number): Point => ({ skill, band, date: "2027-01-10", source: "web", note: "" });
 
 test("chưa có dữ liệu thì bắt đầu bằng thẻ mới, test đầu vào và tiếng Pháp", () => {
-  expect(hrefs({ tested: false })).toEqual(["/tu-vung", "/dau-vao", "/fr"]);
+  expect(hrefs({ tested: false })).toEqual(["/tu-vung", "/dau-vao", "/fr", "/trung"]);
 });
 
 test("ôn lỗi tới hạn trước, kỹ năng bỏ lâu nhất làm việc chính", () => {
   const lastDone = { listening: "2027-01-11", reading: "2027-01-05", writing: "2027-01-10", speaking: "2027-01-09", grammar: "2027-01-08" };
-  expect(hrefs({ dueErrors: 3, dueCards: 10, lastDone })).toEqual(["/so-loi", "/reading", "/fr"]);
+  expect(hrefs({ dueErrors: 3, dueCards: 10, lastDone })).toEqual(["/so-loi", "/reading", "/fr", "/trung"]);
   // Viết thấp hơn 1,5 band nên tới lượt sớm hơn dù mới làm hai ngày trước.
   expect(hrefs({ lastDone, points: [point("reading", 8), point("writing", 6)] })[1]).toBe("/writing");
+});
+
+test("tiếng Trung: có từ tới hạn thì vẫn nhắc dù hôm nay đã học, thẻ Pháp tới hạn mở đúng bộ Pháp", () => {
+  const chinese = (dueHanzi: number) => planToday({ ...base, dueHanzi, lastDone: { chinese: base.today } }).at(-1)!;
+  expect([chinese(0).done, chinese(4).done, chinese(4).title]).toEqual([true, false, "Ôn 4 từ tiếng Trung"]);
+  expect(hrefs({ dueCards: 5, dueFrench: 4 })[0]).toBe("/tu-vung?tieng=fr");
 });
 
 test("cuối tuần còn đủ giờ thì làm cả đề, đủ mục tiêu tuần thì thôi việc chính", () => {
   const lastDone = { listening: "2027-01-01" , reading: "2027-01-15", writing: "2027-01-15", speaking: "2027-01-15", grammar: "2027-01-15" };
   expect(hrefs({ today: "2027-01-16", lastDone })[1]).toBe("/listening-ca-de");
   expect(hrefs({ today: "2027-01-16", lastDone, minutesLeft: 40 })[1]).toBe("/listening");
-  expect(hrefs({ lastDone, minutesLeft: 0 })).toEqual(["/tu-vung", "/fr"]);
+  expect(hrefs({ lastDone, minutesLeft: 0 })).toEqual(["/tu-vung", "/fr", "/trung"]);
 });
 
 test("việc đã làm hôm nay được đánh dấu xong, không đổi sang việc khác", () => {
   const plan = planToday({ ...base, lastDone: { speaking: base.today, french: base.today }, minutesLeft: -10 });
-  expect(plan.map((t) => [t.href, t.done])).toEqual([["/tu-vung", undefined], ["/speaking", true], ["/fr", true]]);
+  expect(plan.map((t) => [t.href, t.done])).toEqual([["/tu-vung", undefined], ["/speaking", true], ["/fr", true], ["/trung", false]]);
 });
 
 test("Tết chỉ ôn thẻ, ngày thi chỉ đọc bài ngày thi, thi xong thì học tiếng Pháp", () => {
   expect(isTet("2027-02-06")).toBe(true); // mùng 1 Tết Đinh Mùi
   expect(hrefs({ today: "2027-02-06" })).toEqual(["/tu-vung"]);
   expect(hrefs({ today: "2027-04-03" })).toEqual(["/bai-hoc/exam-day"]);
-  expect(hrefs({ today: "2027-04-04" })).toEqual(["/tu-vung", "/fr"]);
+  expect(hrefs({ today: "2027-04-04" })).toEqual(["/tu-vung", "/fr", "/trung"]);
 });
 
 test("band hiện tại là trung bình ba điểm mới nhất, giờ học gộp theo tuần từ thứ Hai", () => {
@@ -71,7 +77,7 @@ test("ngữ pháp: học chủ điểm yếu trước, bài tập đè lên kế
 });
 
 test("tiếng Pháp bắt đầu từ bài học A1", () => {
-  expect(nextFrench([], [], new Map())).toEqual({ title: "Tiếng Pháp: Phát âm 1: u và ou", href: "/bai-hoc/fr-u-ou", minutes: 6 });
+  expect(nextFrench([], [], new Map())).toEqual({ title: "Tiếng Pháp: Pronunciation 1: u and ou", href: "/bai-hoc/fr-u-ou", minutes: 6 });
 });
 
 test("DELF: đỗ từ 50/100 và không phần nào dưới 5", () => {

@@ -422,9 +422,9 @@
    "speaking"
   ],
   "level": "A1",
-  "title": "DELF A1: đề mẫu chính thức",
+  "title": "DELF A1: official sample papers",
   "url": "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1/exemples-sujets",
-  "use": "Đề mẫu có audio",
+  "use": "Sample papers with audio",
   "cost": "free",
   "check": "seen"
  },
@@ -438,9 +438,9 @@
    "speaking"
   ],
   "level": "A2",
-  "title": "DELF A2: đề mẫu chính thức",
+  "title": "DELF A2: official sample papers",
   "url": "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2/exemples-sujets?langue=fr",
-  "use": "Đề mẫu có audio",
+  "use": "Sample papers with audio",
   "cost": "free",
   "check": "seen"
  },
@@ -454,9 +454,9 @@
    "speaking"
   ],
   "level": "A2",
-  "title": "DELF A2: lời khuyên ôn thi",
+  "title": "DELF A2: exam preparation advice",
   "url": "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2/entrainement",
-  "use": "Dạng tình huống hay gặp",
+  "use": "Common types of situation",
   "cost": "free",
   "check": "seen"
  },
@@ -467,9 +467,9 @@
    "pronunciation"
   ],
   "level": "A1",
-  "title": "Lawless French: phát âm",
+  "title": "Lawless French: pronunciation",
   "url": "https://www.lawlessfrench.com/pronunciation/",
-  "use": "Bài theo âm, có file nghe",
+  "use": "Lessons sound by sound, with audio",
   "cost": "free",
   "check": "seen"
  },
@@ -480,9 +480,9 @@
    "pronunciation"
   ],
   "level": "A1",
-  "title": "Lawless French: nguyên âm cho người mới",
+  "title": "Lawless French: vowels for beginners",
   "url": "https://www.lawlessfrench.com/pronunciation/vowels-for-beginners/",
-  "use": "Âm u/ou",
+  "use": "The u and ou sounds",
   "cost": "free",
   "check": "seen"
  },
@@ -494,9 +494,9 @@
    "vocabulary"
   ],
   "level": "A1",
-  "title": "Lawless French: khóa cho người mới",
+  "title": "Lawless French: beginner course",
   "url": "https://www.lawlessfrench.com/learn-french/french-for-beginners/",
-  "use": "30 chủ đề có danh sách tự học",
+  "use": "30 topics with a self-study checklist",
   "cost": "free",
   "check": "seen"
  },
@@ -507,9 +507,9 @@
    "listening"
   ],
   "level": "A1-B2",
-  "title": "Lawless French: luyện nghe",
+  "title": "Lawless French: listening practice",
   "url": "https://www.lawlessfrench.com/listening/",
-  "use": "Có lời thoại và bản dịch tiếng Anh",
+  "use": "With transcripts and English translations",
   "cost": "free",
   "check": "seen"
  },
@@ -520,9 +520,9 @@
    "pronunciation"
   ],
   "level": "A1",
-  "title": "French Today: ba âm mũi",
+  "title": "French Today: the three nasal vowels",
   "url": "https://www.frenchtoday.com/?p=201402",
-  "use": "an / on / in, giọng Paris",
+  "use": "an / on / in, Paris accent",
   "cost": "free",
   "check": "seen"
  },
@@ -533,9 +533,9 @@
    "pronunciation"
   ],
   "level": "A1",
-  "title": "Đại học Texas: cặp âm mũi và âm miệng",
+  "title": "University of Texas: nasal and oral vowel pairs",
   "url": "https://www.laits.utexas.edu/fi/node/26485",
-  "use": "Luyện nghe phân biệt gras/grand",
+  "use": "Listening practice: telling gras from grand",
   "cost": "free",
   "check": "seen"
  },
@@ -549,9 +549,9 @@
    "pronunciation"
   ],
   "level": "A1-A2",
-  "title": "Français interactif (Đại học Texas)",
+  "title": "Français interactif (University of Texas)",
   "url": "https://www.laits.utexas.edu/fi/page/get-started",
-  "use": "Giáo trình mở; bản cũ không cập nhật nữa, có bản mới trên Pressbooks",
+  "use": "Open course; this older version is no longer updated, and there is a new one on Pressbooks",
   "cost": "free",
   "check": "seen"
  },
@@ -565,7 +565,7 @@
   "level": "A1",
   "title": "Digischool FLE A1",
   "url": "https://www.digischool.fr/fle/a1-niveau-debutant",
-  "use": "Bài ngắn A1",
+  "use": "Short A1 exercises",
   "cost": "partly free",
   "check": "seen"
  },
@@ -580,7 +580,7 @@
   "level": "A1-B2",
   "title": "TV5MONDE Apprendre",
   "url": "https://apprendre.tv5monde.com/fr",
-  "use": "Video và bài tập theo trình độ",
+  "use": "Videos and exercises by level",
   "cost": "free",
   "check": "indirect"
  },
@@ -593,7 +593,7 @@
   "level": "A2-B2",
   "title": "RFI Français facile",
   "url": "https://francaisfacile.rfi.fr/fr/",
-  "use": "Tin chậm có lời thoại",
+  "use": "Slow news with transcripts",
   "cost": "free",
   "check": "indirect"
  },
@@ -607,7 +607,7 @@
   "level": "A1-B1",
   "title": "Podcast Français Facile",
   "url": "https://www.podcastfrancaisfacile.com/",
-  "use": "Hội thoại A1–A2, chính tả, phát âm",
+  "use": "A1–A2 dialogues, dictation and pronunciation",
   "cost": "free",
   "check": "indirect"
  },
@@ -621,7 +621,7 @@
   "level": "A1-B2",
   "title": "Le Point du FLE",
   "url": "https://www.lepointdufle.net/",
-  "use": "Danh mục bài tập theo kỹ năng",
+  "use": "Directory of exercises by skill",
   "cost": "free",
   "check": "indirect"
  }

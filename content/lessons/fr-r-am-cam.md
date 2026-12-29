@@ -1,30 +1,30 @@
-## Âm r
-Âm **r** tiếng Pháp ở phía sau, gần cổ họng. Để đầu lưỡi nằm yên sau răng dưới, đẩy hơi nhẹ như "kh" nhưng êm hơn và có rung giọng.
+## The r sound
+The French **r** is made at the back of the mouth, near the throat. Rest the tip of your tongue behind your lower teeth and do not curl it as you would for an English "r". Push air out gently, as for "ch" in the Scottish word *loch*, but softer and with some voice.
 
-Tập theo thứ tự dễ tới khó:
-1. Giữa từ: {fr:Paris} {fr:merci}
-2. Cuối từ: {fr:bonjour} {fr:mer}
-3. Đầu từ: {fr:rue} {fr:rouge}
-4. Sau phụ âm: {fr:trois} {fr:très} {fr:France}
+Practise from easiest to hardest:
+1. In the middle of a word: {fr:Paris} {fr:merci}
+2. At the end of a word: {fr:bonjour} {fr:mer}
+3. At the start of a word: {fr:rue} {fr:rouge}
+4. After a consonant: {fr:trois} {fr:très} {fr:France}
 
-## Phụ âm cuối thường câm
+## Final consonants are usually silent
 {fr:petit} {fr:grand} {fr:vous} {fr:Paris}
 
-Bốn phụ âm **c, r, f, l** ở cuối thì thường được đọc:
+Four consonants, **c, r, f, l**, are usually pronounced at the end of a word. They are the consonants in the English word *careful*:
 {fr:avec} {fr:mer} {fr:neuf} {fr:sel}
 
-Ngoại lệ hay gặp: đuôi **-er** của động từ và của nhiều từ dài đọc như *é*: {fr:parler} {fr:janvier} {fr:premier}. Một số từ như {fr:mer}, {fr:hiver} vẫn đọc r.
+There is one common exception: the ending **-er** of verbs and of many longer words sounds like *é*: {fr:parler} {fr:janvier} {fr:premier}. In some words, such as {fr:mer} and {fr:hiver}, you still pronounce the r.
 
 ## e, é, è
-| Chữ | Mẹo | Nghe |
+| Letter | Tip | Listen |
 |---|---|---|
-| e trong je, le | môi tròn, gần "ơ" | {fr:je} {fr:le} |
-| é | gần "ê" | {fr:été} {fr:café} |
-| è, ê | gần "e" | {fr:mère} {fr:fête} |
-| e cuối từ | thường câm, nhưng làm phụ âm trước nó được đọc | {fr:petite} {fr:grande} |
+| e in je, le | like "a" in *about*, but with rounded lips | {fr:je} {fr:le} |
+| é | like the start of "ay" in *say*, without sliding towards "ee" | {fr:été} {fr:café} |
+| è, ê | like "e" in *bed* | {fr:mère} {fr:fête} |
+| e at the end of a word | usually silent, but the consonant before it is pronounced | {fr:petite} {fr:grande} |
 
-So sánh {fr:petit} với {fr:petite}: khác nhau ở âm **t** cuối.
+Compare {fr:petit} with {fr:petite}: the final **t** sound is what tells you they are different.
 
-## Trong câu
-- {fr:Merci, au revoir !}
-- {fr:Je voudrais trois cafés, s'il vous plaît.} Cho tôi ba cà phê.
+## In sentences
+- {fr:Merci, au revoir !} Thank you, goodbye!
+- {fr:Je voudrais trois cafés, s'il vous plaît.} I'd like three coffees, please.

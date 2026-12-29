@@ -2,62 +2,62 @@
   "id": "fr-passe-compose",
   "lang": "fr",
   "level": "A1",
-  "title": "Quá khứ: passé composé",
-  "summary": "Kể được những việc đã làm hôm qua, tuần trước.",
+  "title": "The past: passé composé",
+  "summary": "Say what you did yesterday or last week.",
   "rules": [
     {
-      "title": "avoir + quá khứ phân từ",
-      "body": "Dùng để kể việc đã xong. Chia avoir ở hiện tại rồi thêm quá khứ phân từ. Tiếng Việt chỉ cần \"hôm qua tôi ăn\", tiếng Pháp bắt buộc đổi động từ. J'ai mangé dịch được cả I ate lẫn I have eaten.",
+      "title": "avoir + past participle",
+      "body": "Use it for finished actions. Put avoir in the present and add the past participle. It looks like \"I have eaten\", but it is also the normal way to say \"I ate\": J'ai mangé covers both.",
       "examples": [
         {
           "text": "Hier, j'ai mangé du poisson.",
-          "meaning": "Hôm qua tôi ăn cá."
+          "meaning": "I ate fish yesterday."
         },
         {
           "text": "Nous avons regardé un film.",
-          "meaning": "Chúng tôi đã xem một bộ phim."
+          "meaning": "We watched a film."
         }
       ]
     },
     {
-      "title": "Quá khứ phân từ hay gặp",
-      "body": "Đuôi -er thành -é: parlé, mangé. Đuôi -ir thường thành -i: fini, dormi. Học thuộc: faire → fait, prendre → pris, boire → bu, lire → lu, voir → vu, venir → venu, écrire → écrit, avoir → eu, être → été.",
+      "title": "Common past participles",
+      "body": "Verbs in -er change to -é: parlé, mangé. Verbs in -ir usually change to -i: fini, dormi. Learn these by heart: faire → fait, prendre → pris, boire → bu, lire → lu, voir → vu, venir → venu, écrire → écrit, avoir → eu, être → été.",
       "examples": [
         {
           "text": "J'ai fini le travail.",
-          "meaning": "Tôi đã xong việc."
+          "meaning": "I've finished the work."
         },
         {
           "text": "Elle a pris le train.",
-          "meaning": "Cô ấy đã đi tàu."
+          "meaning": "She took the train."
         }
       ]
     },
     {
-      "title": "Vài động từ đi với être",
-      "body": "Chủ yếu là đi, đến, ở lại: aller, venir, arriver, partir, entrer, sortir, rentrer, rester. Khi đó quá khứ phân từ hợp với chủ ngữ: thêm -e cho giống cái, -s cho số nhiều.",
+      "title": "Some verbs use être",
+      "body": "These are mostly verbs of going, coming and staying: aller, venir, arriver, partir, entrer, sortir, rentrer, rester. The past participle then agrees with the subject: add -e for the feminine and -s for the plural.",
       "examples": [
         {
           "text": "Paul est allé à la gare.",
-          "meaning": "Paul đã đi ra ga."
+          "meaning": "Paul went to the station."
         },
         {
           "text": "Marie est allée à la gare.",
-          "meaning": "Marie đã đi ra ga."
+          "meaning": "Marie went to the station."
         }
       ]
     },
     {
-      "title": "Phủ định ôm avoir hoặc être",
-      "body": "Ne và pas ôm động từ đã chia, tức là avoir hoặc être. Quá khứ phân từ đứng sau pas.",
+      "title": "The negative goes around avoir or être",
+      "body": "Ne and pas go around the conjugated verb, which is avoir or être. The past participle comes after pas.",
       "examples": [
         {
           "text": "Je n'ai pas mangé.",
-          "meaning": "Tôi đã không ăn."
+          "meaning": "I didn't eat."
         },
         {
           "text": "Il n'est pas venu.",
-          "meaning": "Anh ấy đã không tới."
+          "meaning": "He didn't come."
         }
       ]
     }
@@ -66,32 +66,32 @@
     {
       "wrong": "Paul a allé au marché.",
       "right": "Paul est allé au marché.",
-      "why": "Aller đi với être, không đi với avoir."
+      "why": "Aller uses être, not avoir."
     },
     {
       "wrong": "Hier, je travaille.",
       "right": "Hier, j'ai travaillé.",
-      "why": "Có hier rồi vẫn phải đổi động từ, khác với tiếng Việt."
+      "why": "With hier, the action is finished, so the verb must be in the past, as in \"I worked\"."
     },
     {
       "wrong": "Je mangé du riz.",
       "right": "J'ai mangé du riz.",
-      "why": "Thiếu avoir. Quá khứ phân từ không đứng một mình."
+      "why": "Avoir is missing. A past participle cannot be the main verb on its own."
     },
     {
       "wrong": "J'ai manger du riz.",
       "right": "J'ai mangé du riz.",
-      "why": "Manger và mangé đọc giống nhau, nhưng sau avoir phải viết -é."
+      "why": "Manger and mangé sound the same, but after avoir you must write -é."
     },
     {
       "wrong": "Marie est allé à Paris.",
       "right": "Marie est allée à Paris.",
-      "why": "Đi với être thì quá khứ phân từ hợp với chủ ngữ. Marie là nữ nên thêm -e."
+      "why": "With être, the past participle agrees with the subject. Marie is a woman, so add -e."
     },
     {
       "wrong": "Je n'ai mangé pas.",
       "right": "Je n'ai pas mangé.",
-      "why": "Pas đứng ngay sau avoir."
+      "why": "Pas comes straight after avoir."
     }
   ],
   "exercises": [
@@ -107,7 +107,7 @@
       "answer": [
         "avons"
       ],
-      "why": "Manger đi với avoir. Với nous, avoir chia là avons."
+      "why": "Manger uses avoir. With nous, avoir is avons."
     },
     {
       "type": "fill",
@@ -115,7 +115,7 @@
       "answer": [
         "regardé"
       ],
-      "why": "Đuôi -er đổi thành -é ở quá khứ phân từ."
+      "why": "Verbs in -er change to -é in the past participle."
     },
     {
       "type": "choice",
@@ -129,7 +129,7 @@
       "answer": [
         "pris"
       ],
-      "why": "Quá khứ phân từ của prendre là pris."
+      "why": "The past participle of prendre is pris."
     },
     {
       "type": "fill",
@@ -137,7 +137,7 @@
       "answer": [
         "fini"
       ],
-      "why": "Đuôi -ir của finir đổi thành -i: fini."
+      "why": "The -ir of finir changes to -i: fini."
     },
     {
       "type": "choice",
@@ -151,7 +151,7 @@
       "answer": [
         "est"
       ],
-      "why": "Aller đi với être. Với Paul, être chia là est."
+      "why": "Aller uses être. With Paul, être is est."
     },
     {
       "type": "fill",
@@ -159,7 +159,7 @@
       "answer": [
         "fait"
       ],
-      "why": "Quá khứ phân từ của faire là fait."
+      "why": "The past participle of faire is fait."
     },
     {
       "type": "choice",
@@ -173,11 +173,11 @@
       "answer": [
         "allée"
       ],
-      "why": "Đi với être thì hợp với chủ ngữ. Marie là nữ, một người nên thêm -e."
+      "why": "With être, the participle agrees with the subject. Marie is one woman, so add -e."
     },
     {
       "type": "choice",
-      "prompt": "Hier, je ___. (tôi không làm việc)",
+      "prompt": "Hier, je ___. (I didn't work)",
       "options": [
         "n'ai travaillé pas",
         "n'ai pas travaillé",
@@ -187,7 +187,7 @@
       "answer": [
         "n'ai pas travaillé"
       ],
-      "why": "Travailler đi với avoir. Ne và pas ôm avoir, rồi mới tới travaillé."
+      "why": "Travailler uses avoir. Ne and pas go around avoir, and then comes travaillé."
     },
     {
       "type": "fill",
@@ -195,7 +195,7 @@
       "answer": [
         "venus"
       ],
-      "why": "Quá khứ phân từ của venir là venu. Đi với être, chủ ngữ số nhiều nên thêm -s."
+      "why": "The past participle of venir is venu. It uses être and the subject is plural, so add -s."
     },
     {
       "type": "fix",
@@ -204,7 +204,7 @@
         "Hier, nous avons mangé du riz.",
         "Hier nous avons mangé du riz."
       ],
-      "why": "Sau avoir phải là quá khứ phân từ mangé, không phải nguyên mẫu."
+      "why": "After avoir you need the past participle mangé, not the infinitive."
     },
     {
       "type": "fix",
@@ -213,16 +213,16 @@
         "Hier, Paul est allé à la gare.",
         "Hier Paul est allé à la gare."
       ],
-      "why": "Aller đi với être trong passé composé."
+      "why": "Aller uses être in the passé composé."
     },
     {
       "type": "rewrite",
       "prompt": "Les filles rentrent à midi.",
-      "cue": "Chuyển sang passé composé",
+      "cue": "Put it into the passé composé",
       "answer": [
         "Les filles sont rentrées à midi."
       ],
-      "why": "Rentrer đi với être. Les filles là giống cái, số nhiều nên thêm -es."
+      "why": "Rentrer uses être. Les filles is feminine plural, so add -es."
     }
   ],
   "placement": [
@@ -238,7 +238,7 @@
       "answer": [
         "a bu"
       ],
-      "why": "Boire đi với avoir, quá khứ phân từ là bu."
+      "why": "Boire uses avoir, and its past participle is bu."
     },
     {
       "type": "fill",
@@ -246,7 +246,7 @@
       "answer": [
         "allé"
       ],
-      "why": "Quá khứ phân từ của aller là allé. Paul là nam, một người nên không thêm gì."
+      "why": "The past participle of aller is allé. Paul is one man, so add nothing."
     }
   ]
 }

@@ -2,62 +2,62 @@
   "id": "fr-articles",
   "lang": "fr",
   "level": "A1",
-  "title": "Mạo từ: un, le, du và de",
-  "summary": "Chọn đúng mạo từ khi nói về đồ vật, món ăn, sở thích và trong câu phủ định.",
+  "title": "Articles: un, le, du and de",
+  "summary": "Choose the right article when you talk about things, food and likes, and in negative sentences.",
   "rules": [
     {
-      "title": "un, une, des: một, vài (chưa rõ cái nào)",
-      "body": "Dùng khi nhắc tới lần đầu, giống a/an trong tiếng Anh. Un cho giống đực, une cho giống cái, des cho số nhiều. Tiếng Anh nói I have friends, tiếng Pháp vẫn phải có des.",
+      "title": "un, une, des: one or some (not specific)",
+      "body": "Use these when you mention something for the first time, like \"a/an\" in English. Un is masculine, une is feminine and des is plural. English can say \"I have friends\", but French still needs des.",
       "examples": [
         {
           "text": "J'ai une voiture.",
-          "meaning": "Tôi có một chiếc ô tô."
+          "meaning": "I have a car."
         },
         {
           "text": "J'ai des amis à Paris.",
-          "meaning": "Tôi có bạn ở Paris."
+          "meaning": "I have friends in Paris."
         }
       ]
     },
     {
-      "title": "le, la, les: cái đã rõ, hoặc nói chung",
-      "body": "Dùng khi cả hai người đều biết đang nói cái nào. Cũng dùng khi nói thích, ghét một thứ nói chung: sau aimer, adorer, détester, préférer. Trước nguyên âm hoặc h câm, le và la thành l'.",
+      "title": "le, la, les: specific things, or things in general",
+      "body": "Use these when both people know which one you mean. Also use them for things you like or dislike in general, after aimer, adorer, détester and préférer, where English uses no article. Before a vowel or a silent h, le and la become l'.",
       "examples": [
         {
           "text": "La clé est sur la table.",
-          "meaning": "Chìa khóa ở trên bàn."
+          "meaning": "The key is on the table."
         },
         {
           "text": "J'aime le café.",
-          "meaning": "Tôi thích cà phê."
+          "meaning": "I like coffee."
         }
       ]
     },
     {
-      "title": "du, de la, de l': một ít, không đếm",
-      "body": "Dùng với đồ ăn, thức uống khi nói một lượng không rõ, hay đi sau manger, boire, acheter. Du cho giống đực, de la cho giống cái, de l' trước nguyên âm hoặc h câm.",
+      "title": "du, de la, de l': some, uncountable",
+      "body": "Use these for an unspecified amount of food or drink, often after manger, boire and acheter. English often leaves out \"some\", but French cannot. Du is masculine, de la is feminine, and de l' goes before a vowel or a silent h.",
       "examples": [
         {
           "text": "Je bois du café.",
-          "meaning": "Tôi uống cà phê."
+          "meaning": "I drink coffee."
         },
         {
           "text": "Elle achète de la viande.",
-          "meaning": "Cô ấy mua thịt."
+          "meaning": "She buys meat."
         }
       ]
     },
     {
-      "title": "Sau phủ định: đổi thành de",
-      "body": "Trong câu phủ định, un, une, des, du, de la, de l' đều đổi thành de (d' trước nguyên âm hoặc h câm). Còn le, la, les giữ nguyên. Với être cũng giữ nguyên: Ce n'est pas un café.",
+      "title": "After a negative: change to de",
+      "body": "In a negative sentence, un, une, des, du, de la and de l' all become de (d' before a vowel or a silent h). Le, la and les do not change. After être nothing changes either: Ce n'est pas un café.",
       "examples": [
         {
           "text": "Je n'ai pas de voiture.",
-          "meaning": "Tôi không có ô tô."
+          "meaning": "I don't have a car."
         },
         {
           "text": "Je n'aime pas le café.",
-          "meaning": "Tôi không thích cà phê."
+          "meaning": "I don't like coffee."
         }
       ]
     }
@@ -66,32 +66,32 @@
     {
       "wrong": "J'aime café.",
       "right": "J'aime le café.",
-      "why": "Danh từ tiếng Pháp hiếm khi đứng một mình. Sau aimer dùng le, la, les."
+      "why": "French nouns rarely stand alone. After aimer, use le, la or les."
     },
     {
       "wrong": "Je mange riz.",
       "right": "Je mange du riz.",
-      "why": "Ăn một ít, không đếm, thì dùng du, de la, de l'."
+      "why": "For some of an uncountable food, use du, de la or de l'."
     },
     {
       "wrong": "Je n'ai pas une voiture.",
       "right": "Je n'ai pas de voiture.",
-      "why": "Sau phủ định, un và une đổi thành de."
+      "why": "After a negative, un and une become de."
     },
     {
       "wrong": "Je n'aime pas de café.",
       "right": "Je n'aime pas le café.",
-      "why": "Sau aimer là le, la, les. Ba từ này không đổi khi phủ định."
+      "why": "After aimer, use le, la or les. These three do not change in the negative."
     },
     {
       "wrong": "J'ai amis à Paris.",
       "right": "J'ai des amis à Paris.",
-      "why": "Số nhiều vẫn cần des, khác với tiếng Anh."
+      "why": "The plural still needs des, although English uses no article here."
     },
     {
       "wrong": "Je bois de le café.",
       "right": "Je bois du café.",
-      "why": "De + le luôn viết gộp thành du."
+      "why": "De + le is always written as one word: du."
     }
   ],
   "exercises": [
@@ -107,7 +107,7 @@
       "answer": [
         "le"
       ],
-      "why": "Nói thích một thứ nói chung thì dùng le, la, les sau aimer."
+      "why": "To say you like something in general, use le, la or les after aimer."
     },
     {
       "type": "choice",
@@ -120,23 +120,23 @@
       "answer": [
         "une"
       ],
-      "why": "Voiture là giống cái, số ít nên dùng une."
+      "why": "Voiture is feminine singular, so use une."
     },
     {
       "type": "fill",
-      "prompt": "Le soir, je mange ___ riz. (mạo từ: một ít, không đếm)",
+      "prompt": "Le soir, je mange ___ riz. (article: some, uncountable)",
       "answer": [
         "du"
       ],
-      "why": "Riz là giống đực, không đếm nên dùng du."
+      "why": "Riz is masculine and uncountable here, so use du."
     },
     {
       "type": "fill",
-      "prompt": "Il y a ___ clés sur la table. (mạo từ: vài chiếc)",
+      "prompt": "Il y a ___ clés sur la table. (article: some, a few)",
       "answer": [
         "des"
       ],
-      "why": "Số nhiều, chưa rõ chìa nào, thì dùng des."
+      "why": "The noun is plural and we do not know which keys, so use des."
     },
     {
       "type": "choice",
@@ -150,15 +150,15 @@
       "answer": [
         "de l'"
       ],
-      "why": "Eau bắt đầu bằng nguyên âm nên dùng de l'."
+      "why": "Eau starts with a vowel, so use de l'."
     },
     {
       "type": "fill",
-      "prompt": "À midi, elle mange ___ viande. (mạo từ: một ít, không đếm)",
+      "prompt": "À midi, elle mange ___ viande. (article: some, uncountable)",
       "answer": [
         "de la"
       ],
-      "why": "Viande là giống cái, không đếm nên dùng de la."
+      "why": "Viande is feminine and uncountable here, so use de la."
     },
     {
       "type": "choice",
@@ -172,7 +172,7 @@
       "answer": [
         "d'"
       ],
-      "why": "Sau phủ định, des đổi thành de, rồi rút thành d' trước nguyên âm."
+      "why": "After a negative, des becomes de, then d' before a vowel."
     },
     {
       "type": "choice",
@@ -186,15 +186,15 @@
       "answer": [
         "les"
       ],
-      "why": "Sau aimer dùng les, và les không đổi khi phủ định."
+      "why": "After aimer use les, and les does not change in the negative."
     },
     {
       "type": "fill",
-      "prompt": "Il n'y a pas ___ lait dans mon café. (lait: sữa, giống đực)",
+      "prompt": "Il n'y a pas ___ lait dans mon café. (lait: milk, masculine)",
       "answer": [
         "de"
       ],
-      "why": "Sau phủ định, du đổi thành de."
+      "why": "After a negative, du becomes de."
     },
     {
       "type": "fix",
@@ -202,7 +202,7 @@
       "answer": [
         "Je n'ai pas de travail."
       ],
-      "why": "Sau ne ... pas, un đổi thành de."
+      "why": "After ne ... pas, un becomes de."
     },
     {
       "type": "fix",
@@ -210,16 +210,16 @@
       "answer": [
         "Je n'aime pas le lait."
       ],
-      "why": "Sau aimer dùng le để nói chung. Le không đổi thành de khi phủ định."
+      "why": "After aimer, use le for things in general. Le does not become de in the negative."
     },
     {
       "type": "rewrite",
       "prompt": "Nous avons des amis à Paris.",
-      "cue": "Chuyển sang phủ định với ne ... pas",
+      "cue": "Make it negative with ne ... pas",
       "answer": [
         "Nous n'avons pas d'amis à Paris."
       ],
-      "why": "Ne thành n' trước avons. Des đổi thành de, rồi thành d' trước amis."
+      "why": "Ne becomes n' before avons. Des becomes de, then d' before amis."
     }
   ],
   "placement": [
@@ -235,15 +235,15 @@
       "answer": [
         "le"
       ],
-      "why": "Adorer (rất thích) giống aimer: nói chung thì dùng le, la, les."
+      "why": "Adorer (to love) works like aimer: for things in general, use le, la or les."
     },
     {
       "type": "fill",
-      "prompt": "Elle n'a pas ___ voiture. (cô ấy không có chiếc nào)",
+      "prompt": "Elle n'a pas ___ voiture. (she does not have one)",
       "answer": [
         "de"
       ],
-      "why": "Sau phủ định, une đổi thành de."
+      "why": "After a negative, une becomes de."
     }
   ]
 }

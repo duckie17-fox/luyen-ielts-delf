@@ -2,72 +2,72 @@
   "id": "fr-possessives",
   "lang": "fr",
   "level": "A1",
-  "title": "Tính từ sở hữu: mon, ton, son, notre",
-  "summary": "Nói được của tôi, của bạn, của họ khi kể về gia đình và đồ vật.",
+  "title": "Possessive adjectives: mon, ton, son, notre",
+  "summary": "Say \"my\", \"your\" and \"their\" when you talk about family and things.",
   "rules": [
     {
-      "title": "Hợp với vật, không theo người chủ",
-      "body": "Mon, ma, mes chọn theo giống và số của danh từ đứng sau. Vì vậy son frère là anh em trai của anh ấy hoặc của cô ấy, khác his/her của tiếng Anh.",
+      "title": "Agree with the thing, not the owner",
+      "body": "Choose mon, ma or mes from the gender and number of the noun that follows. So son frère can mean \"his brother\" or \"her brother\": French does not show the difference between \"his\" and \"her\".",
       "examples": [
         {
           "text": "Paul aime sa mère.",
-          "meaning": "Paul yêu mẹ của anh ấy."
+          "meaning": "Paul loves his mother."
         },
         {
           "text": "Marie aime son père.",
-          "meaning": "Marie yêu bố của cô ấy."
+          "meaning": "Marie loves her father."
         }
       ]
     },
     {
-      "title": "Một người chủ: mon, ton, son",
-      "body": "Của tôi: mon, ma, mes. Của bạn (tu): ton, ta, tes. Của anh ấy, cô ấy: son, sa, ses. Thứ tự là giống đực, giống cái, số nhiều.",
+      "title": "One owner: mon, ton, son",
+      "body": "My: mon, ma, mes. Your (tu): ton, ta, tes. His or her: son, sa, ses. The order is masculine, feminine, plural.",
       "examples": [
         {
           "text": "Je cherche ma clé.",
-          "meaning": "Tôi tìm chìa khóa của tôi."
+          "meaning": "I'm looking for my key."
         },
         {
           "text": "Où sont tes chaussures ?",
-          "meaning": "Giày của bạn đâu?"
+          "meaning": "Where are your shoes?"
         }
       ]
     },
     {
-      "title": "mon, ton, son trước nguyên âm",
-      "body": "Danh từ giống cái bắt đầu bằng nguyên âm hoặc h câm vẫn dùng mon, ton, son cho dễ đọc.",
+      "title": "mon, ton, son before a vowel",
+      "body": "Before a feminine noun that starts with a vowel or a silent h, use mon, ton, son because they are easier to say. English does something similar with \"a\" and \"an\".",
       "examples": [
         {
           "text": "Voici mon amie Lan.",
-          "meaning": "Đây là Lan, bạn (nữ) của tôi."
+          "meaning": "This is my friend Lan. (female)"
         },
         {
           "text": "Quelle est ton adresse ?",
-          "meaning": "Địa chỉ của bạn là gì?"
+          "meaning": "What is your address?"
         }
       ]
     },
     {
-      "title": "Nhiều người chủ: notre, votre, leur",
-      "body": "Số ít không phân biệt giống: notre, votre, leur. Số nhiều: nos, vos, leurs. Votre và vos cũng dùng khi nói lịch sự với một người.",
+      "title": "Several owners: notre, votre, leur",
+      "body": "The singular is the same for both genders: notre, votre, leur. The plural forms are nos, vos, leurs. Votre and vos are also the polite forms for one person.",
       "examples": [
         {
           "text": "Notre maison est petite.",
-          "meaning": "Nhà của chúng tôi nhỏ."
+          "meaning": "Our house is small."
         },
         {
           "text": "Ils parlent avec leurs enfants.",
-          "meaning": "Họ nói chuyện với các con của họ."
+          "meaning": "They are talking to their children."
         }
       ]
     },
     {
-      "title": "Của Paul: dùng de",
-      "body": "Tiếng Pháp không có 's. Nói vật trước, rồi de và tên người, đúng trật tự \"xe của Paul\" trong tiếng Việt.",
+      "title": "Paul's: use de",
+      "body": "French has no \"'s\". Say the thing first, then de and the person's name, like \"the car of Paul\".",
       "examples": [
         {
           "text": "C'est la voiture de Paul.",
-          "meaning": "Đây là xe của Paul."
+          "meaning": "This is Paul's car."
         }
       ]
     }
@@ -76,38 +76,38 @@
     {
       "wrong": "C'est ma adresse.",
       "right": "C'est mon adresse.",
-      "why": "Adresse là giống cái nhưng bắt đầu bằng nguyên âm nên dùng mon."
+      "why": "Adresse is feminine, but it starts with a vowel, so use mon."
     },
     {
       "wrong": "Marie aime sa père.",
       "right": "Marie aime son père.",
-      "why": "Père là giống đực nên dùng son, dù Marie là nữ."
+      "why": "Père is masculine, so use son, even though Marie is a woman."
     },
     {
       "wrong": "Ils aiment leur enfants.",
       "right": "Ils aiment leurs enfants.",
-      "why": "Nhiều đứa con thì leur phải thêm -s."
+      "why": "There are several children, so leur must add -s."
     },
     {
       "wrong": "C'est Paul voiture.",
       "right": "C'est la voiture de Paul.",
-      "why": "Đừng dịch theo Paul's car. Nói vật trước, rồi de và người chủ."
+      "why": "Do not copy the word order of \"Paul's car\". Say the thing first, then de and the owner."
     },
     {
       "wrong": "C'est le mon livre.",
       "right": "C'est mon livre.",
-      "why": "Đã có mon thì không dùng thêm mạo từ."
+      "why": "You already have mon, so do not add an article."
     },
     {
       "wrong": "Notres parents sont ici.",
       "right": "Nos parents sont ici.",
-      "why": "Số nhiều của notre là nos."
+      "why": "The plural of notre is nos."
     }
   ],
   "exercises": [
     {
       "type": "choice",
-      "prompt": "Je cherche ___ clé. (của tôi)",
+      "prompt": "Je cherche ___ clé. (my)",
       "options": [
         "mon",
         "ma",
@@ -116,11 +116,11 @@
       "answer": [
         "ma"
       ],
-      "why": "Clé là giống cái, số ít nên dùng ma."
+      "why": "Clé is feminine singular, so use ma."
     },
     {
       "type": "choice",
-      "prompt": "Paul habite avec ___ mère. (mẹ của anh ấy)",
+      "prompt": "Paul habite avec ___ mère. (his mother)",
       "options": [
         "son",
         "sa",
@@ -129,27 +129,27 @@
       "answer": [
         "sa"
       ],
-      "why": "Theo danh từ mère, giống cái số ít, nên dùng sa."
+      "why": "The word agrees with mère, which is feminine singular, so use sa."
     },
     {
       "type": "fill",
-      "prompt": "Tu habites avec ___ parents ? (của bạn, dạng tu)",
+      "prompt": "Tu habites avec ___ parents ? (your, tu form)",
       "answer": [
         "tes"
       ],
-      "why": "Parents là số nhiều nên dùng tes."
+      "why": "Parents is plural, so use tes."
     },
     {
       "type": "fill",
-      "prompt": "Nous aimons ___ travail. (của chúng tôi)",
+      "prompt": "Nous aimons ___ travail. (our)",
       "answer": [
         "notre"
       ],
-      "why": "Của chúng tôi, danh từ số ít thì dùng notre."
+      "why": "For \"our\" with a singular noun, use notre."
     },
     {
       "type": "choice",
-      "prompt": "Voici ___ amie Claire. (của tôi)",
+      "prompt": "Voici ___ amie Claire. (my)",
       "options": [
         "ma",
         "mes",
@@ -158,11 +158,11 @@
       "answer": [
         "mon"
       ],
-      "why": "Amie là giống cái nhưng bắt đầu bằng nguyên âm nên dùng mon."
+      "why": "Amie is feminine, but it starts with a vowel, so use mon."
     },
     {
       "type": "choice",
-      "prompt": "Anna aime ___ mari. (chồng của cô ấy)",
+      "prompt": "Anna aime ___ mari. (her husband)",
       "options": [
         "sa",
         "son",
@@ -171,27 +171,27 @@
       "answer": [
         "son"
       ],
-      "why": "Mari là giống đực nên dùng son, dù Anna là nữ."
+      "why": "Mari is masculine, so use son, even though Anna is a woman."
     },
     {
       "type": "fill",
-      "prompt": "Monsieur, où est ___ voiture ? (của ông, dạng vous)",
+      "prompt": "Monsieur, où est ___ voiture ? (your, vous form)",
       "answer": [
         "votre"
       ],
-      "why": "Nói lịch sự với một người, danh từ số ít thì dùng votre."
+      "why": "When you are polite to one person and the noun is singular, use votre."
     },
     {
       "type": "fill",
-      "prompt": "Paul et Marie jouent avec ___ enfants. (của họ)",
+      "prompt": "Paul et Marie jouent avec ___ enfants. (their)",
       "answer": [
         "leurs"
       ],
-      "why": "Nhiều người chủ và nhiều đứa con nên dùng leurs."
+      "why": "There are several owners and several children, so use leurs."
     },
     {
       "type": "choice",
-      "prompt": "Mes voisins vendent ___ maison. (họ có chung một căn; vendre: bán)",
+      "prompt": "Mes voisins vendent ___ maison. (they share one house; vendre: to sell)",
       "options": [
         "leurs",
         "ses",
@@ -200,7 +200,7 @@
       "answer": [
         "leur"
       ],
-      "why": "Nhiều người chủ nhưng chỉ một căn nhà nên dùng leur, không có -s."
+      "why": "There are several owners but only one house, so use leur, without -s."
     },
     {
       "type": "fix",
@@ -208,7 +208,7 @@
       "answer": [
         "Mon école est près de la gare."
       ],
-      "why": "École là giống cái nhưng bắt đầu bằng nguyên âm nên dùng mon."
+      "why": "École is feminine, but it starts with a vowel, so use mon."
     },
     {
       "type": "fix",
@@ -216,22 +216,22 @@
       "answer": [
         "Marie téléphone à son mari."
       ],
-      "why": "Mari là giống đực nên dùng son. Không chọn theo giới tính của Marie."
+      "why": "Mari is masculine, so use son. It does not depend on Marie being a woman."
     },
     {
       "type": "rewrite",
       "prompt": "C'est la voiture de mes parents.",
-      "cue": "Thay la và de mes parents bằng một từ nghĩa là của họ",
+      "cue": "Replace la and de mes parents with one word meaning \"their\"",
       "answer": [
         "C'est leur voiture."
       ],
-      "why": "Của họ, danh từ số ít thì dùng leur. Có leur rồi thì bỏ la."
+      "why": "For \"their\" with a singular noun, use leur. With leur, you drop la."
     }
   ],
   "placement": [
     {
       "type": "choice",
-      "prompt": "Marie cherche ___ livre. (sách của cô ấy)",
+      "prompt": "Marie cherche ___ livre. (her book)",
       "options": [
         "sa",
         "son",
@@ -240,15 +240,15 @@
       "answer": [
         "son"
       ],
-      "why": "Livre là giống đực, số ít nên dùng son."
+      "why": "Livre is masculine singular, so use son."
     },
     {
       "type": "fill",
-      "prompt": "Où habitent ___ parents ? (của tôi)",
+      "prompt": "Où habitent ___ parents ? (my)",
       "answer": [
         "mes"
       ],
-      "why": "Parents là số nhiều nên dùng mes."
+      "why": "Parents is plural, so use mes."
     }
   ]
 }

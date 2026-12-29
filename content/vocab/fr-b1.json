@@ -1,0 +1,865 @@
+{
+  "topics": [
+    {
+      "id": "b1-opinions",
+      "title": "Giving opinions and debating",
+      "cards": [
+        {
+          "id": "fr-b1-opinions-01",
+          "term": "être pour",
+          "meaning": "to be in favour, to be for",
+          "example": "Je [suis pour] ce projet, il va aider beaucoup de gens.",
+          "translation": "I'm in favour of this project, it will help a lot of people.",
+          "note": "Follow it directly with a noun, without de. In conversation you can stop there: Moi, je suis pour."
+        },
+        {
+          "id": "fr-b1-opinions-02",
+          "term": "être contre",
+          "meaning": "to be against",
+          "example": "Mes parents [sont contre] cette idée, ils la trouvent trop dangereuse.",
+          "translation": "My parents are against this idea, they find it too dangerous.",
+          "note": "Follow it directly with a noun. Par contre is a different expression and means \"on the other hand\"."
+        },
+        {
+          "id": "fr-b1-opinions-03",
+          "term": "une raison",
+          "meaning": "a reason",
+          "example": "Il est parti sans donner [de raison].",
+          "translation": "He left without giving a reason.",
+          "note": "Feminine, and the s sounds like z. \"The reason why\" is la raison pour laquelle, not la raison pourquoi."
+        },
+        {
+          "id": "fr-b1-opinions-04",
+          "term": "avoir raison",
+          "meaning": "to be right",
+          "example": "Tu [as raison], ce restaurant est vraiment trop cher.",
+          "translation": "You're right, this restaurant really is too expensive.",
+          "note": "French \"has\" reason, so never say je suis raison. To be right to do something is avoir raison de faire."
+        },
+        {
+          "id": "fr-b1-opinions-05",
+          "term": "avoir tort",
+          "meaning": "to be wrong",
+          "example": "Il [a tort] de penser que tout est facile.",
+          "translation": "He is wrong to think that everything is easy.",
+          "note": "As with avoir raison, use avoir, not être. The final t is silent, and tort sounds like tore, not like \"tort\" in English."
+        },
+        {
+          "id": "fr-b1-opinions-06",
+          "term": "un avantage",
+          "meaning": "an advantage, a benefit",
+          "example": "Le principal [avantage] de la ville, c'est la vie culturelle.",
+          "translation": "The main advantage of the city is its cultural life.",
+          "note": "Masculine, like most nouns in -age. Unlike English, there is no d: avantage."
+        },
+        {
+          "id": "fr-b1-opinions-07",
+          "term": "un inconvénient",
+          "meaning": "a drawback, a disadvantage",
+          "example": "Le bruit est [un inconvénient] de la vie en ville.",
+          "translation": "Noise is a drawback of city life.",
+          "note": "Masculine, and the natural opposite of un avantage. False friend: it is a noun; \"inconvenient\" is peu pratique."
+        },
+        {
+          "id": "fr-b1-opinions-08",
+          "term": "une solution",
+          "meaning": "a solution",
+          "example": "Nous devons trouver [une solution] à ce problème.",
+          "translation": "We must find a solution to this problem.",
+          "note": "Feminine, like nearly all nouns in -tion, where the t sounds like s. Use à, not de, before the problem."
+        },
+        {
+          "id": "fr-b1-opinions-09",
+          "term": "un point de vue",
+          "meaning": "a point of view",
+          "example": "Je comprends [ton point de vue], mais je ne suis pas d'accord.",
+          "translation": "I understand your point of view, but I don't agree.",
+          "note": "Masculine, because point is masculine. The plural is des points de vue; to introduce a view, say de mon point de vue."
+        },
+        {
+          "id": "fr-b1-opinions-10",
+          "term": "je trouve que",
+          "meaning": "I think that, I find that",
+          "example": "[Je trouve que] ce film est trop long.",
+          "translation": "I think this film is too long.",
+          "note": "This is the most natural way to give a personal judgement. Que cannot be dropped, unlike \"that\" in English."
+        },
+        {
+          "id": "fr-b1-opinions-11",
+          "term": "selon",
+          "meaning": "according to",
+          "example": "[Selon] ce journaliste, les prix vont encore augmenter.",
+          "translation": "According to this journalist, prices are going to rise again.",
+          "note": "Use it for other people's views. For your own view, say à mon avis or selon moi; d'après is a close synonym."
+        },
+        {
+          "id": "fr-b1-opinions-12",
+          "term": "proposer",
+          "meaning": "to suggest, to offer",
+          "example": "Je [propose] de partir plus tôt pour éviter les embouteillages.",
+          "translation": "I suggest leaving earlier to avoid the traffic jams.",
+          "note": "Use proposer de plus infinitive. False friend: it is rarely a marriage proposal, which is demander en mariage."
+        },
+        {
+          "id": "fr-b1-opinions-13",
+          "term": "conseiller",
+          "meaning": "to advise, to recommend",
+          "example": "Je te [conseille] de lire cet article avant le débat.",
+          "translation": "I advise you to read this article before the debate.",
+          "note": "The pattern is conseiller à quelqu'un de faire quelque chose. Advice is un conseil, which can be counted in French."
+        },
+        {
+          "id": "fr-b1-opinions-14",
+          "term": "critiquer",
+          "meaning": "to criticise",
+          "example": "Il [critique] toujours les idées des autres.",
+          "translation": "He always criticises other people's ideas.",
+          "note": "It takes a direct object. The noun une critique can be a criticism or a film or book review."
+        },
+        {
+          "id": "fr-b1-opinions-15",
+          "term": "défendre",
+          "meaning": "to defend, to forbid",
+          "example": "Dans son discours, elle [défend] les droits des enfants.",
+          "translation": "In her speech, she defends children's rights.",
+          "note": "It means \"to defend\" with a direct object, but défendre à quelqu'un de means to forbid someone to do something."
+        },
+        {
+          "id": "fr-b1-opinions-16",
+          "term": "douter",
+          "meaning": "to doubt",
+          "example": "Je [doute] que ce projet soit prêt avant l'été.",
+          "translation": "I doubt that this project will be ready before summer.",
+          "note": "Douter que takes the subjunctive, and before a noun you need de. Careful: se douter de means to suspect, almost the opposite."
+        },
+        {
+          "id": "fr-b1-opinions-17",
+          "term": "un débat",
+          "meaning": "a debate",
+          "example": "Hier soir, j'ai regardé [un débat] sur l'école à la télé.",
+          "translation": "Last night, I watched a debate about schools on TV.",
+          "note": "Masculine, and the t is silent. The verb is débattre, and the topic follows sur."
+        },
+        {
+          "id": "fr-b1-opinions-18",
+          "term": "un argument",
+          "meaning": "an argument, a point",
+          "example": "Donne-moi [un argument] pour justifier ta position.",
+          "translation": "Give me an argument to justify your position.",
+          "note": "False friend: it is a reason in a debate, never a quarrel. A quarrel is une dispute. It is masculine."
+        },
+        {
+          "id": "fr-b1-opinions-19",
+          "term": "convaincre",
+          "meaning": "to convince, to persuade",
+          "example": "Elle essaie de [convaincre] son frère d'arrêter de fumer.",
+          "translation": "She is trying to convince her brother to stop smoking.",
+          "note": "Irregular: je convaincs, il convainc, nous convainquons; past participle convaincu. Use convaincre quelqu'un de faire."
+        },
+        {
+          "id": "fr-b1-opinions-20",
+          "term": "d'un côté",
+          "meaning": "on the one hand",
+          "example": "[D'un côté], ce travail est intéressant ; de l'autre, il est mal payé.",
+          "translation": "On the one hand, this job is interesting; on the other, it is badly paid.",
+          "note": "Balance it with de l'autre or d'un autre côté. Do not confuse it with à côté de (next to)."
+        },
+        {
+          "id": "fr-b1-opinions-21",
+          "term": "en revanche",
+          "meaning": "on the other hand, however",
+          "example": "Je n'aime pas la viande ; [en revanche], j'adore le poisson.",
+          "translation": "I don't like meat; on the other hand, I love fish.",
+          "note": "It marks a contrast, like par contre, but is a little more formal, so it is safe in an essay."
+        },
+        {
+          "id": "fr-b1-opinions-22",
+          "term": "cependant",
+          "meaning": "however",
+          "example": "Le projet est cher ; [cependant], il est nécessaire.",
+          "translation": "The project is expensive; however, it is necessary.",
+          "note": "Mainly used in writing, like English \"however\". It contains pendant, but here it does not mean \"during\"."
+        },
+        {
+          "id": "fr-b1-opinions-23",
+          "term": "il me semble que",
+          "meaning": "it seems to me that",
+          "example": "[Il me semble que] cette solution est la plus juste.",
+          "translation": "It seems to me that this solution is the fairest.",
+          "note": "A soft, polite way to give an opinion, normally with the indicative. Il semble que without me often takes the subjunctive."
+        },
+        {
+          "id": "fr-b1-opinions-24",
+          "term": "être favorable à",
+          "meaning": "to be in favour of",
+          "example": "La majorité des habitants [est favorable à] la rue piétonne.",
+          "translation": "The majority of residents are in favour of the pedestrian street.",
+          "note": "More formal than être pour. Remember that à combines with le and les: favorable au projet. The opposite is être opposé à."
+        },
+        {
+          "id": "fr-b1-opinions-25",
+          "term": "en conclusion",
+          "meaning": "in conclusion",
+          "example": "[En conclusion], je pense que les avantages sont plus nombreux.",
+          "translation": "In conclusion, I think there are more advantages.",
+          "note": "Use it once, to open the last paragraph. Pour conclure works the same way; the s in conclusion sounds like z."
+        }
+      ]
+    },
+    {
+      "id": "b1-environment",
+      "title": "The environment",
+      "cards": [
+        {
+          "id": "fr-b1-environment-01",
+          "term": "l'environnement",
+          "meaning": "the environment",
+          "example": "Prendre le vélo est bon pour [l'environnement].",
+          "translation": "Cycling is good for the environment.",
+          "note": "Masculine (m). Spelling trap: unlike English, it has a double n before -ement."
+        },
+        {
+          "id": "fr-b1-environment-02",
+          "term": "la planète",
+          "meaning": "the planet",
+          "example": "Nous devons protéger [la planète] pour nos enfants.",
+          "translation": "We must protect the planet for our children.",
+          "note": "Feminine. The grave accent on è gives an open \"e\" sound, and the final t is heard."
+        },
+        {
+          "id": "fr-b1-environment-03",
+          "term": "polluer",
+          "meaning": "to pollute",
+          "example": "Les vieilles voitures [polluent] beaucoup l'air des villes.",
+          "translation": "Old cars pollute city air a lot.",
+          "note": "Regular -er verb, but keep the u in every form: je pollue, nous polluons. The ending -ent is silent."
+        },
+        {
+          "id": "fr-b1-environment-04",
+          "term": "jeter",
+          "meaning": "to throw away, to throw",
+          "example": "Ne [jette] pas cette bouteille, elle peut encore servir.",
+          "translation": "Don't throw away this bottle, it can still be used.",
+          "note": "The t doubles when the ending is silent: je jette, but nous jetons. \"To throw in the bin\" is jeter à la poubelle."
+        },
+        {
+          "id": "fr-b1-environment-05",
+          "term": "les déchets",
+          "meaning": "waste, rubbish",
+          "example": "Après le pique-nique, nous avons ramassé [nos déchets].",
+          "translation": "After the picnic, we picked up our rubbish.",
+          "note": "Masculine, and usually plural: un déchet is one piece of waste. The final -ets sounds like \"eh\"."
+        },
+        {
+          "id": "fr-b1-environment-06",
+          "term": "le plastique",
+          "meaning": "plastic",
+          "example": "Ce magasin ne donne plus de sacs [en plastique].",
+          "translation": "This shop no longer gives out plastic bags.",
+          "note": "Masculine as a noun. Use en for the material: un sac en plastique. Note the ending -que, not -c."
+        },
+        {
+          "id": "fr-b1-environment-07",
+          "term": "recycler",
+          "meaning": "to recycle",
+          "example": "On peut [recycler] le verre et le papier.",
+          "translation": "Glass and paper can be recycled.",
+          "note": "Regular -er verb. The noun is le recyclage, and recycled paper is du papier recyclé."
+        },
+        {
+          "id": "fr-b1-environment-08",
+          "term": "trier",
+          "meaning": "to sort",
+          "example": "Chez nous, on [trie] le verre, le papier et le plastique.",
+          "translation": "At home, we sort glass, paper and plastic.",
+          "note": "Regular -er verb: je trie, nous trions. Sorting household waste is le tri sélectif. It has nothing to do with \"try\", which is essayer."
+        },
+        {
+          "id": "fr-b1-environment-09",
+          "term": "l'énergie",
+          "meaning": "energy",
+          "example": "Cette lampe utilise peu [d'énergie].",
+          "translation": "This lamp uses little energy.",
+          "note": "Feminine (f), and the g is soft. After peu, beaucoup or trop, use d' instead of de l'."
+        },
+        {
+          "id": "fr-b1-environment-10",
+          "term": "les transports en commun",
+          "meaning": "public transport",
+          "example": "Je prends [les transports en commun] pour aller au bureau.",
+          "translation": "I take public transport to go to the office.",
+          "note": "Masculine plural in French, although English uses the singular. Les transports publics also exists, but en commun is the more usual phrase in France."
+        },
+        {
+          "id": "fr-b1-environment-11",
+          "term": "bio",
+          "meaning": "organic",
+          "example": "Elle achète des légumes [bio] au marché.",
+          "translation": "She buys organic vegetables at the market.",
+          "also": [
+            "biologiques"
+          ],
+          "note": "Short for biologique, and it normally takes no -s in the plural. Organic farming is l'agriculture biologique."
+        },
+        {
+          "id": "fr-b1-environment-12",
+          "term": "écologique",
+          "meaning": "environmentally friendly, ecological",
+          "example": "Le train est plus [écologique] que l'avion.",
+          "translation": "The train is more environmentally friendly than the plane.",
+          "also": [
+            "écolo"
+          ],
+          "note": "Same form for masculine and feminine. A person who cares about the environment is un or une écologiste, often shortened to écolo."
+        },
+        {
+          "id": "fr-b1-environment-13",
+          "term": "un emballage",
+          "meaning": "packaging, a wrapper",
+          "example": "Je préfère les fruits sans [emballage] en plastique.",
+          "translation": "I prefer fruit without plastic packaging.",
+          "note": "Masculine. Unlike English \"packaging\", it can be counted: des emballages. The verb is emballer (to wrap)."
+        },
+        {
+          "id": "fr-b1-environment-14",
+          "term": "réduire",
+          "meaning": "to reduce",
+          "example": "Il faut [réduire] notre consommation d'eau.",
+          "translation": "We must reduce our water consumption.",
+          "note": "It goes like conduire: je réduis, nous réduisons, with réduit as past participle. The noun is une réduction."
+        },
+        {
+          "id": "fr-b1-environment-15",
+          "term": "consommer",
+          "meaning": "to consume, to use up",
+          "example": "Mon nouveau frigo [consomme] moins d'électricité.",
+          "translation": "My new fridge uses less electricity.",
+          "note": "Double m, and the noun is la consommation. In a café, une consommation is a drink you order."
+        },
+        {
+          "id": "fr-b1-environment-16",
+          "term": "gaspiller",
+          "meaning": "to waste",
+          "example": "Ferme le robinet, il ne faut pas [gaspiller] l'eau.",
+          "translation": "Turn off the tap, we mustn't waste water.",
+          "note": "Used for food, water, money or energy; the ill is a y sound. For wasting time, French says perdre son temps."
+        },
+        {
+          "id": "fr-b1-environment-17",
+          "term": "disparaître",
+          "meaning": "to disappear, to die out",
+          "example": "Beaucoup d'oiseaux [disparaissent] à cause des pesticides.",
+          "translation": "Many birds are disappearing because of pesticides.",
+          "note": "It goes like connaître: il disparaît, ils disparaissent. The past uses avoir: ils ont disparu."
+        },
+        {
+          "id": "fr-b1-environment-18",
+          "term": "une espèce",
+          "meaning": "a species",
+          "example": "Le panda est [une espèce] protégée.",
+          "translation": "The panda is a protected species.",
+          "note": "Feminine. Une espèce de also means \"a kind of\", and en espèces means \"in cash\"."
+        },
+        {
+          "id": "fr-b1-environment-19",
+          "term": "le covoiturage",
+          "meaning": "car sharing, carpooling",
+          "example": "Avec mes collègues, je fais [du covoiturage] pour partager l'essence.",
+          "translation": "With my colleagues, I carpool to share the petrol costs.",
+          "note": "Masculine, used with faire du. It means sharing a journey; renting a shared car by the hour is l'autopartage."
+        },
+        {
+          "id": "fr-b1-environment-20",
+          "term": "une inondation",
+          "meaning": "a flood",
+          "example": "Après trois jours de pluie, [une inondation] a touché le village.",
+          "translation": "After three days of rain, a flood hit the village.",
+          "note": "Feminine. English \"inundation\" is rare and formal, but this is the ordinary French word for a flood. The verb is inonder."
+        },
+        {
+          "id": "fr-b1-environment-21",
+          "term": "la sécheresse",
+          "meaning": "drought",
+          "example": "Il n'a pas plu depuis trois mois, c'est [la sécheresse].",
+          "translation": "It hasn't rained for three months, it's a drought.",
+          "also": [
+            "la sècheresse"
+          ],
+          "note": "Feminine, from sec, sèche (dry). The traditional spelling has é, but it is commonly pronounced with an open è sound."
+        },
+        {
+          "id": "fr-b1-environment-22",
+          "term": "la canicule",
+          "meaning": "a heatwave",
+          "example": "Pendant [la canicule], il faut boire beaucoup d'eau.",
+          "translation": "During a heatwave, you must drink a lot of water.",
+          "note": "Feminine. This is the usual word in the news for several days and nights of extreme heat; une vague de chaleur is close."
+        },
+        {
+          "id": "fr-b1-environment-23",
+          "term": "le réchauffement climatique",
+          "meaning": "global warming",
+          "example": "La glace fond à cause [du réchauffement climatique].",
+          "translation": "The ice is melting because of global warming.",
+          "note": "Masculine. Réchauffement comes from chaud (hot). Climate change in general is le changement climatique."
+        },
+        {
+          "id": "fr-b1-environment-24",
+          "term": "un panneau solaire",
+          "meaning": "a solar panel",
+          "example": "Nos voisins ont installé [un panneau solaire] sur leur toit.",
+          "translation": "Our neighbours have installed a solar panel on their roof.",
+          "note": "Masculine; both words change in the plural: des panneaux solaires. Un panneau alone is often a road sign."
+        },
+        {
+          "id": "fr-b1-environment-25",
+          "term": "une énergie renouvelable",
+          "meaning": "a renewable energy source",
+          "example": "Le vent est [une énergie renouvelable], mais pas le pétrole.",
+          "translation": "Wind is a renewable energy source, but oil is not.",
+          "note": "Feminine. Renouvelable comes from renouveler (to renew) and has only one l before -able. It is often plural: les énergies renouvelables."
+        }
+      ]
+    },
+    {
+      "id": "b1-media",
+      "title": "Media and the internet",
+      "cards": [
+        {
+          "id": "fr-b1-media-01",
+          "term": "la télévision",
+          "meaning": "television",
+          "example": "Mes grands-parents regardent [la télévision] tous les soirs.",
+          "translation": "My grandparents watch television every evening.",
+          "also": [
+            "la télé"
+          ],
+          "note": "Feminine, usually shortened to la télé. \"On TV\" is à la télévision, not sur."
+        },
+        {
+          "id": "fr-b1-media-02",
+          "term": "la radio",
+          "meaning": "the radio",
+          "example": "J'écoute [la radio] dans la voiture.",
+          "translation": "I listen to the radio in the car.",
+          "note": "Feminine, although it ends in -o. \"On the radio\" is à la radio, and une radio is also an X-ray."
+        },
+        {
+          "id": "fr-b1-media-03",
+          "term": "une vidéo",
+          "meaning": "a video",
+          "example": "Il a filmé son chat et a mis [la vidéo] en ligne.",
+          "translation": "He filmed his cat and put the video online.",
+          "note": "Feminine, unlike many words in -o. A video game is un jeu vidéo, and vidéo does not change there in the plural."
+        },
+        {
+          "id": "fr-b1-media-04",
+          "term": "une application",
+          "meaning": "an app",
+          "example": "J'utilise [une application] pour apprendre l'espagnol.",
+          "translation": "I use an app to learn Spanish.",
+          "also": [
+            "une appli"
+          ],
+          "note": "Feminine, often shortened to une appli. False friend: a job application is une candidature."
+        },
+        {
+          "id": "fr-b1-media-05",
+          "term": "partager",
+          "meaning": "to share",
+          "example": "Elle [partage] ses photos de vacances sur Internet.",
+          "translation": "She shares her holiday photos on the internet.",
+          "note": "Keep an e before -ons to protect the soft g: nous partageons. The noun is le partage."
+        },
+        {
+          "id": "fr-b1-media-06",
+          "term": "un compte",
+          "meaning": "an account",
+          "example": "J'ai créé [un compte] pour acheter mes billets en ligne.",
+          "translation": "I created an account to buy my tickets online.",
+          "note": "Masculine; the p is silent. It sounds just like un conte (a tale). It is used for both websites and banks."
+        },
+        {
+          "id": "fr-b1-media-07",
+          "term": "un lien",
+          "meaning": "a link",
+          "example": "Clique sur [ce lien] pour voir le programme.",
+          "translation": "Click on this link to see the programme.",
+          "note": "Masculine, with the nasal ending of bien. It also means a bond between people: des liens familiaux."
+        },
+        {
+          "id": "fr-b1-media-08",
+          "term": "un commentaire",
+          "meaning": "a comment",
+          "example": "Quelqu'un a laissé [un commentaire] méchant sous ma photo.",
+          "translation": "Someone left a nasty comment under my photo.",
+          "note": "Masculine, with a double m. You leave one with laisser; \"no comment\" is sans commentaire."
+        },
+        {
+          "id": "fr-b1-media-09",
+          "term": "un magazine",
+          "meaning": "a magazine",
+          "example": "Dans la salle d'attente, je lis [un magazine] de mode.",
+          "translation": "In the waiting room, I read a fashion magazine.",
+          "note": "Masculine, and spelt with z like in English. Do not confuse it with un magasin (a shop)."
+        },
+        {
+          "id": "fr-b1-media-10",
+          "term": "la presse",
+          "meaning": "the press",
+          "example": "Cette histoire a fait parler toute [la presse] française.",
+          "translation": "This story got the whole French press talking.",
+          "note": "Feminine and singular. La presse écrite means newspapers and magazines; une revue de presse is a press review."
+        },
+        {
+          "id": "fr-b1-media-11",
+          "term": "un reportage",
+          "meaning": "a news report",
+          "example": "J'ai vu [un reportage] sur la vie des pêcheurs bretons.",
+          "translation": "I saw a report about the life of Breton fishermen.",
+          "note": "Masculine. It is a journalist's work from the field; a written report for a boss is un rapport."
+        },
+        {
+          "id": "fr-b1-media-12",
+          "term": "en direct",
+          "meaning": "live (broadcast)",
+          "example": "Le match est diffusé [en direct] à 21 heures.",
+          "translation": "The match is broadcast live at 9 p.m.",
+          "note": "It never changes. Do not use vivant, which means \"alive\"; the opposite is en différé, and a concert recorded in front of an audience is en public or live."
+        },
+        {
+          "id": "fr-b1-media-13",
+          "term": "publier",
+          "meaning": "to publish, to post",
+          "example": "Le journal [publie] chaque semaine une lettre de lecteur.",
+          "translation": "The newspaper publishes a reader's letter every week.",
+          "note": "Regular -er verb, used for books and for posts online. A post is une publication."
+        },
+        {
+          "id": "fr-b1-media-14",
+          "term": "vérifier",
+          "meaning": "to check",
+          "example": "Avant de partager une information, il faut la [vérifier].",
+          "translation": "Before sharing a piece of information, you must check it.",
+          "note": "This is the everyday verb for \"to check\", less formal than \"verify\". Contrôler is used more for tickets or official checks."
+        },
+        {
+          "id": "fr-b1-media-15",
+          "term": "s'abonner",
+          "meaning": "to subscribe",
+          "example": "Je [me suis abonné] à cette chaîne le mois dernier.",
+          "translation": "I subscribed to this channel last month.",
+          "also": [
+            "me suis abonnée"
+          ],
+          "note": "Reflexive and followed by à. A woman writes abonnée. To unsubscribe is se désabonner."
+        },
+        {
+          "id": "fr-b1-media-16",
+          "term": "un abonnement",
+          "meaning": "a subscription, a season ticket",
+          "example": "[Mon abonnement] à ce magazine coûte dix euros par mois.",
+          "translation": "My subscription to this magazine costs ten euros a month.",
+          "note": "Masculine, with a double n. It also covers a gym membership or a transport pass."
+        },
+        {
+          "id": "fr-b1-media-17",
+          "term": "un sondage",
+          "meaning": "an opinion poll, a survey",
+          "example": "Selon [un sondage], 60 % des Français lisent les nouvelles en ligne.",
+          "translation": "According to a poll, 60% of French people read the news online.",
+          "note": "Masculine. The person who replies is un sondé, and you respond to one with répondre à un sondage."
+        },
+        {
+          "id": "fr-b1-media-18",
+          "term": "une enquête",
+          "meaning": "an investigation, a survey",
+          "example": "Deux journalistes ont mené [une enquête] sur cette entreprise.",
+          "translation": "Two journalists carried out an investigation into this company.",
+          "note": "Feminine, used with mener or faire. The police also do one; a simple opinion poll is un sondage."
+        },
+        {
+          "id": "fr-b1-media-19",
+          "term": "une source",
+          "meaning": "a source",
+          "example": "Cet article ne cite aucune [source], je ne le crois pas.",
+          "translation": "This article doesn't cite any source, I don't believe it.",
+          "note": "Feminine, and the ou is \"oo\", unlike English. It also means a natural spring of water."
+        },
+        {
+          "id": "fr-b1-media-20",
+          "term": "fiable",
+          "meaning": "reliable",
+          "example": "Ce site n'est pas [fiable], il contient beaucoup d'erreurs.",
+          "translation": "This site isn't reliable, it contains a lot of errors.",
+          "note": "Used for sources, machines and people. It comes from se fier à (to trust); the noun is la fiabilité."
+        },
+        {
+          "id": "fr-b1-media-21",
+          "term": "une fausse information",
+          "meaning": "a piece of false news",
+          "example": "Beaucoup de gens ont cru [cette fausse information].",
+          "translation": "Many people believed this piece of false news.",
+          "note": "Feminine, so faux becomes fausse. The English term fake news is common in speech; the official French word is une infox."
+        },
+        {
+          "id": "fr-b1-media-22",
+          "term": "la une",
+          "meaning": "the front page",
+          "example": "La victoire de l'équipe fait [la une] de tous les journaux.",
+          "translation": "The team's victory is on the front page of every newspaper.",
+          "note": "Feminine. Exceptionally, la is not shortened, so never write l'une here. Faire la une means to make the headlines."
+        },
+        {
+          "id": "fr-b1-media-23",
+          "term": "la vie privée",
+          "meaning": "private life, privacy",
+          "example": "Cet acteur ne parle jamais de [sa vie privée].",
+          "translation": "This actor never talks about his private life.",
+          "note": "Feminine, so privée ends in -ée. French has no single everyday word for \"privacy\", so this phrase is used."
+        },
+        {
+          "id": "fr-b1-media-24",
+          "term": "les données personnelles",
+          "meaning": "personal data",
+          "example": "Ce site vend [nos données personnelles] à des entreprises.",
+          "translation": "This site sells our personal data to companies.",
+          "note": "Feminine plural: une donnée is one piece of data. Personnelles needs a double n and a double l."
+        },
+        {
+          "id": "fr-b1-media-25",
+          "term": "la liberté d'expression",
+          "meaning": "freedom of expression, free speech",
+          "example": "[La liberté d'expression] permet aux journalistes de critiquer le pouvoir.",
+          "translation": "Freedom of expression allows journalists to criticise those in power.",
+          "note": "Feminine, like most abstract nouns in -té. Freedom of the press is la liberté de la presse."
+        }
+      ]
+    },
+    {
+      "id": "b1-work-life",
+      "title": "Work and life balance",
+      "cards": [
+        {
+          "id": "fr-b1-work-life-01",
+          "term": "une pause",
+          "meaning": "a break",
+          "example": "On fait [une pause] de dix minutes ?",
+          "translation": "Shall we take a ten-minute break?",
+          "note": "Feminine. French \"makes\" a break: faire une pause, not prendre in most cases. The lunch break is la pause déjeuner."
+        },
+        {
+          "id": "fr-b1-work-life-02",
+          "term": "un poste",
+          "meaning": "a job, a position",
+          "example": "Elle a trouvé [un poste] de directrice à Lille.",
+          "translation": "She has found a position as a director in Lille.",
+          "note": "Masculine for a job. The feminine la poste is the post office, so the article changes the meaning."
+        },
+        {
+          "id": "fr-b1-work-life-03",
+          "term": "occupé",
+          "meaning": "busy",
+          "example": "Je ne peux pas te parler, je suis très [occupé].",
+          "translation": "I can't talk to you, I'm very busy.",
+          "also": [
+            "occupée"
+          ],
+          "note": "Feminine occupée. It is also used for toilets or a phone line; a busy street is une rue animée."
+        },
+        {
+          "id": "fr-b1-work-life-04",
+          "term": "l'emploi du temps",
+          "meaning": "a schedule, a timetable",
+          "example": "[Mon emploi du temps] est très chargé cette semaine.",
+          "translation": "My schedule is very full this week.",
+          "note": "Masculine (m). Here emploi means \"use\", so it is literally your \"use of time\"; a train timetable is les horaires."
+        },
+        {
+          "id": "fr-b1-work-life-05",
+          "term": "l'ambiance",
+          "meaning": "the atmosphere, the mood",
+          "example": "J'aime mon travail parce que [l'ambiance] est bonne.",
+          "translation": "I like my job because the atmosphere is good.",
+          "note": "Feminine (f). It is the usual word for the mood at work or at a party; mettre l'ambiance is to liven things up."
+        },
+        {
+          "id": "fr-b1-work-life-06",
+          "term": "s'occuper de",
+          "meaning": "to look after, to deal with",
+          "example": "Le mercredi, mon mari [s'occupe des] enfants.",
+          "translation": "On Wednesdays, my husband looks after the children.",
+          "note": "De combines with le and les to give du and des. Je m'en occupe is a useful reply: \"I'll deal with it\"."
+        },
+        {
+          "id": "fr-b1-work-life-07",
+          "term": "s'organiser",
+          "meaning": "to get organised",
+          "example": "Avec deux enfants et un travail, il faut bien [s'organiser].",
+          "translation": "With two children and a job, you have to get well organised.",
+          "note": "Reflexive: je m'organise, nous nous organisons. Without the pronoun, organiser is to organise something, like a party."
+        },
+        {
+          "id": "fr-b1-work-life-08",
+          "term": "profiter de",
+          "meaning": "to make the most of, to enjoy",
+          "example": "Je [profite de] mon jour libre pour voir mes amis.",
+          "translation": "I'm making the most of my day off to see my friends.",
+          "note": "Always with de before a noun. Profiter de quelqu'un is negative: to take advantage of a person."
+        },
+        {
+          "id": "fr-b1-work-life-09",
+          "term": "se détendre",
+          "meaning": "to relax",
+          "example": "Après le travail, je [me détends] avec un bon livre.",
+          "translation": "After work, I relax with a good book.",
+          "note": "Reflexive, conjugated like attendre: il se détend. The adjective is détendu (relaxed), and the noun is la détente."
+        },
+        {
+          "id": "fr-b1-work-life-10",
+          "term": "une tâche",
+          "meaning": "a task",
+          "example": "Mon chef m'a donné [une tâche] difficile.",
+          "translation": "My boss gave me a difficult task.",
+          "note": "Feminine. The accent matters: une tache, without it, is a stain. Housework is les tâches ménagères."
+        },
+        {
+          "id": "fr-b1-work-life-11",
+          "term": "gérer",
+          "meaning": "to manage, to handle",
+          "example": "Elle [gère] une équipe de dix personnes.",
+          "translation": "She manages a team of ten people.",
+          "note": "The accent changes: je gère, but nous gérons. The noun is la gestion; \"manage to do\" is réussir à faire."
+        },
+        {
+          "id": "fr-b1-work-life-12",
+          "term": "à plein temps",
+          "meaning": "full-time",
+          "example": "Il travaille [à plein temps], trente-cinq heures par semaine.",
+          "translation": "He works full-time, thirty-five hours a week.",
+          "also": [
+            "à temps plein"
+          ],
+          "note": "It never changes. À temps plein is equally correct, and the opposite is à temps partiel."
+        },
+        {
+          "id": "fr-b1-work-life-13",
+          "term": "le télétravail",
+          "meaning": "remote work, working from home",
+          "example": "Le vendredi, je suis [en télétravail], je ne vais pas au bureau.",
+          "translation": "On Fridays, I work from home, I don't go to the office.",
+          "note": "Masculine. Say être en télétravail or faire du télétravail; the verb is télétravailler."
+        },
+        {
+          "id": "fr-b1-work-life-14",
+          "term": "une carrière",
+          "meaning": "a career",
+          "example": "Elle a commencé [sa carrière] dans une petite banque.",
+          "translation": "She started her career in a small bank.",
+          "note": "Feminine, with a double r. To build a career is faire carrière, with no article."
+        },
+        {
+          "id": "fr-b1-work-life-15",
+          "term": "postuler",
+          "meaning": "to apply (for a job)",
+          "example": "J'ai [postulé] à trois offres d'emploi ce mois-ci.",
+          "translation": "I applied for three jobs this month.",
+          "note": "Use à or pour before the job. Do not use appliquer, which means to apply a rule or a cream."
+        },
+        {
+          "id": "fr-b1-work-life-16",
+          "term": "une lettre de motivation",
+          "meaning": "a cover letter",
+          "example": "Envoyez votre CV et [une lettre de motivation].",
+          "translation": "Send your CV and a cover letter.",
+          "note": "Feminine; it says why you want the job. In French, CV is said letter by letter: \"say-vay\"."
+        },
+        {
+          "id": "fr-b1-work-life-17",
+          "term": "une compétence",
+          "meaning": "a skill",
+          "example": "Parler trois langues est [une compétence] utile dans le tourisme.",
+          "translation": "Speaking three languages is a useful skill in tourism.",
+          "note": "Feminine, and very often plural on a CV: mes compétences. False friend: \"competition\" is la concurrence or une compétition."
+        },
+        {
+          "id": "fr-b1-work-life-18",
+          "term": "une augmentation",
+          "meaning": "a pay rise, an increase",
+          "example": "Après cinq ans, il a demandé [une augmentation] à son patron.",
+          "translation": "After five years, he asked his boss for a pay rise.",
+          "note": "Feminine. On its own at work it means more pay; otherwise add de: une augmentation des prix."
+        },
+        {
+          "id": "fr-b1-work-life-19",
+          "term": "les heures supplémentaires",
+          "meaning": "overtime",
+          "example": "Elle rentre tard car elle fait [des heures supplémentaires].",
+          "translation": "She gets home late because she is working overtime.",
+          "also": [
+            "des heures sup"
+          ],
+          "note": "Feminine plural, used with faire. Colleagues usually shorten it to les heures sup, with the p pronounced."
+        },
+        {
+          "id": "fr-b1-work-life-20",
+          "term": "être débordé",
+          "meaning": "to be snowed under",
+          "example": "Je [suis débordé], je n'ai même pas le temps de déjeuner.",
+          "translation": "I'm snowed under, I don't even have time to have lunch.",
+          "also": [
+            "suis débordée"
+          ],
+          "note": "Stronger than occupé. A woman writes débordée. Déborder literally means to overflow, like a river."
+        },
+        {
+          "id": "fr-b1-work-life-21",
+          "term": "démissionner",
+          "meaning": "to resign",
+          "example": "Il n'aimait plus son travail, alors il [a démissionné].",
+          "translation": "He didn't like his job any more, so he resigned.",
+          "note": "It takes avoir and has a double s and a double n. The noun is la démission: donner sa démission."
+        },
+        {
+          "id": "fr-b1-work-life-22",
+          "term": "licencier",
+          "meaning": "to lay off, to dismiss",
+          "example": "L'usine va fermer et [licencier] deux cents personnes.",
+          "translation": "The factory is going to close and lay off two hundred people.",
+          "note": "False friend: it has nothing to do with giving a licence. The noun is un licenciement; virer is the informal verb, \"to fire\"."
+        },
+        {
+          "id": "fr-b1-work-life-23",
+          "term": "un congé maternité",
+          "meaning": "maternity leave",
+          "example": "Elle est [en congé maternité], son bébé est né lundi.",
+          "translation": "She is on maternity leave, her baby was born on Monday.",
+          "also": [
+            "en congé de maternité"
+          ],
+          "note": "Masculine, because congé is masculine. Un congé de maternité is also correct; for fathers it is un congé paternité."
+        },
+        {
+          "id": "fr-b1-work-life-24",
+          "term": "l'équilibre",
+          "meaning": "balance",
+          "example": "Il cherche [un équilibre] entre son travail et sa famille.",
+          "translation": "He is looking for a balance between his work and his family.",
+          "note": "Masculine (m), despite the final -e. False friend: la balance is the scales you weigh things on."
+        },
+        {
+          "id": "fr-b1-work-life-25",
+          "term": "concilier",
+          "meaning": "to reconcile, to combine",
+          "example": "Il est difficile de [concilier] un poste de cadre et une vie de famille.",
+          "translation": "It is difficult to combine a management job and family life.",
+          "also": [
+            "combiner",
+            "conjuguer"
+          ],
+          "note": "Used for two things that pull in different directions: concilier A et B. For making up with a person, use se réconcilier avec."
+        }
+      ]
+    }
+  ]
+}

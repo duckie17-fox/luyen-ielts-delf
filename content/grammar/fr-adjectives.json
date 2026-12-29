@@ -2,76 +2,76 @@
   "id": "fr-adjectives",
   "lang": "fr",
   "level": "A1",
-  "title": "Tính từ: hợp giống số và vị trí",
-  "summary": "Tả được người và đồ vật với tính từ đúng dạng, đúng chỗ.",
+  "title": "Adjectives: agreement and position",
+  "summary": "Describe people and things with adjectives in the right form and the right place.",
   "rules": [
     {
-      "title": "Tính từ đổi theo danh từ",
-      "body": "Giống cái thường thêm -e, số nhiều thường thêm -s: petit, petite, petits, petites. Sau être cũng phải đổi theo chủ ngữ. Tiếng Việt và tiếng Anh không đổi nên rất dễ quên.",
+      "title": "Adjectives change with the noun",
+      "body": "The feminine usually adds -e and the plural usually adds -s: petit, petite, petits, petites. After être, the adjective also agrees with the subject. English adjectives never change, so this is easy to forget.",
       "examples": [
         {
           "text": "Le salon est petit.",
-          "meaning": "Phòng khách nhỏ."
+          "meaning": "The living room is small."
         },
         {
           "text": "Les chambres sont petites.",
-          "meaning": "Các phòng ngủ nhỏ."
+          "meaning": "The bedrooms are small."
         }
       ]
     },
     {
-      "title": "Vài dạng giống cái đặc biệt",
-      "body": "Đã có -e thì giữ nguyên: rouge, malade. Đuôi -eux thành -euse: heureux, heureuse. Đuôi -er thành -ère: cher, chère. Đuôi -ien thành -ienne: vietnamien, vietnamienne. Gentil thành gentille.",
+      "title": "Some special feminine forms",
+      "body": "If the adjective already ends in -e, it stays the same: rouge, malade. The ending -eux becomes -euse: heureux, heureuse. -er becomes -ère: cher, chère. -ien becomes -ienne: vietnamien, vietnamienne. Gentil becomes gentille.",
       "examples": [
         {
           "text": "Elle est vietnamienne.",
-          "meaning": "Cô ấy là người Việt Nam."
+          "meaning": "She is Vietnamese."
         },
         {
           "text": "La chemise est chère.",
-          "meaning": "Cái áo sơ mi đắt."
+          "meaning": "The shirt is expensive."
         }
       ]
     },
     {
-      "title": "Thường đứng sau danh từ",
-      "body": "Màu sắc, quốc tịch và đa số tính từ đứng sau danh từ, giống tiếng Việt và ngược với tiếng Anh.",
+      "title": "Most adjectives follow the noun",
+      "body": "Colours, nationalities and most other adjectives come after the noun. This is the opposite of English.",
       "examples": [
         {
           "text": "une voiture rouge",
-          "meaning": "một chiếc ô tô màu đỏ"
+          "meaning": "a red car"
         },
         {
           "text": "un restaurant français",
-          "meaning": "một nhà hàng Pháp"
+          "meaning": "a French restaurant"
         }
       ]
     },
     {
-      "title": "Nhóm ngắn, hay gặp đứng trước",
-      "body": "Petit, grand, beau, bon, mauvais, jeune, vieux, nouveau, joli đứng trước danh từ. Đây là chỗ khác tiếng Việt.",
+      "title": "A few short, common ones come first",
+      "body": "Petit, grand, beau, bon, mauvais, jeune, vieux, nouveau and joli come before the noun, as in English.",
       "examples": [
         {
           "text": "un petit jardin",
-          "meaning": "một khu vườn nhỏ"
+          "meaning": "a small garden"
         },
         {
           "text": "une bonne idée",
-          "meaning": "một ý hay"
+          "meaning": "a good idea"
         }
       ]
     },
     {
-      "title": "beau, nouveau, vieux có ba dạng số ít",
-      "body": "Trước danh từ giống đực bắt đầu bằng nguyên âm hoặc h câm, dùng bel, nouvel, vieil. Giống cái là belle, nouvelle, vieille.",
+      "title": "beau, nouveau and vieux have three singular forms",
+      "body": "Before a masculine noun that starts with a vowel or a silent h, use bel, nouvel, vieil. The feminine forms are belle, nouvelle, vieille.",
       "examples": [
         {
           "text": "un beau jardin, un bel hôtel",
-          "meaning": "một khu vườn đẹp, một khách sạn đẹp"
+          "meaning": "a beautiful garden, a beautiful hotel"
         },
         {
           "text": "une belle maison",
-          "meaning": "một ngôi nhà đẹp"
+          "meaning": "a beautiful house"
         }
       ]
     }
@@ -80,32 +80,32 @@
     {
       "wrong": "J'ai une rouge voiture.",
       "right": "J'ai une voiture rouge.",
-      "why": "Màu sắc đứng sau danh từ. Đây là lỗi dịch từ a red car."
+      "why": "Colours come after the noun. This mistake comes from translating \"a red car\" word for word."
     },
     {
       "wrong": "Ma mère est grand.",
       "right": "Ma mère est grande.",
-      "why": "Tính từ phải theo giống của chủ ngữ, kể cả sau être."
+      "why": "The adjective agrees with the subject, even after être."
     },
     {
       "wrong": "Elles sont malade.",
       "right": "Elles sont malades.",
-      "why": "Chủ ngữ số nhiều thì tính từ thêm -s."
+      "why": "The subject is plural, so the adjective adds -s."
     },
     {
       "wrong": "C'est un beau homme.",
       "right": "C'est un bel homme.",
-      "why": "Trước h câm hoặc nguyên âm, beau thành bel."
+      "why": "Before a silent h or a vowel, beau becomes bel."
     },
     {
       "wrong": "C'est une vieux maison.",
       "right": "C'est une vieille maison.",
-      "why": "Giống cái của vieux là vieille."
+      "why": "The feminine of vieux is vieille."
     },
     {
       "wrong": "Il a un jardin petit.",
       "right": "Il a un petit jardin.",
-      "why": "Petit đứng trước danh từ, không theo trật tự tiếng Việt."
+      "why": "Petit is one of the short adjectives that come before the noun."
     }
   ],
   "exercises": [
@@ -121,7 +121,7 @@
       "answer": [
         "petite"
       ],
-      "why": "Ma mère là giống cái, số ít nên thêm -e."
+      "why": "Ma mère is feminine singular, so add -e."
     },
     {
       "type": "fill",
@@ -129,11 +129,11 @@
       "answer": [
         "grandes"
       ],
-      "why": "Chaises là giống cái, số nhiều nên thêm -es."
+      "why": "Chaises is feminine plural, so add -es."
     },
     {
       "type": "choice",
-      "prompt": "Elle a une ___. (ô tô màu đỏ)",
+      "prompt": "Elle a une ___. (a red car)",
       "options": [
         "rouge voiture",
         "voiture rouge",
@@ -142,7 +142,7 @@
       "answer": [
         "voiture rouge"
       ],
-      "why": "Màu sắc đứng sau danh từ. Rouge đã có -e nên giữ nguyên."
+      "why": "Colours come after the noun. Rouge already ends in -e, so it does not change."
     },
     {
       "type": "fill",
@@ -150,7 +150,7 @@
       "answer": [
         "petits"
       ],
-      "why": "Livres là giống đực, số nhiều nên chỉ thêm -s."
+      "why": "Livres is masculine plural, so just add -s."
     },
     {
       "type": "choice",
@@ -164,19 +164,19 @@
       "answer": [
         "belle"
       ],
-      "why": "Femme là giống cái, số ít. Giống cái của beau là belle."
+      "why": "Femme is feminine singular. The feminine of beau is belle."
     },
     {
       "type": "fill",
-      "prompt": "Ma mère est très ___ (heureux: vui, hạnh phúc).",
+      "prompt": "Ma mère est très ___ (heureux: happy).",
       "answer": [
         "heureuse"
       ],
-      "why": "Đuôi -eux đổi thành -euse ở giống cái."
+      "why": "The ending -eux becomes -euse in the feminine."
     },
     {
       "type": "choice",
-      "prompt": "C'est un ___ hôtel. (khách sạn mới)",
+      "prompt": "C'est un ___ hôtel. (a new hotel)",
       "options": [
         "nouveau",
         "nouvel",
@@ -186,11 +186,11 @@
       "answer": [
         "nouvel"
       ],
-      "why": "Hôtel là giống đực, bắt đầu bằng h câm nên nouveau thành nouvel."
+      "why": "Hôtel is masculine and starts with a silent h, so nouveau becomes nouvel."
     },
     {
       "type": "choice",
-      "prompt": "J'habite dans ___. (một căn hộ nhỏ)",
+      "prompt": "J'habite dans ___. (a small flat)",
       "options": [
         "une petite appartement",
         "un petit appartement",
@@ -200,7 +200,7 @@
       "answer": [
         "un petit appartement"
       ],
-      "why": "Appartement là giống đực: un petit. Petit đứng trước danh từ."
+      "why": "Appartement is masculine: un petit. Petit comes before the noun."
     },
     {
       "type": "fill",
@@ -208,7 +208,7 @@
       "answer": [
         "vieil"
       ],
-      "why": "Homme là giống đực, bắt đầu bằng h câm nên vieux thành vieil."
+      "why": "Homme is masculine and starts with a silent h, so vieux becomes vieil."
     },
     {
       "type": "fix",
@@ -216,7 +216,7 @@
       "answer": [
         "Elle achète une chemise verte."
       ],
-      "why": "Màu sắc đứng sau danh từ: une chemise verte (áo sơ mi xanh lá)."
+      "why": "Colours come after the noun: une chemise verte (a green shirt)."
     },
     {
       "type": "fix",
@@ -224,16 +224,16 @@
       "answer": [
         "Mes chaussures sont très chères."
       ],
-      "why": "Chaussures là giống cái, số nhiều. Cher thành chères."
+      "why": "Chaussures is feminine plural. Cher becomes chères."
     },
     {
       "type": "rewrite",
       "prompt": "Mon père est vietnamien et très gentil.",
-      "cue": "Thay Mon père bằng Ma mère",
+      "cue": "Replace Mon père with Ma mère",
       "answer": [
         "Ma mère est vietnamienne et très gentille."
       ],
-      "why": "Cả hai tính từ đổi sang giống cái: vietnamienne, gentille."
+      "why": "Both adjectives become feminine: vietnamienne, gentille."
     }
   ],
   "placement": [
@@ -249,7 +249,7 @@
       "answer": [
         "grande"
       ],
-      "why": "Maison là giống cái, số ít nên dùng grande."
+      "why": "Maison is feminine singular, so use grande."
     },
     {
       "type": "fill",
@@ -257,7 +257,7 @@
       "answer": [
         "contente"
       ],
-      "why": "Ma fille là giống cái, số ít nên content thêm -e."
+      "why": "Ma fille is feminine singular, so content adds -e."
     }
   ]
 }

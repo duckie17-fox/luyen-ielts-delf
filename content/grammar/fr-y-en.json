@@ -2,76 +2,76 @@
   "id": "fr-y-en",
   "lang": "fr",
   "level": "A2",
-  "title": "Đại từ y và en",
-  "summary": "Thay được nơi chốn, số lượng và cụm có à, de bằng y, en để câu gọn và tự nhiên.",
+  "title": "The pronouns y and en",
+  "summary": "Replace places, quantities and phrases with à or de by y and en, so your sentences are short and natural.",
   "rules": [
     {
-      "title": "y thay cho nơi chốn",
-      "body": "Dùng y khi đã nhắc tới một nơi có à, en, dans, sur, chez, nghĩa là \"ở đó, đến đó\". Tiếng Việt có thể bỏ \"đến đó\", tiếng Pháp thì không: phải nói J'y vais.",
+      "title": "y replaces a place",
+      "body": "Use y for a place you have already mentioned with à, en, dans, sur or chez. It means \"there\". English can answer \"Yes, I'm going\", but French cannot leave out the place: you must say J'y vais.",
       "examples": [
         {
           "text": "Tu vas à la gare ? — Oui, j'y vais.",
-          "meaning": "Em ra ga à? — Ừ, em ra đó."
+          "meaning": "Are you going to the station? — Yes, I am."
         },
         {
           "text": "Il habite chez ses parents. Il y mange aussi.",
-          "meaning": "Anh ấy ở nhà bố mẹ. Anh ấy ăn ở đó luôn."
+          "meaning": "He lives at his parents' house. He eats there too."
         }
       ]
     },
     {
-      "title": "y thay cho à + sự vật",
-      "body": "Dùng với động từ cần à: penser à, réfléchir à, participer à, jouer à. Chỉ dùng cho sự vật, sự việc; với người thì dùng lui, leur (parler à) hoặc à lui, à elle (penser à).",
+      "title": "y replaces à + thing",
+      "body": "Use it with verbs that need à: penser à, réfléchir à, participer à, jouer à. It is only for things and ideas. For people, use lui, leur (parler à) or à lui, à elle (penser à).",
       "examples": [
         {
           "text": "Je pense à mes vacances. J'y pense souvent.",
-          "meaning": "Tôi nghĩ về kỳ nghỉ. Tôi hay nghĩ về nó."
+          "meaning": "I'm thinking about my holiday. I often think about it."
         }
       ]
     },
     {
-      "title": "en thay cho số lượng",
-      "body": "Dùng en thay cho du, de la, des + danh từ, hoặc danh từ đi sau một con số hay từ chỉ lượng. Con số hay từ chỉ lượng vẫn phải giữ lại sau động từ.",
+      "title": "en replaces a quantity",
+      "body": "Use en for du, de la, des + noun, or for a noun after a number or a quantity word. Keep the number or quantity word after the verb. English can say \"I have two\", but French must add en.",
       "examples": [
         {
           "text": "Tu veux du thé ? — Oui, j'en veux.",
-          "meaning": "Em muốn uống trà không? — Có, em muốn."
+          "meaning": "Would you like some tea? — Yes, I would."
         },
         {
           "text": "Tu as des frères ? — J'en ai deux.",
-          "meaning": "Em có anh em trai không? — Em có hai."
+          "meaning": "Do you have any brothers? — I have two."
         }
       ]
     },
     {
-      "title": "en thay cho de + sự vật",
-      "body": "Dùng với động từ và cụm từ cần de: parler de, avoir besoin de, avoir envie de, revenir de (từ nơi nào về).",
+      "title": "en replaces de + thing",
+      "body": "Use it with verbs and phrases that need de: parler de, avoir besoin de, avoir envie de, revenir de (to come back from a place).",
       "examples": [
         {
           "text": "J'ai besoin de repos. J'en ai besoin.",
-          "meaning": "Tôi cần nghỉ ngơi. Tôi cần điều đó."
+          "meaning": "I need rest. I need it."
         },
         {
           "text": "Il parle de son travail. Il en parle beaucoup.",
-          "meaning": "Anh ấy nói về công việc. Anh ấy nói nhiều về nó."
+          "meaning": "He talks about his work. He talks about it a lot."
         }
       ]
     },
     {
-      "title": "Vị trí",
-      "body": "y và en đứng ngay trước động từ đã chia, hoặc trước động từ nguyên thể mà chúng bổ nghĩa. Phủ định: ne + y/en + động từ + pas; với il y a thì nói il y en a, il n'y en a pas.",
+      "title": "Position",
+      "body": "Y and en go just before the conjugated verb, or before the infinitive they belong to. Negative: ne + y/en + verb + pas. With il y a, say il y en a and il n'y en a pas.",
       "examples": [
         {
           "text": "Je n'y vais pas.",
-          "meaning": "Tôi không đến đó."
+          "meaning": "I'm not going there."
         },
         {
           "text": "Je veux y aller.",
-          "meaning": "Tôi muốn đến đó."
+          "meaning": "I want to go there."
         },
         {
           "text": "Il n'y en a plus.",
-          "meaning": "Không còn nữa."
+          "meaning": "There isn't any left."
         }
       ]
     }
@@ -80,27 +80,27 @@
     {
       "wrong": "Tu vas au marché ? — Oui, je vais.",
       "right": "Tu vas au marché ? — Oui, j'y vais.",
-      "why": "aller cần nơi đến. Tiếng Việt nói \"ừ, tôi đi\" được, tiếng Pháp phải thêm y."
+      "why": "Aller needs a destination. English can say \"Yes, I'm going\", but French must add y."
     },
     {
       "wrong": "Des enfants ? J'ai deux.",
       "right": "Des enfants ? J'en ai deux.",
-      "why": "Bỏ danh từ sau con số thì phải có en."
+      "why": "If you leave out the noun after a number, you need en."
     },
     {
       "wrong": "Je vais y.",
       "right": "J'y vais.",
-      "why": "y đứng trước động từ đã chia."
+      "why": "Y goes before the conjugated verb."
     },
     {
       "wrong": "J'y ai besoin.",
       "right": "J'en ai besoin.",
-      "why": "avoir besoin de cần de nên dùng en."
+      "why": "Avoir besoin de needs de, so use en."
     },
     {
       "wrong": "Il y a en trois.",
       "right": "Il y en a trois.",
-      "why": "Trong il y a, en đứng giữa y và a."
+      "why": "In il y a, en goes between y and a."
     }
   ],
   "exercises": [
@@ -115,7 +115,7 @@
       "answer": [
         "y"
       ],
-      "why": "à la piscine là nơi chốn nên thay bằng y."
+      "why": "À la piscine is a place, so replace it with y."
     },
     {
       "type": "choice",
@@ -128,23 +128,23 @@
       "answer": [
         "en"
       ],
-      "why": "Danh từ sau con số được thay bằng en, con số deux giữ lại."
+      "why": "En replaces the noun after a number. Keep the number deux."
     },
     {
       "type": "fill",
-      "prompt": "Lan habite à Lyon et elle ___ travaille aussi. (y hoặc en)",
+      "prompt": "Lan habite à Lyon et elle ___ travaille aussi. (y or en)",
       "answer": [
         "y"
       ],
-      "why": "à Lyon là nơi chốn (làm việc ở đó) nên thay bằng y."
+      "why": "À Lyon is a place (she works there), so replace it with y."
     },
     {
       "type": "fill",
-      "prompt": "J'adore le café. J'___ bois trois tasses par jour. (y hoặc en)",
+      "prompt": "J'adore le café. J'___ bois trois tasses par jour. (y or en)",
       "answer": [
         "en"
       ],
-      "why": "trois tasses de café: de café đứng sau từ chỉ lượng nên thay bằng en, trois tasses giữ lại."
+      "why": "In trois tasses de café, de café follows a quantity word, so replace it with en and keep trois tasses."
     },
     {
       "type": "choice",
@@ -157,7 +157,7 @@
       "answer": [
         "y"
       ],
-      "why": "penser à + sự việc thì thay bằng y."
+      "why": "For penser à + thing, use y."
     },
     {
       "type": "choice",
@@ -170,23 +170,23 @@
       "answer": [
         "en"
       ],
-      "why": "avoir besoin de cần de nên thay bằng en."
+      "why": "Avoir besoin de needs de, so use en."
     },
     {
       "type": "fill",
-      "prompt": "Il reste du gâteau (bánh ngọt). Tu ___ veux un morceau (miếng) ? (y hoặc en)",
+      "prompt": "Il reste du gâteau (cake). Tu ___ veux un morceau (piece) ? (y or en)",
       "answer": [
         "en"
       ],
-      "why": "un morceau de gâteau: de gâteau đứng sau từ chỉ lượng nên thay bằng en, un morceau giữ lại."
+      "why": "In un morceau de gâteau, de gâteau follows a quantity word, so replace it with en and keep un morceau."
     },
     {
       "type": "fill",
-      "prompt": "Nous avons adoré l'Italie. Nous voulons ___ retourner l'été prochain. (y hoặc en)",
+      "prompt": "Nous avons adoré l'Italie. Nous voulons ___ retourner l'été prochain. (y or en)",
       "answer": [
         "y"
       ],
-      "why": "retourner en Italie: nơi đến thay bằng y, đặt trước động từ nguyên thể."
+      "why": "You say retourner en Italie. Replace the destination with y, before the infinitive."
     },
     {
       "type": "choice",
@@ -199,7 +199,7 @@
       "answer": [
         "en a plus"
       ],
-      "why": "Trong il y a, en đứng giữa y và a: il n'y en a plus."
+      "why": "In il y a, en goes between y and a: il n'y en a plus."
     },
     {
       "type": "fix",
@@ -207,7 +207,7 @@
       "answer": [
         "J'aime cette ville et j'y vais souvent."
       ],
-      "why": "y đứng ngay trước động từ đã chia, và je thành j'."
+      "why": "Y goes just before the conjugated verb, and je becomes j'."
     },
     {
       "type": "fix",
@@ -216,16 +216,16 @@
         "J'ai deux chats et mon frère en a trois.",
         "J'ai deux chats et mon frère a trois chats."
       ],
-      "why": "Thay danh từ đi sau con số (trois chats) thì dùng en, không dùng y."
+      "why": "To replace a noun after a number (trois chats), use en, not y."
     },
     {
       "type": "rewrite",
       "prompt": "Elle n'a pas besoin de ce livre.",
-      "cue": "Thay de ce livre bằng một đại từ, giữ nguyên các từ còn lại",
+      "cue": "Replace de ce livre with one pronoun and keep all the other words",
       "answer": [
         "Elle n'en a pas besoin."
       ],
-      "why": "de + sự vật thay bằng en; khi phủ định, en nằm giữa n' và động từ."
+      "why": "De + thing becomes en. In the negative, en goes between n' and the verb."
     }
   ],
   "placement": [
@@ -240,15 +240,15 @@
       "answer": [
         "en"
       ],
-      "why": "de la viande là lượng không xác định nên thay bằng en."
+      "why": "De la viande is an unspecified amount, so replace it with en."
     },
     {
       "type": "fill",
-      "prompt": "Je connais bien ce café : j'___ vais tous les matins. (y hoặc en)",
+      "prompt": "Je connais bien ce café : j'___ vais tous les matins. (y or en)",
       "answer": [
         "y"
       ],
-      "why": "aller à, dans + nơi chốn thì thay bằng y."
+      "why": "For aller à or dans + place, use y."
     }
   ]
 }

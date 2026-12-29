@@ -9,6 +9,11 @@ import { Head } from "../../head";
 import { DoneButton } from "../../marks";
 import { SayArea } from "../../say-area";
 
+const BACK = {
+  en: { href: "/bai-hoc", label: "Bài giảng IELTS" },
+  fr: { href: "/delf", label: "Lộ trình DELF" },
+  zh: { href: "/trung", label: "Tiếng Trung" },
+};
 type Params = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
@@ -27,7 +32,7 @@ export default async function LessonPage({ params }: Params) {
   return (
     <>
       <Head title={lesson.title} lead={`Khoảng ${lesson.minutes} phút`}
-        back={lesson.lang === "fr" ? { href: "/delf", label: "Lộ trình DELF" } : { href: "/bai-hoc", label: "Bài giảng IELTS" }} />
+        back={BACK[lesson.lang]} />
       <SayArea html={html} />
       <div className="toolbar">
         <DoneButton item={item} title={lesson.title} done={marks.get(item)?.done ?? false} />

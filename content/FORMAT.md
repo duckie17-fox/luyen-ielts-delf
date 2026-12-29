@@ -1,6 +1,6 @@
 # Khuôn nội dung
 
-Mọi nội dung là JSON trong `content/`. Giải thích bằng tiếng Việt, xưng "anh" khi nói với người học. Không chép đề Cambridge, IELTS.org, France Éducation international hay sách. Kiểm bằng `npx vitest run tests/content.test.ts`.
+Mọi nội dung là JSON trong `content/`. Ngôn ngữ giải thích: IELTS và tiếng Trung bằng tiếng Việt, xưng "anh"; **tiếng Pháp hoàn toàn bằng tiếng Anh** (nghĩa, bản dịch, ghi chú, quy tắc, `why`, `topic`, `help`...), gọi người học là "you", tiếng Anh giản dị khoảng B2. Không chép đề Cambridge, IELTS.org, France Éducation international hay sách. Kiểm bằng `npx vitest run tests/content.test.ts`.
 
 ## 1. Đề đọc và đề nghe
 
@@ -86,3 +86,19 @@ Phần viết và nói: `content/delf-tasks/<cấp>.json`
   "speaking": [ { "title", "minutes", "instruction", "help", "prompts": [câu giám khảo hỏi hoặc gợi ý trên thẻ, tiếng Pháp],
                   "sample": [ { "who": "Examinateur" | "Candidat", "text" } ], "notes", "checklist" } ] }
 ```
+
+## 6. Thẻ tiếng Pháp theo bậc
+
+`fr.json` và `fr-daily.json` (A1), `fr-a2.json` (A2), `fr-b1.json` (B1). Chủ đề mới có thêm tiền tố bậc trong `id`: `daily-`, `a2-`, `b1-`. `term` của danh từ luôn có mạo từ (le, la, l' kèm "(m)" hoặc "(f)" trong `note` khi không thấy giống).
+
+## 7. Tiếng Trung: `content/vocab/zh.json`
+
+Chữ giản thể, giọng phổ thông. Cùng khung `topics` với mục 3, mỗi thẻ:
+```
+{ "id": "zh-greetings-01", "term": "你好", "pinyin": "nǐ hǎo", "hanviet": "nhĩ hảo", "meaning": "xin chào",
+  "example": "[你好]，我叫小明。", "examplePinyin": "Nǐ hǎo, wǒ jiào Xiǎomíng.", "translation": "Xin chào, tôi tên là Tiểu Minh.",
+  "note": 1–2 câu tiếng Việt: cách dùng, mẹo nhớ chữ, hoặc chỗ khác với tiếng Việt }
+```
+- `term` 1–4 chữ. `pinyin` có dấu thanh, tách bằng dấu cách theo từng chữ, ghi thanh gốc (nǐ hǎo, không ghi biến điệu); riêng 不 và 一 cũng ghi thanh gốc. Thanh nhẹ không dấu.
+- `hanviet` tách theo từng chữ, đúng số chữ của `term`.
+- `example` có đúng một cặp `[ ]` bao đúng `term`, tối đa 14 chữ, chỉ dùng từ dễ.

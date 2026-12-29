@@ -5,11 +5,13 @@ export type Task = { title: string; href: string; minutes: number; why: string }
 export type Main = IeltsSkill | "grammar";
 export type TodayInput = {
   today: string; examDate: string | null;
-  dueErrors: number; dueCards: number;
+  dueErrors: number;
+  dueCards: number; // tiếng Anh và tiếng Pháp
+  dueFrench: number; dueHanzi: number;
   minutesLeft: number; // tới mục tiêu tuần, âm nếu đã vượt
   points: Point[];
   tested: boolean; // đã làm test đầu vào phần nghe và đọc
-  lastDone: Partial<Record<Main | "french", string>>; // ngày gần nhất
+  lastDone: Partial<Record<Main | "french" | "chinese", string>>; // ngày gần nhất
   next: Record<Main, { part: Omit<Task, "why">; whole: Omit<Task, "why"> }>;
   french: Omit<Task, "why"> | null;
 };
@@ -22,14 +24,14 @@ export const isWeekend = (day: string) => isIsoDate(day) && [0, 6].includes(new 
 const MAINS: Main[] = ["listening", "reading", "writing", "speaking", "grammar"];
 const NEVER = 60; // coi như đã bỏ 60 ngày
 
-/** Hai tới ba việc cho hôm nay. Việc đã làm hôm nay có done để không gợi ý mãi. */
+/** Hai tới bốn việc cho hôm nay. Việc đã làm hôm nay có done để không gợi ý mãi. */
 export function planToday(input: TodayInput): (Task & { done?: boolean })[] {
   const { today, examDate, dueErrors, dueCards, lastDone, points } = input;
   const due = dueErrors + dueCards;
   const review: Task = dueErrors > 0
     ? { title: `Ôn ${dueErrors} lỗi tới hạn`, href: "/so-loi", minutes: 10, why: dueCards ? `Sau đó còn ${dueCards} thẻ từ` : "Ôn đúng ngày thì nhớ lâu nhất" }
     : dueCards > 0
-      ? { title: `Ôn ${dueCards} thẻ từ vựng`, href: "/tu-vung", minutes: 10, why: "Ôn đúng ngày thì nhớ lâu nhất" }
+      ? { title: `Ôn ${dueCards} thẻ từ vựng`, href: input.dueFrench > dueCards / 2 ? "/tu-vung?tieng=fr" : "/tu-vung", minutes: 10, why: "Ôn đúng ngày thì nhớ lâu nhất" }
       : { title: "Học thẻ từ vựng mới", href: "/tu-vung", minutes: 10, why: "Không còn gì tới hạn ôn" };
   if (isTet(today)) return [{ ...review, why: "Tuần Tết chỉ cần ôn thẻ" }];
 
@@ -37,8 +39,13 @@ export function planToday(input: TodayInput): (Task & { done?: boolean })[] {
   const tasks: (Task & { done?: boolean })[] = [review];
   const french = input.french && { ...input.french, why: "Mỗi ngày một ít tiếng Pháp", done: lastDone.french === today };
 
+  const chinese = {
+    title: input.dueHanzi ? `Ôn ${input.dueHanzi} từ tiếng Trung` : "Viết từ tiếng Trung mới", href: "/trung", minutes: 10,
+    why: input.dueHanzi ? "Viết lại đúng ngày thì nhớ nét lâu nhất" : "Mỗi ngày vài chữ", done: lastDone.chinese === today && !input.dueHanzi,
+  };
+
   if (toExam === 0) return [{ title: "Đọc lại bài Trước và trong ngày thi", href: "/bai-hoc/exam-day", minutes: 5, why: "Hôm nay thi" }];
-  if (toExam !== null && toExam < 0) return french ? [review, french] : tasks; // thi xong IELTS thì chuyển sang tiếng Pháp
+  if (toExam !== null && toExam < 0) return [review, ...(french ? [french] : []), chinese]; // thi xong IELTS thì chuyển sang hai tiếng còn lại
 
   if (!input.tested) {
     tasks.push({ title: "Làm test đầu vào", href: "/dau-vao", minutes: 60, why: "Để biết kỹ năng nào cần luyện trước, làm từng phần cũng được" });
@@ -68,5 +75,6 @@ export function planToday(input: TodayInput): (Task & { done?: boolean })[] {
     }
   }
   if (french && due < 60) tasks.push(french);
+  if (due < 60) tasks.push(chinese);
   return tasks;
 }

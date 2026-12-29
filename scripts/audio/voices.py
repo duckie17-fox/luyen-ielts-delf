@@ -1,4 +1,4 @@
-"""Hai bộ đọc chung một hàm: Kokoro cho tiếng Anh và ff_siwis, UPMC (định dạng Piper) cho hai giọng Pháp còn lại."""
+"""Hai bộ đọc chung một hàm: Kokoro cho tiếng Anh, tiếng Trung và ff_siwis, UPMC (định dạng Piper) cho hai giọng Pháp còn lại."""
 import json
 import re
 import unicodedata
@@ -14,7 +14,7 @@ LANG = {"b": "en-gb", "a": "en-us", "f": "fr-fr"}
 # espeak đọc các từ này theo tiếng Anh, dạng "(en)dˈɒs(fr)". Thay bằng cách đọc tiếng Pháp.
 FRENCH = {
     "dˈɒs": "dˈo", "bɹˈʌnz": "bʁˈœ̃", "dɪdˈɪθ": "dedˈit", "fˈʊtbɔːl": "futbˈol", "kˈampɪŋ": "kɑ̃pˈiŋ", "mˈaθs": "mˈat",
-    "pˈɑːkɪŋ": "paʁkˈiŋ", "pˈʊl": "pˈyl", "wˈiːkˈɛnd": "wikˈɛnd",
+    "pˈɑːkɪŋ": "paʁkˈiŋ", "pˈʊl": "pˈyl", "wˈiːkˈɛnd": "wikˈɛnd", "tˈiːʃˈɜːt": "tiʃˈœʁt",
 }
 
 
@@ -25,7 +25,7 @@ class Voices:
         root = Path(models)
         session = onnxruntime.InferenceSession(str(root / "model.onnx"), options, providers=["CPUExecutionProvider"])
         self.kokoro = Kokoro.from_session(session, str(root / "voices.bin"))
-        self.root, self.options, self.upmc = root, options, None
+        self.root, self.options, self.upmc, self.zh = root, options, None, None
 
     def phonemes(self, text: str, lang: str) -> str:
         found = self.kokoro.tokenizer.phonemize(text, lang)
@@ -36,11 +36,29 @@ class Voices:
         return found
 
     def speak(self, text: str, voice: str, speed: float = 1.0) -> np.ndarray:
+        if voice.startswith("z"):
+            return trim(self.chinese(text, voice, speed))
         if voice not in UPMC:
             audio, rate = self.kokoro.create(self.phonemes(text, LANG[voice[0]]), voice=voice, speed=speed, is_phonemes=True)
             assert rate == RATE
             return trim(audio)
         return trim(self.french(text, UPMC[voice], speed))
+
+    def chinese(self, text: str, voice: str, speed: float) -> np.ndarray:
+        """Kokoro v1.1-zh, phiên âm bằng misaki (tự xử lý biến điệu và chữ nhiều âm)."""
+        folder = self.root / "kokoro-zh"
+        if self.zh is None:
+            from misaki.zh import ZHG2P
+            pairs = [line.rsplit(" ", 1) for line in (folder / "tokens.txt").read_text().split("\n") if line]
+            self.zh = (
+                ZHG2P(version="1.1"), {char or " ": int(number) for char, number in pairs}, np.load(folder / "voices.bin"),
+                onnxruntime.InferenceSession(str(folder / "model.onnx"), self.options, providers=["CPUExecutionProvider"]))
+        g2p, table, styles, session = self.zh
+        ids = [table[char] for char in g2p(text)[0]]
+        return session.run(None, {
+            "input_ids": np.array([[0, *ids, 0]], dtype=np.int64),
+            "style": styles[voice][len(ids)].reshape(1, 256).astype(np.float32), "speed": np.array([speed], dtype=np.float32),
+        })[0].squeeze()
 
     def french(self, text: str, speaker: int, speed: float) -> np.ndarray:
         folder = self.root / "vits-piper-fr_FR-upmc-medium"

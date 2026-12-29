@@ -1,10 +1,10 @@
 {
   "id": "a1-ce",
-  "title": "Đề DELF A1: Compréhension des écrits",
+  "title": "A1 practice test: Reading",
   "parts": [
     {
       "title": "Exercice 1 : suivre des instructions",
-      "topic": "Làm theo chỉ dẫn",
+      "topic": "Following instructions",
       "paragraphs": [
         { "text": "Bonjour Hugo," },
         { "text": "Merci de garder mon appartement cette semaine ! Voici les instructions." },
@@ -62,7 +62,7 @@
     },
     {
       "title": "Exercice 2 : trouver une information",
-      "topic": "Tin rao vặt",
+      "topic": "Small ads",
       "paragraphs": [
         { "label": "A", "text": "Professeur de piano donne des cours chez vous, le soir ou le week-end. 25 euros l'heure." },
         { "label": "B", "text": "À vendre : vélo rouge pour enfant de 6 à 8 ans. Il est comme neuf. 40 euros." },
@@ -95,7 +95,7 @@
     },
     {
       "title": "Exercice 3 : trouver son chemin",
-      "topic": "Tìm đường tới chỗ hẹn",
+      "topic": "Finding the way",
       "paragraphs": [
         { "text": "Bonjour Mai," },
         { "text": "Voici le chemin pour venir à la réunion lundi matin." },
@@ -148,7 +148,7 @@
     },
     {
       "title": "Exercice 4 : lire un petit article",
-      "topic": "Bài báo ngắn",
+      "topic": "A short article",
       "paragraphs": [
         { "text": "UN BUS PAS COMME LES AUTRES" },
         { "text": "Émilie Garnier a 45 ans et elle conduit un grand bus jaune. Mais dans son bus, il n'y a pas de voyageurs : il y a 2 000 livres !" },

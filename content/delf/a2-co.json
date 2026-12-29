@@ -1,10 +1,10 @@
 {
   "id": "a2-co",
-  "title": "Đề DELF A2: Compréhension de l'oral",
+  "title": "A2 practice test: Listening",
   "parts": [
     {
       "title": "Des annonces publiques",
-      "topic": "Thông báo công cộng",
+      "topic": "Public announcements",
       "paragraphs": [],
       "groups": [
         {
@@ -71,7 +71,7 @@
     },
     {
       "title": "Un message et une annonce à la radio",
-      "topic": "Tin nhắn và radio",
+      "topic": "Voicemail and radio",
       "paragraphs": [],
       "groups": [
         {
@@ -147,7 +147,7 @@
     },
     {
       "title": "L'interview d'Élodie",
-      "topic": "Phỏng vấn",
+      "topic": "An interview",
       "paragraphs": [],
       "groups": [
         {
@@ -229,7 +229,7 @@
     },
     {
       "title": "Cinq conversations",
-      "topic": "Nối tình huống",
+      "topic": "Matching situations",
       "paragraphs": [],
       "groups": [
         {

@@ -16,7 +16,7 @@ type Entry = { id: number; studied_on: string; minutes: number; skill: Skill; no
 const WEEKDAYS = ["T2", "T3", "T4", "T5", "T6", "T7", "CN"];
 
 function examLine(examDate: string | null, today: string) {
-  if (!examDate) return "Chưa đặt ngày thi IELTS";
+  if (!examDate) return "Hôm nay";
   return today === examDate ? "Hôm nay thi IELTS" : `Đã thi IELTS ngày ${formatDate(examDate)}`;
 }
 
@@ -25,7 +25,7 @@ export default async function TodayPage() {
   const today = todayInVietnam();
   const monday = mondayOf(today);
 
-  const [{ settings, log, goal, done, dueErrors, dueCards }, recent, state] = await Promise.all([
+  const [{ settings, log, goal, done, dueErrors, dueCards, dueFrench, dueHanzi }, recent, state] = await Promise.all([
     readWeek(supabase),
     supabase
       .from("study_log")
@@ -40,7 +40,7 @@ export default async function TodayPage() {
 
   const { exam_date: examDate = null, registration_due: registrationDue = null, exported_at: exportedAt = null } = settings ?? {};
   const tasks = planToday({
-    ...state, today, examDate, dueErrors, dueCards, minutesLeft: goal - done,
+    ...state, today, examDate, dueErrors, dueCards, dueFrench, dueHanzi, minutesLeft: goal - done,
   });
   const toRegister = registrationDue ? daysBetween(today, registrationDue) : -1;
   const exportDays = exportedAt ? daysBetween(todayInVietnam(new Date(exportedAt)), today) : null;
@@ -71,7 +71,6 @@ export default async function TodayPage() {
             ) : (
               <div>
                 <h1>{examLine(examDate, today)}</h1>
-                {!examDate && <p className="lead"><Link href="/cai-dat">Đặt ngày thi</Link> để web chia việc theo số ngày còn lại.</p>}
               </div>
             )}
             <section className="first-task">

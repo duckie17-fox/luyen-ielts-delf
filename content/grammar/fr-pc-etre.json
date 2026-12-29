@@ -2,84 +2,84 @@
   "id": "fr-pc-etre",
   "lang": "fr",
   "level": "A2",
-  "title": "Passé composé với être",
-  "summary": "Kể được việc đã qua với các động từ đi lại, thay đổi trạng thái và động từ phản thân, hợp đúng giống số.",
+  "title": "Passé composé with être",
+  "summary": "Talk about the past with verbs of movement, change of state and reflexive verbs, and make the participle agree.",
   "rules": [
     {
-      "title": "Động từ nào dùng être",
-      "body": "Hầu hết động từ dùng avoir, nhưng một nhóm nhỏ chỉ sự đi lại hoặc thay đổi trạng thái thì dùng être: aller, venir, arriver, partir, entrer, sortir, monter, descendre, passer, rester, tomber, naître, mourir, và các từ ghép như revenir, devenir, rentrer. Tiếng Anh luôn dùng have, nên anh phải học thuộc nhóm này.",
+      "title": "Which verbs use être",
+      "body": "Most verbs use avoir, but a small group of verbs of movement or change of state use être: aller, venir, arriver, partir, entrer, sortir, monter, descendre, passer, rester, tomber, naître, mourir, and related verbs such as revenir, devenir and rentrer. English always uses \"have\", so you need to learn this group by heart.",
       "examples": [
         {
           "text": "Paul est parti à midi.",
-          "meaning": "Paul đã đi lúc trưa."
+          "meaning": "Paul left at noon."
         },
         {
           "text": "Mon grand-père est né en 1945.",
-          "meaning": "Ông tôi sinh năm 1945."
+          "meaning": "My grandfather was born in 1945."
         }
       ]
     },
     {
-      "title": "Phân từ hợp với chủ ngữ",
-      "body": "Khi dùng être, quá khứ phân từ đổi như tính từ: nữ thêm -e, số nhiều thêm -s, toàn nữ thêm -es. Nhóm có cả nam và nữ thì dùng dạng nam số nhiều.",
+      "title": "The participle agrees with the subject",
+      "body": "With être, the past participle changes like an adjective: add -e for feminine, -s for plural and -es for feminine plural. For a mixed group, use the masculine plural.",
       "examples": [
         {
           "text": "Julie est arrivée.",
-          "meaning": "Julie đã đến."
+          "meaning": "Julie has arrived."
         },
         {
           "text": "Paul et Julie sont arrivés.",
-          "meaning": "Paul và Julie đã đến."
+          "meaning": "Paul and Julie have arrived."
         },
         {
           "text": "Anne et Julie sont arrivées.",
-          "meaning": "Anne và Julie đã đến."
+          "meaning": "Anne and Julie have arrived."
         }
       ]
     },
     {
-      "title": "Động từ phản thân cũng dùng être",
-      "body": "Mọi động từ có se (se lever, se coucher, se promener) đều dùng être, và đại từ đứng ngay trước être. Phân từ thường hợp với chủ ngữ, nhưng giữ nguyên khi phía sau có bổ ngữ trực tiếp như les mains.",
+      "title": "Reflexive verbs also use être",
+      "body": "All verbs with se (se lever, se coucher, se promener) use être, and the pronoun goes just before être. The participle usually agrees with the subject, but it does not change when a direct object such as les mains follows.",
       "examples": [
         {
           "text": "Elle s'est levée tôt.",
-          "meaning": "Cô ấy đã dậy sớm."
+          "meaning": "She got up early."
         },
         {
           "text": "Nous nous sommes promenés.",
-          "meaning": "Chúng tôi đã đi dạo."
+          "meaning": "We went for a walk."
         },
         {
           "text": "Elle s'est lavé les mains.",
-          "meaning": "Cô ấy đã rửa tay."
+          "meaning": "She washed her hands."
         }
       ]
     },
     {
-      "title": "Phủ định",
-      "body": "ne và pas ôm lấy être, phân từ đứng sau pas. Với động từ phản thân, đại từ nằm bên trong: ne + se + être + pas.",
+      "title": "Negative",
+      "body": "Ne and pas go around être, and the participle comes after pas. With reflexive verbs, the pronoun stays inside: ne + se + être + pas.",
       "examples": [
         {
           "text": "Marc n'est pas venu.",
-          "meaning": "Marc đã không đến."
+          "meaning": "Marc didn't come."
         },
         {
           "text": "Il ne s'est pas réveillé.",
-          "meaning": "Anh ấy đã không thức dậy."
+          "meaning": "He didn't wake up."
         }
       ]
     },
     {
-      "title": "Khi có bổ ngữ trực tiếp thì dùng avoir",
-      "body": "sortir, monter, descendre, passer, rentrer chuyển sang avoir khi theo sau là một vật (làm gì đó với cái gì). Lúc đó phân từ không hợp với chủ ngữ.",
+      "title": "With a direct object, use avoir",
+      "body": "Sortir, monter, descendre, passer and rentrer change to avoir when a direct object follows (you do something to something). The participle then does not agree with the subject.",
       "examples": [
         {
           "text": "Elle est sortie.",
-          "meaning": "Cô ấy đã ra ngoài."
+          "meaning": "She went out."
         },
         {
           "text": "Elle a sorti son téléphone.",
-          "meaning": "Cô ấy đã lấy điện thoại ra."
+          "meaning": "She took out her phone."
         }
       ]
     }
@@ -88,27 +88,27 @@
     {
       "wrong": "J'ai allé au marché.",
       "right": "Je suis allé au marché.",
-      "why": "aller luôn dùng être, dù tiếng Anh nói I have gone."
+      "why": "Aller always uses être, although English says \"I have gone\"."
     },
     {
       "wrong": "Ma mère est rentré.",
       "right": "Ma mère est rentrée.",
-      "why": "Chủ ngữ là nữ nên phân từ thêm -e. Tiếng Việt không đổi động từ nên rất dễ quên."
+      "why": "The subject is feminine, so the participle adds -e. English participles never change, so this is easy to forget."
     },
     {
       "wrong": "Je m'ai levé à six heures.",
       "right": "Je me suis levé à six heures.",
-      "why": "Động từ phản thân dùng être, không dùng avoir."
+      "why": "Reflexive verbs use être, not avoir."
     },
     {
       "wrong": "Ils ne sont venus pas.",
       "right": "Ils ne sont pas venus.",
-      "why": "pas đứng ngay sau être, trước phân từ."
+      "why": "Pas comes straight after être, before the participle."
     },
     {
       "wrong": "Elle est mangée une pomme.",
       "right": "Elle a mangé une pomme.",
-      "why": "manger không thuộc nhóm être. Đừng dùng être cho mọi động từ."
+      "why": "Manger is not in the être group. Do not use être for every verb."
     }
   ],
   "exercises": [
@@ -123,7 +123,7 @@
       "answer": [
         "sommes"
       ],
-      "why": "aller chia passé composé với être; ngôi nous là sommes."
+      "why": "Aller uses être in the passé composé. With nous, it is sommes."
     },
     {
       "type": "choice",
@@ -136,7 +136,7 @@
       "answer": [
         "est"
       ],
-      "why": "naître đi với être; chủ ngữ ngôi ba số ít nên dùng est."
+      "why": "Naître uses être. The subject is third person singular, so use est."
     },
     {
       "type": "choice",
@@ -149,7 +149,7 @@
       "answer": [
         "partie"
       ],
-      "why": "Với être, phân từ hợp với chủ ngữ. Julie là nữ, số ít nên thêm -e."
+      "why": "With être, the participle agrees with the subject. Julie is one woman, so add -e."
     },
     {
       "type": "choice",
@@ -162,7 +162,7 @@
       "answer": [
         "sont"
       ],
-      "why": "Động từ phản thân (se coucher) luôn dùng être."
+      "why": "Reflexive verbs such as se coucher always use être."
     },
     {
       "type": "choice",
@@ -176,7 +176,7 @@
       "answer": [
         "arrivées"
       ],
-      "why": "Chủ ngữ là nữ số nhiều nên phân từ thêm -es."
+      "why": "The subject is feminine plural, so the participle adds -es."
     },
     {
       "type": "fill",
@@ -184,7 +184,7 @@
       "answer": [
         "est tombé"
       ],
-      "why": "tomber đi với être; chủ ngữ nam số ít nên phân từ giữ nguyên."
+      "why": "Tomber uses être. The subject is masculine singular, so the participle does not change."
     },
     {
       "type": "fill",
@@ -192,7 +192,7 @@
       "answer": [
         "sont restés"
       ],
-      "why": "rester đi với être, dù nghĩa là ở lại. Hai người nam nên thêm -s."
+      "why": "Rester uses être, even though it means \"to stay\". The subject is two men, so add -s."
     },
     {
       "type": "fill",
@@ -200,15 +200,15 @@
       "answer": [
         "s'est levée"
       ],
-      "why": "Động từ phản thân dùng être, se thành s' trước est; Claire là nữ nên thêm -e."
+      "why": "Reflexive verbs use être, and se becomes s' before est. Claire is a woman, so add -e."
     },
     {
       "type": "fill",
-      "prompt": "Anna et Linh (hai cô gái) disent : « Hier, nous ___ (sortir, passé composé) à vingt heures. »",
+      "prompt": "Anna et Linh (two girls) disent : « Hier, nous ___ (sortir, passé composé) à vingt heures. »",
       "answer": [
         "sommes sorties"
       ],
-      "why": "sortir không có bổ ngữ trực tiếp nên dùng être; nous ở đây là hai người nữ nên thêm -es."
+      "why": "Sortir has no direct object here, so use être. Nous means two women here, so add -es."
     },
     {
       "type": "fix",
@@ -216,7 +216,7 @@
       "answer": [
         "Mes parents sont venus me voir dimanche."
       ],
-      "why": "venir đi với être, không đi với avoir."
+      "why": "Venir uses être, not avoir."
     },
     {
       "type": "fix",
@@ -224,16 +224,16 @@
       "answer": [
         "Sophie est arrivée en retard ce matin."
       ],
-      "why": "Với être, phân từ hợp với chủ ngữ. Sophie là nữ nên thêm -e."
+      "why": "With être, the participle agrees with the subject. Sophie is a woman, so add -e."
     },
     {
       "type": "rewrite",
       "prompt": "Marie ne se promène pas dans le parc.",
-      "cue": "Chuyển sang passé composé, giữ nguyên các từ còn lại",
+      "cue": "Put it into the passé composé and keep all the other words",
       "answer": [
         "Marie ne s'est pas promenée dans le parc."
       ],
-      "why": "Phủ định của động từ phản thân: ne + s' + est + pas + phân từ. Marie là nữ nên promenée."
+      "why": "The negative of a reflexive verb is ne + s' + est + pas + participle. Marie is a woman, so write promenée."
     }
   ],
   "placement": [
@@ -248,7 +248,7 @@
       "answer": [
         "sont"
       ],
-      "why": "partir đi với être; mes amis là ngôi ba số nhiều nên dùng sont."
+      "why": "Partir uses être. Mes amis is third person plural, so use sont."
     },
     {
       "type": "fill",
@@ -256,7 +256,7 @@
       "answer": [
         "est allée"
       ],
-      "why": "aller đi với être; Emma là nữ nên phân từ thêm -e."
+      "why": "Aller uses être. Emma is a woman, so the participle adds -e."
     }
   ]
 }

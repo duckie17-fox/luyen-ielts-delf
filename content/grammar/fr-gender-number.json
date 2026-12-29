@@ -2,76 +2,76 @@
   "id": "fr-gender-number",
   "lang": "fr",
   "level": "A1",
-  "title": "Giống và số của danh từ",
-  "summary": "Đoán được danh từ giống đực hay cái qua đuôi, và viết đúng số nhiều.",
+  "title": "Gender and number of nouns",
+  "summary": "Use the ending to guess whether a noun is masculine or feminine, and write plurals correctly.",
   "rules": [
     {
-      "title": "Danh từ nào cũng có giống",
-      "body": "Danh từ tiếng Pháp là giống đực (un, le) hoặc giống cái (une, la). Đồ vật thì không suy từ nghĩa được, nên anh học từ mới luôn kèm un hoặc une.",
+      "title": "Every noun has a gender",
+      "body": "French nouns are masculine (un, le) or feminine (une, la). English has nothing like this for objects, and the meaning does not help you, so always learn a new word with un or une.",
       "examples": [
         {
           "text": "C'est un livre.",
-          "meaning": "Đây là một quyển sách."
+          "meaning": "This is a book."
         },
         {
           "text": "C'est une table.",
-          "meaning": "Đây là một cái bàn."
+          "meaning": "This is a table."
         }
       ]
     },
     {
-      "title": "Nhìn đuôi để đoán giống",
-      "body": "Thường là giống đực: -age, -ment, -eau (un voyage, un appartement, un bureau). Thường là giống cái: -tion, -sion, -ion, -té, -ette (une addition, une réunion). Có ngoại lệ: une plage (bãi biển), une image, và eau (nước) là giống cái.",
+      "title": "Use the ending to guess the gender",
+      "body": "Usually masculine: -age, -ment, -eau (un voyage, un appartement, un bureau). Usually feminine: -tion, -sion, -ion, -té, -ette (une addition, une réunion). There are exceptions: une plage (beach), une image and eau (water) are feminine.",
       "examples": [
         {
           "text": "J'ai un appartement à Paris.",
-          "meaning": "Tôi có một căn hộ ở Paris."
+          "meaning": "I have a flat in Paris."
         },
         {
           "text": "Il y a une réunion lundi.",
-          "meaning": "Thứ hai có một cuộc họp."
+          "meaning": "There is a meeting on Monday."
         }
       ]
     },
     {
-      "title": "Người: dạng nữ thường thêm -e",
-      "body": "Với người, giống thường theo giới tính. Nhiều từ chỉ cần thêm -e: un ami, une amie; un étudiant, une étudiante; un voisin, une voisine.",
+      "title": "People: the feminine often adds -e",
+      "body": "For people, grammatical gender usually follows the person's sex. Many words just add -e: un ami, une amie; un étudiant, une étudiante; un voisin, une voisine.",
       "examples": [
         {
           "text": "Paul est un ami.",
-          "meaning": "Paul là một người bạn (nam)."
+          "meaning": "Paul is a friend. (male)"
         },
         {
           "text": "Marie est une amie.",
-          "meaning": "Marie là một người bạn (nữ)."
+          "meaning": "Marie is a friend. (female)"
         }
       ]
     },
     {
-      "title": "Số nhiều: thêm -s",
-      "body": "Từ hai trở lên thì danh từ thêm -s. Chữ -s này không đọc, nên khi nghe anh dựa vào les, des hoặc con số. Tiếng Việt không đổi danh từ nên rất dễ quên.",
+      "title": "Plural: add -s",
+      "body": "For two or more, add -s to the noun, as in English. But in French this -s is silent, so when you listen, use les, des or the number as your clue.",
       "examples": [
         {
           "text": "J'ai trois enfants.",
-          "meaning": "Tôi có ba đứa con."
+          "meaning": "I have three children."
         },
         {
           "text": "Les chaises sont dans le jardin.",
-          "meaning": "Những cái ghế ở trong vườn."
+          "meaning": "The chairs are in the garden."
         }
       ]
     },
     {
-      "title": "Số nhiều đặc biệt: -x và không đổi",
-      "body": "Đuôi -eau thêm -x: un bureau, des bureaux. Đuôi -al thường thành -aux: un hôpital, des hôpitaux. Đã tận cùng bằng -s, -x, -z thì giữ nguyên: un prix, des prix.",
+      "title": "Special plurals: -x and no change",
+      "body": "Nouns in -eau add -x: un bureau, des bureaux. Nouns in -al usually change to -aux: un hôpital, des hôpitaux. Nouns that already end in -s, -x or -z do not change: un prix, des prix.",
       "examples": [
         {
           "text": "Il y a deux hôpitaux ici.",
-          "meaning": "Ở đây có hai bệnh viện."
+          "meaning": "There are two hospitals here."
         },
         {
           "text": "Les prix sont bas.",
-          "meaning": "Giá thấp."
+          "meaning": "The prices are low."
         }
       ]
     }
@@ -80,27 +80,27 @@
     {
       "wrong": "J'ai deux frère.",
       "right": "J'ai deux frères.",
-      "why": "Có con số từ hai trở lên thì danh từ phải thêm -s, dù khi đọc không nghe thấy."
+      "why": "After a number from two upwards, the noun needs -s, even though you cannot hear it."
     },
     {
       "wrong": "C'est un table.",
       "right": "C'est une table.",
-      "why": "Table là giống cái. Học từ mới luôn kèm un hoặc une."
+      "why": "Table is feminine. Always learn a new word with un or une."
     },
     {
       "wrong": "Il y a deux hôpitals.",
       "right": "Il y a deux hôpitaux.",
-      "why": "Đuôi -al thường đổi thành -aux ở số nhiều."
+      "why": "Nouns in -al usually change to -aux in the plural."
     },
     {
       "wrong": "Les prixs sont bas.",
       "right": "Les prix sont bas.",
-      "why": "Từ đã tận cùng bằng -x thì số nhiều giữ nguyên."
+      "why": "A noun that already ends in -x does not change in the plural."
     },
     {
       "wrong": "Marie est un amie.",
       "right": "Marie est une amie.",
-      "why": "Người bạn là nữ nên cả mạo từ lẫn danh từ đều ở giống cái."
+      "why": "The friend is a woman, so both the article and the noun are feminine."
     }
   ],
   "exercises": [
@@ -115,7 +115,7 @@
       "answer": [
         "une"
       ],
-      "why": "Chaise (cái ghế) là giống cái, số ít nên dùng une."
+      "why": "Chaise (chair) is feminine singular, so use une."
     },
     {
       "type": "choice",
@@ -128,7 +128,7 @@
       "answer": [
         "un"
       ],
-      "why": "Danh từ đuôi -ment thường là giống đực: un appartement."
+      "why": "Nouns in -ment are usually masculine: un appartement."
     },
     {
       "type": "fill",
@@ -136,11 +136,11 @@
       "answer": [
         "frères"
       ],
-      "why": "Sau deux, danh từ thêm -s."
+      "why": "After deux, the noun adds -s."
     },
     {
       "type": "choice",
-      "prompt": "J'ai ___ réunion ce matin. (réunion: cuộc họp)",
+      "prompt": "J'ai ___ réunion ce matin. (réunion: meeting)",
       "options": [
         "un",
         "des",
@@ -149,7 +149,7 @@
       "answer": [
         "une"
       ],
-      "why": "Danh từ đuôi -ion thường là giống cái: une réunion."
+      "why": "Nouns in -ion are usually feminine: une réunion."
     },
     {
       "type": "fill",
@@ -157,11 +157,11 @@
       "answer": [
         "bureaux"
       ],
-      "why": "Đuôi -eau lên số nhiều thêm -x, không thêm -s."
+      "why": "Nouns in -eau add -x in the plural, not -s."
     },
     {
       "type": "choice",
-      "prompt": "Lan est ___. (Lan là nữ)",
+      "prompt": "Lan est ___. (Lan is a woman)",
       "options": [
         "étudiant",
         "étudiante",
@@ -170,19 +170,19 @@
       "answer": [
         "étudiante"
       ],
-      "why": "Lan là nữ và chỉ có một người nên dùng giống cái số ít: étudiante."
+      "why": "Lan is a woman and there is only one person, so use the feminine singular: étudiante."
     },
     {
       "type": "fill",
-      "prompt": "Les ___ (prix) sont bas dans ce magasin. (bas: thấp)",
+      "prompt": "Les ___ (prix) sont bas dans ce magasin. (bas: low)",
       "answer": [
         "prix"
       ],
-      "why": "Prix đã tận cùng bằng -x nên số nhiều không đổi."
+      "why": "Prix already ends in -x, so the plural does not change."
     },
     {
       "type": "choice",
-      "prompt": "Il y a deux ___ dans cette ville. (bệnh viện)",
+      "prompt": "Il y a deux ___ dans cette ville. (hospitals)",
       "options": [
         "hôpital",
         "hôpitals",
@@ -192,15 +192,15 @@
       "answer": [
         "hôpitaux"
       ],
-      "why": "Đuôi -al thường đổi thành -aux ở số nhiều."
+      "why": "Nouns in -al usually change to -aux in the plural."
     },
     {
       "type": "fill",
-      "prompt": "Elle a deux ___ (cheval: con ngựa).",
+      "prompt": "Elle a deux ___ (cheval: horse).",
       "answer": [
         "chevaux"
       ],
-      "why": "Cheval đuôi -al nên số nhiều là chevaux."
+      "why": "Cheval ends in -al, so the plural is chevaux."
     },
     {
       "type": "fix",
@@ -208,7 +208,7 @@
       "answer": [
         "Mes parents ont trois enfants."
       ],
-      "why": "Sau trois, danh từ phải thêm -s."
+      "why": "After trois, the noun must add -s."
     },
     {
       "type": "fix",
@@ -216,16 +216,16 @@
       "answer": [
         "La voisine est très gentille."
       ],
-      "why": "Voisine và gentille đều là dạng giống cái nên mạo từ phải là la."
+      "why": "Voisine and gentille are both feminine, so the article must be la."
     },
     {
       "type": "rewrite",
       "prompt": "Il achète un journal.",
-      "cue": "Thay un bằng deux (journal: tờ báo)",
+      "cue": "Replace un with deux (journal: newspaper)",
       "answer": [
         "Il achète deux journaux."
       ],
-      "why": "Journal đuôi -al nên số nhiều là journaux."
+      "why": "Journal ends in -al, so the plural is journaux."
     }
   ],
   "placement": [
@@ -240,15 +240,15 @@
       "answer": [
         "une"
       ],
-      "why": "Maison (ngôi nhà) là giống cái, số ít nên dùng une."
+      "why": "Maison (house) is feminine singular, so use une."
     },
     {
       "type": "fill",
-      "prompt": "Elle a deux ___ (manteau: áo khoác).",
+      "prompt": "Elle a deux ___ (manteau: coat).",
       "answer": [
         "manteaux"
       ],
-      "why": "Đuôi -eau lên số nhiều thêm -x."
+      "why": "Nouns in -eau add -x in the plural."
     }
   ]
 }
