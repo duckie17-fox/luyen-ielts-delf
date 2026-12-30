@@ -673,9 +673,17 @@ svg g[tabindex]:focus-visible { outline: 2px solid var(--ink); outline-offset: 1
 .pad-box svg { display: block; }
 .pad-area { position: relative; width: fit-content; max-width: 100%; }
 .pad-area[data-swipe] .pad-box { border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink); }
-.pad-ink { position: absolute; inset: 1px; width: calc(100% - 2px); height: calc(100% - 2px); pointer-events: none; overflow: hidden; }
-.pad-ink path { fill: none; stroke: var(--ink); stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; }
-.pad-ink circle { fill: var(--s2); }
+.pad-ink { position: absolute; inset: 1px; width: calc(100% - 2px); height: calc(100% - 2px); pointer-events: none; }
+/* Đầu bút: vòng nhấp nháy là chỗ sắp chạm; khi viết thì thành đầu bút đè trên mực. */
+.pad-tip { position: absolute; left: 1px; top: 1px; width: 0; height: 0; pointer-events: none; }
+.pad-tip::before, .pad-tip::after { content: ""; position: absolute; border-radius: 50%; translate: -50% -50%; }
+.pad-tip::before { width: calc(var(--w) + 0.5rem); height: calc(var(--w) + 0.5rem); background: var(--s2); opacity: 0.35; }
+.pad-tip::after { width: 0.5rem; height: 0.5rem; background: var(--s2); }
+.pad-tip[data-down="false"]::before { animation: cho-cham 1.4s ease-in-out infinite; }
+.pad-tip[data-down="true"]::after { animation: cham 0.3s ease-out; }
+@keyframes cho-cham { 50% { scale: 1.5; opacity: 0.15; } }
+@keyframes cham { from { scale: 5; opacity: 0.2; } }
+@media (prefers-reduced-motion: reduce) { .pad-tip::before, .pad-tip::after { animation: none !important; } }
 .pad-start { position: absolute; inset: 0; display: grid; align-items: end; padding: 0.75rem; border: 0; border-radius: var(--r); background: none; cursor: pointer; font: inherit; }
 .pad-start span { justify-self: center; padding: 0.5rem 0.875rem; border-radius: var(--r); background: var(--ink); color: var(--on-ink); font-size: 0.9375rem; font-weight: 600; }
 .pad-note { min-height: 1.5rem; }
@@ -689,3 +697,7 @@ kbd { font: inherit; font-size: 0.875em; padding: 0.0625rem 0.375rem; border: 1p
 /* Tên web */
 .side .brand { font-size: 1.125rem; font-weight: 700; }
 .login-board h1 span { font-size: 0.6em; }
+
+/* Ô đánh dấu nằm cùng dòng với chữ, không theo cỡ ô nhập liệu. */
+label.check { display: flex; align-items: center; gap: 0.5rem; min-height: 2rem; font-weight: 400; cursor: pointer; }
+label.check input { flex: none; width: 1.125rem; height: 1.125rem; min-height: 0; margin: 0; padding: 0; accent-color: var(--ink); }

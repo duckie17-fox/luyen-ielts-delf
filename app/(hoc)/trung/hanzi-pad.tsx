@@ -2,6 +2,7 @@
 
 import type HanziWriter from "hanzi-writer";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { brushSound, evenly, inkOf, paint, POINTS, settle, type Ink, type Timed } from "@/lib/brush";
 import { fitStroke, looksDone, pathLength, toPad, type Point } from "@/lib/swipe";
 
 const HINT_AFTER = 3; // sai ba lần ở một nét thì nét đó được tô lên
@@ -50,12 +51,16 @@ export function HanziPad({ char, guide, onDone }: { char: string; guide: boolean
   const box = useRef<HTMLDivElement>(null);
   const writer = useRef<HanziWriter | null>(null);
   const begin = useRef<(() => void) | null>(null);
-  const ink = useRef<SVGPathElement>(null);
+  const paper = useRef<HTMLCanvasElement>(null);
+  const tip = useRef<HTMLDivElement>(null);
+  const written = useRef<Ink[][]>([]); // các nét tay đã được nhận của chữ này
+  const redraw = useRef<(() => void) | null>(null);
+  const verdict = useRef(false); // thư viện vừa nhận nét hay không
+  const colors = useRef({ text: "", pale: "" });
   const strokes = useRef<number[][][]>([]);
   const nextStroke = useRef(-1); // -1: chưa tới lúc viết
   const swipe = useSwipe();
   const locked = useLocked();
-  const [start, setStart] = useState<Point | null>(null);
   const seen = useRef(false); // đã bấm xem cách viết
   const done = useRef(onDone);
   const [total, setTotal] = useState(0);
@@ -76,29 +81,30 @@ export function HanziPad({ char, guide, onDone }: { char: string; guide: boolean
         if (!response.ok) throw new Error(String(response.status));
         const data = await response.json();
         if (!alive) return;
-        const text = color(node, "--text");
+        const text = color(node, "--text"), pale = color(node, "--track");
+        colors.current = { text, pale };
         const size = node.clientWidth; // thư viện tính tọa độ theo kích thước này nên phải đúng cỡ đang hiện
         const made = Writer.create(node, char, {
           width: size, height: size, padding: size / 16, showCharacter: false, showOutline: guide,
-          strokeColor: text, drawingColor: color(node, "--ink"), outlineColor: color(node, "--track"),
+          // Khi vuốt, nét tay nằm trên còn chữ mẫu chỉ hiện mờ bên dưới để so.
+          strokeColor: swipe ? pale : text, drawingColor: swipe ? "rgba(0,0,0,0)" : color(node, "--ink"), outlineColor: pale,
           highlightColor: color(node, "--s2"), drawingWidth: 14, delayBetweenStrokes: 250,
           charDataLoader: () => data,
         });
         writer.current = made;
         setTotal(data.strokes.length);
         strokes.current = data.medians;
-        const aim = (stroke: number) => {
-          nextStroke.current = stroke;
-          setStart(data.medians[stroke] ? toPad(data.medians[stroke], size)[0] : null);
-        };
+        const aim = (stroke: number) => { nextStroke.current = stroke; };
         begin.current = () => {
           let hinted = 0;
           setDrawn(0);
           setState("writing");
+          written.current = [];
           aim(0);
+          redraw.current?.();
           void made.quiz({
             leniency: 1.3, showHintAfterMisses: HINT_AFTER,
-            onCorrectStroke: ({ strokeNum }) => { setDrawn(strokeNum + 1); aim(strokeNum + 1); setMessage(""); },
+            onCorrectStroke: ({ strokeNum }) => { verdict.current = true; setDrawn(strokeNum + 1); aim(strokeNum + 1); setMessage(""); },
             onMistake: ({ mistakesOnStroke, isBackwards }) => {
               if (mistakesOnStroke === HINT_AFTER) hinted++;
               setMessage(isBackwards ? "Đúng nét nhưng ngược chiều" : mistakesOnStroke >= HINT_AFTER ? "Viết theo nét vừa sáng lên" : "Chưa đúng nét này, thử lại");
@@ -125,19 +131,62 @@ export function HanziPad({ char, guide, onDone }: { char: string; guide: boolean
       nextStroke.current = -1;
       node.replaceChildren();
     };
-  }, [char, guide]);
+  }, [char, guide, swipe]);
 
-  // Mỗi cú vuốt là một nét: ngón tay ngừng thì coi như nhấc lên. Nét vẽ luôn bắt đầu ở đầu nét kế tiếp.
+  // Mỗi cú vuốt là một nét: ngón tay ngừng thì coi như nhấc bút. Đầu bút luôn chờ sẵn ở đầu nét kế tiếp.
   useEffect(() => {
     if (!locked) return;
-    const node = box.current!;
-    let path: Point[] = [];
-    let timer = 0;
-    let first = true;
+    const node = box.current!, canvas = paper.current!, nib = tip.current!;
+    const pen = canvas.getContext("2d")!;
+    const size = node.clientWidth, dots = devicePixelRatio || 1;
+    canvas.width = canvas.height = Math.round(size * dots);
+    const sound = store("tieng-but", "co") === "co" ? brushSound() : null;
+    let path: Timed[] = [];
+    let live: Ink[] = [];
+    let timer = 0, frame = 0, first = true;
+    let fading: { ink: Ink[]; from: number } | null = null; // nét sai tan dần
+    let landing: { ink: Ink[]; to: Ink[]; from: number } | null = null; // nét đúng trượt về chỗ của nó
     let gain = Number(store("do-nhay", "0.6")) || 0.6; // tự chỉnh dần theo tay người viết
-    const draw = (points: Point[]) => ink.current?.setAttribute("d", points.map((p, i) => `${i ? "L" : "M"}${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(""));
-    const reset = () => { path = []; draw([]); };
-    const target = () => (strokes.current[nextStroke.current] ? toPad(strokes.current[nextStroke.current], node.clientWidth) : null);
+
+    const target = () => (strokes.current[nextStroke.current] ? toPad(strokes.current[nextStroke.current], size) : null);
+    const showTip = (p: Point | null, width: number, down: boolean) => {
+      nib.hidden = !p;
+      if (!p) return;
+      nib.dataset.down = String(down);
+      nib.style.transform = `translate(${p.x}px, ${p.y}px)`;
+      nib.style.setProperty("--w", `${width.toFixed(1)}px`);
+    };
+    const drawWritten = () => {
+      pen.setTransform(dots, 0, 0, dots, 0, 0);
+      pen.clearRect(0, 0, size, size);
+      pen.fillStyle = colors.current.text;
+      for (const ink of written.current) paint(pen, ink);
+    };
+    const draw = () => {
+      frame = 0;
+      const now = performance.now();
+      drawWritten();
+      if (landing) {
+        const t = Math.min(1, (now - landing.from) / 140), { ink, to } = landing;
+        paint(pen, ink.map((p, k) => ({ x: p.x + (to[k].x - p.x) * t, y: p.y + (to[k].y - p.y) * t, w: p.w + (to[k].w - p.w) * t })));
+        if (t === 1) { written.current.push(to); landing = null; }
+      }
+      if (fading) {
+        pen.globalAlpha = Math.max(0, 1 - (now - fading.from) / 320);
+        paint(pen, fading.ink);
+        if (pen.globalAlpha === 0) fading = null;
+        pen.globalAlpha = 1;
+      }
+      paint(pen, live);
+      const last = live.at(-1);
+      showTip(last ?? target()?.[0] ?? null, last?.w ?? size * 0.05, Boolean(last));
+      if (landing || fading) plan();
+    };
+    const plan = () => { frame ||= requestAnimationFrame(draw); };
+    redraw.current = () => { landing = null; plan(); };
+    plan();
+
+    const reset = () => { path = []; live = []; sound?.move(0); plan(); };
     const finish = () => {
       const median = target(), svg = node.querySelector("svg");
       if (!median || !svg || pathLength(path) < TINY) return reset();
@@ -147,14 +196,21 @@ export function HanziPad({ char, guide, onDone }: { char: string; guide: boolean
       }
       const { left, top } = node.getBoundingClientRect();
       const send = (type: string, p: Point) => svg.dispatchEvent(new MouseEvent(type, { clientX: left + node.clientLeft + p.x, clientY: top + node.clientTop + p.y, bubbles: true }));
-      const points = fitStroke(path, median);
+      const points = fitStroke(path, median), ink = live;
       reset();
+      verdict.current = false;
       send("mousedown", points[0]);
       for (const point of points.slice(1)) send("mousemove", point);
-      document.dispatchEvent(new MouseEvent("mouseup"));
+      document.dispatchEvent(new MouseEvent("mouseup")); // thư viện chấm ngay trong lệnh này
+      if (verdict.current) {
+        if (landing) written.current.push(landing.to);
+        landing = { ink: evenly(ink, POINTS), to: settle(ink, median), from: performance.now() };
+      } else fading = { ink, from: performance.now() };
+      plan();
     };
     const rest = () => {
       const median = target();
+      sound?.move(0);
       if (median && pathLength(path) >= TINY && looksDone(path, median)) finish();
       else timer = window.setTimeout(finish, LIFTED - REST);
     };
@@ -167,15 +223,26 @@ export function HanziPad({ char, guide, onDone }: { char: string; guide: boolean
       if (jump) return;
       const median = target();
       if (!median) return reset();
-      const last = path.at(-1) ?? { x: 0, y: 0 };
+      const last = path.at(-1) ?? { x: 0, y: 0, t: event.timeStamp - 16 };
       if (path.length === 0) path.push(last);
-      path.push({ x: last.x + event.movementX, y: last.y + event.movementY });
-      draw(path.map((p) => ({ x: median[0].x + p.x * gain, y: median[0].y + p.y * gain })));
+      path.push({ x: last.x + event.movementX, y: last.y + event.movementY, t: event.timeStamp });
+      live = inkOf(path, size, gain).map((p) => ({ x: median[0].x + p.x * gain, y: median[0].y + p.y * gain, w: p.w }));
+      sound?.move(Math.min(1, (Math.hypot(event.movementX, event.movementY) * gain) / Math.max(4, event.timeStamp - last.t) / (size / 400)));
+      plan();
       clearTimeout(timer);
       timer = window.setTimeout(rest, REST);
     };
     document.addEventListener("mousemove", move);
-    return () => { document.removeEventListener("mousemove", move); clearTimeout(timer); reset(); };
+    return () => {
+      document.removeEventListener("mousemove", move);
+      clearTimeout(timer);
+      cancelAnimationFrame(frame);
+      if (landing) written.current.push(landing.to);
+      drawWritten();
+      redraw.current = drawWritten; // thả con trỏ rồi vẫn phải xóa được mực, như khi bấm Xem cách viết
+      nib.hidden = true;
+      sound?.stop();
+    };
   }, [locked]);
 
   // Giữ phím thay cho nhấn trackpad: gửi đúng các sự kiện chuột mà thư viện đang nghe.
@@ -223,12 +290,20 @@ export function HanziPad({ char, guide, onDone }: { char: string; guide: boolean
     seen.current = true;
     current.cancelQuiz();
     nextStroke.current = -1;
-    setStart(null);
+    written.current = [];
+    redraw.current?.();
     setMessage("");
     setState("showing");
+    // Thư viện giữ màu bộ thủ riêng, phải đổi cả hai thì mọi nét mới cùng màu.
+    const recolor = async (value: string) => {
+      await current.updateColor("strokeColor", value, { duration: 0 });
+      await current.updateColor("radicalColor", value, { duration: 0 });
+    };
+    await recolor(colors.current.text);
     await current.animateCharacter();
     if (writer.current !== current) return;
     await current.hideCharacter();
+    if (swipe) await recolor(colors.current.pale);
     if (writer.current === current) begin.current?.();
   }
 
@@ -242,10 +317,8 @@ export function HanziPad({ char, guide, onDone }: { char: string; guide: boolean
       </p>
       <div className="pad-area" data-swipe={locked || undefined}>
         <div className="pad-box" ref={box} lang="zh" role="img" aria-label="Ô viết chữ" />
-        <svg className="pad-ink" aria-hidden>
-          {locked && guide && state === "writing" && start && <circle cx={start.x} cy={start.y} r="7" />}
-          <path ref={ink} />
-        </svg>
+        <canvas className="pad-ink" ref={paper} aria-hidden />
+        <div className="pad-tip" ref={tip} hidden aria-hidden />
         {swipe && !locked && state !== "failed" && (
           <button type="button" className="pad-start" onClick={startSwiping}><span>Bấm một lần để bắt đầu vuốt</span></button>
         )}
@@ -274,7 +347,7 @@ export function WordPad({ term, guide, onDone }: { term: string; guide: boolean;
           if (at + 1 === chars.length) return onDone(sum);
           setHinted(sum);
           setAt(at + 1);
-        }, 700);
+        }, 900);
       }} />
     </div>
   );
@@ -283,15 +356,22 @@ export function WordPad({ term, guide, onDone }: { term: string; guide: boolean;
 /** Lời chỉ cách viết và nút đổi giữa vuốt và kéo. */
 export function PadHelp() {
   const swipe = useSwipe();
+  const sound = useSyncExternalStore(listen, () => store("tieng-but", "co") === "co", () => true);
   return (
     <div className="section">
       {swipe
-        ? <p className="muted">Mỗi cú vuốt trên trackpad là một nét: vuốt, nhấc tay, vuốt nét tiếp theo. Không cần nhấn. Bút tự tới đầu nét nên anh chỉ cần đúng hướng và dáng nét. Bấm <kbd>Esc</kbd> để hiện lại con trỏ.</p>
+        ? <p className="muted">Mỗi cú vuốt trên trackpad là một nét: vuốt, nhấc tay, vuốt nét tiếp theo. Không cần nhấn. Đi chậm thì mực đậm, lướt nhanh thì thanh, hất tay ở cuối thì đuôi nhọn. Bấm <kbd>Esc</kbd> để hiện lại con trỏ.</p>
         : <p className="muted">Đưa con trỏ tới đầu nét rồi nhấn giữ và kéo, hoặc giữ <kbd>Shift</kbd> rồi lướt ngón tay.</p>}
       <label className="check"><input type="checkbox" checked={swipe} onChange={(event) => {
         keep("cach-viet", event.target.checked ? "vuot" : "keo");
         window.dispatchEvent(new Event("cach-viet"));
       }} /> Viết bằng cách vuốt trackpad</label>
+      {swipe && (
+        <label className="check"><input type="checkbox" checked={sound} onChange={(event) => {
+          keep("tieng-but", event.target.checked ? "co" : "khong");
+          window.dispatchEvent(new Event("cach-viet"));
+        }} /> Tiếng bút quẹt giấy</label>
+      )}
     </div>
   );
 }

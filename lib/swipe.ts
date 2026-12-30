@@ -15,7 +15,7 @@ export function fitStroke(path: Point[], median: Point[]): Point[] {
   return path.map((p) => ({ x: median[0].x + (p.x - path[0].x) * scale, y: median[0].y + (p.y - path[0].y) * scale }));
 }
 
-function resample(points: Point[], count: number): Point[] {
+export function resample(points: Point[], count: number): Point[] {
   const step = lengthOf(points) / (count - 1);
   const result = [points[0]];
   let passed = 0;

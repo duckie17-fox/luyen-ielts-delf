@@ -96,3 +96,7 @@
 ## 29/12/2026: viết chữ Hán chỉ bằng vuốt trackpad
 - Mỗi cú vuốt là một nét (`lib/swipe.ts`, `hanzi-pad.tsx`): khóa con trỏ, bút tự tới đầu nét kế tiếp, ngừng tay là hết nét, tự chỉnh độ to nhỏ theo tay. Không nhấn, không giữ phím. Vẫn tắt được để kéo bằng chuột.
 - Kiểm bằng Chrome có cửa sổ và con trỏ hệ điều hành trên Linux (Xvfb, xdotool). Chưa thử trackpad thật trên máy Mac.
+
+## 30/12/2026: bút lông cho phần viết chữ Hán
+- `lib/brush.ts`: độ đậm theo nhịp tay (chậm đậm, nhanh thanh, nét sổ đậm hơn nét ngang), hất tay thì đuôi nhọn, giữ nét tay của người viết, chấm cam là đầu bút, tiếng bút tạo bằng Web Audio và tắt được.
+- Trackpad không báo lực ấn khi chỉ vuốt, nên không dùng lực. Chưa thử trên trackpad thật, chưa nghe thử tiếng bút.

@@ -32,11 +32,12 @@ Có một số chữ đi lệch quy tắc. Khi phân vân, xem nét mẫu chạy
 ## Viết bằng trackpad
 **Mỗi cú vuốt là một nét.** Bấm vào ô viết một lần, rồi cứ vuốt, nhấc tay, vuốt nét tiếp theo. Không cần nhấn trackpad.
 
-Bút tự tới đầu nét kế tiếp, nên anh không phải rê con trỏ. Vuốt to hay nhỏ cũng được, web tự chỉnh theo tay anh.
+Chấm cam là đầu bút, luôn chờ sẵn ở chỗ bắt đầu nét kế tiếp, nên anh không phải rê con trỏ. Vuốt to hay nhỏ cũng được, web tự chỉnh theo tay anh.
 
 1. **Đúng hướng.** Nét ngang từ trái sang phải, nét sổ từ trên xuống.
 2. **Nét gập thì đi một hơi.** Tới góc thì đổi hướng luôn, đừng dừng lại, vì dừng là web hiểu đã hết nét.
-3. **Nhấc tay giữa hai nét.** Nghỉ một nhịp ngắn để web biết nét trước đã xong.
+3. **Nét thanh, nét đậm theo nhịp tay.** Đi chậm thì mực đậm, lướt nhanh thì mảnh. Nét phẩy và nét mác thì hất nhẹ ở cuối cho đuôi nhọn.
+4. **Nhấc tay giữa hai nét.** Nghỉ một nhịp ngắn để web biết nét trước đã xong.
 
 Sai ba lần ở cùng một nét thì nét đó sáng lên, anh viết theo. Bấm **Esc** khi cần con trỏ trở lại.
 
